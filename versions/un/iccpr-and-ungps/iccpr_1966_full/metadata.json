@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "un-iccpr-and-ungps",
+  "path": "un/iccpr-and-ungps",
+  "jurisdiction": "un",
+  "domain": "privacy",
+  "title": "1966 International Covenant on Civil and Political Rights (ICCPR, Verbatim 53 Articles) & 2011 UN Guiding Principles on Business and Human Rights (UNGPs)",
+  "short_title": "UN ICCPR (1966) & UNGPs (2011)",
+  "type": "treaty",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "UNTS Vol. 999, p. 171 (ICCPR)",
+  "stage": "iccpr_1966_full",
+  "stage_label": "ICCPR Full Treaty Text (UNGA Res. 2200A (XXI))",
+  "published_date": "1966-12-16",
+  "in_force_date": "1976-03-23",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "United Nations General Assembly",
+    "email": "unga@un.org"
+  },
+  "source_url": "https://hrlibrary.umn.edu/instree/b3ccpr.htm",
+  "summary": "Full verbatim 53-article ICCPR enshrining Art. 17 Privacy against arbitrary algorithmic surveillance, Art. 19 Freedom of Expression, and Art. 26 Non-Discrimination.",
+  "provenance": {
+    "provenance_mode": "full_primary_html",
+    "sha256_raw": "3eec813d9a36f41f3a8c11aed015e6c428b29db9b6bc266700ce3b74888978a6",
+    "final_url": "https://hrlibrary.umn.edu/instree/b3ccpr.htm",
+    "http_status": 200,
+    "http_etag": "\"09a073d5bd81:0\"",
+    "bytes_fetched": 51016,
+    "fetched_utc": "2026-12-07T11:22:47Z",
+    "sha256_normalized_full_text": "55e281ef10de07711a4e6d3c91fcaf0b16781b1e0a9e1ecf3309e7b5a958ec57"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 51,
+    "annexes": 0
+  }
+}
