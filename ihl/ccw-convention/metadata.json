@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "ihl-ccw-convention",
+  "path": "ihl/ccw-convention",
+  "jurisdiction": "ihl",
+  "domain": "ihl",
+  "title": "1980 UN Convention on Certain Conventional Weapons (CCW) Framework Convention & Protocols I–V (incl. Protocol IV Blinding Lasers)",
+  "short_title": "UN CCW 1980 Convention & Protocols I–V",
+  "type": "treaty",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "UNTS Vol. 1342, p. 137 (CCW)",
+  "stage": "ccw_1980_protocols_i_v",
+  "stage_label": "CCW Framework Convention (1980, Amended Art. 1 2001) & Protocols I–V",
+  "published_date": "1980-10-10",
+  "in_force_date": "1983-12-02",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "United Nations CCW High Contracting Parties",
+    "email": "ccw@un.org"
+  },
+  "source_url": "https://documents.un.org/doc/undoc/gen/n80/261/35/pdf/n8026135.pdf",
+  "summary": "Umbrella IHL disarmament treaty hosting Protocols I–V (incl. Protocol IV pre-emptive ban on Blinding Laser Weapons — primary template for a legally binding LAWS Protocol VI) and the UN CCW GGE on LAWS.",
+  "provenance": {
+    "provenance_mode": "full_primary_pdf",
+    "sha256_raw": "0c50ee0fdc9f77d2462c4627bd12ac5c53fbd48a06367faf43c7f0dd8cb1dc1e",
+    "final_url": "https://documents.un.org/doc/undoc/gen/n80/261/35/pdf/n8026135.pdf",
+    "http_status": 200,
+    "http_etag": "W/\"2fc7ba-1875ad640e6\"",
+    "bytes_fetched": 3131322,
+    "fetched_utc": "2026-12-07T11:22:47Z",
+    "sha256_normalized_full_text": "870251b9e1b94796498de575a5636a0808281d7f10cf37dede8ec47d323e8335"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 11,
+    "annexes": 0
+  }
+}
