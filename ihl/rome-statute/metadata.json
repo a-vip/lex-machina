@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "ihl-rome-statute",
+  "path": "ihl/rome-statute",
+  "jurisdiction": "ihl",
+  "domain": "ihl",
+  "title": "1998 Rome Statute of the International Criminal Court (UN Doc. A/CONF.183/9 — War Crimes, Individual & Command Responsibility)",
+  "short_title": "Rome Statute of the ICC (1998)",
+  "type": "treaty",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "UN Doc. A/CONF.183/9",
+  "stage": "rome_statute_1998",
+  "stage_label": "Rome Statute Adopted Text (A/CONF.183/9)",
+  "published_date": "1998-07-17",
+  "in_force_date": "2002-07-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "UN Diplomatic Conference of Plenipotentiaries (ICC)",
+    "email": "icc@icc-cpi.int"
+  },
+  "source_url": "https://documents.un.org/doc/undoc/gen/n98/281/44/pdf/n9828144.pdf",
+  "summary": "Verbatim Rome Statute establishing ICC jurisdiction over genocide (Art. 6), crimes against humanity (Art. 7), war crimes (Art. 8), individual responsibility (Art. 25), and command/superior responsibility (Art. 28) critical to autonomous targeting AI accountability.",
+  "provenance": {
+    "provenance_mode": "full_primary_pdf",
+    "sha256_raw": "0645a1f5b37070735d7f36ecf782bed4bd219745e5ed13d0609af6d11fd5d3ef",
+    "final_url": "https://documents.un.org/doc/undoc/gen/n98/281/44/pdf/n9828144.pdf",
+    "http_status": 200,
+    "http_etag": "W/\"2ba29-1876111d7fd\"",
+    "bytes_fetched": 178729,
+    "fetched_utc": "2026-12-07T11:22:52Z",
+    "sha256_normalized_full_text": "0eb53708cc1e5113aec94ecfc7061d7589b9a876f1588466774f15e15d0cdc55"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 128,
+    "annexes": 0
+  }
+}
