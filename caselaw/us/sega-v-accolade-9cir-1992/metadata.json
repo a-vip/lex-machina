@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-sega-v-accolade-9cir-1992",
+  "path": "caselaw/us/sega-v-accolade-9cir-1992",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Sega Enterprises Ltd. v. Accolade, Inc. (Intermediate Copying Fair Use) — U.S. Court of Appeals for the Ninth Circuit",
+  "short_title": "Sega Enterprises Ltd. v. Accolade, Inc. (Intermediate...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "977 F.2d 1510 (9th Cir. 1992)",
+  "stage": "judgment_final",
+  "stage_label": "U.S. Court of Appeals for the Ninth Circuit (977 F.2d 1510 (9th Cir. 1992))",
+  "published_date": "1992-10-20",
+  "in_force_date": "1992-10-20",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "U.S. Court of Appeals for the Ninth Circuit",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/F2/977/1510/146368/",
+  "summary": "Intermediate wholesale copying of copyrighted software code strictly to analyze unprotectable functional rules and achieve compatibility is non-exploitative fair use. The foundational 1992 defense relied upon by AI model labs arguing machine ingestion extracts unprotectable statistical patterns rather than expressive copying.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "d66153ba75f37a427f1d6d3f952471871a318e1e08ddc58ff8de11ae5320378f",
+    "final_url": "https://law.justia.com/cases/federal/appellate-courts/F2/977/1510/146368/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "251dc271e511f48cafc7a2e89efc7c286dfb7f2dcb3f29ae0327b5e493596ce1"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
