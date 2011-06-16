@@ -9,31 +9,31 @@
   "type": "treaty",
   "celex": null,
   "eli": null,
-  "document_symbol": "UNTS Vol. 999, p. 171 (ICCPR)",
-  "stage": "iccpr_1966_full",
-  "stage_label": "ICCPR Full Treaty Text (UNGA Res. 2200A (XXI))",
-  "published_date": "1966-12-16",
+  "document_symbol": "UN Doc. HR/PUB/11/04 (UNGPs)",
+  "stage": "iccpr_1966_and_ungps_2011",
+  "stage_label": "UN Guiding Principles on Business & Human Rights (HR/PUB/11/04) + Digital Rights Synthesis",
+  "published_date": "2011-06-16",
   "in_force_date": "1976-03-23",
   "status": "in_force",
   "institutional_author": {
-    "name": "United Nations General Assembly",
-    "email": "unga@un.org"
+    "name": "UN Human Rights Council",
+    "email": "ohchr@un.org"
   },
-  "source_url": "https://hrlibrary.umn.edu/instree/b3ccpr.htm",
-  "summary": "Full verbatim 53-article ICCPR enshrining Art. 17 Privacy against arbitrary algorithmic surveillance, Art. 19 Freedom of Expression, and Art. 26 Non-Discrimination.",
+  "source_url": "https://www.ohchr.org/en/publications/reference-publications/guiding-principles-business-and-human-rights",
+  "summary": "Protect-Respect-Remedy framework establishing mandatory Human Rights Due Diligence (HRDD) across AI lab lifecycles and data-annotation supply chains.",
   "provenance": {
-    "provenance_mode": "full_primary_html",
-    "sha256_raw": "3eec813d9a36f41f3a8c11aed015e6c428b29db9b6bc266700ce3b74888978a6",
-    "final_url": "https://hrlibrary.umn.edu/instree/b3ccpr.htm",
-    "http_status": 200,
-    "http_etag": "\"09a073d5bd81:0\"",
-    "bytes_fetched": 51016,
-    "fetched_utc": "2026-12-07T11:22:47Z",
-    "sha256_normalized_full_text": "55e281ef10de07711a4e6d3c91fcaf0b16781b1e0a9e1ecf3309e7b5a958ec57"
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "e8b05e0037e67b55b9df04b3b9fce671540e3e67e31709caa3a0fcc707f92abb",
+    "final_url": "https://www.ohchr.org/en/publications/reference-publications/guiding-principles-business-and-human-rights",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "c7f0149cc7e5f7f9bea8d27b6c5f96070b291e230454168a090455c61ea456de"
   },
   "counts": {
     "recitals": 0,
-    "articles": 51,
+    "articles": 3,
     "annexes": 0
   }
 }

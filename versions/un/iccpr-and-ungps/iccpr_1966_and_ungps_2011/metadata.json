@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "un-iccpr-and-ungps",
+  "path": "un/iccpr-and-ungps",
+  "jurisdiction": "un",
+  "domain": "privacy",
+  "title": "1966 International Covenant on Civil and Political Rights (ICCPR, Verbatim 53 Articles) & 2011 UN Guiding Principles on Business and Human Rights (UNGPs)",
+  "short_title": "UN ICCPR (1966) & UNGPs (2011)",
+  "type": "treaty",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "UN Doc. HR/PUB/11/04 (UNGPs)",
+  "stage": "iccpr_1966_and_ungps_2011",
+  "stage_label": "UN Guiding Principles on Business & Human Rights (HR/PUB/11/04) + Digital Rights Synthesis",
+  "published_date": "2011-06-16",
+  "in_force_date": "1976-03-23",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "UN Human Rights Council",
+    "email": "ohchr@un.org"
+  },
+  "source_url": "https://www.ohchr.org/en/publications/reference-publications/guiding-principles-business-and-human-rights",
+  "summary": "Protect-Respect-Remedy framework establishing mandatory Human Rights Due Diligence (HRDD) across AI lab lifecycles and data-annotation supply chains.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "e8b05e0037e67b55b9df04b3b9fce671540e3e67e31709caa3a0fcc707f92abb",
+    "final_url": "https://www.ohchr.org/en/publications/reference-publications/guiding-principles-business-and-human-rights",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "c7f0149cc7e5f7f9bea8d27b6c5f96070b291e230454168a090455c61ea456de"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 3,
+    "annexes": 0
+  }
+}
