@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "cjeu-digital-rights-ireland",
+  "path": "caselaw/cjeu/digital-rights-ireland-c-293-12",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "CJEU Grand Chamber — Digital Rights Ireland & Seitlinger (Joined Cases C-293/12 & C-594/12 — Blanket Data Retention Invalidated)",
+  "short_title": "CJEU Digital Rights Ireland (C-293/12)",
+  "type": "judicial_precedent",
+  "celex": "62012CJ0293",
+  "eli": "http://data.europa.eu/eli/treaty/charter_2012/art_7/jurisprudence/62012CJ0293",
+  "document_symbol": "ECLI:EU:C:2014:238 (C-293/12)",
+  "stage": "grand_chamber_2014",
+  "stage_label": "CJEU Grand Chamber Judgment (Joined Cases C-293/12 & C-594/12)",
+  "published_date": "2014-04-08",
+  "in_force_date": "2014-04-08",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Court of Justice of the European Union (Grand Chamber)",
+    "email": "cjeu@curia.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/99d7f858-bf30-11e3-86f9-01aa75ed71a1.0006.01/DOC_1",
+  "summary": "Foundational Grand Chamber ruling declaring the EU Data Retention Directive invalid for violating EU Charter Articles 7, 8, and 52(1) via indiscriminate bulk retention.",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "ec9a0f7bd89f34a088455646b32eb03de159e41633bc15d1f4d47d523c1a92ad",
+    "final_url": "http://publications.europa.eu/resource/cellar/99d7f858-bf30-11e3-86f9-01aa75ed71a1.0006.01/DOC_1",
+    "eli": "http://data.europa.eu/eli/treaty/charter_2012/art_7/jurisprudence/62012CJ0293",
+    "celex": "62012CJ0293",
+    "http_status": 200,
+    "http_etag": "\"Con-20190721062819000\"",
+    "bytes_fetched": 149159,
+    "fetched_utc": "2026-12-07T13:51:44Z",
+    "sha256_normalized_full_text": "f9889871940cd8c3f7df7733152917cb41ed04bc22b74f5511acc37ee7d7f4d5"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 14,
+    "annexes": 0
+  }
+}
