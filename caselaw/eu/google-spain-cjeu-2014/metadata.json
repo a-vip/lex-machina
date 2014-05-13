@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-google-spain-cjeu-2014",
+  "path": "caselaw/eu/google-spain-cjeu-2014",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Google Spain SL v. AEPD & Mario Costeja Gonzalez — Court of Justice of the European Union (Grand Chamber)",
+  "short_title": "Google Spain SL v. AEPD & Mario Costeja Gonzalez",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Case C-131/12, ECLI:EU:C:2014:317",
+  "stage": "judgment_final",
+  "stage_label": "Court of Justice of the European Union (Grand Chamber) (Case C-131/12, ECLI:EU:C:2014:317)",
+  "published_date": "2014-05-13",
+  "in_force_date": "2014-05-13",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Court of Justice of the European Union (Grand Chamber)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CJ0131",
+  "summary": "Search engine operators process personal data as data controllers when automatically indexing web pages, establishing the foundational European 'right to erasure / delisting' against algorithmic retrieval. Ur-precedent for AI unlearning and RAG index suppression petitions: automated indexing alone confers controller accountability regardless of origin site lawfulness.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "63df8879921b34e80fdba6cca7a6406481e0fe191fd3ce3d21935914d171f76e",
+    "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CJ0131",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "88e0ff65186e84ef13ceb4a58ccfcde6fbf82a7f3aaf1f71452df15c1bfb6f17"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
