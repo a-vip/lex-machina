@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-cjeu-google-spain",
+  "path": "caselaw/cjeu/google-spain-c-131-12",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "CJEU Grand Chamber Judgment — Google Spain SL v AEPD (Case C-131/12, 13 May 2014 — Right to Be Forgotten & Search Engines)",
+  "short_title": "CJEU Google Spain (C-131/12)",
+  "type": "judicial_precedent",
+  "celex": "62012CJ0131",
+  "eli": null,
+  "document_symbol": "Case C-131/12 (Google Spain)",
+  "stage": "judgment_final",
+  "stage_label": "CJEU Grand Chamber Judgment (ECLI:EU:C:2014:317)",
+  "published_date": "2014-05-13",
+  "in_force_date": "2014-05-13",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Court of Justice of the European Union (CJEU Grand Chamber)",
+    "email": "cjeu@curia.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/09eb0861-da7a-11e3-8cd4-01aa75ed71a1.0006.01/DOC_1",
+  "summary": "Verbatim foundational CJEU Grand Chamber ruling establishing search-engine data-controller accountability, extraterritorial EU jurisdiction, and the Right to Erasure / De-indexing (codified in GDPR Art. 17).",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "fcfbff05a58213c7c84b7d31433fb847e9f7747b8346dd2e39fcfa6216330188",
+    "final_url": "http://publications.europa.eu/resource/cellar/09eb0861-da7a-11e3-8cd4-01aa75ed71a1.0006.01/DOC_1",
+    "eli": null,
+    "celex": "62012CJ0131",
+    "http_status": 200,
+    "http_etag": "\"Con-20191030154647000\"",
+    "bytes_fetched": 154023,
+    "fetched_utc": "2026-12-07T11:22:55Z",
+    "sha256_normalized_full_text": "197ada52fb4fb93a7108222af646e730c21c5feaf8a664fc46252b0a13959925"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 13,
+    "annexes": 0
+  }
+}
