@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "cjeu-schrems-i",
+  "path": "caselaw/cjeu/schrems-i-c-362-14",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "CJEU Grand Chamber — Maximillian Schrems v Data Protection Commissioner (Case C-362/14 — Safe Harbour Invalidated)",
+  "short_title": "CJEU Schrems I (C-362/14 — Safe Harbour)",
+  "type": "judicial_precedent",
+  "celex": "62014CJ0362",
+  "eli": null,
+  "document_symbol": "ECLI:EU:C:2015:650 (C-362/14)",
+  "stage": "grand_chamber_2015",
+  "stage_label": "CJEU Grand Chamber Judgment (Case C-362/14)",
+  "published_date": "2015-10-06",
+  "in_force_date": "2015-10-06",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Court of Justice of the European Union (Grand Chamber)",
+    "email": "cjeu@curia.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/cdf1b143-6c15-11e5-9317-01aa75ed71a1.0006.01/DOC_2",
+  "summary": "Invalidated the EU-US Safe Harbour Decision (2000/520) due to US bulk intelligence surveillance and lack of effective judicial redress under Charter Art. 47.",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "f2ba48ec898abfef9ef531bcc038b6c9fbdc73b15b2ef0489723565e9571446c",
+    "final_url": "http://publications.europa.eu/resource/cellar/cdf1b143-6c15-11e5-9317-01aa75ed71a1.0006.01/DOC_2",
+    "eli": null,
+    "celex": "62014CJ0362",
+    "http_status": 200,
+    "http_etag": "\"Con-20200425132240000\"",
+    "bytes_fetched": 205547,
+    "fetched_utc": "2026-12-07T13:51:45Z",
+    "sha256_normalized_full_text": "d839682ac9fa8ea8fdf4123ed48b6160f730cf5b9aa53e7c42881bebacbb855e"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 15,
+    "annexes": 0
+  }
+}
