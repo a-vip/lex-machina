@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-authors-guild-v-google-2cir-2015",
+  "path": "caselaw/us/authors-guild-v-google-2cir-2015",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Authors Guild v. Google, Inc. (Google Books) — U.S. Court of Appeals for the Second Circuit",
+  "short_title": "Authors Guild v. Google, Inc. (Google Books)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "804 F.3d 202 (2d Cir. 2015)",
+  "stage": "judgment_final",
+  "stage_label": "U.S. Court of Appeals for the Second Circuit (804 F.3d 202 (2d Cir. 2015))",
+  "published_date": "2015-10-16",
+  "in_force_date": "2015-10-16",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "U.S. Court of Appeals for the Second Circuit",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca2/13-4829/13-4829-2015-10-16.html",
+  "summary": "Digitizing millions of copyrighted books without authorization to enable algorithmic full-text computational search and short non-substitutive snippets was transformative fair use. The foundational fair-use precedent for non-expressive computational ingestion, now sharply distinguished whenever generative outputs compete with authors.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "7034f55851c71d20bb4400317a3257ab4c8699dc412e8ae5857670636f78e979",
+    "final_url": "https://law.justia.com/cases/federal/appellate-courts/ca2/13-4829/13-4829-2015-10-16.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "4b89d3b1c7114d5f4b6c79a024a3f4065c6df27528fe6ab881597609e5c06c47"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
