@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-state-v-loomis-wis-2016",
+  "path": "caselaw/us/state-v-loomis-wis-2016",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "State of Wisconsin v. Loomis (COMPAS Recidivism AI) — Supreme Court of Wisconsin",
+  "short_title": "State of Wisconsin v. Loomis (COMPAS Recidivism AI)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "2016 WI 68, 881 N.W.2d 749",
+  "stage": "judgment_final",
+  "stage_label": "Supreme Court of Wisconsin (2016 WI 68, 881 N.W.2d 749)",
+  "published_date": "2016-07-13",
+  "in_force_date": "2016-07-13",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Supreme Court of Wisconsin",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://law.justia.com/cases/wisconsin/supreme-court/2016/2015ap000157-cr.html",
+  "summary": "Permitted consideration of proprietary COMPAS risk-assessment scores at criminal sentencing only if accompanied by strict judicial warnings and never used as the determinative factor. Canonical US due-process precedent on trade-secret black-box algorithms in criminal justice.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "d45aff1c317b4ae96d15124cf55fc2eee6b7cb79b83d8f5d225a57100008a3d8",
+    "final_url": "https://law.justia.com/cases/wisconsin/supreme-court/2016/2015ap000157-cr.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "51d3c9dc9cb92ce2cda8ec14e8c45b11650907be018ea6de39a5d6ef340a846b"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
