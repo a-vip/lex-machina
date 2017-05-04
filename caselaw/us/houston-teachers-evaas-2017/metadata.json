@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-houston-teachers-evaas-2017",
+  "path": "caselaw/us/houston-teachers-evaas-2017",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Houston Federation of Teachers v. Houston Independent School District (EVAAS Black-Box) — U.S. District Court, S.D. Tex.",
+  "short_title": "Houston Federation of Teachers v. Houston Independent...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "251 F. Supp. 3d 1168 (S.D. Tex. 2017)",
+  "stage": "judgment_final",
+  "stage_label": "U.S. District Court, S.D. Tex. (251 F. Supp. 3d 1168 (S.D. Tex. 2017))",
+  "published_date": "2017-05-04",
+  "in_force_date": "2017-05-04",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "U.S. District Court, S.D. Tex.",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://law.justia.com/cases/federal/district-courts/texas/txsdce/4:2014cv01189/1164151/122/",
+  "summary": "Held public school teachers stated valid Procedural Due Process claims where a proprietary SAS EVAAS value-added score terminated contracts yet prevented independent auditability under trade-secret assertions. Early foundational U.S. public-employment victory proving proprietary vendor trade secrets cannot extinguish constitutional confrontation/audit rights.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "12f5aff1e4de5ee1ab01e61ab1e14a8a6177c32bac5d0f898f5283b1f2f03575",
+    "final_url": "https://law.justia.com/cases/federal/district-courts/texas/txsdce/4:2014cv01189/1164151/122/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "44d0db81bdc75ece4da58cdf203c8c2eaae04e5b755c7decbcea779bb17dc8e7"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
