@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "ihl-tpnw",
+  "path": "ihl/tpnw",
+  "jurisdiction": "ihl",
+  "domain": "ihl",
+  "title": "Treaty on the Prohibition of Nuclear Weapons (TPNW, UN Doc. A/CONF.229/2017/8 — Verbatim 20 Articles)",
+  "short_title": "UN Treaty on the Prohibition of Nuclear Weapons (TPNW)",
+  "type": "treaty",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "UN Doc. A/CONF.229/2017/8",
+  "stage": "treaty_final_2017",
+  "stage_label": "Adopted UN Treaty Text (A/CONF.229/2017/8)",
+  "published_date": "2017-07-07",
+  "in_force_date": "2021-01-22",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "United Nations Conference on TPNW",
+    "email": "unoda@un.org"
+  },
+  "source_url": "https://documents.un.org/doc/undoc/gen/n17/209/73/pdf/n1720973.pdf",
+  "summary": "Verbatim 20-article UN Treaty on the Prohibition of Nuclear Weapons (entered into force 22 Jan 2021) prohibiting development, testing, possession, use, threat of use, and stationing of nuclear weapons; anchors nuclear NC3 AI & human-control debates.",
+  "provenance": {
+    "provenance_mode": "full_primary_pdf",
+    "sha256_raw": "d26c587b07c1ea3260fb38ba5999a603cd889f44823529c93841f2844d9186f6",
+    "final_url": "https://documents.un.org/doc/undoc/gen/n17/209/73/pdf/n1720973.pdf",
+    "http_status": 200,
+    "http_etag": "W/\"4644e-187670b4456\"",
+    "bytes_fetched": 287822,
+    "fetched_utc": "2026-12-07T11:22:55Z",
+    "sha256_normalized_full_text": "5d125e79b9cff243fd8ed266a4099ae089fc4a2a013800142f5110e087fb3af0"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 20,
+    "annexes": 0
+  }
+}
