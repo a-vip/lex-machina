@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-puttaswamy-india-2017",
+  "path": "caselaw/in/puttaswamy-india-2017",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Justice K.S. Puttaswamy (Retd.) v. Union of India (Biometric Privacy) — Supreme Court of India (9-Judge Constitutional Bench)",
+  "short_title": "Justice K.S. Puttaswamy (Retd.) v. Union of India (Bi...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "(2017) 10 SCC 1 / [2017] INSC 801",
+  "stage": "judgment_final",
+  "stage_label": "Supreme Court of India (9-Judge Constitutional Bench) ((2017) 10 SCC 1 / [2017] INSC 801)",
+  "published_date": "2017-08-24",
+  "in_force_date": "2017-08-24",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "Supreme Court of India (9-Judge Constitutional Bench)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://indiankanoon.org/doc/91938676/",
+  "summary": "Unanimous 9-judge bench elevated informational privacy and bodily/biometric autonomy to a Fundamental Right under Article 21, mandating strict legality, necessity, and proportionality for digital profiling and Aadhaar biometrics. Bedrock Global South constitutional anchor cited across Kenya, South Africa, India, and Latin America against unconstrained state/AI biometric surveillance.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "495513785171bb7ce395df1c35031fd2cf73f8b7e86dd1b8d55e17de49cac918",
+    "final_url": "https://indiankanoon.org/doc/91938676/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "b72f11c653ea94a34f3a6bb90dabb6b1fbb8d7582bf9353bf780b266709b3258"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
