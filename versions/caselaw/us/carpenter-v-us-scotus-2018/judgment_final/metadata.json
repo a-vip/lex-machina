@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-carpenter-v-us-scotus-2018",
+  "path": "caselaw/us/carpenter-v-us-scotus-2018",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Carpenter v. United States (Digital Surveillance Mosaic Theory) — Supreme Court of the United States",
+  "short_title": "Carpenter v. United States (Digital Surveillance Mosa...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "585 U.S. 296 (2018)",
+  "stage": "judgment_final",
+  "stage_label": "Supreme Court of the United States (585 U.S. 296 (2018))",
+  "published_date": "2018-06-22",
+  "in_force_date": "2018-06-22",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "Supreme Court of the United States",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.supremecourt.gov/opinions/17pdf/16-402_h315.pdf",
+  "summary": "Rejected third-party doctrine for historical cell-site location data: pervasive, automated longitudinal tracking reveals the 'privacies of life' and requires a Fourth Amendment warrant. Key Fourth Amendment shield invoked against automated ALPR license-plate networks, geofence warrants, and continuous AI facial-tracking cameras.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "835b9d5c81b20d20aca21108594484d6b78dc3d4734c13ac86721737505ae67b",
+    "final_url": "https://www.supremecourt.gov/opinions/17pdf/16-402_h315.pdf",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "8f771ff1d68d33a53a216f8f3be1b7539549f092c6fefd209b6f20b68889e424"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
