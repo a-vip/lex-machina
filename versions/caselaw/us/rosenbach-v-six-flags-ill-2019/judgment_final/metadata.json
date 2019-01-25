@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-rosenbach-v-six-flags-ill-2019",
+  "path": "caselaw/us/rosenbach-v-six-flags-ill-2019",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Rosenbach v. Six Flags Entertainment Corp. (BIPA Standing) — Supreme Court of Illinois",
+  "short_title": "Rosenbach v. Six Flags Entertainment Corp. (BIPA Stan...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "2019 IL 123186, 129 N.E.3d 1197",
+  "stage": "judgment_final",
+  "stage_label": "Supreme Court of Illinois (2019 IL 123186, 129 N.E.3d 1197)",
+  "published_date": "2019-01-25",
+  "in_force_date": "2019-01-25",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Supreme Court of Illinois",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://law.justia.com/cases/illinois/supreme-court/2019/123186.html",
+  "summary": "Unlawful capture of fingerprints or facial geometry without informed written consent under Illinois BIPA establishes concrete legal injury without proving secondary financial loss or identity theft. Triggered multibillion-dollar US biometric AI class actions against Clearview AI, Meta, Google, and enterprise voice/face-recognition vendors.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "57d0fe9fe1c28390794cce92f6c92b7952a877bc8da91a0858cee53bbe271fa5",
+    "final_url": "https://law.justia.com/cases/illinois/supreme-court/2019/123186.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "34a3c617e86ddf8c05af17da5e7819c95d1d8cdbf89bc5e681be456bb1b34b15"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
