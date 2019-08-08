@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-bipa-aclu-scotus-google-photos-2019",
+  "path": "caselaw/us/bipa-aclu-scotus-google-photos-2019",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Patel v. Facebook, Inc. (9th Cir. Facial Geometry Article III Standing) — U.S. Court of Appeals for the Ninth Circuit",
+  "short_title": "Patel v. Facebook, Inc. (9th Cir. Facial Geometry Art...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "932 F.3d 1264 (9th Cir. 2019)",
+  "stage": "judgment_final",
+  "stage_label": "U.S. Court of Appeals for the Ninth Circuit (932 F.3d 1264 (9th Cir. 2019))",
+  "published_date": "2019-08-08",
+  "in_force_date": "2019-08-08",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "U.S. Court of Appeals for the Ninth Circuit",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca9/18-15982/18-15982-2019-08-08.html",
+  "summary": "Confirmed automated neural face-tagging extracting immutable facial geometry without consent inflicts concrete Article III privacy injury—leading to Facebook's $650M class settlement. Cemented federal Article III standing for unauthorized deep-learning biometric feature-vector extraction.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "ae501e5517c45d1daa4889a1aff7408e0e117ee89c2148bedb6cc847156ff4bb",
+    "final_url": "https://law.justia.com/cases/federal/appellate-courts/ca9/18-15982/18-15982-2019-08-08.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "8c193df9fda5a2b17d53c2ee5f8530f73e6551a5b419527b45f0c0b33d9d0872"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
