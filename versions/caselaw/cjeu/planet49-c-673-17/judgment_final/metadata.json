@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-cjeu-planet49",
+  "path": "caselaw/cjeu/planet49-c-673-17",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "CJEU Grand Chamber Judgment — Planet49 GmbH (Case C-673/17, 1 Oct 2019 — Active Consent for Algorithmic Tracking)",
+  "short_title": "CJEU Planet49 (C-673/17)",
+  "type": "judicial_precedent",
+  "celex": "62017CJ0673",
+  "eli": null,
+  "document_symbol": "Case C-673/17 (Planet49)",
+  "stage": "judgment_final",
+  "stage_label": "CJEU Grand Chamber Judgment (ECLI:EU:C:2019:801)",
+  "published_date": "2019-10-01",
+  "in_force_date": "2019-10-01",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Court of Justice of the European Union (CJEU Grand Chamber)",
+    "email": "cjeu@curia.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/3d6585b3-e42f-11e9-9c4e-01aa75ed71a1.0022.05/DOC_1",
+  "summary": "Verbatim CJEU Grand Chamber judgment ruling pre-ticked checkboxes do not constitute valid GDPR/ePrivacy consent for cookies and algorithmic user tracking.",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "afa9fbcffdc020081ee2cd3e11aee314efe4be19ad91d91a8548f3144043f510",
+    "final_url": "http://publications.europa.eu/resource/cellar/3d6585b3-e42f-11e9-9c4e-01aa75ed71a1.0022.05/DOC_1",
+    "eli": null,
+    "celex": "62017CJ0673",
+    "http_status": 200,
+    "http_etag": "\"Con-20191129054922000\"",
+    "bytes_fetched": 104350,
+    "fetched_utc": "2026-12-07T11:22:57Z",
+    "sha256_normalized_full_text": "4cc8281daea4b246adbf285a67de43ce16834fbf7ed54030655750cea789f5c3"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 13,
+    "annexes": 0
+  }
+}
