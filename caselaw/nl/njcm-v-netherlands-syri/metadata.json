@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-nl-syri",
+  "path": "caselaw/nl/njcm-v-netherlands-syri",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "Hague District Court — NJCM v The State of the Netherlands (SyRI, ECLI:NL:RBDHA:2020:1878 — Algorithmic Welfare Fraud Profiling Struck Down)",
+  "short_title": "Netherlands SyRI Judgment (Welfare AI)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "ECLI:NL:RBDHA:2020:1878 (SyRI)",
+  "stage": "nl_syri_2020",
+  "stage_label": "Hague District Court Judgment (ECLI:NL:RBDHA:2020:1878)",
+  "published_date": "2020-02-05",
+  "in_force_date": "2020-02-05",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "District Court of The Hague",
+    "email": "rechtspraak@rechtspraak.nl"
+  },
+  "source_url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2020:1878",
+  "summary": "Landmark European judgment invalidating opaque public-sector algorithmic welfare-fraud profiling (SyRI) under Article 8(2) ECHR.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "ccd8c0371a9bfe4be17303bf56a86bc46af1e2056f05f6ce159fc67158f38221",
+    "final_url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2020:1878",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "3e2905f998771373672f403113012913b4dac0dba6b1e8e10a11c8c631dc9367"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
