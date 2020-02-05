@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-syri-njcm-netherlands-2020",
+  "path": "caselaw/nl/syri-njcm-netherlands-2020",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "NJCM et al. v. State of the Netherlands (SyRI Welfare Algorithm) — District Court of The Hague (Rechtbank Den Haag)",
+  "short_title": "NJCM et al. v. State of the Netherlands (SyRI Welfare...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "ECLI:NL:RBDHA:2020:1878",
+  "stage": "judgment_final",
+  "stage_label": "District Court of The Hague (Rechtbank Den Haag) (ECLI:NL:RBDHA:2020:1878)",
+  "published_date": "2020-02-05",
+  "in_force_date": "2020-02-05",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "District Court of The Hague (Rechtbank Den Haag)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2020:1878",
+  "summary": "Struck down the statutory System Risk Indication (SyRI) welfare-fraud risk-scoring legislation under ECHR Article 8(2) because secret risk indicators, disproportionate cross-ministry data linking, and lack of verifiability prevented fair balance and anti-stigmatization. First European court judgment invalidating a live government AI/risk-scoring statute directly under human-rights proportionality.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "6c28e988de09140c0045cf93f7e5b8ff527cf822879c1cb7d2b941dd4ef1350d",
+    "final_url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2020:1878",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "ff456717ea55680d16f27cf76d08e727e79fb93fa028a3ddc9ceaec004b6bec1"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
