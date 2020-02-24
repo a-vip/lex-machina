@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-quoine-v-b2c2-sgca-2020",
+  "path": "caselaw/sg/quoine-v-b2c2-sgca-2020",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Quoine Pte Ltd v. B2C2 Ltd (Deterministic Algorithmic Contracts) — Singapore Court of Appeal (SICC)",
+  "short_title": "Quoine Pte Ltd v. B2C2 Ltd (Deterministic Algorithmic...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "[2020] SGCA(I) 02",
+  "stage": "judgment_final",
+  "stage_label": "Singapore Court of Appeal (SICC) ([2020] SGCA(I) 02)",
+  "published_date": "2020-02-24",
+  "in_force_date": "2020-02-24",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Singapore Court of Appeal (SICC)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.elitigation.sg/gd/s/2020_SGCAI_2",
+  "summary": "Leading common-law apex ruling holding contracts formed autonomously by deterministic software remain binding unless the *programmer's* state of mind at coding time shows unconscionability or unilateral mistake knowledge. Essential authority for AI agentic commerce: courts assess mental intent through the human programmer/deployer when deterministic algorithms transact autonomously.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "9957b1301e2e7aa311cb4b078ea55120fc8993829164545d82b533f064b7054b",
+    "final_url": "https://www.elitigation.sg/gd/s/2020_SGCAI_2",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "d99c7cee026c0b77a848ff3f062c6c4124d69ceeddbd9b34cc314ff419d2d824"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
