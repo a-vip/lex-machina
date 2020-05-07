@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-stf-adi-6387-brazil-2020",
+  "path": "caselaw/br/stf-adi-6387-brazil-2020",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "ADI 6387 MC-Ref (Constitutional Autonomy of Data Protection & AI Profiling) — Supremo Tribunal Federal (STF) of Brazil",
+  "short_title": "ADI 6387 MC-Ref (Constitutional Autonomy of Data Prot...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "ADI 6387 MC-Ref / STF (2020)",
+  "stage": "judgment_final",
+  "stage_label": "Supremo Tribunal Federal (STF) of Brazil (ADI 6387 MC-Ref / STF (2020))",
+  "published_date": "2020-05-07",
+  "in_force_date": "2020-05-07",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "Supremo Tribunal Federal (STF) of Brazil",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=5895165",
+  "summary": "10–1 Full Constitutional Bench blocked bulk mandatory transfer of 200M+ telecom records to IBGE, elevating personal data protection to an autonomous Fundamental Right before Brazil's constitutional amendment (EC 115/2022). Brazil's 'Puttaswamy' moment: even statistical/demographic necessity requires strict purpose limitation, data minimization, and security guarantees.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "a6bb557b07b585e17b7e666b624ddc0a560a1c6f60df35c13f8dd546bca55023",
+    "final_url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=5895165",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "c95c267dd4f75b1dc29fd65a70b085991cc25bd47c62241ed9f2c8e67eb973c9"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
