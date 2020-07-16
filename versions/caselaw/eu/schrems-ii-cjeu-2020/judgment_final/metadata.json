@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-schrems-ii-cjeu-2020",
+  "path": "caselaw/eu/schrems-ii-cjeu-2020",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Data Protection Commissioner v. Facebook Ireland Ltd & Maximillian Schrems (Schrems II) — Court of Justice of the European Union (Grand Chamber)",
+  "short_title": "Data Protection Commissioner v. Facebook Ireland Ltd ...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Case C-311/18, ECLI:EU:C:2020:559",
+  "stage": "judgment_final",
+  "stage_label": "Court of Justice of the European Union (Grand Chamber) (Case C-311/18, ECLI:EU:C:2020:559)",
+  "published_date": "2020-07-16",
+  "in_force_date": "2020-07-16",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Court of Justice of the European Union (Grand Chamber)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0311",
+  "summary": "Invalidated the EU-US Privacy Shield and required Transfer Impact Assessments and supplementary technical safeguards for cross-border cloud and AI training data flows. Governs global AI model training pipelines transferring EU personal data to third countries; requires SCCs plus verifiable encryption/pseudonymization controls against disproportionate foreign surveillance.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "ffb47a6cacf6b39fd12dd6f57c5503a24739489bcff08869e8ee402959528014",
+    "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0311",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "dbce14a8e9d983e917f3bf50eb802ca2dfd3ba6d639e08da9c5037fc97e31671"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
