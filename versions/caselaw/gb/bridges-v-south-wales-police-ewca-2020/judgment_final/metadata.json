@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-bridges-v-south-wales-police-ewca-2020",
+  "path": "caselaw/gb/bridges-v-south-wales-police-ewca-2020",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "R (Bridges) v. Chief Constable of South Wales Police — Court of Appeal of England & Wales (Civil Division)",
+  "short_title": "R (Bridges) v. Chief Constable of South Wales Police",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "[2020] EWCA Civ 1058",
+  "stage": "judgment_final",
+  "stage_label": "Court of Appeal of England & Wales (Civil Division) ([2020] EWCA Civ 1058)",
+  "published_date": "2020-08-11",
+  "in_force_date": "2020-08-11",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "Court of Appeal of England & Wales (Civil Division)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.bailii.org/ew/cases/EWCA/Civ/2020/1058.html",
+  "summary": "Automated Facial Recognition ('AFR Locate') violated ECHR Art. 8 ('in accordance with the law'), failed Data Protection Act 2018 DPIA requirements, and breached the Public Sector Equality Duty by failing to verify demographic bias rates. Cornerstone public-sector AI procurement rule: vendors and agencies cannot shield proprietary bias metrics under commercial confidentiality.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "6476cd3d44893f76f3cf15cf693e7c379732b77dd576557f4bfc33172c4443e5",
+    "final_url": "https://www.bailii.org/ew/cases/EWCA/Civ/2020/1058.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:53Z",
+    "sha256_normalized_full_text": "182c9494f6699164b5aadd33a1ce7564cd716f07b0eef267c039b7343c100918"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
