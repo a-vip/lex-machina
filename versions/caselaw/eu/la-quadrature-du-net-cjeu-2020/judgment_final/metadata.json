@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-la-quadrature-du-net-cjeu-2020",
+  "path": "caselaw/eu/la-quadrature-du-net-cjeu-2020",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "La Quadrature du Net and Others v. Premier ministre — Court of Justice of the European Union (Grand Chamber)",
+  "short_title": "La Quadrature du Net and Others v. Premier ministre",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Joined Cases C-511/18, C-512/18 & C-520/18, ECLI:EU:C:2020:791",
+  "stage": "judgment_final",
+  "stage_label": "Court of Justice of the European Union (Grand Chamber) (Joined Cases C-511/18, C-512/18 & C-520/18, ECLI:EU:C:2020:791)",
+  "published_date": "2020-10-06",
+  "in_force_date": "2020-10-06",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "Court of Justice of the European Union (Grand Chamber)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0511",
+  "summary": "General and indiscriminate bulk retention and real-time automated algorithmic analysis of electronic communications metadata violates EU fundamental rights outside narrowly bounded national-security threats subject to independent judicial review. Establishes hard proportionality ceilings against real-time predictive behavioral surveillance over telecom networks.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "1bee3c80c53104c04726c086af5232ba0101f05b86ad1e8a6426d2ee629242e6",
+    "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0511",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "5dda0f27f5b61c1615b7b74da64899887eb24425f9cb4a54ecdbade3ebe1198c"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
