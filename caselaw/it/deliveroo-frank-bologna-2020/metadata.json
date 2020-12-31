@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-deliveroo-frank-bologna-2020",
+  "path": "caselaw/it/deliveroo-frank-bologna-2020",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "FILT-CGIL Bologna et al. v. Deliveroo Italy S.r.l. ('Frank' Algorithm) — Tribunale Ordinario di Bologna (Sezione Lavoro)",
+  "short_title": "FILT-CGIL Bologna et al. v. Deliveroo Italy S.r.l. ('...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "R.G. n. 2949/2019 (Ord. 31.12.2020)",
+  "stage": "judgment_final",
+  "stage_label": "Tribunale Ordinario di Bologna (Sezione Lavoro) (R.G. n. 2949/2019 (Ord. 31.12.2020))",
+  "published_date": "2020-12-31",
+  "in_force_date": "2020-12-31",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Tribunale Ordinario di Bologna (Sezione Lavoro)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021PC0762",
+  "summary": "Declared Deliveroo's shift-allocation algorithm 'Frank' indirectly discriminatory because its blind reputational scoring penalized riders equally for unexcused absences, illness, caregiving, and protected union strikes. Seminal European algorithmic-management labor judgment establishing that 'neutral' productivity scores trigger indirect discrimination liability when blind to legally protected absences.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "b9d82faef5af8f48d367f94425654b7b7391102a45a8a795d6fad1b098281df2",
+    "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021PC0762",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "7ad1c2054211109bcb927aac19b48e3131a5d2208100e534cf63f995d4e4884a"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
