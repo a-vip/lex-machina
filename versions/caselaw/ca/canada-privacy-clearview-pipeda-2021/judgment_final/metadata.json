@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-canada-privacy-clearview-pipeda-2021",
+  "path": "caselaw/ca/canada-privacy-clearview-pipeda-2021",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "OPC Joint Investigation of Clearview AI, Inc. (PIPEDA Report 2021-001) — Office of the Privacy Commissioner of Canada (Joint Provincial DPAs)",
+  "short_title": "OPC Joint Investigation of Clearview AI, Inc. (PIPEDA...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "PIPEDA Report of Findings #2021-001",
+  "stage": "judgment_final",
+  "stage_label": "Office of the Privacy Commissioner of Canada (Joint Provincial DPAs) (PIPEDA Report of Findings #2021-001)",
+  "published_date": "2021-02-02",
+  "in_force_date": "2021-02-02",
+  "status": "regulatory_enforcement",
+  "institutional_author": {
+    "name": "Office of the Privacy Commissioner of Canada (Joint Provincial DPAs)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2021/pipeda-2021-001/",
+  "summary": "Joint federal-provincial commissioners held that scraping billions of public images to train commercial facial-recognition models had no 'appropriate purpose' under PIPEDA Section 5(3), forcing Clearview's withdrawal from Canada. Demonstrates how statutory 'appropriate purpose' limits supersede public-availability exceptions for mass biometric surveillance.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "9816bb00d7a188328841608b990203147ed7bd592b23f30b198e9dfca9264b4d",
+    "final_url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2021/pipeda-2021-001/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "479be45e1775933514dd0386c82af5647232971e113e96af89732a12c5cf34fd"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
