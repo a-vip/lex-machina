@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-amabhungane-rica-zacc-2021",
+  "path": "caselaw/za/amabhungane-rica-zacc-2021",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "AmaBhungane Centre for Investigative Journalism NPC v. Minister of Justice (RICA) — Constitutional Court of South Africa",
+  "short_title": "AmaBhungane Centre for Investigative Journalism NPC v...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "[2021] ZACC 3; 2021 (3) SA 246 (CC)",
+  "stage": "judgment_final",
+  "stage_label": "Constitutional Court of South Africa ([2021] ZACC 3; 2021 (3) SA 246 (CC))",
+  "published_date": "2021-02-04",
+  "in_force_date": "2021-02-04",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "Constitutional Court of South Africa",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.saflii.org/za/cases/ZACC/2021/3.html",
+  "summary": "Declared bulk signals surveillance and RICA interception powers unconstitutional under Section 14 for omitting post-surveillance notification, safeguards for bulk communications capture, and source protection. Leading African apex human-rights ruling governing bulk signals collection, algorithmic metadata interception, and journalistic privacy.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "fcd7b5d202498a401e03e72a70bbbd7e0bbda8bc11bfeebff0a71562847f0ab6",
+    "final_url": "https://www.saflii.org/za/cases/ZACC/2021/3.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "a7daf0e77d4d257543fed70e2aabf7da35bc292bb5c029693338b7dcfc182067"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
