@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-google-v-oracle-scotus-2021",
+  "path": "caselaw/us/google-v-oracle-scotus-2021",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Google LLC v. Oracle America, Inc. — Supreme Court of the United States",
+  "short_title": "Google LLC v. Oracle America, Inc.",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "593 U.S. 1 (2021)",
+  "stage": "judgment_final",
+  "stage_label": "Supreme Court of the United States (593 U.S. 1 (2021))",
+  "published_date": "2021-04-05",
+  "in_force_date": "2021-04-05",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Supreme Court of the United States",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.supremecourt.gov/opinions/20pdf/18-956_d18f.pdf",
+  "summary": "Copying ~11,500 lines of functional Java API declaring code to build a new transformative platform constituted fair use as a matter of law under 17 U.S.C. § 107. Anchored US Supreme Court software fair-use doctrine invoked by every generative AI defendant regarding functional vs expressive abstractions and reimplementation.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "1ebb7e2138c95b1f8ca3b28cc9921fe467a1ab0aceea67dca1c16afcacc2bd01",
+    "final_url": "https://www.supremecourt.gov/opinions/20pdf/18-956_d18f.pdf",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "16162877017826af0b93433ac09f87300130808c3dbc3741f20a0975c3b5dcee"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
