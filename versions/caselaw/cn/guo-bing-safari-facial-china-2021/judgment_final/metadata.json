@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-guo-bing-safari-facial-china-2021",
+  "path": "caselaw/cn/guo-bing-safari-facial-china-2021",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Guo Bing v. Hangzhou Safari Park (First Chinese FRT Lawsuit) — Hangzhou Intermediate People's Court",
+  "short_title": "Guo Bing v. Hangzhou Safari Park (First Chinese FRT L...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "(2020) Zhe 01 Min Zhong No. 10940",
+  "stage": "judgment_final",
+  "stage_label": "Hangzhou Intermediate People's Court ((2020) Zhe 01 Min Zhong No. 10940)",
+  "published_date": "2021-04-09",
+  "in_force_date": "2021-04-09",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Hangzhou Intermediate People's Court",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.court.gov.cn/",
+  "summary": "Struck down unilateral imposition of mandatory facial recognition scanning on annual pass holders, ordering full deletion of facial geometry data and inspiring SPC Judicial Interpretation on facial recognition abuse. Directly catalyzed China's nationwide Supreme People's Court regulation restricting compulsory commercial facial biometrics.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "c8bc7418e5b49772dafbf24a9070e3a52f269c70a7ec5ddcbc083029e429d691",
+    "final_url": "https://www.court.gov.cn/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "070b38f9a2e5607fd301749f047ce991345bbed89c5b3031d5d1d97818d0cfcd"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
