@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-big-brother-watch-ecthr-2021",
+  "path": "caselaw/eu/big-brother-watch-ecthr-2021",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Big Brother Watch and Others v. United Kingdom — European Court of Human Rights (Grand Chamber)",
+  "short_title": "Big Brother Watch and Others v. United Kingdom",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "App. Nos. 58170/13, 62322/14 & 24960/15",
+  "stage": "judgment_final",
+  "stage_label": "European Court of Human Rights (Grand Chamber) (App. Nos. 58170/13, 62322/14 & 24960/15)",
+  "published_date": "2021-05-25",
+  "in_force_date": "2021-05-25",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "European Court of Human Rights (Grand Chamber)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://hudoc.echr.coe.int/eng?i=001-210077",
+  "summary": "Mass algorithmic selector interception and bulk data-mining regimes must satisfy eight 'end-to-end safeguards', including ex ante independent authorization and protection of confidential journalistic sources. Defines the universal European human-rights benchmark evaluating AI-assisted state signals intelligence and automated query selectors.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "4a0c5c4fa2f8d4a06719875e4471f3122c60db3fb25efddcf506ef3b65d907b9",
+    "final_url": "https://hudoc.echr.coe.int/eng?i=001-210077",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "ee5ac40166569013af3119d5b1d6f2181bd2ad7cae3f3f75845bbcbef3ae2025"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
