@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-van-buren-v-us-scotus-2021",
+  "path": "caselaw/us/van-buren-v-us-scotus-2021",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Van Buren v. United States (CFAA Exceeds Authorized Access) — Supreme Court of the United States",
+  "short_title": "Van Buren v. United States (CFAA Exceeds Authorized A...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "593 U.S. 374 (2021)",
+  "stage": "judgment_final",
+  "stage_label": "Supreme Court of the United States (593 U.S. 374 (2021))",
+  "published_date": "2021-06-03",
+  "in_force_date": "2021-06-03",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Supreme Court of the United States",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.supremecourt.gov/opinions/20pdf/19-783_k53l.pdf",
+  "summary": "Narrowed the Computer Fraud and Abuse Act so 'exceeds authorized access' applies only to accessing off-limits computer gates/folders, not violating website terms-of-service purpose restrictions. Shields public web scrapers and security researchers from felony CFAA liability when gathering open web AI training corpora absent technical access bypass.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "e55f9d204550a48b2d35ec51cc78fd46e5401d7dafdd93c60a58bf6c07473898",
+    "final_url": "https://www.supremecourt.gov/opinions/20pdf/19-783_k53l.pdf",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "2dd38df6e4512547e6037bcb00e8ca18edccffa1bef9bd59867694e8c482dd18"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
