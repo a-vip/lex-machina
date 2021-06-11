@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-robodebt-pryce-australia-2021",
+  "path": "caselaw/au/robodebt-pryce-australia-2021",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Prygodicz v. Commonwealth of Australia (Robodebt Class Action) — Federal Court of Australia",
+  "short_title": "Prygodicz v. Commonwealth of Australia (Robodebt Clas...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "[2021] FCA 634",
+  "stage": "judgment_final",
+  "stage_label": "Federal Court of Australia ([2021] FCA 634)",
+  "published_date": "2021-06-11",
+  "in_force_date": "2021-06-11",
+  "status": "regulatory_enforcement",
+  "institutional_author": {
+    "name": "Federal Court of Australia",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2021/634.html",
+  "summary": "Approved AU$1.8 billion landmark settlement voiding automated social-security income-averaging debt notices, triggering a Royal Commission condemning unlawful 'blind' government automation. Global public-sector cautionary precedent proving statistical estimation cannot replace statutory fact-finding in automated enforcement.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "290193f29346d9fbf94df6ed17abe82f94bc0204c2b1a8fefe40b8ba39163d79",
+    "final_url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCA/2021/634.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "298cde8d3c3626e2411ace37d4e3c8c709b00588292d74cfd4ece9ad8d5d1f49"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
