@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-thaler-dabus-southafrica-2021",
+  "path": "caselaw/za/thaler-dabus-southafrica-2021",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "CIPC Acceptance of DABUS Patent Application ZA 2021/03242 (Sole AI Patent Grant) — Companies and Intellectual Property Commission (CIPC), South Africa",
+  "short_title": "CIPC Acceptance of DABUS Patent Application ZA 2021/0...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Patent No. ZA 2021/03242 (Patent Journal July 2021)",
+  "stage": "judgment_final",
+  "stage_label": "Companies and Intellectual Property Commission (CIPC), South Africa (Patent No. ZA 2021/03242 (Patent Journal July 2021))",
+  "published_date": "2021-07-28",
+  "in_force_date": "2021-07-28",
+  "status": "regulatory_enforcement",
+  "institutional_author": {
+    "name": "Companies and Intellectual Property Commission (CIPC), South Africa",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.cipc.co.za/",
+  "summary": "Historic anomaly in global IP law: South Africa's CIPC granted the world's first and only patent listing an autonomous AI machine (DABUS) as sole inventor due to depository formal examination rules. Essential comparative IP teaching baseline contrasting formal examination regimes against substantive human-inventor statutes in the UK, US, and Australia.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "f49a265c343f079775a569d1bde54e090861ee23bcb8c4b55585bcf8a5187060",
+    "final_url": "https://www.cipc.co.za/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "b84aebf343955beba8a34972bb74f2bfc42236f08342b6747f42f5460bb22393"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
