@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-katiba-huduma-namba-kenya-2021",
+  "path": "caselaw/ke/katiba-huduma-namba-kenya-2021",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Katiba Institute v. Cabinet Secretary (Huduma Namba Digital ID) — High Court of Kenya at Nairobi",
+  "short_title": "Katiba Institute v. Cabinet Secretary (Huduma Namba D...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "[2021] KEHC 130 (KLR)",
+  "stage": "judgment_final",
+  "stage_label": "High Court of Kenya at Nairobi ([2021] KEHC 130 (KLR))",
+  "published_date": "2021-10-14",
+  "in_force_date": "2021-10-14",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "High Court of Kenya at Nairobi",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://newkenyalaw.org/akn/ke/judgment/kehc/2021/130/eng@2021-10-14",
+  "summary": "Declared the national biometric digital ID ('Huduma Namba') rollout unlawful under Article 31 because the state failed to conduct a mandatory Data Protection Impact Assessment before processing millions of citizens' biometrics. Established Africa's flagship judicial precedent requiring ex-ante DPIAs for state-scale digital ID and automated welfare databases.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "559d15a82f933eee267faac828c20c1ae48ad7ecd5ccb43174459723b7aa9e58",
+    "final_url": "https://newkenyalaw.org/akn/ke/judgment/kehc/2021/130/eng@2021-10-14",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "7a14739d0bd375a0e2135186aeec97429cfbb2176462a69c28b331b31cb820cd"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
