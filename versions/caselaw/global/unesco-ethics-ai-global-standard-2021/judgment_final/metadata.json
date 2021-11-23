@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-unesco-ethics-ai-global-standard-2021",
+  "path": "caselaw/global/unesco-ethics-ai-global-standard-2021",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "UNESCO Global Recommendation on the Ethics of Artificial Intelligence — United Nations Educational, Scientific and Cultural Organization (193 Member States)",
+  "short_title": "UNESCO Global Recommendation on the Ethics of Artific...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "UNESCO Doc. SHS/BIO/PI/2021/1",
+  "stage": "judgment_final",
+  "stage_label": "United Nations Educational, Scientific and Cultural Organization (193 Member States) (UNESCO Doc. SHS/BIO/PI/2021/1)",
+  "published_date": "2021-11-23",
+  "in_force_date": "2021-11-23",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "United Nations Educational, Scientific and Cultural Organization (193 Member States)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+  "summary": "First universal 193-state normative instrument explicitly calling on states to ban AI systems used for social scoring and mass biometric surveillance while mandating Ethical Impact Assessments. Frequently cited as soft-law interpretive aid in Global South AI strategies and national court proportionality analyses across Africa, LATAM, and ASEAN.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "c498a5314d5ec7c85fafdb690f567257dd7d3df31f016e3c62acc8ace6be80c2",
+    "final_url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "7641ffb6ee255adbbad97720db2f5d71ad970e0cf48e269eb6d501ad9728a24d"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
