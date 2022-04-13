@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-thaler-australia-fcafc-2022",
+  "path": "caselaw/au/thaler-australia-fcafc-2022",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Commissioner of Patents v. Thaler (DABUS Australia) — Full Court of the Federal Court of Australia",
+  "short_title": "Commissioner of Patents v. Thaler (DABUS Australia)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "[2022] FCAFC 62",
+  "stage": "judgment_final",
+  "stage_label": "Full Court of the Federal Court of Australia ([2022] FCAFC 62)",
+  "published_date": "2022-04-13",
+  "in_force_date": "2022-04-13",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Full Court of the Federal Court of Australia",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2022/62.html",
+  "summary": "Unanimous 5-judge Full Federal Court overturned the trial judge (High Court refused special leave), holding only a natural human mind can be named 'inventor' under the Patents Act 1990 (Cth). Aligns Australia with US, UK, and EPO jurisprudence denying non-human AI inventorship.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "b046c1ffc1b7c2042c956817d2408de1518792ecec1bb549bc1eb4c1f5a4ec29",
+    "final_url": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FCAFC/2022/62.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "7d385382240fa55fe3bb37465a6cf2a905382e1ffab6e55266ee4b85f408181b"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
