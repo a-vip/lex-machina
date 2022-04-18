@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-hiq-v-linkedin-9cir-2022",
+  "path": "caselaw/us/hiq-v-linkedin-9cir-2022",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "hiQ Labs, Inc. v. LinkedIn Corp. (Public Scraping) — U.S. Court of Appeals for the Ninth Circuit",
+  "short_title": "hiQ Labs, Inc. v. LinkedIn Corp. (Public Scraping)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "31 F.4th 1180 (9th Cir. 2022)",
+  "stage": "judgment_final",
+  "stage_label": "U.S. Court of Appeals for the Ninth Circuit (31 F.4th 1180 (9th Cir. 2022))",
+  "published_date": "2022-04-18",
+  "in_force_date": "2022-04-18",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "U.S. Court of Appeals for the Ninth Circuit",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca9/17-16783/17-16783-2022-04-18.html",
+  "summary": "Reaffirmed after *Van Buren* remand that automated scraping of publicly accessible web profiles not gated behind authentication generally is not 'without authorization' under the CFAA. Cornerstone decision separating public scraping CFAA defenses from private contract/breach-of-terms remedies (where hiQ later lost).",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "bbd22fe80531fce86aa8ffda52dfa285717d31443d7744cc6f8c09d30760261d",
+    "final_url": "https://law.justia.com/cases/federal/appellate-courts/ca9/17-16783/17-16783-2022-04-18.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "55f6c97acaf10afb12233ac95af8897b18a4e8660d71c96ec2970664c0b76572"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
