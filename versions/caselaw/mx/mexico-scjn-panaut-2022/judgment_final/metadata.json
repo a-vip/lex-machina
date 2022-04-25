@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-mexico-scjn-panaut-2022",
+  "path": "caselaw/mx/mexico-scjn-panaut-2022",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Acción de Inconstitucionalidad 82/2021 (SCJN Invalidates Biometric Registry PANAUT) — Suprema Corte de Justicia de la Nación (SCJN), Mexico",
+  "short_title": "Acción de Inconstitucionalidad 82/2021 (SCJN Invalida...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "AI 82/2021 y su acumulada 86/2021",
+  "stage": "judgment_final",
+  "stage_label": "Suprema Corte de Justicia de la Nación (SCJN), Mexico (AI 82/2021 y su acumulada 86/2021)",
+  "published_date": "2022-04-25",
+  "in_force_date": "2022-04-25",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "Suprema Corte de Justicia de la Nación (SCJN), Mexico",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.scjn.gob.mx/multimedia/comunicados/comunicado-148-2022",
+  "summary": "Struck down the federal law creating PANAUT—a mandatory registry collecting fingerprints, iris scans, and facial biometrics from every Mexican mobile subscriber—failing constitutional proportionality and privacy guarantees. Flagship Latin American supreme court victory prohibiting universal state-mandated biometric registries tied to telecommunications access.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "adb6e3262fdd0aca36628509a85c662eb2f81c86f3eeb3ec1466f99cb38267cf",
+    "final_url": "https://www.scjn.gob.mx/multimedia/comunicados/comunicado-148-2022",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "a6f0f48c2a4db83df09e6a3d31b1595d78e45d356b600a789d905e99aed57f76"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
