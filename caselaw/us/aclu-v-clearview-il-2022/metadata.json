@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-aclu-v-clearview-il-2022",
+  "path": "caselaw/us/aclu-v-clearview-il-2022",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "ACLU v. Clearview AI, Inc. (Illinois BIPA Settlement) — Circuit Court of Cook County, Illinois",
+  "short_title": "ACLU v. Clearview AI, Inc. (Illinois BIPA Settlement)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "No. 2020-CH-04353 (Ill. Cir. Ct. Cook Cnty.)",
+  "stage": "judgment_final",
+  "stage_label": "Circuit Court of Cook County, Illinois (No. 2020-CH-04353 (Ill. Cir. Ct. Cook Cnty.))",
+  "published_date": "2022-05-11",
+  "in_force_date": "2022-05-11",
+  "status": "regulatory_enforcement",
+  "institutional_author": {
+    "name": "Circuit Court of Cook County, Illinois",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.aclu.org/cases/aclu-v-clearview-ai",
+  "summary": "Court-approved consent decree permanently barring Clearview AI from selling access to its scraped 3-billion+ faceprint database to most private U.S. businesses nationwide. Demonstrated how state biometric consent statutes can dismantle commercial business models built on non-consensual public photo scraping.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "877aa9ad7881d8c0879cef3a9b3c5010a440cd26155210369dc22fcd450b4a72",
+    "final_url": "https://www.aclu.org/cases/aclu-v-clearview-ai",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "c959732dab1aced72214185ffe667e294f71b80322e906c575093ceff3cca0b8"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
