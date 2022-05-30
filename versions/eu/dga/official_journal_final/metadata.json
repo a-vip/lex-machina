@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "eu-dga",
+  "path": "eu/dga",
+  "jurisdiction": "eu",
+  "domain": "privacy",
+  "title": "Regulation (EU) 2022/868 — Data Governance Act (DGA)",
+  "short_title": "EU Data Governance Act (DGA)",
+  "type": "regulation",
+  "celex": "32022R0868",
+  "eli": "http://data.europa.eu/eli/reg/2022/868/oj",
+  "document_symbol": "Reg. (EU) 2022/868 (DGA)",
+  "stage": "official_journal_final",
+  "stage_label": "Official Journal Enacted Text (Reg. (EU) 2022/868)",
+  "published_date": "2022-05-30",
+  "in_force_date": "2022-06-23",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "European Parliament and Council",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/b3c148c3-e2d6-11ec-a534-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Governs reuse of protected public-sector datasets for AI/research, neutral data intermediation services, data altruism organizations, and non-personal data international transfer safeguards.",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "f67dabbce62b7f1b1dfbc03fb1ea29dad88e2370d47599a3b1802a3cd7f268d8",
+    "final_url": "http://publications.europa.eu/resource/cellar/b3c148c3-e2d6-11ec-a534-01aa75ed71a1.0006.03/DOC_1",
+    "eli": "http://data.europa.eu/eli/reg/2022/868/oj",
+    "celex": "32022R0868",
+    "http_status": 200,
+    "http_etag": "\"Con-20231213140613000\"",
+    "bytes_fetched": 377965,
+    "fetched_utc": "2026-12-07T13:51:48Z",
+    "sha256_normalized_full_text": "99fe2331957c9c96d5b4088198966a61a47f51e95c264c772f407a6480012f2d"
+  },
+  "counts": {
+    "recitals": 63,
+    "articles": 38,
+    "annexes": 0
+  }
+}
