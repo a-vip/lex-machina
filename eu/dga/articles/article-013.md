@@ -1,0 +1,12 @@
+# Article 13 — Competent authorities for data intermediation services
+
+- **Instrument**: EU Data Governance Act (DGA)
+- **Stage**: Official Journal Enacted Text (Reg. (EU) 2022/868) (`2022-05-30`)
+- **Document Symbol**: `Reg. (EU) 2022/868 (DGA)`
+- **Akoma Ntoso eId**: `art_13`
+- **Provenance Mode**: `full_primary_xhtml_akn`
+- **Institutional Author**: European Parliament and Council `<oj@publications.europa.eu>`
+
+1. Each Member State shall designate one or more competent authorities to carry out the tasks related to the notification procedure for data intermediation services and shall notify the Commission of the identity of those competent authorities by 24 September 2023. Each Member State shall also notify the Commission of any subsequent change to the identity of those competent authorities.
+2. The competent authorities for data intermediation services shall comply with the requirements set out in Article 26.
+3. The powers of the competent authorities for data intermediation services are without prejudice to the powers of the data protection authorities, national competition authorities, authorities in charge of cybersecurity and other relevant sectoral authorities. In accordance with their respective competences under Union and national law, those authorities shall establish strong cooperation and exchange information as is necessary for the exercise of their tasks in relation to data intermediation services providers, and shall aim to achieve consistency in the decisions taken in applying this Regulation.
