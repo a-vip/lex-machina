@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-ligue-droits-humains-pnr-cjeu-2022",
+  "path": "caselaw/eu/ligue-droits-humains-pnr-cjeu-2022",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Ligue des droits humains ASBL v. Conseil des ministres (EU PNR) — Court of Justice of the European Union (Grand Chamber)",
+  "short_title": "Ligue des droits humains ASBL v. Conseil des ministre...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Case C-817/19, ECLI:EU:C:2022:491",
+  "stage": "judgment_final",
+  "stage_label": "Court of Justice of the European Union (Grand Chamber) (Case C-817/19, ECLI:EU:C:2022:491)",
+  "published_date": "2022-06-21",
+  "in_force_date": "2022-06-21",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "Court of Justice of the European Union (Grand Chamber)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0817",
+  "summary": "Bans opaque self-learning machine learning ('black-box' AI) in automated passenger screening because autonomous weight adjustments undermine judicial review, explainability, and non-discrimination. Key EU constitutional authority restricting opaque neural models in high-stakes public border, law enforcement, and administrative triage.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "5c3442e89cc09c5ed26f0a38c53e2bbdfc83e2c0c3829b9738ee25f9b4441749",
+    "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0817",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "e31d5f8b3f4179f5956457dcb2883efc55bf48ca216a1bf240f8e59d4a276b76"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
