@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-serap-ecowas-twitter-2022",
+  "path": "caselaw/ng/serap-ecowas-twitter-2022",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "SERAP v. Federal Republic of Nigeria (Social Media Suspension & Digital Rights) — ECOWAS Community Court of Justice",
+  "short_title": "SERAP v. Federal Republic of Nigeria (Social Media Su...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "ECW/CCJ/JUD/24/22",
+  "stage": "judgment_final",
+  "stage_label": "ECOWAS Community Court of Justice (ECW/CCJ/JUD/24/22)",
+  "published_date": "2022-07-14",
+  "in_force_date": "2022-07-14",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "ECOWAS Community Court of Justice",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.courtecowas.org/",
+  "summary": "Declared Nigeria's sweeping suspension of Twitter (X) over automated algorithmic moderation disputes an unlawful breach of Article 9 of the African Charter and ICCPR Article 19. Landmark West African supranational treaty ruling prohibiting blanket state platform bans over algorithmic content-moderation clashes.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "f1b374e150f5f45eed9b459a448ff3d71ddd04206ee37c1fffbfd80ee5a3741f",
+    "final_url": "https://www.courtecowas.org/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "1e1bd07b59790c7e2bcfb9792f3e341ae346051d9efc8015793ea617891c34e1"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
