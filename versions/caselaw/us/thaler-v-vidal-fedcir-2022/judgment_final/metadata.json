@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-thaler-v-vidal-fedcir-2022",
+  "path": "caselaw/us/thaler-v-vidal-fedcir-2022",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Thaler v. Vidal (U.S. Patent Inventorship) — U.S. Court of Appeals for the Federal Circuit",
+  "short_title": "Thaler v. Vidal (U.S. Patent Inventorship)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "43 F.4th 1207 (Fed. Cir. 2022)",
+  "stage": "judgment_final",
+  "stage_label": "U.S. Court of Appeals for the Federal Circuit (43 F.4th 1207 (Fed. Cir. 2022))",
+  "published_date": "2022-08-05",
+  "in_force_date": "2022-08-05",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "U.S. Court of Appeals for the Federal Circuit",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/cafc/21-2347/21-2347-2022-08-05.html",
+  "summary": "Unambiguously interpreted the Patent Act's term 'individual' to require a human being, barring AI models (DABUS) from being listed as sole or joint patent inventors. Compelled the USPTO's AI-Assisted Inventorship Guidance requiring significant human conception for every claimed patent element.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "773f44b129673604510a8775bea6de70a4ea964054be0e964f6e089cdbdcc107",
+    "final_url": "https://law.justia.com/cases/federal/appellate-courts/cafc/21-2347/21-2347-2022-08-05.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "4b71910c72cd34bdf5ba4e73dfc474e01e64f9acc4bb4a7cc702fc395238d60b"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
