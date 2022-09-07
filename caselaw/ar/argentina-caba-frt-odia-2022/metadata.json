@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-argentina-caba-frt-odia-2022",
+  "path": "caselaw/ar/argentina-caba-frt-odia-2022",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "ODIA v. Gobierno de la Ciudad Autónoma de Buenos Aires (SRFP Facial Recognition) — Juzgado Contencioso Administrativo y Tributario N° 4 CABA",
+  "short_title": "ODIA v. Gobierno de la Ciudad Autónoma de Buenos Aire...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Expte. 3194/2020-0 (Buenos Aires)",
+  "stage": "judgment_final",
+  "stage_label": "Juzgado Contencioso Administrativo y Tributario N° 4 CABA (Expte. 3194/2020-0 (Buenos Aires))",
+  "published_date": "2022-09-07",
+  "in_force_date": "2022-09-07",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "Juzgado Contencioso Administrativo y Tributario N° 4 CABA",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://ijudicial.gob.ar/2022/declararon-la-inconstitucionalidad-del-sistema-de-reconocimiento-facial-de-profugos/",
+  "summary": "Declared Buenos Aires' live fugitive facial recognition system (SRFP) unconstitutional after discovering unauthorized queries on millions of non-suspect citizens, judges, journalists, and human-rights activists. Landmark empirical public-audit case showing how live police FRT expands beyond statutory fugitives without technical query-logging accountability.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "ebf5dd8a2544f901dbef47597a981ca6586da83314e2a4087f1a3e7d66185944",
+    "final_url": "https://ijudicial.gob.ar/2022/declararon-la-inconstitucionalidad-del-sistema-de-reconocimiento-facial-de-profugos/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "cbe2a1413f71bde7ef173323d037131908a0e3b07b9117d1ac2ad2f48640ec13"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
