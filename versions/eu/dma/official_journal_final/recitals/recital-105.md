@@ -1,0 +1,10 @@
+# Recital (105)
+
+- **Instrument**: EU Digital Markets Act (DMA)
+- **Stage**: Official Journal Enacted Text (Reg. (EU) 2022/1925) (`2022-09-14`)
+- **Akoma Ntoso eId**: `rct_105`
+- **Provenance Mode**: `full_primary_xhtml_akn`
+- **Author**: European Parliament and Council `<oj@publications.europa.eu>`
+
+(105)
+The Commission should periodically evaluate this Regulation and closely monitor its effects on the contestability and fairness of commercial relationships in the online platform economy, in particular with a view to determining the need for amendments in light of relevant technological or commercial developments. That evaluation should include the regular review of the list of core platform services and the obligations addressed to gatekeepers, as well as their enforcement, in view of ensuring that digital markets across the Union are contestable and fair. In that context, the Commission should also evaluate the scope of the obligation concerning the interoperability of number-independent electronic communications services. In order to obtain a broad view of developments in the digital sector, the evaluation should take into account the experiences of Member States and relevant stakeholders. It should be possible for the Commission in this regard also to consider the opinions and reports presented to it by the Observatory on the Online Platform Economy that was first established by Commission Decision C(2018)2393 of 26 April 2018. Following the evaluation, the Commission should take appropriate measures. The Commission should maintain a high level of protection and respect for the common rights and values, particularly equality and non-discrimination, as an objective when conducting the assessments and reviews of the practices and obligations provided in this Regulation.
