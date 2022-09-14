@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "eu-dma",
+  "path": "eu/dma",
+  "jurisdiction": "eu",
+  "domain": "ai",
+  "title": "Regulation (EU) 2022/1925 — Digital Markets Act (DMA)",
+  "short_title": "EU Digital Markets Act (DMA)",
+  "type": "regulation",
+  "celex": "32022R1925",
+  "eli": "http://data.europa.eu/eli/reg/2022/1925/oj",
+  "document_symbol": "Reg. (EU) 2022/1925 (DMA)",
+  "stage": "official_journal_final",
+  "stage_label": "Official Journal Enacted Text (Reg. (EU) 2022/1925)",
+  "published_date": "2022-09-14",
+  "in_force_date": "2022-11-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "European Parliament and Council",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Ex-ante competition rules for designated digital gatekeepers covering AI assistant integration, search/ranking data access, cross-use personal data consent, and up to 10% (20% repeat) global turnover fines.",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "d6af21a4f11c2b001b0486391fbd0813deba32305fb0d3865fbceccd45b827eb",
+    "final_url": "http://publications.europa.eu/resource/cellar/b4326c28-49cd-11ed-92ed-01aa75ed71a1.0006.03/DOC_1",
+    "eli": "http://data.europa.eu/eli/reg/2022/1925/oj",
+    "celex": "32022R1925",
+    "http_status": 200,
+    "http_etag": "\"Con-20231212232750000\"",
+    "bytes_fetched": 518017,
+    "fetched_utc": "2026-12-07T13:51:49Z",
+    "sha256_normalized_full_text": "ea5c70b8d1745d9d81918e102c6b3adcaea923fdb48a284bc859c42737f30853"
+  },
+  "counts": {
+    "recitals": 109,
+    "articles": 54,
+    "annexes": 1
+  }
+}
