@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-cnil-clearview-france-2022",
+  "path": "caselaw/fr/cnil-clearview-france-2022",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Délibération SAN-2022-019 (CNIL v. Clearview AI Inc.) — Commission Nationale de l'Informatique et des Libertés (CNIL)",
+  "short_title": "Délibération SAN-2022-019 (CNIL v. Clearview AI Inc.)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "CNIL SAN-2022-019 (€20M Fine)",
+  "stage": "judgment_final",
+  "stage_label": "Commission Nationale de l'Informatique et des Libertés (CNIL) (CNIL SAN-2022-019 (€20M Fine))",
+  "published_date": "2022-10-17",
+  "in_force_date": "2022-10-17",
+  "status": "regulatory_enforcement",
+  "institutional_author": {
+    "name": "Commission Nationale de l'Informatique et des Libertés (CNIL)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046461660",
+  "summary": "Imposed maximum €20 million GDPR fine and ordered global cessation of scraping photos of individuals in France to train Clearview's facial recognition vector database without Art. 6 legal basis (followed by €5.2M non-compliance penalty). Extraterritorial GDPR enforcement applies to non-EU AI vision scrapers harvesting publicly posted images of EU residents.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "e82fb9fc4f58a048ab5d4f4cb92e3f73c2f9c36560f9e54ffc0907418d5d84e5",
+    "final_url": "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046461660",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "ed7b35dba54a6792c5230ee1390189836ab1c680376ca42fcd70bbed708e5be9"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
