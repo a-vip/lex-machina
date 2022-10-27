@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "eu-dsa",
+  "path": "eu/dsa",
+  "jurisdiction": "eu",
+  "domain": "ai",
+  "title": "Regulation (EU) 2022/2065 — Digital Services Act (DSA — Algorithmic Transparency, VLOPs & Systemic Risks)",
+  "short_title": "EU Digital Services Act (DSA)",
+  "type": "regulation",
+  "celex": "32022R2065",
+  "eli": "http://data.europa.eu/eli/reg/2022/2065/oj",
+  "document_symbol": "Regulation (EU) 2022/2065",
+  "stage": "official_journal_final",
+  "stage_label": "Final Official Journal Publication (OJ L 277)",
+  "published_date": "2022-10-27",
+  "in_force_date": "2024-02-17",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "European Union Official Journal",
+    "email": "oj@europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Full verbatim EU Digital Services Act governing algorithmic recommender transparency (Art. 27), profiling ad bans (Art. 26/28), VLOP/VLOSE systemic risk assessments (Art. 34-35), independent audits (Art. 37), and vetted researcher data access (Art. 40).",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "11b119a7d45f3a10cd41714061f9d907839ef5d1634e41774490f00b95856bbf",
+    "final_url": "http://publications.europa.eu/resource/cellar/3ff67256-55c4-11ed-92ed-01aa75ed71a1.0006.03/DOC_1",
+    "eli": "http://data.europa.eu/eli/reg/2022/2065/oj",
+    "celex": "32022R2065",
+    "http_status": 200,
+    "http_etag": "\"Con-20231213105337000\"",
+    "bytes_fetched": 838166,
+    "fetched_utc": "2026-12-07T11:22:59Z",
+    "sha256_normalized_full_text": "e160ff36e8fc1bd07a86235b43eacd5b4ae4e4e21508ffd3761aadf3485e3535"
+  },
+  "counts": {
+    "recitals": 156,
+    "articles": 93,
+    "annexes": 0
+  }
+}
