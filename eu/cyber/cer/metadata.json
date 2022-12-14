@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "eu-cer",
+  "path": "eu/cyber/cer",
+  "jurisdiction": "eu",
+  "domain": "cyber",
+  "title": "Directive (EU) 2022/2557 — Critical Entities Resilience Directive (CER)",
+  "short_title": "EU Critical Entities Resilience Directive (CER)",
+  "type": "directive",
+  "celex": "32022L2557",
+  "eli": "http://data.europa.eu/eli/dir/2022/2557/oj",
+  "document_symbol": "Directive (EU) 2022/2557 (CER)",
+  "stage": "official_journal_final",
+  "stage_label": "Official Journal Enacted Text (Directive (EU) 2022/2557)",
+  "published_date": "2022-12-14",
+  "in_force_date": "2023-01-16",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "European Parliament and Council",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/c4d36f49-85bc-11ed-9887-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Mandates all-hazards physical risk assessments, resilience measures, background checks, and 24-hour incident notifications for critical energy, digital infrastructure, cloud, and data-centre operators.",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "fd1e80bbc7ee68a0b35fd51f4a2b618298258a58c6e7b8e0b971fb5cebb279d0",
+    "final_url": "http://publications.europa.eu/resource/cellar/c4d36f49-85bc-11ed-9887-01aa75ed71a1.0006.03/DOC_1",
+    "eli": "http://data.europa.eu/eli/dir/2022/2557/oj",
+    "celex": "32022L2557",
+    "http_status": 200,
+    "http_etag": "\"Con-20231213070833000\"",
+    "bytes_fetched": 320830,
+    "fetched_utc": "2026-12-07T13:51:51Z",
+    "sha256_normalized_full_text": "71c4c5f9ead9306eb9d399981b8c70ad3bce758cd72b483c621c92638a546500"
+  },
+  "counts": {
+    "recitals": 45,
+    "articles": 29,
+    "annexes": 1
+  }
+}
