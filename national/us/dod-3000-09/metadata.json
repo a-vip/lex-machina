@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-us-dod-3000-09",
+  "path": "national/us/dod-3000-09",
+  "jurisdiction": "national",
+  "domain": "ihl",
+  "title": "US Department of Defense Directive 3000.09 — Autonomy in Weapon Systems (Jan 2023 Revision)",
+  "short_title": "US DoD Directive 3000.09 (Autonomous Weapons)",
+  "type": "defense_directive",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "DoDD 3000.09 (2023)",
+  "stage": "dod_3000_09_2023",
+  "stage_label": "DoD Directive 3000.09 (Updated 25 Jan 2023)",
+  "published_date": "2023-01-25",
+  "in_force_date": "2023-01-25",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "US Department of Defense",
+    "email": "dod@defense.gov"
+  },
+  "source_url": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/300009p.pdf",
+  "summary": "Binding US defense autonomy policy mandating 'appropriate levels of human judgment over the use of force', rigorous V&V/T&E, and dual senior Pentagon review prior to developing or fielding fully autonomous weapons.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "2ebc8e46b34f5b2428b66db38559a354cd41141359a72b928e25e4180e32b55b",
+    "final_url": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/300009p.pdf",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "f81755762e8682f005959ef92b34e712559840d0f1ffd1e6ef1d5b1435608854"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
