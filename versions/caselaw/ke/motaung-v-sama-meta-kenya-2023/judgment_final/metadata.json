@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-motaung-v-sama-meta-kenya-2023",
+  "path": "caselaw/ke/motaung-v-sama-meta-kenya-2023",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Daniel Motaung v. Samasource Kenya EPZ Ltd & Meta Platforms (AI Content Moderator Rights) — Employment and Labour Relations Court of Kenya at Nairobi",
+  "short_title": "Daniel Motaung v. Samasource Kenya EPZ Ltd & Meta Pla...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "[2023] KEELRC 320 (KLR)",
+  "stage": "judgment_final",
+  "stage_label": "Employment and Labour Relations Court of Kenya at Nairobi ([2023] KEELRC 320 (KLR))",
+  "published_date": "2023-02-06",
+  "in_force_date": "2023-02-06",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Employment and Labour Relations Court of Kenya at Nairobi",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://newkenyalaw.org/",
+  "summary": "Refused Meta's jurisdictional shield argument and held that US parent AI/platform corporations are proper parties subject to constitutional and labor accountability in African courts where outsourced RLHF/moderation labor occurs. Precedent-setting Global South ruling piercing corporate outsourcing veils in the global AI data-labeling and moderation supply chain.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "fed2c51223bab40910d8d685fd923c2aa5ab6e308a31ab9c1fe16f6e55ddc9d6",
+    "final_url": "https://newkenyalaw.org/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "b2e942681a146604a04085c20910443795c8867b3917ec891d7e709047985710"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
