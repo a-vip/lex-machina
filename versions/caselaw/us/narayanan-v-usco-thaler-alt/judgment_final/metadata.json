@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-narayanan-v-usco-thaler-alt",
+  "path": "caselaw/us/narayanan-v-usco-thaler-alt",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "U.S. Copyright Office Zarya of the Dawn Partial Cancellation (AI-Assisted Works) — U.S. Copyright Office Review Board",
+  "short_title": "U.S. Copyright Office Zarya of the Dawn Partial Cance...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "USCO Letter VAu001480196 (Feb. 21, 2023)",
+  "stage": "judgment_final",
+  "stage_label": "U.S. Copyright Office Review Board (USCO Letter VAu001480196 (Feb. 21, 2023))",
+  "published_date": "2023-02-21",
+  "in_force_date": "2023-02-21",
+  "status": "regulatory_enforcement",
+  "institutional_author": {
+    "name": "U.S. Copyright Office Review Board",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.copyright.gov/docs/zarya-of-the-dawn.pdf",
+  "summary": "Granted copyright for human-authored narrative text and creative comic selection/arrangement, but cancelled registration for individual Midjourney-generated panels due to lack of predictable human execution control. Governs IP due diligence in M&A: mixed human-AI assets retain compilation copyright while raw generated pixels remain public domain in the U.S.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "93a0901f129e559782498a1776f9b42521b58104b55a12d2c64966fc4be5f5e7",
+    "final_url": "https://www.copyright.gov/docs/zarya-of-the-dawn.pdf",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "1edca4dd5dc21d8dad4d8d2d3e52892d26607c63a17989378f9d839848068826"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
