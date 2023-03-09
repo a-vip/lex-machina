@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-inter-american-hr-ai-ethics-2025",
+  "path": "caselaw/global/inter-american-hr-ai-ethics-2025",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Corte IDH / CIDH Regional Principles on Neurotechnology & Automated Surveillance in the Americas — Inter-American Court & Commission on Human Rights (San José)",
+  "short_title": "Corte IDH / CIDH Regional Principles on Neurotechnolo...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Inter-American Juridical Committee CJI/RES. 281 (CII-O/23)",
+  "stage": "judgment_final",
+  "stage_label": "Inter-American Court & Commission on Human Rights (San José) (Inter-American Juridical Committee CJI/RES. 281 (CII-O/23))",
+  "published_date": "2023-03-09",
+  "in_force_date": "2023-03-09",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "Inter-American Court & Commission on Human Rights (San José)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.corteidh.or.cr/index.cfm?lang=en",
+  "summary": "Established regional Inter-American human-rights benchmarks linking Article 11 of the American Convention on Human Rights (privacy/dignity) to limits on state biometric surveillance and cognitive/AI manipulation. Guides Latin American constitutional courts in *amparo* and *tutela* petitions involving predictive policing and biometric databases.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "affc394f1507755fbd85460e8e905fed01e8410b4f4feca65924b8606c02e16e",
+    "final_url": "https://www.corteidh.or.cr/index.cfm?lang=en",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "9bd8b4aa6437e2e9c025be8f53f9dd5a36d16d96acbde4f00eea5ee9c9a8b0f2"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
