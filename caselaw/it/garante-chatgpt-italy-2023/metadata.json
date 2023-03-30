@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-garante-chatgpt-italy-2023",
+  "path": "caselaw/it/garante-chatgpt-italy-2023",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Provvedimento n. 112/2023 (Garante Privacy Temporary Limitation on ChatGPT) — Garante per la protezione dei dati personali",
+  "short_title": "Provvedimento n. 112/2023 (Garante Privacy Temporary ...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Docweb n. 9870832 (Garante)",
+  "stage": "judgment_final",
+  "stage_label": "Garante per la protezione dei dati personali (Docweb n. 9870832 (Garante))",
+  "published_date": "2023-03-30",
+  "in_force_date": "2023-03-30",
+  "status": "regulatory_enforcement",
+  "institutional_author": {
+    "name": "Garante per la protezione dei dati personali",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9870832",
+  "summary": "First Western national regulatory suspension of ChatGPT, forcing OpenAI to establish transparent training-data notices, EU opt-out/rectification workflows for hallucinated personal data, and age verification. Established the European compliance blueprint that shaped every major frontier LLM privacy notice, training opt-out form, and minor-gating flow.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "e18122df674c49f9434f60fa30a08258c35f1696e811da0e3f929d00927fad25",
+    "final_url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9870832",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "b917d7304cd9bf90bec71b15325ad0fc04beb2aff34d20f7c05bb1c91936175f"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
