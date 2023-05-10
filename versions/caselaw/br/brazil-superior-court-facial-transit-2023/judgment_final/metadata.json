@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-brazil-superior-court-facial-transit-2023",
+  "path": "caselaw/br/brazil-superior-court-facial-transit-2023",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Ação Civil Pública n° 1090663-42 (ViaQuatro São Paulo Metro Facial Analytics Ban) — Tribunal de Justiça de São Paulo (TJSP)",
+  "short_title": "Ação Civil Pública n° 1090663-42 (ViaQuatro São Paulo...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Processo n° 1090663-42.2018.8.26.0100 (TJSP)",
+  "stage": "judgment_final",
+  "stage_label": "Tribunal de Justiça de São Paulo (TJSP) (Processo n° 1090663-42.2018.8.26.0100 (TJSP))",
+  "published_date": "2023-05-10",
+  "in_force_date": "2023-05-10",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Tribunal de Justiça de São Paulo (TJSP)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.tjsp.jus.br/",
+  "summary": "Upheld injunction and collective moral damages banning automated emotion-recognition/age-detection digital billboard cameras in São Paulo subway stations for capturing passengers' faces without express consent. Latin America's flagship commercial 'emotion AI' judgment establishing that even claimed anonymous camera analytics trigger biometric/image rights.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "9b31502fc2a5241b044a4f0f09752ff203e107c8a5574052d27465f780d4f63d",
+    "final_url": "https://www.tjsp.jus.br/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "f3366af67c774d47f8b126c05e3ad012ae3073f0568a1b3ebe4f0cb8b6560bd8"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
