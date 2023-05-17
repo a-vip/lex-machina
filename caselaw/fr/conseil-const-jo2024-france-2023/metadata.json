@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-conseil-const-jo2024-france-2023",
+  "path": "caselaw/fr/conseil-const-jo2024-france-2023",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Decision n° 2023-850 DC (Loi relative aux Jeux Olympiques et Paralympiques de 2024) — Conseil constitutionnel",
+  "short_title": "Decision n° 2023-850 DC (Loi relative aux Jeux Olympi...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Décision n° 2023-850 DC",
+  "stage": "judgment_final",
+  "stage_label": "Conseil constitutionnel (Décision n° 2023-850 DC)",
+  "published_date": "2023-05-17",
+  "in_force_date": "2023-05-17",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "Conseil constitutionnel",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.conseil-constitutionnel.fr/decision/2023/2023850DC.htm",
+  "summary": "Upheld experimental real-time algorithmic video analytics (VSA) for crowd anomalies and abandoned packages ahead of Paris 2024 strictly because the statute banned biometric identification and imposed sunset and ministerial-decree guardrails. Demonstrates how constitutional courts separate non-biometric behavioral computer vision from banned facial recognition.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "4ed6df8f97c652f5e72e30963106b00fa31a49a36ac9c77e93df5e34fc62fc5f",
+    "final_url": "https://www.conseil-constitutionnel.fr/decision/2023/2023850DC.htm",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "f7c73ab6a266a2b849d4800393eca035e6201b849f0963e005637ad128e715b7"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
