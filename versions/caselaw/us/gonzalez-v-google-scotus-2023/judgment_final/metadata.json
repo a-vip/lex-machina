@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-gonzalez-v-google-scotus-2023",
+  "path": "caselaw/us/gonzalez-v-google-scotus-2023",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Gonzalez v. Google LLC (Section 230 & Recommendation Algorithms) — Supreme Court of the United States",
+  "short_title": "Gonzalez v. Google LLC (Section 230 & Recommendation ...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "598 U.S. 617 (2023)",
+  "stage": "judgment_final",
+  "stage_label": "Supreme Court of the United States (598 U.S. 617 (2023))",
+  "published_date": "2023-05-18",
+  "in_force_date": "2023-05-18",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Supreme Court of the United States",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.supremecourt.gov/opinions/22pdf/21-1333_6j7a.pdf",
+  "summary": "Vacated Ninth Circuit ruling on companion *Twitter v. Taamneh* grounds while declining to strip Section 230 immunity from neutral recommendation-ranking algorithms—leaving generative AI immunity unresolved. Framed the ongoing US appellate debate distinguishing neutral recommendation ranking from affirmative LLM-synthesized content excluded from § 230(c)(1).",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "51a3c5822c3bfbe494b4eb6eb2b881c6b7bd4a7fa5bdb552a34cac9d50d8004f",
+    "final_url": "https://www.supremecourt.gov/opinions/22pdf/21-1333_6j7a.pdf",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "05cad7fcd233cc40f762117ee9e76156b949ef7328348a1a9ac98247a94b9318"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
