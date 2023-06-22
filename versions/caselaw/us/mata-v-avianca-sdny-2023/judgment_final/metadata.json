@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-mata-v-avianca-sdny-2023",
+  "path": "caselaw/us/mata-v-avianca-sdny-2023",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Mata v. Avianca, Inc. (ChatGPT Hallucinated Citations Sanctions) — U.S. District Court, S.D.N.Y.",
+  "short_title": "Mata v. Avianca, Inc. (ChatGPT Hallucinated Citations...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "678 F. Supp. 3d 443 (S.D.N.Y. 2023)",
+  "stage": "judgment_final",
+  "stage_label": "U.S. District Court, S.D.N.Y. (678 F. Supp. 3d 443 (S.D.N.Y. 2023))",
+  "published_date": "2023-06-22",
+  "in_force_date": "2023-06-22",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "U.S. District Court, S.D.N.Y.",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
+  "summary": "Sanctioned attorneys under Fed. R. Civ. P. 11 for submitting briefs containing fabricated judicial opinions hallucinated by ChatGPT and persisting after judicial inquiry. Crystallized standing orders across hundreds of courts globally mandating human verification of every AI-assisted legal citation.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "2ef72e9abfe0df03c52349c03197666aa5db72748710d0a60872321c88dbbf53",
+    "final_url": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "84ffb3247d540d88146c392b800edcb9a64b1293daecbad88339a46a43078dbc"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
