@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-south-africa-sasria-discretionary-ai-note",
+  "path": "caselaw/za/south-africa-sasria-discretionary-ai-note",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Parker v. Forsyth N.O. & Others (Global South Early AI Hallucination Ruling) — Regional Court Johannesburg (South Africa)",
+  "short_title": "Parker v. Forsyth N.O. & Others (Global South Early A...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "[2023] ZAGPJHC / Regional Ct. Case 1585/20",
+  "stage": "judgment_final",
+  "stage_label": "Regional Court Johannesburg (South Africa) ([2023] ZAGPJHC / Regional Ct. Case 1585/20)",
+  "published_date": "2023-06-29",
+  "in_force_date": "2023-06-29",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Regional Court Johannesburg (South Africa)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.saflii.org/",
+  "summary": "First African judgment sanctioning attorneys with punitive costs after relying on unverified ChatGPT-invented judicial citations in pleadings, warning legal practitioners never to treat LLMs as authoritative reporters. Set the earliest Continental African judicial benchmark on generative AI reliability in court filings.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "82e7055b93708607e8c35dffd97d86f1ed67c2b89e19b1591a1136c5c0e66188",
+    "final_url": "https://www.saflii.org/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "2dea7bf37dc347688bf0936d2e0ad22ff862e338e6af4a60db3674473afd41ac"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
