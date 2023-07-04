@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-echr-glukhin",
+  "path": "caselaw/echr/glukhin-v-russia",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "ECHR Judgment — Glukhin v. Russia (App. No. 11519/20, 4 July 2023 — Live Facial Recognition AI Violates Articles 8 & 10 ECHR)",
+  "short_title": "ECHR Glukhin v. Russia (Facial Recognition)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "ECHR App. No. 11519/20 (Glukhin)",
+  "stage": "echr_glukhin_2023",
+  "stage_label": "ECHR Final Judgment (App. No. 11519/20)",
+  "published_date": "2023-07-04",
+  "in_force_date": "2023-10-04",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "European Court of Human Rights (ECHR)",
+    "email": "echr@echr.coe.int"
+  },
+  "source_url": "https://hudoc.echr.coe.int/eng?i=001-225655",
+  "summary": "First ECHR judgment ruling that live and retrospective public facial-recognition AI used against peaceful protesters violates ECHR Articles 8 and 10.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "f610ec3e02fb865a2d7fe0f9b239197497f8eb0d98a28d520de6fcae67ca99c7",
+    "final_url": "https://hudoc.echr.coe.int/eng?i=001-225655",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "53619de957bd3a80e274e70d5c92e070a8ac9c5c8d6bf1435f93be79e4934238"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
