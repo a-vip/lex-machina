@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-glukhin-russia-ecthr-2023",
+  "path": "caselaw/eu/glukhin-russia-ecthr-2023",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Glukhin v. Russia (Live & Retrospective Facial Recognition) — European Court of Human Rights (Third Section)",
+  "short_title": "Glukhin v. Russia (Live & Retrospective Facial Recogn...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "App. No. 11519/20",
+  "stage": "judgment_final",
+  "stage_label": "European Court of Human Rights (Third Section) (App. No. 11519/20)",
+  "published_date": "2023-07-04",
+  "in_force_date": "2023-07-04",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "European Court of Human Rights (Third Section)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://hudoc.echr.coe.int/eng?i=001-225655",
+  "summary": "First ECtHR ruling condemning police deployment of facial recognition technology on public transit CCTV and social-media scraping to identify peaceful solo protesters as a severe violation of Articles 8 and 10. Landmark European precedent on highly intrusive biometric processing: routine administrative offenses cannot justify public facial recognition.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "10bf1aeed68efb92a218223ec7c7af765d77cf4ff0a998be0f674ecadf54820a",
+    "final_url": "https://hudoc.echr.coe.int/eng?i=001-225655",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:01Z",
+    "sha256_normalized_full_text": "a32d9c7d75fd631d5063e0fddaf3c097bab346ccddbc8a02760f6a6cc4134fb8"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
