@@ -1,0 +1,10 @@
+# Recital (80)
+
+- **Instrument**: EU Energy Efficiency Directive (Data Centres Art. 12)
+- **Stage**: Official Journal Enacted Text (Directive (EU) 2023/1791) (`2023-09-13`)
+- **Akoma Ntoso eId**: `rct_80`
+- **Provenance Mode**: `full_primary_xhtml_akn`
+- **Author**: European Parliament and Council `<oj@publications.europa.eu>`
+
+(80)
+To tap the energy savings potential in certain market segments where energy audits are generally not offered commercially, such as small and medium-sized enterprises (SMEs), Member States should develop programmes to encourage and support SMEs to undergo energy audits and to implement the recommendations arising from those energy audits. Energy audits should be mandatory and regular for enterprises with an average annual energy consumption above a certain threshold, as energy savings can be significant. Energy audits should take into account relevant European or international standards, such as EN ISO 50001 (Energy Management Systems), or EN 16247-1 (Energy Audits), or, if including an energy audit, EN ISO 14000 (Environmental Management Systems) and thus be also in accordance with this Directive, which does not go beyond the requirements of those relevant standards. A specific European standard on energy audits is currently under development. Energy audits may be carried out on a stand-alone basis or be part of a broader environmental management system or an energy performance contract. In all such cases those systems should comply with the minimum requirements laid down in this Directive. In addition, specific mechanisms and schemes established to monitor emissions and fuel consumption by certain transport operators, for example under Union law the EU ETS, may be considered compatible with energy audits, including in energy management systems, if they comply with the minimum requirements laid down in this Directive. For those enterprises already implementing the energy audit obligation, energy audits should continue to be carried out at least every four years from the date of the previous energy audit, in accordance with this Directive.

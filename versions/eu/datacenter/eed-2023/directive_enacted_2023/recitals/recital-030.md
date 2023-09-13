@@ -1,0 +1,10 @@
+# Recital (30)
+
+- **Instrument**: EU Energy Efficiency Directive (Data Centres Art. 12)
+- **Stage**: Official Journal Enacted Text (Directive (EU) 2023/1791) (`2023-09-13`)
+- **Akoma Ntoso eId**: `rct_30`
+- **Provenance Mode**: `full_primary_xhtml_akn`
+- **Author**: European Parliament and Council `<oj@publications.europa.eu>`
+
+(30)
+The need for the Union to improve its energy efficiency should be expressed in primary energy consumption and final energy consumption, to be achieved in 2030, indicating an additional level of efforts required when compared to the measures in place or planned measures in the national energy and climate plans. The 2020 EU Reference Scenario projects 864 Mtoe of final energy consumption and 1 124 Mtoe of primary energy consumption to be reached in 2030 (excluding ambient energy and including international aviation). An additional reduction of 11,7 % results in 763 Mtoe and 992,5 Mtoe in 2030. Compared to 2005 levels, it means that final energy consumption in the Union should be reduced by approximately 25 % and primary energy consumption should be reduced by approximately 34 %. There are no binding targets at Member State level in the 2020 and 2030 perspectives, and Member States should establish their contributions to the achievement of the Union’s energy efficiency target taking into account the formula provided for in this Directive. Member States should be free to set their national objectives based either on primary energy consumption or final energy consumption or primary energy savings or final energy savings, or on energy intensity. This Directive amends the way in which Member States should express their national contributions to the Union’s target. Member States’ contributions to the Union’s target should be expressed in primary energy consumption and final energy consumption to ensure consistency and monitoring of progress. A regular evaluation of progress towards the achievement of the Union’s 2030 targets is necessary and is provided for in Regulation (EU) 2018/1999.
