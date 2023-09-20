@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-anil-kapoor-deepfake-delhi-2023",
+  "path": "caselaw/in/anil-kapoor-deepfake-delhi-2023",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Anil Kapoor v. Simply Life India & Others (John Doe AI Deepfake Order) — High Court of Delhi",
+  "short_title": "Anil Kapoor v. Simply Life India & Others (John Doe A...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "CS(COMM) 652/2023 (Del. HC)",
+  "stage": "judgment_final",
+  "stage_label": "High Court of Delhi (CS(COMM) 652/2023 (Del. HC))",
+  "published_date": "2023-09-20",
+  "in_force_date": "2023-09-20",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "High Court of Delhi",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://indiankanoon.org/search/?formInput=Anil+Kapoor+Simply+Life+India",
+  "summary": "Restrained unnamed 'John Doe' actors from deploying Midjourney/generative AI face-swap tools, deepfakes, and voice cloning to misappropriate an actor's persona across domain names and apps. Pioneered ex parte John Doe takedown mechanics specifically targeting AI deepfake generators and synthetic persona apps.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "7e0a77cfec100caaf6e3d53140783efa583152295f35deac4c102f822bd603d3",
+    "final_url": "https://indiankanoon.org/search/?formInput=Anil+Kapoor+Simply+Life+India",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "ccd1b577b9b70e778aca4732944527cfb9ee36e2c1af9847597b8f27aa9e0c6a"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
