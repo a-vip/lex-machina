@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-norway-datatilsynet-grindr-2021",
+  "path": "caselaw/no/norway-datatilsynet-grindr-2021",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Datatilsynet & Privacy Appeals Board v. Grindr LLC (Behavioral AdTech Profiling) — Norwegian Privacy Appeals Board (Personvernnemnda)",
+  "short_title": "Datatilsynet & Privacy Appeals Board v. Grindr LLC (B...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "PVN-2022-22 (NOK 65M Upheld)",
+  "stage": "judgment_final",
+  "stage_label": "Norwegian Privacy Appeals Board (Personvernnemnda) (PVN-2022-22 (NOK 65M Upheld))",
+  "published_date": "2023-09-29",
+  "in_force_date": "2023-09-29",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Norwegian Privacy Appeals Board (Personvernnemnda)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.edpb.europa.eu/news/national-news/2023/norwegian-dpa-grindr-fine-upheld-privacy-appeals-board_en",
+  "summary": "Upheld NOK 65M penalty confirming that sharing app-membership signals capable of inferring protected Art. 9 traits with automated RTB bidding algorithms requires explicit freely-given opt-in consent. Key EEA ruling governing sensitive attribute inference inside real-time programmatic ad/AI recommendation pipelines.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "94ec6b51ff4747685e9a5241eab68dc2b5a62fdce70f23ebf375a1389eeefea4",
+    "final_url": "https://www.edpb.europa.eu/news/national-news/2023/norwegian-dpa-grindr-fine-upheld-privacy-appeals-board_en",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "36f98005c7b5b54734e91970749f9c21a8545d274ecc7b78339e175773566f23"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
