@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-li-v-liu-beijing-internet-2023",
+  "path": "caselaw/cn/li-v-liu-beijing-internet-2023",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Li Yunkai v. Liu Yuanchun (First AI Image Copyrightability Judgment) — Beijing Internet Court",
+  "short_title": "Li Yunkai v. Liu Yuanchun (First AI Image Copyrightab...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "(2023) Jing 0491 Min Chu No. 11279",
+  "stage": "judgment_final",
+  "stage_label": "Beijing Internet Court ((2023) Jing 0491 Min Chu No. 11279)",
+  "published_date": "2023-11-27",
+  "in_force_date": "2023-11-27",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Beijing Internet Court",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://english.bjinternetcourt.gov.cn/",
+  "summary": "Directly diverged from U.S. Copyright Office orthodoxy by holding a Stable Diffusion-generated image copyrightable because the human creator invested original intellectual choices across 150+ iterative prompts, negative weights, and seeds. Global doctrinal counterweight to *Thaler v. Perlmutter*: models can be treated like a camera lens when prompt engineering shows granular aesthetic control.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "26140fb7d3f05afd96c9a4cb66eba5a02eccdd8165f529b20c9b9fac7bb6f045",
+    "final_url": "https://english.bjinternetcourt.gov.cn/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "ea0262c21d42a408a36645e55f447200edffc38580a2fc8cb5998a9ba5a87a0d"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
