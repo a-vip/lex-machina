@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-schufa-scoring-cjeu-2023",
+  "path": "caselaw/eu/schufa-scoring-cjeu-2023",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "OQ v. Land Hessen & SCHUFA Holding AG (Credit Scoring) — Court of Justice of the European Union (First Chamber)",
+  "short_title": "OQ v. Land Hessen & SCHUFA Holding AG (Credit Scoring)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Case C-634/21, ECLI:EU:C:2023:957",
+  "stage": "judgment_final",
+  "stage_label": "Court of Justice of the European Union (First Chamber) (Case C-634/21, ECLI:EU:C:2023:957)",
+  "published_date": "2023-12-07",
+  "in_force_date": "2023-12-07",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Court of Justice of the European Union (First Chamber)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0634",
+  "summary": "Automated computation of an algorithmic credit probability score constitutes prohibited 'automated individual decision-making' under GDPR Article 22 when a third-party lender relies deterministically on that score. Closes the 'rubber-stamp human-in-the-loop' loophole for upstream AI scoring vendors: B2B risk-scoring APIs fall directly under GDPR Art. 22 obligations and meaningful logic-explanation duties.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "8c97f04e8b029d966ec4eab38448e37144593d5b5bb773fd5ddb204e20ae3d10",
+    "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0634",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "97bc15dc4145fb69e8e074537a4265f8e52150ccef2bdc8feaa873747d410220"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
