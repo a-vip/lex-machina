@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-rite-aid-ftc-frt-ban-2023",
+  "path": "caselaw/us/rite-aid-ftc-frt-ban-2023",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "FTC v. Rite Aid Corp. (5-Year Algorithmic Biometric Ban & Unfairness Order) — Federal Trade Commission / E.D. Pa. Consent Order",
+  "short_title": "FTC v. Rite Aid Corp. (5-Year Algorithmic Biometric B...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "FTC Matter No. 2023190 (E.D. Pa. 2023)",
+  "stage": "judgment_final",
+  "stage_label": "Federal Trade Commission / E.D. Pa. Consent Order (FTC Matter No. 2023190 (E.D. Pa. 2023))",
+  "published_date": "2023-12-19",
+  "in_force_date": "2023-12-19",
+  "status": "regulatory_enforcement",
+  "institutional_author": {
+    "name": "Federal Trade Commission / E.D. Pa. Consent Order",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.courtlistener.com/?q=%22Rite+Aid%22+%22facial+recognition%22",
+  "summary": "Imposed unprecedented 5-year complete ban on Rite Aid's use of AI facial recognition under Section 5 FTC Act after low-confidence matches disproportionately flagged Black, Asian, and Latino shoppers as shoplifters. Established FTC 'algorithmic disgorgement & deployment bans' as standard enforcement remedies for unvalidated biased computer vision.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "f3f51d5a191a85de992c09f2bd77b3c90d983738d5bc686f79ee335edb7b8238",
+    "final_url": "https://www.courtlistener.com/?q=%22Rite+Aid%22+%22facial+recognition%22",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "e94b75166c0ad2eb18f82db8578f031dd11fb985134fda48d093d3d17b2986a7"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
