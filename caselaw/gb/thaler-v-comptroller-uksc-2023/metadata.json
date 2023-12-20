@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-thaler-v-comptroller-uksc-2023",
+  "path": "caselaw/gb/thaler-v-comptroller-uksc-2023",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Thaler v. Comptroller-General of Patents, Designs and Trade Marks (DABUS) — Supreme Court of the United Kingdom",
+  "short_title": "Thaler v. Comptroller-General of Patents, Designs and...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "[2023] UKSC 49",
+  "stage": "judgment_final",
+  "stage_label": "Supreme Court of the United Kingdom ([2023] UKSC 49)",
+  "published_date": "2023-12-20",
+  "in_force_date": "2023-12-20",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Supreme Court of the United Kingdom",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.bailii.org/uk/cases/UKSC/2023/49.html",
+  "summary": "Unanimously held an 'inventor' under sections 7 and 13 of the Patents Act 1977 must be a natural person; an autonomous AI system (DABUS) cannot be named inventor nor transfer patent ownership by accession. Leading Commonwealth apex precedent denying autonomous machine inventorship and requiring identification of human inventors.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "a6901c8a5578e882acab62b3b7acf238075ebc96351516be0470a6211c1bbf5f",
+    "final_url": "https://www.bailii.org/uk/cases/UKSC/2023/49.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "0d9dd726ad6e882669c6b4dd8a2cd017542b6eccbeaddc5fb0ff470694ede6fe"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
