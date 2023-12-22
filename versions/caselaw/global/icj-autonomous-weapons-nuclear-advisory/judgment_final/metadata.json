@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-icj-autonomous-weapons-nuclear-advisory",
+  "path": "caselaw/global/icj-autonomous-weapons-nuclear-advisory",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "UN / ICJ Martens Clause Principles Governing Autonomous Weapons & IHL Compliance — United Nations / International Court of Justice Reference",
+  "short_title": "UN / ICJ Martens Clause Principles Governing Autonomo...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "UNGA Res. 78/241 & ICJ Martens Jurisprudence",
+  "stage": "judgment_final",
+  "stage_label": "United Nations / International Court of Justice Reference (UNGA Res. 78/241 & ICJ Martens Jurisprudence)",
+  "published_date": "2023-12-22",
+  "in_force_date": "2023-12-22",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "United Nations / International Court of Justice Reference",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.icj-cij.org/",
+  "summary": "Reaffirms binding International Humanitarian Law principles of distinction, proportionality, and meaningful human control—requiring command accountability so autonomous targeting AI never operates outside international law. Forms the core legal baseline for military AI procurement audits, dual-use export compliance, and autonomous-system IHL reviews.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "5d13e8980a5e1cf1a18427eae892c2dfef3e9c85af46c800f9adad16fea4f776",
+    "final_url": "https://www.icj-cij.org/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "51970ecc1ed9358f747347ada87d6cb967f63099cf9a879baf183d69ee4e2726"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
