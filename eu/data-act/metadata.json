@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "eu-data-act",
+  "path": "eu/data-act",
+  "jurisdiction": "eu",
+  "domain": "privacy",
+  "title": "Regulation (EU) 2023/2854 — EU Data Act (Connected Data Access, Cloud Switching & AI Training Data Rights)",
+  "short_title": "EU Data Act",
+  "type": "regulation",
+  "celex": "32023R2854",
+  "eli": "http://data.europa.eu/eli/reg/2023/2854/oj",
+  "document_symbol": "Regulation (EU) 2023/2854",
+  "stage": "official_journal_final",
+  "stage_label": "Final Official Journal Publication (OJ L, 2023/2854)",
+  "published_date": "2023-12-22",
+  "in_force_date": "2025-09-12",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "European Union Official Journal",
+    "email": "oj@europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Full verbatim EU Data Act (applicable from 12 Sept 2025) governing IoT/connected-product data sharing, cloud interoperability & switching (Chapter VI), unfair B2B data terms, and unlawful non-EU government access safeguards (Art. 32).",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "1085b7fa3011970b65b1e4d56205202dceb37f72cd22336aa0c78af35ceaea66",
+    "final_url": "http://publications.europa.eu/resource/cellar/ef51c6ab-a06c-11ee-b164-01aa75ed71a1.0006.03/DOC_1",
+    "eli": "http://data.europa.eu/eli/reg/2023/2854/oj",
+    "celex": "32023R2854",
+    "http_status": 200,
+    "http_etag": "\"Con-20260901155441000\"",
+    "bytes_fetched": 590794,
+    "fetched_utc": "2026-12-07T11:23:02Z",
+    "sha256_normalized_full_text": "2e08eb5d0f7a6c3bdfce3137f3d5721f21d99459b61cd680a9580f94d6baa61e"
+  },
+  "counts": {
+    "recitals": 119,
+    "articles": 50,
+    "annexes": 0
+  }
+}

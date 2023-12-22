@@ -1,0 +1,12 @@
+# Article 26 — Information obligation of providers of data processing services
+
+- **Instrument**: EU Data Act
+- **Stage**: Final Official Journal Publication (OJ L, 2023/2854) (`2023-12-22`)
+- **Document Symbol**: `Regulation (EU) 2023/2854`
+- **Akoma Ntoso eId**: `art_26`
+- **Provenance Mode**: `full_primary_xhtml_akn`
+- **Institutional Author**: European Union Official Journal `<oj@europa.eu>`
+
+The provider of data processing services shall provide the customer with:
+(a) information on available procedures for switching and porting to the data processing service, including information on available switching and porting methods and formats as well as restrictions and technical limitations which are known to the provider of data processing services;
+(b) a reference to an up-to-date online register hosted by the provider of data processing services, with details of all the data structures and data formats as well as the relevant standards and open interoperability specifications, in which the exportable data referred to in Article 25(2), point (e), are available.
