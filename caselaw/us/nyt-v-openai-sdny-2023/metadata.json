@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-nyt-v-openai-sdny-2023",
+  "path": "caselaw/us/nyt-v-openai-sdny-2023",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "The New York Times Co. v. Microsoft Corp. & OpenAI — U.S. District Court, S.D.N.Y.",
+  "short_title": "The New York Times Co. v. Microsoft Corp. & OpenAI",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "No. 1:23-cv-11195 (S.D.N.Y.)",
+  "stage": "judgment_final",
+  "stage_label": "U.S. District Court, S.D.N.Y. (No. 1:23-cv-11195 (S.D.N.Y.))",
+  "published_date": "2023-12-27",
+  "in_force_date": "2023-12-27",
+  "status": "active_litigation",
+  "institutional_author": {
+    "name": "U.S. District Court, S.D.N.Y.",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
+  "summary": "Flagship US generative AI copyright and DMCA CMI litigation testing whether web-scale LLM pretraining and RAG synthetic news synthesis unlawfully substitute for licensed journalism. Defines evidentiary benchmarks for verbatim memorization, synthetic search market harm, and DMCA § 1202 metadata stripping.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "3b415a0f019221336bb5f02c63a2b9b4c9b53c8973445bd364c690795ddf704e",
+    "final_url": "https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "fac1ef3db5fd734534df18d90955c1d873d723715718d0cef746aa96d0efe908"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
