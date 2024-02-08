@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-guangzhou-ultraman-ai-2024",
+  "path": "caselaw/cn/guangzhou-ultraman-ai-2024",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Ultraman AIGC Service Liability Ruling — Guangzhou Internet Court",
+  "short_title": "Ultraman AIGC Service Liability Ruling",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "(2024) Yue 0192 Min Chu No. 113",
+  "stage": "judgment_final",
+  "stage_label": "Guangzhou Internet Court ((2024) Yue 0192 Min Chu No. 113)",
+  "published_date": "2024-02-08",
+  "in_force_date": "2024-02-08",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Guangzhou Internet Court",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.court.gov.cn/",
+  "summary": "World's first final judgment holding a commercial generative-AI SaaS platform directly liable for outputting infringing copyrighted character derivatives and ordering prompt keyword filtering and AI watermarking. Imposes affirmative duty of care on SaaS model deployers under China's Interim Measures for Generative AI Services.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "410c367eb7486546b4f21a3d603a78f52db0dcfd11a22847c1c9a2c9ba4233c1",
+    "final_url": "https://www.court.gov.cn/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "ad684d6ba3529c0ca682f948c13f00344321c23cf8ae1bd9ffdef56e50dc2b19"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
