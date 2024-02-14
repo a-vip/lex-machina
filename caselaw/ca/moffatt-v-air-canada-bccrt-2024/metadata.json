@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-moffatt-v-air-canada-bccrt-2024",
+  "path": "caselaw/ca/moffatt-v-air-canada-bccrt-2024",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Moffatt v. Air Canada (Enterprise Chatbot Negligent Misrepresentation) — British Columbia Civil Resolution Tribunal",
+  "short_title": "Moffatt v. Air Canada (Enterprise Chatbot Negligent M...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "2024 BCCRT 149",
+  "stage": "judgment_final",
+  "stage_label": "British Columbia Civil Resolution Tribunal (2024 BCCRT 149)",
+  "published_date": "2024-02-14",
+  "in_force_date": "2024-02-14",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "British Columbia Civil Resolution Tribunal",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html",
+  "summary": "Rejected airline's argument that its customer-support chatbot was a 'separate legal entity', holding businesses strictly responsible for negligent misrepresentation from hallucinated AI website policies. Global go-to commercial precedent establishing enterprise vicarious liability for customer-facing AI agent hallucinations.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "2f8b4ee8260d9f45616a2be2dde2918e67306287dac15256e9a286c9b1575ecd",
+    "final_url": "https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "66b367bb04a8dd45d34410c29e0fd306f9cb837bc7a80bb438d9206685898434"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
