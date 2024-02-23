@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-ico-serco-biometrics-uk-2024",
+  "path": "caselaw/gb/ico-serco-biometrics-uk-2024",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "ICO Enforcement Notice against Serco Leisure Operating Ltd — UK Information Commissioner's Office (ICO)",
+  "short_title": "ICO Enforcement Notice against Serco Leisure Operatin...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "ICO Biometric Enforcement Notice (Feb 2024)",
+  "stage": "judgment_final",
+  "stage_label": "UK Information Commissioner's Office (ICO) (ICO Biometric Enforcement Notice (Feb 2024))",
+  "published_date": "2024-02-23",
+  "in_force_date": "2024-02-23",
+  "status": "regulatory_enforcement",
+  "institutional_author": {
+    "name": "UK Information Commissioner's Office (ICO)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/02/ico-orders-serco-leisure-to-stop-using-facial-recognition-technology/",
+  "summary": "Ordered cessation and deletion of facial-recognition and fingerprint attendance tracking across 38 UK leisure facilities, ruling employee consent is invalid due to power imbalance when less intrusive alternatives exist. Bars workplace biometric time-clock deployments across UK/EU employers unless non-biometric alternatives are genuinely available without detriment.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "916b26db0a8f29a8268ce667e0814a4be6a85c8678f47c8142727830fbfc9e26",
+    "final_url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/02/ico-orders-serco-leisure-to-stop-using-facial-recognition-technology/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "b89b813beec5dd7b9cdce83d11c294393132ee299541e4a177ac95e7e9f4e1c2"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
