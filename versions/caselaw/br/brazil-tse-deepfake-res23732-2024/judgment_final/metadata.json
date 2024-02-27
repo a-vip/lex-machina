@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-brazil-tse-deepfake-res23732-2024",
+  "path": "caselaw/br/brazil-tse-deepfake-res23732-2024",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "TSE Resolution No. 23.732/2024 (Electoral Ban on AI Deepfakes & Undisclosed Bots) — Tribunal Superior Eleitoral (TSE), Brazil",
+  "short_title": "TSE Resolution No. 23.732/2024 (Electoral Ban on AI D...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Resolução TSE n° 23.732/2024",
+  "stage": "judgment_final",
+  "stage_label": "Tribunal Superior Eleitoral (TSE), Brazil (Resolução TSE n° 23.732/2024)",
+  "published_date": "2024-02-27",
+  "in_force_date": "2024-02-27",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Tribunal Superior Eleitoral (TSE), Brazil",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.tse.jus.br/",
+  "summary": "Bans electoral deepfakes outright, requires explicit labeling of permitted synthetic AI content, bars campaign chatbots simulating human candidates, and holds platforms jointly liable for non-removal. World's most stringent binding electoral AI rulebook tested across 5,568 Brazilian municipalities.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "7cb01842c653843495b707f1a1d5fbfc021b6db8230bf708522370fa94510d69",
+    "final_url": "https://www.tse.jus.br/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "f14da8ba9316ec77cc921fe183b62df0464c5b60cdba11ba0cb4c03f786ad622"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
