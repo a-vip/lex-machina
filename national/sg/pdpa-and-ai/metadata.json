@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-sg-pdpa-ai",
+  "path": "national/sg/pdpa-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Singapore Personal Data Protection Act 2012 (PDPA) & PDPC Advisory Guidelines on Personal Data in AI Systems (2024)",
+  "short_title": "Singapore PDPA & PDPC AI Data Guidelines",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Singapore PDPA 2012 & PDPC AI Guidelines 2024",
+  "stage": "singapore_pdpa_ai_2024",
+  "stage_label": "Singapore PDPA & PDPC AI Recommendation/Decision Guidelines (March 2024)",
+  "published_date": "2024-03-01",
+  "in_force_date": "2024-03-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Singapore PDPC",
+    "email": "pdpc@pdpc.gov.sg"
+  },
+  "source_url": "https://www.pdpc.gov.sg/",
+  "summary": "Singapore PDPA (10% Singapore turnover penalty ceiling, Business Improvement & Research AI training exceptions) and PDPC's 2024 Advisory Guidelines on AI Recommendation and Decision Systems.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "ee0277d5ee4440a73eeb661fbd25b070e7ab84a6d66251926aea08bd2fbff717",
+    "final_url": "https://www.pdpc.gov.sg/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "adbf6ef07e166846228b84e07458c21de1755fc0bcb9511206b1aa81aab7eeb1"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
