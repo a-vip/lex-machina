@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "eu-datacenter-reg-2024",
+  "path": "eu/datacenter/sustainability-reg-2024",
+  "jurisdiction": "eu",
+  "domain": "datacenter",
+  "title": "Commission Delegated Regulation (EU) 2024/1364 — EU Data Centre Sustainability Rating Scheme",
+  "short_title": "EU Data Centre Sustainability Reg (2024/1364)",
+  "type": "delegated_regulation",
+  "celex": "32024R1364",
+  "eli": "http://data.europa.eu/eli/reg_del/2024/1364/oj",
+  "document_symbol": "Reg. (EU) 2024/1364",
+  "stage": "delegated_reg_2024",
+  "stage_label": "Official Journal Delegated Regulation (EU) 2024/1364",
+  "published_date": "2024-03-14",
+  "in_force_date": "2024-06-06",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "European Commission",
+    "email": "commission@europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/fe730afc-13e7-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "First phase establishing the EU-wide data centre sustainability rating scheme: mandatory annual reporting of PUE, Water Usage Effectiveness (WUE), Energy Reuse Factor (ERF), Renewable Energy Factor (REF), and floor-space/IT-load metrics >= 500 kW.",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "9c95e64ebd5bffb2956c9c46bd08ed76c1d2884eb7dce75cae425dd2f30e075e",
+    "final_url": "http://publications.europa.eu/resource/cellar/fe730afc-13e7-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+    "eli": "http://data.europa.eu/eli/reg_del/2024/1364/oj",
+    "celex": "32024R1364",
+    "http_status": 200,
+    "http_etag": "\"Con-20240517031523000\"",
+    "bytes_fetched": 406618,
+    "fetched_utc": "2026-12-07T13:51:54Z",
+    "sha256_normalized_full_text": "f40c333892c96067ff334ea68983c7c730ca4c278a0cd591f33c66747c716bd7"
+  },
+  "counts": {
+    "recitals": 15,
+    "articles": 6,
+    "annexes": 4
+  }
+}
