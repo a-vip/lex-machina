@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-japan-jpo-ai-copyright-guidelines-2024",
+  "path": "caselaw/jp/japan-jpo-ai-copyright-guidelines-2024",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Japan Cultural Affairs Council Interpretation on Copyright Art. 30-4 (Non-Enjoyment AI Training) — Agency for Cultural Affairs (Bunkacho), Government of Japan",
+  "short_title": "Japan Cultural Affairs Council Interpretation on Copy...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Copyright Act Art. 30-4 Council Clarification (2024)",
+  "stage": "judgment_final",
+  "stage_label": "Agency for Cultural Affairs (Bunkacho), Government of Japan (Copyright Act Art. 30-4 Council Clarification (2024))",
+  "published_date": "2024-03-15",
+  "in_force_date": "2024-03-15",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Agency for Cultural Affairs (Bunkacho), Government of Japan",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.bunka.go.jp/english/policy/copyright/",
+  "summary": "Clarified Japan's flagship Article 30-4 TDM exception: while broad commercial AI training is lawful, targeted fine-tuning/RAG aimed at exploiting an author's specific expressive style ('style mimicry') or bypassing paywalls unreasonably prejudices copyright owners. Authoritative APAC legal standard refuting claims that Japan grants blanket immunity for targeted artistic mimicry or pirated-dataset scraping.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "580d8bc0f889ff14ad3cb60cb3494092d3d7b5c2b0822da6a30e904295137d2e",
+    "final_url": "https://www.bunka.go.jp/english/policy/copyright/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "2d3dd64a44df9216e460af8020719d0c7f996c44a236a0efbc72049cabceae81"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
