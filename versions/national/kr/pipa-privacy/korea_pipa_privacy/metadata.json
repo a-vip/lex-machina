@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-kr-pipa",
+  "path": "national/kr/pipa-privacy",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "South Korea Personal Information Protection Act (PIPA) — Article 37-2 Automated Decisions (Effective March 2024)",
+  "short_title": "South Korea PIPA (Art. 37-2 Automated Decisions)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Korea PIPA Act No. 19234 (Art. 37-2)",
+  "stage": "korea_pipa_privacy",
+  "stage_label": "South Korea PIPA Amended (Art. 37-2 Automated Decisions & 3% Total Revenue Fines)",
+  "published_date": "2024-03-15",
+  "in_force_date": "2024-03-15",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "National Assembly of Korea / PIPC",
+    "email": "pipc@korea.kr"
+  },
+  "source_url": "https://www.pipc.go.kr/eng/",
+  "summary": "Enforceable PIPA Article 37-2 granting data subjects statutory rights to refuse, demand explanation of, and request human review of completely automated AI decisions, with fines up to 3% of total company revenue.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "5d0293533df3861e516180c1e78cbd1c375831345e531c5ca454b8e83051f35f",
+    "final_url": "https://www.pipc.go.kr/eng/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "feb3d2457f865f7e7b3a7aa781d81d11733daca54ca3a454192a8e009bc24da1"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
