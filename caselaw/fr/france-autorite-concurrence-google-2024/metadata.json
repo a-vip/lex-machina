@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-france-autorite-concurrence-google-2024",
+  "path": "caselaw/fr/france-autorite-concurrence-google-2024",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Autorité de la concurrence Décision 24-D-03 (€250M Google Gemini / News Publishers Fine) — Autorité de la concurrence (France)",
+  "short_title": "Autorité de la concurrence Décision 24-D-03 (€250M Go...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Décision n° 24-D-03 (€250M)",
+  "stage": "judgment_final",
+  "stage_label": "Autorité de la concurrence (France) (Décision n° 24-D-03 (€250M))",
+  "published_date": "2024-03-20",
+  "in_force_date": "2024-03-20",
+  "status": "regulatory_enforcement",
+  "institutional_author": {
+    "name": "Autorité de la concurrence (France)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.autoritedelaconcurrence.fr/fr/decision/relative-au-respect-des-engagements-figurant-dans-la-decision-de-lautorite-de-la",
+  "summary": "Fined Google €250 million for failing to notify press publishers and honor opt-outs when ingesting French news archives into Bard/Gemini LLM training under neighboring-rights commitments. First major EU antitrust/IP penalty tying LLM pretraining opt-out opacity directly to publisher neighboring-rights commitments.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "337268cf467ea0a4d78808aed7562aa57fd28a1f6b47e1bccd610e3917ab7545",
+    "final_url": "https://www.autoritedelaconcurrence.fr/fr/decision/relative-au-respect-des-engagements-figurant-dans-la-decision-de-lautorite-de-la",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "2083bd36ff220188d0566b716f628930aa3840344c416952d4cbe9dc3ecbad5c"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
