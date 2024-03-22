@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-cn-pipl-dsl",
+  "path": "national/cn/pipl-dsl-data-laws",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "China Personal Information Protection Law (PIPL 2021 — Art. 24 Automated Decisions), Data Security Law (DSL) & Cybersecurity Law (CSL)",
+  "short_title": "China PIPL (Art. 24), DSL & CSL",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "PRC PIPL (2021), DSL (2021) & CAC 2024 Flow Rules",
+  "stage": "china_pipl_dsl_csl",
+  "stage_label": "China PIPL (Art. 24 & 2024 Cross-Border Rules), DSL & CSL",
+  "published_date": "2024-03-22",
+  "in_force_date": "2021-11-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "NPC Standing Committee / CAC",
+    "email": "cac@cac.gov.cn"
+  },
+  "source_url": "https://www.cac.gov.cn/",
+  "summary": "China's binding data-law triad: PIPL Art. 24 algorithmic fairness & right to refuse solely automated decisions, RMB 50M/5% turnover fines, DSL tiered Important/Core Data rules, and CAC March 2024 Cross-Border Data Flow Provisions.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "e4277f53c3c2d043365f08ca9a70bb8d49820c90d0dd38cd73c4e02ef76ca108",
+    "final_url": "https://www.cac.gov.cn/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "2648d50504fdeba7c18d927c4c7040f4ad870d0114352f8eaaff9d2af6053d24"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 3,
+    "annexes": 0
+  }
+}
