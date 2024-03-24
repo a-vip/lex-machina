@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-th-pdpa-ai",
+  "path": "national/th/pdpa-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Thailand Personal Data Protection Act (PDPA B.E. 2562) & ETDA AI Governance Guidelines",
+  "short_title": "Thailand PDPA & ETDA AI Governance",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Thailand PDPA B.E. 2562",
+  "stage": "thailand_pdpa_ai_2024",
+  "stage_label": "Thailand PDPA (2024 Transfer Rules) & ETDA AI Guidelines",
+  "published_date": "2024-03-24",
+  "in_force_date": "2022-06-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Thailand PDPC & ETDA",
+    "email": "pdpc@mdes.go.th"
+  },
+  "source_url": "https://www.pdpc.or.th/",
+  "summary": "Enforceable Thailand PDPA (biometric explicit consent, 72h breach reporting, cross-border SCC/BCR rules) paired with ETDA Generative AI Guidelines and draft AI Royal Decree.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "00c1dd0ecd0cf5d4992cc865ad9cc623d677fa23828166cd8cb9e43ee7329970",
+    "final_url": "https://www.pdpc.or.th/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "fb1651e42120e04580575456622d81869c45ce437c7b1e54d08781ccd465287f"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
