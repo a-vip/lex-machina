@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-jp-appi",
+  "path": "national/jp/appi-privacy",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Japan Act on the Protection of Personal Information (APPI) & PPC Generative AI Alert",
+  "short_title": "Japan APPI Privacy Law & PPC AI Guidance",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Japan Act No. 57 of 2003 (APPI)",
+  "stage": "japan_appi_privacy",
+  "stage_label": "Japan APPI, PPC GenAI Alert & METI/MIC AI Business Guidelines",
+  "published_date": "2024-04-19",
+  "in_force_date": "2022-04-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Japan PPC / METI / MIC",
+    "email": "ppc@ppc.go.jp"
+  },
+  "source_url": "https://www.ppc.go.jp/en/",
+  "summary": "Japan's binding APPI (EU mutual adequacy, strict opt-in for Special Care-Required Personal Information enforced via PPC's Generative AI Alert) paired with METI/MIC AI Guidelines for Business.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "504c6f2ea47210ae51bb35859f701fb5d503b35e96a272cc3c86fe3f1204d6ce",
+    "final_url": "https://www.ppc.go.jp/en/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "1699b3136dd492e63a3d0c943e9a35e0359d0ca8e90a2eec5305b503bba94e6b"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
