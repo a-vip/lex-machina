@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-india-subhashish-bose-deepfake-2025",
+  "path": "caselaw/in/india-subhashish-bose-deepfake-2025",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Jackie Shroff v. Peppy Store & Others (AI Chatbot & Voice/Meme Protection) — High Court of Delhi",
+  "short_title": "Jackie Shroff v. Peppy Store & Others (AI Chatbot & V...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "CS(COMM) 389/2024 (Del. HC)",
+  "stage": "judgment_final",
+  "stage_label": "High Court of Delhi (CS(COMM) 389/2024 (Del. HC))",
+  "published_date": "2024-05-15",
+  "in_force_date": "2024-05-15",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "High Court of Delhi",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://indiankanoon.org/search/?formInput=Jackie+Shroff+Peppy+Store",
+  "summary": "Extended Delhi High Court's AI personality-rights shield specifically to unlicensed AI conversational chatbots mimicking an actor's identity and speech patterns, while preserving protected satire. Draws a calibrated line for character-AI startups between unlawful commercial impersonation chatbots and non-commercial parody.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "f7105f971702c10e9b61ca5d0a983b22b3a2022bf48532244d77952f4d34bf09",
+    "final_url": "https://indiankanoon.org/search/?formInput=Jackie+Shroff+Peppy+Store",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "8ddb084940ab5319a524825bebec7e854aaa2cd653a726f3e8d8ae39a61d88b9"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
