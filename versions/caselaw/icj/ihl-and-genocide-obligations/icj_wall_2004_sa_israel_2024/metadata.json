@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-icj-ihl-obligations",
+  "path": "caselaw/icj/ihl-and-genocide-obligations",
+  "jurisdiction": "caselaw",
+  "domain": "ihl",
+  "title": "ICJ IHL & Erga Omnes Jurisprudence: Wall Advisory Opinion (2004) & South Africa v. Israel Provisional Measures (2024)",
+  "short_title": "ICJ Wall Opinion (2004) & South Africa v. Israel (2024)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "ICJ Reports 2004 p. 136 & ICJ Order 24 May 2024",
+  "stage": "icj_wall_2004_sa_israel_2024",
+  "stage_label": "ICJ Wall Advisory Opinion (2004) & South Africa v. Israel Orders (2024)",
+  "published_date": "2024-05-24",
+  "in_force_date": "2024-05-24",
+  "status": "authoritative_icj_opinion",
+  "institutional_author": {
+    "name": "International Court of Justice (ICJ)",
+    "email": "icj@icj-cij.org"
+  },
+  "source_url": "https://www.icj-cij.org/case/192",
+  "summary": "Authoritative ICJ jurisprudence on concurrent IHL/IHRL applicability, Common Article 1 erga omnes duties to ensure respect for IHL, and binding Article 41 provisional measures under the Genocide Convention relevant to military AI exports and targeting DSS.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "816ab5573391b3deed79dcf298d433fc496fdebf4e7a1ece37f28cd76a6a3a2a",
+    "final_url": "https://www.icj-cij.org/case/192",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "d1abfc81f6bd3aaa29ec2f8a03c47889c43c828b1a3cfd91e675187cd861e419"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
