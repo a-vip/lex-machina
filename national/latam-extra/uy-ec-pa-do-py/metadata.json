@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-latam-extra-data-ai",
+  "path": "national/latam-extra/uy-ec-pa-do-py",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Latin America Additional Data & AI Frameworks: Uruguay (Law 18.331 & AGESIC AI Strategy), Ecuador (LOPDP), Panama (Law 81), Dominican Republic & Paraguay",
+  "short_title": "LATAM Extra Data & AI (UY, EC, PA, DO, PY)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "UY 18.331 / EC LOPDP / PA 81/2019 / DO / PY",
+  "stage": "latam_extra_2024_2026",
+  "stage_label": "Uruguay 18.331/AGESIC AI, Ecuador LOPDP, Panama Law 81, DR & Paraguay",
+  "published_date": "2024-05-26",
+  "in_force_date": "2024-05-26",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Uruguay URCDP-AGESIC / Ecuador SPDP / Panama ANTAI",
+    "email": "latam@lex-machina.org"
+  },
+  "source_url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/",
+  "summary": "Extends Latin American coverage to EU-adequate Uruguay (Law 18.331 + 2024-2030 AGESIC AI Strategy), Ecuador's LOPDP (sanctions up to 1% turnover active), Panama Law 81/2019, Dominican Republic Law 172-13 & National AI Strategy, and Paraguay credit/data/AI rules.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "c61b922d98094452f163fe4866a48f19d5fe5dfa61fd72de1196d2fbd617c287",
+    "final_url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "29a6f3a7c7654a56e3f550a866460e1e8adf4df27c9c3b35d1af77b61db910df"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
