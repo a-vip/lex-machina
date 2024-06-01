@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-tr-kvkk-ai",
+  "path": "national/tr/kvkk-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Turkey: Personal Data Protection Law No. 6698 (KVKK, as amended by Law No. 7499/2024) & AI Guidelines",
+  "short_title": "Turkey KVKK (Law 6698 / 2024 SCC Reform) & AI",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Law No. 6698 (amended by Law No. 7499)",
+  "stage": "kvkk_2024_amendment",
+  "stage_label": "Law No. 7499 Amendment Effective (June 1, 2024) & KVKK AI Guidance",
+  "published_date": "2024-06-01",
+  "in_force_date": "2024-06-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Turkish Grand National Assembly & KVKK Authority",
+    "email": "kvkk@kvkk.gov.tr"
+  },
+  "source_url": "https://www.kvkk.gov.tr/",
+  "summary": "GDPR-aligned 2024 overhaul of cross-border data transfers (adequacy, Standard Contractual Clauses notified within 5 business days, BCRs), expanded special-category processing bases, and KVKK Generative AI / Automated Decision-Making guidance.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "7c9d0d39f62f0259db0c0ac882db49adecc60adc8640cb775544600c6c979030",
+    "final_url": "https://www.kvkk.gov.tr/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "35add8fdeab9b63beacd1483b5d359ff6e330260e645833c2f271ac8133e9b52"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
