@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-mena-data-ai",
+  "path": "national/mena/data-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "MENA Data Protection & AI Suite: Qatar (Law 13/2016), Oman (RD 6/2022), Egypt (Law 151/2020) & Morocco (Law 09-08)",
+  "short_title": "MENA Data & AI Laws (QA, OM, EG, MA)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "QA 13/2016 / OM RD 6/2022 / EG 151/2020 / MA 09-08",
+  "stage": "mena_qa_om_eg_ma_2025",
+  "stage_label": "Qatar PDPPL/NCSA, Oman PDPL 2024 Regs, Egypt PDPL/AI Charter & Morocco Law 09-08",
+  "published_date": "2024-06-01",
+  "in_force_date": "2024-06-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "MENA Data & AI Supervisory Authorities",
+    "email": "mena@lex-machina.org"
+  },
+  "source_url": "https://ncsa.gov.qa/",
+  "summary": "Enforceable data protection and AI governance frameworks across Qatar, Oman, Egypt, and Morocco (including Moroccan Law 09-08 Art. 11 automated profiling protections).",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "15889fdf4530e8914efdaefd97b558cd12109a9b1d40836c4f051d8e3f625e35",
+    "final_url": "https://ncsa.gov.qa/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "dc7bc855d2981b43c9d90f2a526730c80289c9413aa079b770d0153a9b116f32"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 4,
+    "annexes": 0
+  }
+}
