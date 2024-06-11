@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-hk-pdpo-ai",
+  "path": "national/hk/pdpo-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Hong Kong: Personal Data (Privacy) Ordinance (Cap. 486) & PCPD AI Model Personal Data Protection Framework (2024–2025)",
+  "short_title": "Hong Kong PDPO (Cap. 486) & PCPD AI Framework",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Cap. 486 / PCPD AI Framework (June 2024)",
+  "stage": "pcpd_ai_framework_2024_2025",
+  "stage_label": "PDPO Cap. 486 & PCPD 2024 Model AI Framework + 2025 GenAI Checklist",
+  "published_date": "2024-06-11",
+  "in_force_date": "2024-06-11",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Office of the Privacy Commissioner for Personal Data (Hong Kong)",
+    "email": "pcpd@pcpd.org.hk"
+  },
+  "source_url": "https://www.pcpd.org.hk/",
+  "summary": "Establishes six binding Data Protection Principles under PDPO Cap. 486 alongside PCPD's four-area AI governance framework (AI strategy, risk/human oversight, data minimization/customization, and stakeholder communication) and 2025 GenAI employee checklist.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "c70efb51c76c163e07f53b39e56200be1a65abd5f82c2e8fe6522ab8a34b91fe",
+    "final_url": "https://www.pcpd.org.hk/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "e57117d4922b0eb8e37a7cf75c2cf4ae2dd92a3f02467fb90da603147dd74c57"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
