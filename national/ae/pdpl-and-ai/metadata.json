@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-ae-pdpl-ai",
+  "path": "national/ae/pdpl-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "United Arab Emirates PDPL (Federal Decree-Law 45/2021), DIFC Regulation 10 (Autonomous AI Systems), ADGM & UAE AI Charter",
+  "short_title": "UAE PDPL, DIFC Reg 10 AI & ADGM",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "UAE Decree-Law 45/2021 & DIFC Reg 10",
+  "stage": "uae_pdpl_difc_adgm_ai",
+  "stage_label": "UAE PDPL 45/2021, DIFC Reg 10 Autonomous Systems & UAE AI Charter",
+  "published_date": "2024-07-01",
+  "in_force_date": "2023-09-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "UAE Government / DIFC / ADGM",
+    "email": "difc@difc.ae"
+  },
+  "source_url": "https://www.difc.ae/business/laws-and-regulations/legal-database/",
+  "summary": "UAE Federal PDPL (Art. 18 automated-processing objection right), Middle East's first binding AI statute DIFC Regulation 10 on autonomous/semi-autonomous systems, ADGM data rules, and UAE AI Charter.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "cb63b21947cc3cf3b0ea9f88d942bcb53f288e43afd53b95a74f84a089648b00",
+    "final_url": "https://www.difc.ae/business/laws-and-regulations/legal-database/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "b1fd14bbab8c17b50c91d0f6878ebd4bbe6877204f5c405633eb56ccb81ca615"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
