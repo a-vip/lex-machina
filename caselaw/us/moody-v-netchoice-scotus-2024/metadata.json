@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-moody-v-netchoice-scotus-2024",
+  "path": "caselaw/us/moody-v-netchoice-scotus-2024",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Moody v. NetChoice, LLC (Algorithmic Feeds & First Amendment) — Supreme Court of the United States",
+  "short_title": "Moody v. NetChoice, LLC (Algorithmic Feeds & First Am...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "603 U.S. 707 (2024)",
+  "stage": "judgment_final",
+  "stage_label": "Supreme Court of the United States (603 U.S. 707 (2024))",
+  "published_date": "2024-07-01",
+  "in_force_date": "2024-07-01",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "Supreme Court of the United States",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.supremecourt.gov/opinions/23pdf/22-277_d18f.pdf",
+  "summary": "Held that curated algorithmic ranking and content-moderation feeds constitute expressive editorial judgment protected by the First Amendment against state viewpoint-mandated de-ranking bans. Sets the constitutional shield protecting algorithmic recommendation systems from state compelled-speech statutes in the United States.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "3178a90419755ed41cd48ce96fcf322b265d0dfb89b0e71a467bbaba3ad2bdd6",
+    "final_url": "https://www.supremecourt.gov/opinions/23pdf/22-277_d18f.pdf",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "3dc1a90aac1a563fa3aa215951e7fbfd74b95804369d582d479aed69d54c3306"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
