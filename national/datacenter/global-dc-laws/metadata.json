@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-global-datacenter-laws",
+  "path": "national/datacenter/global-dc-laws",
+  "jurisdiction": "national",
+  "domain": "datacenter",
+  "title": "Global Data Center Laws & Grid/Energy Mandates: Germany EnEfG (PUE/Waste Heat), Singapore Green DC Roadmap, Ireland CRU & US State Rules",
+  "short_title": "Global Data Center Laws (DE EnEfG, SG IMDA, IE CRU)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "DE EnEfG (BGBl. 2023 I Nr. 309) / SG Green DC 2024",
+  "stage": "enefg_sg_dc_2024_2026",
+  "stage_label": "Germany EnEfG (PUE/ERF Mandates), Singapore Green DC & Grid Allocation Rules",
+  "published_date": "2024-07-01",
+  "in_force_date": "2024-07-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "BMWE (Germany) / IMDA (Singapore) / CRU (Ireland)",
+    "email": "datacenter@lex-machina.org"
+  },
+  "source_url": "https://www.gesetze-im-internet.de/enefg/",
+  "summary": "Covers Germany's Energy Efficiency Act (EnEfG >= 300 kW: PUE <= 1.2 for new DCs from July 2026, PUE <= 1.5/1.3 for existing DCs, 10-20% waste heat, 100% renewables by 2027), Singapore IMDA Green DC PUE <= 1.3 roadmap, Ireland CRU Large Energy User connection duties, and US state water/power rules.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "188cf9c864014a5c72fc71a663fdf617d29ad4cd08f3f9d7a7712a147beb0db8",
+    "final_url": "https://www.gesetze-im-internet.de/enefg/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "3e51b672b58ccf0263cce9d8f468e7fd7d91c71f38601219905bb695de9b8fbb"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
