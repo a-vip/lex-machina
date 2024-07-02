@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-anpd-meta-ai-brazil-2024",
+  "path": "caselaw/br/anpd-meta-ai-brazil-2024",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "ANPD Preventive Suspension Against Meta Generative AI Training — Autoridade Nacional de Proteção de Dados (ANPD), Brazil",
+  "short_title": "ANPD Preventive Suspension Against Meta Generative AI...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "ANPD Processo SEI 00261.004407/2024-11",
+  "stage": "judgment_final",
+  "stage_label": "Autoridade Nacional de Proteção de Dados (ANPD), Brazil (ANPD Processo SEI 00261.004407/2024-11)",
+  "published_date": "2024-07-02",
+  "in_force_date": "2024-07-02",
+  "status": "regulatory_enforcement",
+  "institutional_author": {
+    "name": "Autoridade Nacional de Proteção de Dados (ANPD), Brazil",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.gov.br/anpd/pt-br",
+  "summary": "Issued an immediate preventive ban prohibiting Meta from training generative AI on Brazilian Facebook/Instagram public posts under 'legitimate interest', forcing clear prominent notice and non-burdensome opt-out controls. Demonstrates forceful Global South enforcement parity matching EU DPAs over social-graph scraping for LLM pretraining.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "54c368e58979ee541c869024cd92ff63f86efc49e89197caaaf4192e43a85148",
+    "final_url": "https://www.gov.br/anpd/pt-br",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "aa410b8f878c6dd6e371517c7fefeb6f7bd58e5ec9ff10701b794464a710629f"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
