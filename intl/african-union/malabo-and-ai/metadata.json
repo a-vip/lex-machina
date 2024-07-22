@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "intl-african-union-malabo",
+  "path": "intl/african-union/malabo-and-ai",
+  "jurisdiction": "un",
+  "domain": "ai",
+  "title": "African Union Malabo Convention (In Force 2023), AU Continental AI Strategy (2024), Rwanda Law 058/2021 & Ghana DPA 2012",
+  "short_title": "African Union Malabo Convention, AU AI Strategy, Rwanda & Ghana",
+  "type": "regional_treaty",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "AU Malabo Convention & EX.CL/Dec.2024",
+  "stage": "malabo_and_au_ai_2024",
+  "stage_label": "AU Malabo Convention (2023) + AU Continental AI Strategy (2024) + Rwanda/Ghana",
+  "published_date": "2024-07-22",
+  "in_force_date": "2023-06-08",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "African Union",
+    "email": "au@africa-union.org"
+  },
+  "source_url": "https://au.int/en/treaties/african-union-convention-cyber-security-and-personal-data-protection",
+  "summary": "Binding pan-African cyber & data protection convention (in force June 2023), Continental AI Strategy across 55 AU Member States, Rwanda Law 058/2021 (Art. 24 ADM), and Ghana DPA Act 843 (Sec. 41 ADM).",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "634a9e7c060e32fa8510a04ee5468da44bd730e31bf2fcca2a634a9bec062008",
+    "final_url": "https://au.int/en/treaties/african-union-convention-cyber-security-and-personal-data-protection",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "1458109bf2242630f1be048f825c2026cb80b50c99e85e9d41bb410cc3a3d77b"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 4,
+    "annexes": 0
+  }
+}
