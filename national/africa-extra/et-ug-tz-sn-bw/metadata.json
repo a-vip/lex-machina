@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-africa-extra-data-ai",
+  "path": "national/africa-extra/et-ug-tz-sn-bw",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Sub-Saharan Africa Additional Data & AI Laws: Ethiopia (Proc. 1321/2024), Uganda (2019), Tanzania (2022), Senegal (CDP) & Botswana (2024)",
+  "short_title": "Africa Extra Data & AI (ET, UG, TZ, SN, BW)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "ET Proc. 1321/2024 / BW DPA 2024 / TZ / UG / SN",
+  "stage": "africa_extra_2024_2026",
+  "stage_label": "Ethiopia Proc. 1321/2024, Botswana DPA 2024, Tanzania, Uganda & Senegal",
+  "published_date": "2024-07-24",
+  "in_force_date": "2024-07-24",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "National Parliaments & Data Protection Commissions",
+    "email": "africa@lex-machina.org"
+  },
+  "source_url": "https://www.ethiopian-law.com/",
+  "summary": "Covers Ethiopia Personal Data Protection Proclamation No. 1321/2024 (rights on automated profiling, data sovereignty, ECA oversight), Botswana Data Protection Act 2024, Tanzania PDPA 2022 (PDPC enforcement), Uganda Data Protection and Privacy Act 2019, and Senegal Law 2008-12.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "a1bd91dee64e69cfd52c3a9e69291d149581281f2360a083b99719d74241fd6c",
+    "final_url": "https://www.ethiopian-law.com/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "54a6374a86e35b450f46fc30de3e08d4d55ff18136b1ae19ea4151bc573a7b58"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
