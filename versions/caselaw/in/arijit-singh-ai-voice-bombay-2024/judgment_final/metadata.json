@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-arijit-singh-ai-voice-bombay-2024",
+  "path": "caselaw/in/arijit-singh-ai-voice-bombay-2024",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Arijit Singh v. Codible Ventures LLP (AI Voice Cloning Injunction) — High Court of Judicature at Bombay",
+  "short_title": "Arijit Singh v. Codible Ventures LLP (AI Voice Clonin...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "COMIP(L) No. 23443 of 2024 (Bom. HC)",
+  "stage": "judgment_final",
+  "stage_label": "High Court of Judicature at Bombay (COMIP(L) No. 23443 of 2024 (Bom. HC))",
+  "published_date": "2024-07-26",
+  "in_force_date": "2024-07-26",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "High Court of Judicature at Bombay",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://indiankanoon.org/search/?formInput=Arijit+Singh+Codible+Ventures+LLP",
+  "summary": "Granted comprehensive dynamic injunction barring RVC and generative AI platforms from cloning a singer's vocal timbre, singing style, or persona without consent, linking AI voice cloning to performers' moral rights. One of the world's first decisive judicial blocks against Real-Time Voice Conversion (RVC) synthetic voice models and digital soundalike monetization.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "7c5dfb5e727c0d73bd0d6815013a6a8e7a528d21128cac788c96b249f97c8579",
+    "final_url": "https://indiankanoon.org/search/?formInput=Arijit+Singh+Codible+Ventures+LLP",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "a052e32f7f22b4e798bc97aabbbe19ec0b53722ac3810f5f7b8eec97a9c65073"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
