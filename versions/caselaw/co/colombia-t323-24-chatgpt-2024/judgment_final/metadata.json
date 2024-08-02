@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-colombia-t323-24-chatgpt-2024",
+  "path": "caselaw/co/colombia-t323-24-chatgpt-2024",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Sentencia T-323/24 (Constitutional Guidelines on Judicial Use of Generative AI) — Corte Constitucional de Colombia",
+  "short_title": "Sentencia T-323/24 (Constitutional Guidelines on Judi...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Sentencia T-323 de 2024",
+  "stage": "judgment_final",
+  "stage_label": "Corte Constitucional de Colombia (Sentencia T-323 de 2024)",
+  "published_date": "2024-08-02",
+  "in_force_date": "2024-08-02",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "Corte Constitucional de Colombia",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.corteconstitucional.gov.co/relatoria/2024/T-323-24.htm",
+  "summary": "First apex constitutional ruling in the Americas establishing binding rules for judges using ChatGPT/LLMs: AI cannot replace human judicial reasoning ('non-delegation') and demands full transparency, verification against hallucinations, and data confidentiality. Global reference standard for ethical public-sector and judicial LLM deployment protocols across the civil-law world.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "6bcf1e4bd13dbed2d424bf44d4ee45c4aff5bad7fcafe58dde56e5babd54a35e",
+    "final_url": "https://www.corteconstitucional.gov.co/relatoria/2024/T-323-24.htm",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "2bf821df51754433c54d7cf1fe667db6801ca195bd1eda16dae5dbd8b589fe09"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
