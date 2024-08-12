@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-andersen-v-stability-ndcal-2023",
+  "path": "caselaw/us/andersen-v-stability-ndcal-2023",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Andersen et al. v. Stability AI Ltd., Midjourney Inc. & DeviantArt — U.S. District Court, N.D. Cal.",
+  "short_title": "Andersen et al. v. Stability AI Ltd., Midjourney Inc....",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "No. 3:23-cv-00201 (N.D. Cal.)",
+  "stage": "judgment_final",
+  "stage_label": "U.S. District Court, N.D. Cal. (No. 3:23-cv-00201 (N.D. Cal.))",
+  "published_date": "2024-08-12",
+  "in_force_date": "2024-08-12",
+  "status": "active_litigation",
+  "institutional_author": {
+    "name": "U.S. District Court, N.D. Cal.",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
+  "summary": "Judge Orrick allowed visual artists' direct copyright infringement and Lanham Act false-endorsement claims involving artist-name prompt triggers and compressed training representations to proceed to discovery. First US image-generation class action ruling validating artist-name style/trademark confusion theories and compressed latent weight theories at Rule 12.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "2ea0cb843c42d82142d01daad83ada2a64fce3307e15ee8484f58494cd1a545a",
+    "final_url": "https://www.courtlistener.com/docket/66732129/andersen-v-stability-ai-ltd/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "d9fa0e4271c3e3de294d829b247f01d5a7ff8abbce5727b0548353918411f805"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
