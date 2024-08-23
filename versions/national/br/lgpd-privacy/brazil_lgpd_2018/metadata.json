@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-br-lgpd",
+  "path": "national/br/lgpd-privacy",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Brazil General Personal Data Protection Law (LGPD — Law No. 13.709/2018, Art. 20 Automated Review & ANPD AI Enforcement)",
+  "short_title": "Brazil LGPD (Art. 20 Automated Review)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Brazil Law No. 13.709/2018 (LGPD)",
+  "stage": "brazil_lgpd_2018",
+  "stage_label": "Brazil LGPD (Law 13.709/2018) + ANPD 2024 Transfer & AI Enforcement",
+  "published_date": "2024-08-23",
+  "in_force_date": "2020-09-18",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "National Congress of Brazil / ANPD",
+    "email": "anpd@gov.br"
+  },
+  "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+  "summary": "Binding Brazilian data protection law (in force today while PL 2338/2023 remains pending) granting Article 20 rights to review solely automated decisions and ANPD algorithmic discrimination audit powers.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "52cd5a750233952fa24df3a16047a6625cd0bee8198ed124ef8f24f15086c79f",
+    "final_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "fd2426ebb4319e5c86397412849e1c9368dba9b94065788cfd032c389f1fe319"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
