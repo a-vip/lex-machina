@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-realpage-antitrust-doj-mdtenn-2024",
+  "path": "caselaw/us/realpage-antitrust-doj-mdtenn-2024",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "In re RealPage, Inc. Rental Software Antitrust Litigation & DOJ Action — U.S. District Court, M.D. Tenn. / DOJ Antitrust",
+  "short_title": "In re RealPage, Inc. Rental Software Antitrust Litiga...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "No. 3:23-md-03071 (M.D. Tenn.) / DOJ 2024",
+  "stage": "judgment_final",
+  "stage_label": "U.S. District Court, M.D. Tenn. / DOJ Antitrust (No. 3:23-md-03071 (M.D. Tenn.) / DOJ 2024)",
+  "published_date": "2024-08-23",
+  "in_force_date": "2024-08-23",
+  "status": "active_litigation",
+  "institutional_author": {
+    "name": "U.S. District Court, M.D. Tenn. / DOJ Antitrust",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.justice.gov/opa/pr/justice-department-sues-realpage-algorithmic-pricing-scheme-harms-millions-american-renters",
+  "summary": "Sustained per se/rule-of-reason Section 1 Sherman Act claims holding that delegating pricing decisions to a shared algorithmic revenue-optimization model fed by competitors' private non-public data constitutes unlawful price-fixing. Defines antitrust liability for dynamic AI pricing SaaS across housing, aviation, hospitality, and B2B procurement.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "03f87773e3e78b41cce65084d9b0ad86f34e7935a10cde7a69578d8a6e63eb75",
+    "final_url": "https://www.justice.gov/opa/pr/justice-department-sues-realpage-algorithmic-pricing-scheme-harms-millions-american-renters",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "34f44c09ea3e9687e7e9917984feade43cd84a02a3840917046f51ad69d63eb3"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
