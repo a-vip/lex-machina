@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-us-ai-radicalisation",
+  "path": "caselaw/us/ai-radicalisation-and-section-230",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "Algorithmic Radicalisation, Recommender Engines & Section 230: Anderson v. TikTok (3d Cir. 2024), Twitter v. Taamneh, Moody v. NetChoice & MDL 3047",
+  "short_title": "Anderson v. TikTok & Taamneh (AI Radicalisation / s.230)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "116 F.4th 180 (3d Cir. 2024) / 598 U.S. 471",
+  "stage": "anderson_taamneh_netchoice_2024",
+  "stage_label": "Anderson v. TikTok (3d Cir. 2024) & SCOTUS Recommender Trilogy",
+  "published_date": "2024-08-27",
+  "in_force_date": "2024-08-27",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "US Court of Appeals (3d Cir.) & US Supreme Court",
+    "email": "courts@uscourts.gov"
+  },
+  "source_url": "https://www.courtlistener.com/",
+  "summary": "Landmark Third Circuit ruling holding Section 230(c)(1) does NOT immunize TikTok's algorithmic 'For You Page' curation (reading Moody v. NetChoice as treating curated feeds as platform expression), juxtaposed with SCOTUS Twitter v. Taamneh (ATA limits) and MDL 3047 youth social-media addiction defect claims.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "acab9cb2180b8de7c3264838552180db77b17c25bc45410b184ca112e2964d31",
+    "final_url": "https://www.courtlistener.com/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "797ef13348a4d6220f068ea511be7145f377b407481ba6773ac9080cab69fe28"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 3,
+    "annexes": 0
+  }
+}
