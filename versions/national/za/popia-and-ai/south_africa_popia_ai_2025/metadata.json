@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-za-popia-ai",
+  "path": "national/za/popia-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "South Africa POPIA (Act No. 4 of 2013 — Section 71 Automated Decision-Making) & National AI Policy Framework",
+  "short_title": "South Africa POPIA (Sec. 71) & AI Policy",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "South Africa Act No. 4 of 2013 (POPIA)",
+  "stage": "south_africa_popia_ai_2025",
+  "stage_label": "South Africa POPIA Sec. 71 & DCDT National AI Policy Framework",
+  "published_date": "2024-08-30",
+  "in_force_date": "2021-07-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Parliament of South Africa / Information Regulator / DCDT",
+    "email": "inforeg@justice.gov.za"
+  },
+  "source_url": "https://inforegulator.org.za/",
+  "summary": "Enforceable South African POPIA Section 71 prohibition on solely automated profiling decisions lacking human representation/logic transparency (ZAR 10M / 10yr penalties) + National AI Policy Framework.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "47a902e969ad479d773ef15fb902e9bf800e1e2f6ef7e8eca4e33beff63d41bc",
+    "final_url": "https://inforegulator.org.za/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "f4802ea54e95f0c6c60a3fd2f2364e796f5152f2a59aa3d36d83a2fddca2ac4f"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
