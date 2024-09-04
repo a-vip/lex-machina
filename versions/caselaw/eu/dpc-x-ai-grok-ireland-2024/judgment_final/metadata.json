@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-dpc-x-ai-grok-ireland-2024",
+  "path": "caselaw/eu/dpc-x-ai-grok-ireland-2024",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Irish Data Protection Commission v. X (Grok EU Data Training Halt) — High Court of Ireland / Data Protection Commission",
+  "short_title": "Irish Data Protection Commission v. X (Grok EU Data T...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "High Court of Ireland / DPC GDPR Art. 61 Undertaking",
+  "stage": "judgment_final",
+  "stage_label": "High Court of Ireland / Data Protection Commission (High Court of Ireland / DPC GDPR Art. 61 Undertaking)",
+  "published_date": "2024-09-04",
+  "in_force_date": "2024-09-04",
+  "status": "regulatory_enforcement",
+  "institutional_author": {
+    "name": "High Court of Ireland / Data Protection Commission",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.dataprotection.ie/en/news-media/press-releases",
+  "summary": "First urgent Irish High Court GDPR injunction proceedings targeting a frontier AI lab, securing permanent deletion/undertaking barring use of unconsented EU user posts harvested before opt-out rollout to train Grok. Demonstrates lead EU regulator injunctive power under GDPR Section 134 to halt model training mid-cycle.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "e47156d32962de5ba320082338d8f3084756968efb5b762fca36bd4c93f44bf2",
+    "final_url": "https://www.dataprotection.ie/en/news-media/press-releases",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "4749e51497553e855366117b0a0664eb6baf20022f1db209fc5797069ad28957"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
