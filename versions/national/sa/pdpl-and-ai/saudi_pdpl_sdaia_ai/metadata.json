@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-sa-pdpl-ai",
+  "path": "national/sa/pdpl-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Saudi Arabia Personal Data Protection Law (PDPL — Enforceable Sept 2024) & SDAIA AI Ethics / GenAI Guidelines",
+  "short_title": "Saudi Arabia PDPL & SDAIA AI Guidelines",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Royal Decree M/19 (PDPL) & SDAIA AI Ethics v2.0",
+  "stage": "saudi_pdpl_sdaia_ai",
+  "stage_label": "Saudi PDPL (Full Enforcement 14 Sept 2024) & SDAIA AI Ethics v2.0",
+  "published_date": "2024-09-14",
+  "in_force_date": "2024-09-14",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Saudi Data & AI Authority (SDAIA)",
+    "email": "sdaia@sdaia.gov.sa"
+  },
+  "source_url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf",
+  "summary": "Enforceable Saudi PDPL (72h breach notice, strict cross-border adequacy/SCC transfer rules, SAR 5M penalties) paired with SDAIA AI Ethics Principles v2.0 and Generative AI Guidelines.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "f1d600b7de679ccf47ec26ee17aed82df9deeacef7a018f1c36579e46fc5e5fe",
+    "final_url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "b31c470746d2f7add80740df391d8ecf37023e1631a3a80fe7ffb86129d9d7b4"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
