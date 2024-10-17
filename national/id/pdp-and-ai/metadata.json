@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-id-pdp-ai",
+  "path": "national/id/pdp-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Indonesia Personal Data Protection Law (UU PDP Law No. 27/2022, Enforceable Oct 2024) & Kominfo AI Ethics Circular 9/2023",
+  "short_title": "Indonesia UU PDP Law 27/2022 & AI Ethics",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Indonesia Law No. 27 of 2022 (UU PDP)",
+  "stage": "indonesia_pdp_ai_2024_2026",
+  "stage_label": "Indonesia UU PDP Law 27/2022 (Full Enforcement) & AI Circular 9/2023",
+  "published_date": "2024-10-17",
+  "in_force_date": "2024-10-17",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Republic of Indonesia / Komdigi",
+    "email": "komdigi@go.id"
+  },
+  "source_url": "https://jdih.kominfo.go.id/",
+  "summary": "Indonesia's binding GDPR-style PDP Law (Art. 10 right to object to automated profiling, mandatory DPIAs, 2% revenue fines + criminal penalties) paired with Kominfo AI Ethics Circular 9/2023.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "8c5860ac423a308163543dc23315c6dbcafca27bd023387c65a7781a974b1efe",
+    "final_url": "https://jdih.kominfo.go.id/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "683ba0df3e012bf4d6cd18c63ff9b1f6c16302f1b27c961d253d45996ac3b1b7"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
