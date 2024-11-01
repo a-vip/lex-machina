@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-global-ai-datacenters",
+  "path": "caselaw/global/ai-datacenter-energy-water-litigation",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "Global AI Data Center Litigation & Regulatory Orders: FERC Susquehanna/AWS, xAI Memphis Clean Air Act, VA Gateway, Ireland EirGrid & NL Zeewolde",
+  "short_title": "AI Data Center Grid & Env Disputes (FERC, xAI, EirGrid)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "FERC ER24-2172-000 & W.D. Tenn. / CAA (2025)",
+  "stage": "ferc_xai_grid_2024_2026",
+  "stage_label": "FERC Susquehanna Order (Nov 2024) & Memphis xAI / EU Data Center Disputes",
+  "published_date": "2024-11-01",
+  "in_force_date": "2024-11-01",
+  "status": "trial_ruling_or_settled",
+  "institutional_author": {
+    "name": "FERC / Federal Courts / EU Regulators",
+    "email": "dockets@ferc.gov"
+  },
+  "source_url": "https://www.ferc.gov/",
+  "summary": "Covers FERC's 2-1 rejection of the Talen/Susquehanna/AWS co-located nuclear ISA (Nov 1, 2024), Clean Air Act challenges over Memphis xAI Colossus gas turbines (2025), Northern Virginia Digital Gateway zoning litigation, and Dublin EirGrid / Dutch Zeewolde hyperscale restrictions.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "9f2973064c7e3a5935af654ddae42c45ca7b29f519b2767838c06a2e6f1c21de",
+    "final_url": "https://www.ferc.gov/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "8dca7b3ba146f95091baa0b9054ab4b6f2063da175895554fcef769413c30eef"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 3,
+    "annexes": 0
+  }
+}
