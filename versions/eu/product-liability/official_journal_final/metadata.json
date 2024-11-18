@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "eu-product-liability",
+  "path": "eu/product-liability",
+  "jurisdiction": "eu",
+  "domain": "ai",
+  "title": "Directive (EU) 2024/2853 — Revised EU Product Liability Directive (Strict Liability for AI & Software Defects)",
+  "short_title": "EU AI Product Liability Directive (2024/2853)",
+  "type": "directive",
+  "celex": "32024L2853",
+  "eli": "http://data.europa.eu/eli/dir/2024/2853/oj",
+  "document_symbol": "Directive (EU) 2024/2853",
+  "stage": "official_journal_final",
+  "stage_label": "Final Official Journal Publication (OJ L, 2024/2853)",
+  "published_date": "2024-11-18",
+  "in_force_date": "2026-12-09",
+  "status": "in_force_transposition",
+  "institutional_author": {
+    "name": "European Union Official Journal",
+    "email": "oj@europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Full verbatim Revised EU Product Liability Directive explicitly bringing standalone software, AI systems, post-deployment ML updates, and cybersecurity vulnerabilities under strict no-fault liability (transposition deadline 9 Dec 2026).",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "5f20d9d33eb307683419f481f0e661e1be9d2daf186780a65c20d7690bf940b5",
+    "final_url": "http://publications.europa.eu/resource/cellar/10bdc8d8-a54e-11ef-85f0-01aa75ed71a1.0006.03/DOC_1",
+    "eli": "http://data.europa.eu/eli/dir/2024/2853/oj",
+    "celex": "32024L2853",
+    "http_status": 200,
+    "http_etag": "\"Con-20241118025849000\"",
+    "bytes_fetched": 223057,
+    "fetched_utc": "2026-12-07T11:23:19Z",
+    "sha256_normalized_full_text": "86c1cb898957f75fac451ad43eff0bae76b50ab33de080ae53d90a95d072bd17"
+  },
+  "counts": {
+    "recitals": 64,
+    "articles": 24,
+    "annexes": 1
+  }
+}
