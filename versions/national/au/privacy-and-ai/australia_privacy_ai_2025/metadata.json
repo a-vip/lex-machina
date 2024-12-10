@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-au-privacy-ai",
+  "path": "national/au/privacy-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Australia Privacy Act 1988 (2024 Amendment — Automated Decision-Making Transparency) & Voluntary AI Safety Standard",
+  "short_title": "Australia Privacy Act (2024 Am.) & AI Guardrails",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Australia Act No. 128 of 2024 & AI Safety Standard",
+  "stage": "australia_privacy_ai_2025",
+  "stage_label": "Australia Privacy Amendment Act 2024, OAIC GenAI Guidance & 10 AI Guardrails",
+  "published_date": "2024-12-10",
+  "in_force_date": "2024-12-10",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Parliament of Australia / OAIC / DISR",
+    "email": "oaic@gov.au"
+  },
+  "source_url": "https://www.legislation.gov.au/C2024A00128/asmade/text",
+  "summary": "2024 Privacy Act reform introducing statutory Automated Decision-Making transparency (commencing 10 Dec 2026) and AUD 50M penalties, OAIC GenAI web-scraping guidance, and Australia's 10 Voluntary AI Guardrails.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "70ec899b6124c99968073bf3111ff405584de358705050bb535facbcc28900b7",
+    "final_url": "https://www.legislation.gov.au/C2024A00128/asmade/text",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "d9ee0a212427dc0772cc16d28b257980b3d2161960470030c719db8c89d64f33"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 3,
+    "annexes": 0
+  }
+}
