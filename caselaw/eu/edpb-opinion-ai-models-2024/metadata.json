@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-edpb-opinion-ai-models-2024",
+  "path": "caselaw/eu/edpb-opinion-ai-models-2024",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "EDPB Opinion 28/2024 on Certain Data Protection Aspects of AI Models — European Data Protection Board (EDPB)",
+  "short_title": "EDPB Opinion 28/2024 on Certain Data Protection Aspec...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "EDPB Opinion 28/2024",
+  "stage": "judgment_final",
+  "stage_label": "European Data Protection Board (EDPB) (EDPB Opinion 28/2024)",
+  "published_date": "2024-12-17",
+  "in_force_date": "2024-12-17",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "European Data Protection Board (EDPB)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en",
+  "summary": "Defined the EU-wide legal standard governing when neural network weights may be considered anonymous, how legitimate interest must balance web scraping of personal data, and downstream deployer liability for unlawfully trained foundation models. Authoritative pan-European benchmark for model weight anonymization testing and downstream taint liability if upstream scraping violated GDPR.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "5554aada294cdffd6f716bdae78821e45db64c214d7fb3db2908b21cfd9ae3be",
+    "final_url": "https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "7576cc24802f2132b8c5f5187b3134ee16771c6e62cf521a8811e71bc157bfec"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
