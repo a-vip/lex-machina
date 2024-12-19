@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-ph-privacy-ai",
+  "path": "national/ph/privacy-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Philippines Data Privacy Act 2012 (RA 10173) & NPC Advisory No. 2024-04 on AI Systems",
+  "short_title": "Philippines DPA (RA 10173) & NPC AI Advisory 2024-04",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "RA 10173 & NPC Advisory 2024-04",
+  "stage": "philippines_dpa_ai_2024",
+  "stage_label": "Philippines RA 10173 & NPC Advisory 2024-04 on AI",
+  "published_date": "2024-12-19",
+  "in_force_date": "2024-12-19",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Philippines National Privacy Commission (NPC)",
+    "email": "npc@privacy.gov.ph"
+  },
+  "source_url": "https://privacy.gov.ph/",
+  "summary": "Binding Philippines Data Privacy Act plus NPC Advisory 2024-04 requiring AI privacy-by-design, PIAs, explainability notices, and human intervention rights.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "7c95f8484034d061522d00d11157f563a727ff96d78d640a999a3cbb2cdb1407",
+    "final_url": "https://privacy.gov.ph/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "7645c8acfa54bb4256853690acd64847db97cf0272fa8ca5c72f6bc1bd3f0c44"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
