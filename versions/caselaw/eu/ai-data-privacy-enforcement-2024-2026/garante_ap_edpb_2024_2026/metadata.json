@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-eu-ai-privacy-enforcement",
+  "path": "caselaw/eu/ai-data-privacy-enforcement-2024-2026",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "European AI Data Privacy Enforcement (2024–2026): Garante v. OpenAI (€15M), Dutch AP v. Clearview AI (€30.5M), EDPB Opinion 28/2024 & Meta AI Training",
+  "short_title": "EU AI Privacy Enforcement (Garante, Clearview, EDPB 28/2024)",
+  "type": "regulatory_enforcement",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "EDPB Opinion 28/2024 & Garante / AP Orders",
+  "stage": "garante_ap_edpb_2024_2026",
+  "stage_label": "Garante OpenAI (€15M), Dutch AP Clearview (€30.5M) & EDPB Opinion 28/2024",
+  "published_date": "2024-12-20",
+  "in_force_date": "2024-12-20",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "EDPB / Italian Garante / Dutch AP / Irish DPC",
+    "email": "edpb@edpb.europa.eu"
+  },
+  "source_url": "https://www.edpb.europa.eu/",
+  "summary": "Key European DPA enforcement & guidance: Dutch AP €30.5M Clearview AI biometric scraping fine (Sept 2024), Italian Garante €15M OpenAI ChatGPT sanction (Dec 2024), EDPB Opinion 28/2024 on AI model anonymity & unlawful-data taint, and EU-wide Meta AI training opt-out interventions.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "ee721e0450a2a8ee8b5c197780748794d79580031688fa57d5e3c4997d4bf2c3",
+    "final_url": "https://www.edpb.europa.eu/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "c136baf837ec07738e90b837fea5dc21eeb170ab0be91c5bf85f7fa7d0e75aa5"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
