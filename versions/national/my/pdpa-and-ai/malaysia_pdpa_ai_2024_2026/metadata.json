@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-my-pdpa-ai",
+  "path": "national/my/pdpa-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Malaysia Personal Data Protection (Amendment) Act 2024 & National Guidelines on AI Governance and Ethics (AIGE)",
+  "short_title": "Malaysia PDPA 2024 Amendment & AIGE Guidelines",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Malaysia PDPA Amendment 2024 & MOSTI AIGE",
+  "stage": "malaysia_pdpa_ai_2024_2026",
+  "stage_label": "Malaysia PDPA Amendment Act 2024 & MOSTI AIGE Guidelines",
+  "published_date": "2025-01-01",
+  "in_force_date": "2025-01-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Parliament of Malaysia / MOSTI / NAIO",
+    "email": "mosti@gov.my"
+  },
+  "source_url": "https://www.pdp.gov.my/",
+  "summary": "Modernized Malaysia PDPA (direct processor liability, mandatory DPOs, breach reporting, biometric sensitive-data status, MYR 1M fines) paired with MOSTI AIGE AI guidelines and NAIO.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "31acb2373905342ae8db60f6d03aa130fd679b761d0b99e8fe39e568a9639f02",
+    "final_url": "https://www.pdp.gov.my/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "567f0f0eececd01ce06bac6f07e428875fb966e14ea215df5719ca78c251c342"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
