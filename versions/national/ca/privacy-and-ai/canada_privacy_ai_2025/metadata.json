@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-ca-privacy-ai",
+  "path": "national/ca/privacy-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Canada PIPEDA, Quebec Law 25 (Art. 12.1 Automated Decisions), GenAI Code & Prorogued Bill C-27 / AIDA Status",
+  "short_title": "Canada PIPEDA, Quebec Law 25 & AI Governance",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "PIPEDA / Quebec Law 25 / Bill C-27 (Prorogued)",
+  "stage": "canada_privacy_ai_2025",
+  "stage_label": "Canada PIPEDA, Quebec Law 25 (In Force) & Post-C-27/AIDA Prorogation Record",
+  "published_date": "2025-01-06",
+  "in_force_date": "2024-09-22",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Parliament of Canada / National Assembly of Quebec",
+    "email": "opc@priv.gc.ca"
+  },
+  "source_url": "https://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+  "summary": "Binding Canadian federal PIPEDA, Quebec Law 25 Sec. 12.1 automated-decision transparency/human-review rights (fines up to CAD 25M or 4%), federal Directive on ADM, and critical bitemporal record that Bill C-27/AIDA died on Jan 6, 2025.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "d80ab228e8653abe864a9d3fa1d3f1f6425edf93206d57f2828427b024024554",
+    "final_url": "https://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "e0d0354140a9a5977be66de3a60f07911875159b8d1532e2d3b1442eab5d2276"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 3,
+    "annexes": 0
+  }
+}
