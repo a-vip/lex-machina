@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-mavundla-ai-citations-za-2025",
+  "path": "caselaw/za/mavundla-ai-citations-za-2025",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Mavundla v. MEC: Dept of Co-operative Government KZN (AI Legal Hallucinations) — High Court of South Africa (KwaZulu-Natal Division, Pietermaritzburg)",
+  "short_title": "Mavundla v. MEC: Dept of Co-operative Government KZN ...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "[2025] ZAKZPHC 2",
+  "stage": "judgment_final",
+  "stage_label": "High Court of South Africa (KwaZulu-Natal Division, Pietermaritzburg) ([2025] ZAKZPHC 2)",
+  "published_date": "2025-01-08",
+  "in_force_date": "2025-01-08",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "High Court of South Africa (KwaZulu-Natal Division, Pietermaritzburg)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.saflii.org/za/cases/ZAKZPHC/2025/2.html",
+  "summary": "Struck seven non-existent case citations fabricated by an AI legal assistant, admonished counsel over unchecked LLM output, and referred the conduct to the Legal Practice Council for disciplinary investigation. Global South Commonwealth counterpart to *Mata v. Avianca*, tightening professional ethics over unverified generative AI drafting.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "debbcf8a21da84d95717d242a08621a223e9d39a06aeb277288573900ec4f472",
+    "final_url": "https://www.saflii.org/za/cases/ZAKZPHC/2025/2.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "3460a0474edee4e5cb189fc248c134069432a09e5c5ec578350538fdeb24b241"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
