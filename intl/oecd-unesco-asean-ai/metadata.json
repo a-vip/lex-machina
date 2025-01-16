@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "intl-oecd-unesco-asean-ai",
+  "path": "intl/oecd-unesco-asean-ai",
+  "jurisdiction": "un",
+  "domain": "ai",
+  "title": "Multilateral AI Governance Standards: OECD AI Principles (Revised 2024), UNESCO AI Ethics Recommendation (2021), G7 Hiroshima Code & ASEAN AI/GenAI Guides (2024–2025)",
+  "short_title": "OECD, UNESCO, G7 Hiroshima & ASEAN AI Principles",
+  "type": "multilateral_standard",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "OECD/LEGAL/0449 & ASEAN GenAI 2025",
+  "stage": "multilateral_ai_2024_2025",
+  "stage_label": "OECD 2024 + UNESCO 2021 + G7 Hiroshima + ASEAN GenAI 2025",
+  "published_date": "2025-01-16",
+  "in_force_date": "2024-05-03",
+  "status": "active_multilateral",
+  "institutional_author": {
+    "name": "OECD / UNESCO / G7 / ASEAN Digital Ministers",
+    "email": "ai@oecd.org"
+  },
+  "source_url": "https://oecd.ai/en/ai-principles",
+  "summary": "Core intergovernmental AI definitions and governance standards adopted across 193 UNESCO states, 47+ OECD adherents, G7 frontier AI signatories, and all 10 ASEAN Member States.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "3fe5a9d290f0f812ae56ca19a706b5f98e62221565d009189bab1cfadc1198dd",
+    "final_url": "https://oecd.ai/en/ai-principles",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "b8cbf7f20f658b18364df662712cb170b56a26874acf5bfc8272f47734cb8513"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 4,
+    "annexes": 0
+  }
+}
