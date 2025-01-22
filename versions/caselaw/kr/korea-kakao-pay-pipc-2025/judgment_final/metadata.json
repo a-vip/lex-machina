@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-korea-kakao-pay-pipc-2025",
+  "path": "caselaw/kr/korea-kakao-pay-pipc-2025",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "PIPC Enforcement Against Kakao Pay & Alipay Cross-Border Scoring Transfers — Personal Information Protection Commission (PIPC), South Korea",
+  "short_title": "PIPC Enforcement Against Kakao Pay & Alipay Cross-Bor...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "PIPC Resolution (KRW 5.968B Penalty)",
+  "stage": "judgment_final",
+  "stage_label": "Personal Information Protection Commission (PIPC), South Korea (PIPC Resolution (KRW 5.968B Penalty))",
+  "published_date": "2025-01-22",
+  "in_force_date": "2025-01-22",
+  "status": "regulatory_enforcement",
+  "institutional_author": {
+    "name": "Personal Information Protection Commission (PIPC), South Korea",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.pipc.go.kr/eng/index.do",
+  "summary": "Imposed KRW 5.968 billion penalty for transferring 40.45 million users' personal credit/behavioral data overseas without consent to compute Alipay NSF predictive fraud/credit-scoring indices. High-penalty APAC precedent establishing strict consent gates for cross-border third-party AI scoring pipelines.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "7eed661b830422b61f018682333b3304175a854caaa71842d22ac030110137c7",
+    "final_url": "https://www.pipc.go.kr/eng/index.do",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "9468af2f357811054952b7dffdb64bf731fa3841ab7192c2dec959a5debef8b7"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
