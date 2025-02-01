@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-nz-privacy-ai",
+  "path": "national/nz/privacy-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "New Zealand Privacy Act 2020 (IPPs 1–13) & Algorithm Charter for Aotearoa New Zealand",
+  "short_title": "New Zealand Privacy Act 2020 & Algorithm Charter",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "NZ Public Act 2020 No. 31",
+  "stage": "nz_privacy_ai_2025",
+  "stage_label": "NZ Privacy Act 2020, OPC GenAI Guidance & Algorithm Charter",
+  "published_date": "2025-02-01",
+  "in_force_date": "2020-12-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "New Zealand Parliament / OPC",
+    "email": "opc@privacy.org.nz"
+  },
+  "source_url": "https://www.legislation.govt.nz/act/public/2020/0031/latest/LMS23223.html",
+  "summary": "Binding NZ Privacy Act 2020 governing AI data processing and cross-border disclosures alongside the pioneering Algorithm Charter for Aotearoa New Zealand.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "bf5c801a3601c7fb286c75999e455b9dc05189dc9996811dd43c6a7a06f247f2",
+    "final_url": "https://www.legislation.govt.nz/act/public/2020/0031/latest/LMS23223.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "8eaf8dbc34d0240a09d424e41988f9b1d358614ac3e0a0b1aa625d1ca9e30a7c"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
