@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-thomson-reuters-v-ross-del-2025",
+  "path": "caselaw/us/thomson-reuters-v-ross-del-2025",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Thomson Reuters Enterprise Centre GmbH v. Ross Intelligence Inc. — U.S. District Court, D. Del. (Bibas, J. sitting by designation)",
+  "short_title": "Thomson Reuters Enterprise Centre GmbH v. Ross Intell...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "No. 1:20-cv-00613-SB (D. Del. Feb. 11, 2025)",
+  "stage": "judgment_final",
+  "stage_label": "U.S. District Court, D. Del. (Bibas, J. sitting by designation) (No. 1:20-cv-00613-SB (D. Del. Feb. 11, 2025))",
+  "published_date": "2025-02-11",
+  "in_force_date": "2025-02-11",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "U.S. District Court, D. Del. (Bibas, J. sitting by designation)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.courtlistener.com/docket/17148573/thomson-reuters-enterprise-centre-gmbh-v-ross-intelligence-inc/",
+  "summary": "Reversed earlier denial and granted summary judgment against an AI legal-search engine's fair use defense, finding commercial training on Westlaw headnotes directly competed with plaintiff's licensing and AI-training market. First US federal merits rejection of AI training fair use—crucial whenever an AI product targets the exact vertical licensing market of its training source.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "bfa1644d2f93796f1dd8aacd62605c5e993a9c1a48d512b7ab729ebe27a4eabc",
+    "final_url": "https://www.courtlistener.com/docket/17148573/thomson-reuters-enterprise-centre-gmbh-v-ross-intelligence-inc/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "e181c870b30520c8b4a0b440a3b088b76150419d5ec6b58b3c06b07bd7aba0ea"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
