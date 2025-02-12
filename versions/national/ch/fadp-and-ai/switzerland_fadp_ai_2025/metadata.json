@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-ch-fadp-ai",
+  "path": "national/ch/fadp-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Switzerland Revised Federal Act on Data Protection (FADP SR 235.1 — Art. 21 Automated Decisions) & CETS 225 Implementation Roadmap",
+  "short_title": "Switzerland FADP (Art. 21) & AI Roadmap",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Swiss SR 235.1 (FADP) & CETS 225 Roadmap",
+  "stage": "switzerland_fadp_ai_2025",
+  "stage_label": "Swiss Revised FADP (SR 235.1) & 2025 Federal Council CETS 225 Decision",
+  "published_date": "2025-02-12",
+  "in_force_date": "2023-09-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Swiss Federal Council / FDPIC",
+    "email": "fdpic@edoeb.admin.ch"
+  },
+  "source_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/en",
+  "summary": "Enforceable Swiss FADP (Art. 21 automated individual decisions human-review right, CHF 250k personal executive fines) and Feb 2025 Federal Council decision to ratify CoE CETS 225 with sectoral AI legislation.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "c8ca58fc2a9b53f6acf983e4597eb1b65dee894bd28463856d0bed44c964c19c",
+    "final_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/en",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "5632680e5a8c4980af7a36f191b9eb78fa32b5caa16c76f5f9f3cf671780d5eb"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
