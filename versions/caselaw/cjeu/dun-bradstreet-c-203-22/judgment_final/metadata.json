@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-cjeu-dun-bradstreet",
+  "path": "caselaw/cjeu/dun-bradstreet-c-203-22",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "CJEU Judgment — CK v Dun & Bradstreet Austria (Case C-203/22, 27 Feb 2025 — Algorithmic Explainability vs. Trade Secrets)",
+  "short_title": "CJEU Dun & Bradstreet (C-203/22, 2025)",
+  "type": "judicial_precedent",
+  "celex": "62022CJ0203",
+  "eli": null,
+  "document_symbol": "Case C-203/22 (CK v Dun & Bradstreet)",
+  "stage": "judgment_final",
+  "stage_label": "CJEU Judgment (ECLI:EU:C:2025:117, 27 Feb 2025)",
+  "published_date": "2025-02-27",
+  "in_force_date": "2025-02-27",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Court of Justice of the European Union (CJEU)",
+    "email": "cjeu@curia.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/44fa73b1-f4ef-11ef-b7db-01aa75ed71a1.0010.05/DOC_1",
+  "summary": "Verbatim 2025 landmark CJEU judgment ruling that GDPR Art. 15(1)(h) entitles individuals to 'meaningful information about the logic involved' in automated AI credit scoring — controllers cannot hide behind blanket trade-secret refusals.",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "f856ee499a49c754f4d5f113a9aa474ed0a7faf62a00a550c4bbcfad284b4fc5",
+    "final_url": "http://publications.europa.eu/resource/cellar/44fa73b1-f4ef-11ef-b7db-01aa75ed71a1.0010.05/DOC_1",
+    "eli": null,
+    "celex": "62022CJ0203",
+    "http_status": 200,
+    "http_etag": "\"Con-20250325070725000\"",
+    "bytes_fetched": 130415,
+    "fetched_utc": "2026-12-07T11:23:29Z",
+    "sha256_normalized_full_text": "d03c184a635ed6e200705ceb53188f9008bdc16fec3fdf94b0980b020eb7d33b"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 11,
+    "annexes": 0
+  }
+}
