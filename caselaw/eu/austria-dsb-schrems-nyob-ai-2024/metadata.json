@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-austria-dsb-schrems-nyob-ai-2024",
+  "path": "caselaw/eu/austria-dsb-schrems-nyob-ai-2024",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Case C-203/22 (Dun & Bradstreet Austria: Right to Meaningful Algorithmic Logic) — Court of Justice of the European Union (First Chamber)",
+  "short_title": "Case C-203/22 (Dun & Bradstreet Austria: Right to Mea...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Case C-203/22, ECLI:EU:C:2025:117",
+  "stage": "judgment_final",
+  "stage_label": "Court of Justice of the European Union (First Chamber) (Case C-203/22, ECLI:EU:C:2025:117)",
+  "published_date": "2025-02-27",
+  "in_force_date": "2025-02-27",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Court of Justice of the European Union (First Chamber)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0203",
+  "summary": "Clarified GDPR Art. 15(1)(h): individuals subjected to automated credit/AI scoring have a binding right to genuinely understandable counterfactual and weighting explanations—trade-secret claims must be reviewed by courts, not used to refuse users outright. Landmark 2025 CJEU algorithmic-explainability ruling mandating human-comprehensible feature explanations and judicial balancing of IP trade secrets.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "4d8c093479b353626cf2a23537d632d8870d37be9cf6b5179170172e0d3bb6ae",
+    "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0203",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "dacaecaddb072b1b2a0e1de88256ae99804bbaea1016c9663d756c7769fc0c40"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
