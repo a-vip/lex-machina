@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-uk-dpa-osa",
+  "path": "national/uk/dpa-and-online-safety",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "United Kingdom GDPR / Data Protection Act 2018 (c. 12) & Online Safety Act 2023 (c. 50 — AI Deepfakes & Algorithmic Harms)",
+  "short_title": "UK DPA 2018 / UK-GDPR & Online Safety Act 2023",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "UK 2018 c. 12 & 2023 c. 50",
+  "stage": "uk_dpa2018_osa2023",
+  "stage_label": "UK DPA 2018 (c. 12) & Online Safety Act 2023 (c. 50, Ofcom 2025 Codes)",
+  "published_date": "2025-03-17",
+  "in_force_date": "2025-03-17",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "UK Parliament / Ofcom / ICO",
+    "email": "parliament@gov.uk"
+  },
+  "source_url": "https://www.legislation.gov.uk/ukpga/2023/50/contents",
+  "summary": "Binding UK data protection (UK GDPR + DPA 2018 + DUAA 2025 Art. 22 ADM) and Online Safety Act 2023 regulating AI chatbots, recommender algorithms, and intimate deepfakes (fines up to 10% revenue).",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "cf906afde1f5acd6ad3ef7c82b47f9d580455ad53c810b09d13fac52e46c3dbf",
+    "final_url": "https://www.legislation.gov.uk/ukpga/2023/50/contents",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "ec6828f73bafa0cf0c91899fee1275ab0189c89b3232d474340c3de7a92ca4a4"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
