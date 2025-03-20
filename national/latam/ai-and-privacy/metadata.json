@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-latam-ai-privacy",
+  "path": "national/latam/ai-and-privacy",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Latin America AI & Data Protection Suite: Colombia (Law 1581 / CONPES 4144), Mexico (LFPDPPP 2025), Argentina (Law 25.326 / AAIP) & Costa Rica (ENIA)",
+  "short_title": "LATAM AI & Data Laws (CO, MX, AR, CR)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "CO CONPES 4144 / MX LFPDPPP 2025 / AR 25.326 / CR ENIA",
+  "stage": "latam_co_mx_ar_cr_2025",
+  "stage_label": "Colombia CONPES 4144 / SIC, Mexico LFPDPPP 2025, Argentina AAIP & Costa Rica ENIA",
+  "published_date": "2025-03-20",
+  "in_force_date": "2025-03-20",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Latin American Data & AI Authorities",
+    "email": "latam@lex-machina.org"
+  },
+  "source_url": "https://www.sic.gov.co/",
+  "summary": "Comprehensive AI & data protection statutory profiles for Colombia, Mexico (2025 LFPDPPP reform), Argentina (EU-adequate Law 25.326 + AAIP AI Guide), and Costa Rica.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "076460c9c8020946c27cbb99e55fe44a83dee156de691af6ae54381a011dd352",
+    "final_url": "https://www.sic.gov.co/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "f1c90b68645c8e8e9374541202bf2c02a78e79dd0e6c86402c2b76bddb932f4c"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 4,
+    "annexes": 0
+  }
+}
