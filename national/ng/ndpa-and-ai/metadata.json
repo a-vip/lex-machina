@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-ng-ndpa-ai",
+  "path": "national/ng/ndpa-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Nigeria Data Protection Act 2023 (NDPA — Section 37 Automated Decisions), GAID 2025 & National AI Strategy",
+  "short_title": "Nigeria NDPA 2023 (Sec. 37) & GAID 2025",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Nigeria Data Protection Act 2023 & GAID 2025",
+  "stage": "nigeria_ndpa_ai_2025",
+  "stage_label": "Nigeria NDPA 2023 Sec. 37 & NDPC GAID 2025",
+  "published_date": "2025-03-20",
+  "in_force_date": "2023-06-12",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "National Assembly of Nigeria / NDPC",
+    "email": "ndpc@ndpc.gov.ng"
+  },
+  "source_url": "https://ndpc.gov.ng/",
+  "summary": "Binding Nigeria NDPA 2023 (Sec. 37 right against solely automated decisions, Sec. 28 AI DPIAs, 2% annual revenue penalties) operationalized via GAID 2025 and National AI Strategy.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "16a44fcb27b8fea865484b98f38531af40b51031f6cb738e29b1f5ef9c2f236f",
+    "final_url": "https://ndpc.gov.ng/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "d4f0e414e4c192f03259f1fdbe0bbb122b8757891214fa7779577be54903382c"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
