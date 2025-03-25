@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-concord-v-anthropic-ndcal-2024",
+  "path": "caselaw/us/concord-v-anthropic-ndcal-2024",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Concord Music Group, Inc. v. Anthropic PBC (Lyrics & Guardrails) — U.S. District Court, N.D. Cal.",
+  "short_title": "Concord Music Group, Inc. v. Anthropic PBC (Lyrics & ...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "No. 5:24-cv-03811 (N.D. Cal.)",
+  "stage": "judgment_final",
+  "stage_label": "U.S. District Court, N.D. Cal. (No. 5:24-cv-03811 (N.D. Cal.))",
+  "published_date": "2025-03-25",
+  "in_force_date": "2025-03-25",
+  "status": "active_litigation",
+  "institutional_author": {
+    "name": "U.S. District Court, N.D. Cal.",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.courtlistener.com/docket/68894808/concord-music-group-inc-v-anthropic-pbc/",
+  "summary": "Music publishers secured formal guardrail stipulation requiring technical output-filtering protections against copyrighted lyric regurgitation while pursuing DMCA CMI and fair use challenges. Key precedent demonstrating that inference-time output guardrails materially reduce irreparable-harm injunctive exposure.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "2149a7d484ec9ee4408acc391311c5ca2b52f00f5612f240bd33f42db131ac4a",
+    "final_url": "https://www.courtlistener.com/docket/68894808/concord-music-group-inc-v-anthropic-pbc/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "b7b4a16c40cb33bed26be2510351389da50b6633286076cd34b733319de1b96d"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
