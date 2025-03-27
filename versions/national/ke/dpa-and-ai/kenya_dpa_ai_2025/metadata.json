@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-ke-dpa-ai",
+  "path": "national/ke/dpa-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Kenya Data Protection Act 2019 (Section 35 Automated Decisions) & Kenya National AI Strategy 2025–2030",
+  "short_title": "Kenya DPA 2019 (Sec. 35) & AI Strategy",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Kenya Act No. 24 of 2019 (DPA)",
+  "stage": "kenya_dpa_ai_2025",
+  "stage_label": "Kenya DPA 2019 Sec. 35, ODPC Enforcement & National AI Strategy 2025-2030",
+  "published_date": "2025-03-27",
+  "in_force_date": "2019-11-25",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Parliament of Kenya / ODPC / MICDE",
+    "email": "odpc@odpc.go.ke"
+  },
+  "source_url": "https://www.odpc.go.ke/",
+  "summary": "Binding Kenya Data Protection Act (Sec. 35 automated decision safeguards, Sec. 31 mandatory AI DPIAs, active ODPC enforcement on biometric/digital lending AI) + 2025–2030 National AI Strategy.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "520622da13d4ccf59ad70012d303c43347c55dfea288bd99fd4c9d521f0e112b",
+    "final_url": "https://www.odpc.go.ke/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "f6e1b7fc5ad4878bbc477d75b9a9d66e44ea6fda7672aa85bf7aa42abd3b48f7"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
