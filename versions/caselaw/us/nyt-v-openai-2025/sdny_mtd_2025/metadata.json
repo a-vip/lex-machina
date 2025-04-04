@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-us-nyt-v-openai",
+  "path": "caselaw/us/nyt-v-openai-2025",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "S.D.N.Y. — The New York Times Company v. Microsoft Corp. & OpenAI (2025 Motion to Dismiss Decision — Core Copyright Claims Proceed)",
+  "short_title": "NYT v. OpenAI & Microsoft (S.D.N.Y. 2025 MTD)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "1:23-cv-11195 (S.D.N.Y.)",
+  "stage": "sdny_mtd_2025",
+  "stage_label": "S.D.N.Y. Judge Sidney H. Stein Motion-to-Dismiss Ruling (Mar–Apr 2025)",
+  "published_date": "2025-04-04",
+  "in_force_date": "2025-04-04",
+  "status": "pending_litigation",
+  "institutional_author": {
+    "name": "US District Court, Southern District of New York",
+    "email": "courts@uscourts.gov"
+  },
+  "source_url": "https://www.courtlistener.com/",
+  "summary": "Judge Sidney H. Stein sustained core direct and contributory copyright claims (including training memorization and RAG Browse outputs) and rejected statute-of-limitations bars on GPT-2/3 while trimming OpenAI DMCA § 1202(b) and unfair-competition counts; litigation remains active.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "51e5328d48969e4ba81116ecdab0bd4d9a0e95d34ad300052ba6780c534ad60c",
+    "final_url": "https://www.courtlistener.com/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "a07f5908fbde3dfd42ce982f2cc51cd9c2e6c6cdb65404e12c12ae9f0e839bb3"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
