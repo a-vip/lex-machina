@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-katiba-worldcoin-kenya-2025",
+  "path": "caselaw/ke/katiba-worldcoin-kenya-2025",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Katiba Institute & Others v. Data Protection Commissioner & Tools for Humanity (Worldcoin) — High Court of Kenya at Nairobi (Constitutional & Human Rights Division)",
+  "short_title": "Katiba Institute & Others v. Data Protection Commissi...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "[2025] KEHC 5629 (KLR)",
+  "stage": "judgment_final",
+  "stage_label": "High Court of Kenya at Nairobi (Constitutional & Human Rights Division) ([2025] KEHC 5629 (KLR))",
+  "published_date": "2025-05-05",
+  "in_force_date": "2025-05-05",
+  "status": "constitutional_ruling",
+  "institutional_author": {
+    "name": "High Court of Kenya at Nairobi (Constitutional & Human Rights Division)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://newkenyalaw.org/akn/ke/judgment/kehc/2025/5629/eng@2025-05-05",
+  "summary": "Landmark African constitutional judgment declaring Worldcoin's mass iris scanning unconstitutional without a prior Data Protection Impact Assessment (DPIA) and invalidating coerced cryptocurrency-incentivized consent, ordering permanent erasure under ODPC supervision. Watershed Global South precedent establishing that financial/crypto token incentives invalidate free biometric data consent.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "002e7a1da3388943653e863c9119055f1dbe945c52d47d5ee77c7abb0de106a2",
+    "final_url": "https://newkenyalaw.org/akn/ke/judgment/kehc/2025/5629/eng@2025-05-05",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "e1c69ff20c0cc47b033e975e828923b1f525d161bbd4f6a294b78107eb7789f7"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
