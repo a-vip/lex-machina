@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "auto-eu-52025ip0091",
+  "path": "eu/auto/52025ip0091",
+  "jurisdiction": "eu",
+  "domain": "cyber",
+  "title": "[Re: 32022L2555] P10_TA(2025)0091 – The European Water Resilience Strategy – European Parliament resolution of 7 May 2025 on the European Water Resilience Strategy (2024/2104(INI))",
+  "short_title": "EU 52025IP0091",
+  "type": "delegated_regulation",
+  "celex": "52025IP0091",
+  "eli": null,
+  "document_symbol": "52025IP0091",
+  "stage": "auto_cellar_52025ip0091",
+  "stage_label": "Official EUR-Lex CELLAR (52025IP0091)",
+  "published_date": "2025-05-07",
+  "in_force_date": "2025-05-07",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "CJEU / European Union",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/a437efe2-1124-11f1-8870-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32022L2555] P10_TA(2025)0091 – The European Water Resilience Strategy – European Parliament resolution of 7 May 2025 on the European Water Resilience Strategy (2024/2104(INI))",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "902f6a8081412ec347f699d40f2ef38f71d723a60ccd9e5e67a5d0175c9d1142",
+    "final_url": "http://publications.europa.eu/resource/cellar/a437efe2-1124-11f1-8870-01aa75ed71a1.0006.03/DOC_1",
+    "eli": null,
+    "celex": "52025IP0091",
+    "http_status": 200,
+    "http_etag": "\"Con-20260224051739000\"",
+    "bytes_fetched": 270167,
+    "fetched_utc": "2026-12-25T11:56:49Z",
+    "sha256_normalized_full_text": "20fe322d4d996b499ee3e0b2c85369abeb40334a85edf62a8285b06cf0e4d8e1"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
