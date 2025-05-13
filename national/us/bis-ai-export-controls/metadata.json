@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-us-bis-ai-export-controls",
+  "path": "national/us/bis-ai-export-controls",
+  "jurisdiction": "national",
+  "domain": "cyber",
+  "title": "US BIS Export Administration Regulations (15 CFR 734–774 AI Chip Controls) & CISA/NSA AI Security Guidelines",
+  "short_title": "US BIS AI Compute Export Controls & CISA AI Security",
+  "type": "national_regulation",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "15 CFR Parts 734-774 / CISA-NSA CSI",
+  "stage": "bis_ear_cisa_ai_2025_2026",
+  "stage_label": "BIS ECCN 3A090/4A090 Compute Controls & CISA Secure AI Guidance (2025–2026)",
+  "published_date": "2025-05-13",
+  "in_force_date": "2025-05-13",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "US Dept. of Commerce (BIS) & CISA/NSA",
+    "email": "bis@doc.gov"
+  },
+  "source_url": "https://www.bis.gov/",
+  "summary": "Tracks US export controls on frontier AI accelerators (3A090/4A090, HBM, cloud KYC/diversion rules after May 2025 AI Diffusion Rule rescission) and CISA/NSA AI infrastructure cybersecurity guidance.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "fb00d5e210ae79731667c54ecd3804964e198f297ca5d89dd08191788dcd15d6",
+    "final_url": "https://www.bis.gov/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "2a3597e859dfd26d9f2a48341a8fe1d3cfd493c781d44e81f5021ad436bc0f8c"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
