@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-walters-v-openai-ga-2025",
+  "path": "caselaw/us/walters-v-openai-ga-2025",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Walters v. OpenAI, L.L.C. (First Defamation Merits Dismissal on AI Hallucinations) — Superior Court of Gwinnett County, Georgia",
+  "short_title": "Walters v. OpenAI, L.L.C. (First Defamation Merits Di...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "No. 23-A-04860-2 (Ga. Super. Ct. May 19, 2025)",
+  "stage": "judgment_final",
+  "stage_label": "Superior Court of Gwinnett County, Georgia (No. 23-A-04860-2 (Ga. Super. Ct. May 19, 2025))",
+  "published_date": "2025-05-19",
+  "in_force_date": "2025-05-19",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "Superior Court of Gwinnett County, Georgia",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.courtlistener.com/docket/67486853/walters-v-openai-llc/",
+  "summary": "Granted summary judgment to OpenAI in the first U.S. AI-hallucination defamation suit, finding prominent probabilistic disclaimers negated reasonable reliance and plaintiff failed to establish actual malice. Key tort defense showing UX disclaimer architecture and lack of 'actual malice' weigh heavily against defamation claims for hallucinated biographies.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "3e330fc8735c87dd4e2e21551480fe27e6c9b4b7cd7a7950f31f3393f05f07fd",
+    "final_url": "https://www.courtlistener.com/docket/67486853/walters-v-openai-llc/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "21373101165850c21dda11c2ca0cf37f942c64461d71ea773721cccee1f35d59"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
