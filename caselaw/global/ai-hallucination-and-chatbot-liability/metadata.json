@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-global-ai-hallucinations",
+  "path": "caselaw/global/ai-hallucination-and-chatbot-liability",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "Global AI Hallucination Liability: Moffatt v. Air Canada (2024 BCCRT 149), Walters v. OpenAI (2025), Mata v. Avianca & Park v. Kim",
+  "short_title": "AI Hallucination Liability (Moffatt, Walters, Mata)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "2024 BCCRT 149 / Ga. Super. Ct. 23-A-04860-2 / S.D.N.Y.",
+  "stage": "moffatt_walters_mata_2024_2025",
+  "stage_label": "Consolidated AI Hallucination & Chatbot Rulings (2023–2025)",
+  "published_date": "2025-05-19",
+  "in_force_date": "2025-05-19",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "BC CRT / Georgia Superior Court / US Federal Courts",
+    "email": "courts@lex-machina.org"
+  },
+  "source_url": "https://decisions.civilresolutionbc.ca/",
+  "summary": "Defines deployer vs. frontier-developer vs. counsel liability for LLM hallucinations: Air Canada bound by its bereavement-fare chatbot (Moffatt); OpenAI won summary judgment on defamation due to explicit warning disclaimers (Walters); lawyers sanctioned for unverified hallucinated citations (Mata; Park v. Kim).",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "e60cc8e73d9171c31184c623f0cd6ac0bec6d3de9b2618fbb75f23039041ef33",
+    "final_url": "https://decisions.civilresolutionbc.ca/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "71c575a52b59bde97af15b9fed18d199743d42029edee94cc05769a44cee452a"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 3,
+    "annexes": 0
+  }
+}
