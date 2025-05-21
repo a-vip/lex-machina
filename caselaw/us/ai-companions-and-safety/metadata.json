@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-us-ai-companions",
+  "path": "caselaw/us/ai-companions-and-safety",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "US AI Companion Chatbot Liability: Garcia v. Character Technologies, Inc. (M.D. Fla. 2025–2026) & Youth Safety Litigation",
+  "short_title": "Garcia v. Character.AI (AI Companions Liability)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Case No. 6:24-cv-01903 (M.D. Fla.)",
+  "stage": "garcia_character_ai_2025_2026",
+  "stage_label": "Garcia v. Character Technologies (M.D. Fla. May 2025 MTD Order & Jan 2026 Settlement Track)",
+  "published_date": "2025-05-21",
+  "in_force_date": "2025-05-21",
+  "status": "trial_ruling_or_settled",
+  "institutional_author": {
+    "name": "US District Court, Middle District of Florida",
+    "email": "courts@uscourts.gov"
+  },
+  "source_url": "https://www.courtlistener.com/",
+  "summary": "Judge Anne C. Conway declined in May 2025 to extend blanket First Amendment immunity to Character.AI outputs in wrongful-death and product-liability claims arising from teen suicide, permitting negligence, product-liability, and FDUTPA claims to proceed (advancing toward mediated settlement in Jan 2026).",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "12a410508b640a2370fc927f418a6614202126e8790ba6953ff72db368ff3d92",
+    "final_url": "https://www.courtlistener.com/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "fc165866252e0b8c95e741684731bead4eaa9d4ff26b61585ddd51cfc73fb7fe"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
