@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-bartz-v-anthropic-ndcal-2024",
+  "path": "caselaw/us/bartz-v-anthropic-ndcal-2024",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Bartz et al. v. Anthropic PBC (Lawful Scan vs Piracy Distinction) — U.S. District Court, N.D. Cal.",
+  "short_title": "Bartz et al. v. Anthropic PBC (Lawful Scan vs Piracy ...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "No. 3:24-cv-05417 (N.D. Cal.)",
+  "stage": "judgment_final",
+  "stage_label": "U.S. District Court, N.D. Cal. (No. 3:24-cv-05417 (N.D. Cal.))",
+  "published_date": "2025-06-23",
+  "in_force_date": "2025-06-23",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "U.S. District Court, N.D. Cal.",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
+  "summary": "Bifurcated LLM training fair use: training Claude on legitimately purchased & destructively scanned print books was held exceedingly transformative fair use, whereas downloading pirated books from Books3/LibGen for central library retention was denied summary judgment. Established the decisive compliance rule for foundation model counsel: corpus provenance separates shielded fair use from catastrophic statutory damages.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "fc90214aa73b27defb1d373caa4c78d056ca5002d285be93ae527c88336e7d82",
+    "final_url": "https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "abf24151a2f7a50ad4e076e2729ccad3ab3ec0be177db0012c8ac6707e2a8ebf"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
