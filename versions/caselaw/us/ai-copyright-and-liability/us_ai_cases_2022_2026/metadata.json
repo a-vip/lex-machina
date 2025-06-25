@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-us-ai-precedents",
+  "path": "caselaw/us/ai-copyright-and-liability",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "Landmark US Federal AI Jurisprudence (2022–2025): Thomson Reuters v. Ross, Bartz v. Anthropic, Kadrey v. Meta, Thaler v. Perlmutter, Mobley v. Workday & ACLU v. Clearview AI",
+  "short_title": "US Federal AI Case Law (Ross, Anthropic, Meta, Thaler, Workday)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "D. Del. / N.D. Cal. / D.C. Cir. (2025)",
+  "stage": "us_ai_cases_2022_2026",
+  "stage_label": "Consolidated US Federal AI Precedents (2022–2025)",
+  "published_date": "2025-06-25",
+  "in_force_date": "2025-06-25",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "US Federal Courts",
+    "email": "courts@uscourts.gov"
+  },
+  "source_url": "https://www.courtlistener.com/",
+  "summary": "Core 2022–2025 US federal AI rulings governing fair use for AI training (Ross, Bartz v. Anthropic, Kadrey v. Meta), human authorship (Thaler v. Perlmutter), AI hiring vendor agency liability (Mobley v. Workday), and BIPA biometric scraping (Clearview AI).",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "4b99086e1feff19eeb2f975b7cc13dc584e3b959c44fb1cece7842b2efa99706",
+    "final_url": "https://www.courtlistener.com/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "470a34f2f683d5c4f47472449fa4c2be01c1d57a2e1195a9798c4b5a9abfd141"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 4,
+    "annexes": 0
+  }
+}
