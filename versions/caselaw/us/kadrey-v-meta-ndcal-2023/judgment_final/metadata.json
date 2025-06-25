@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-kadrey-v-meta-ndcal-2023",
+  "path": "caselaw/us/kadrey-v-meta-ndcal-2023",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "Kadrey et al. v. Meta Platforms, Inc. (LLaMA Books Corpus) — U.S. District Court, N.D. Cal.",
+  "short_title": "Kadrey et al. v. Meta Platforms, Inc. (LLaMA Books Co...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "No. 3:23-cv-03417 (N.D. Cal.)",
+  "stage": "judgment_final",
+  "stage_label": "U.S. District Court, N.D. Cal. (No. 3:23-cv-03417 (N.D. Cal.))",
+  "published_date": "2025-06-25",
+  "in_force_date": "2025-06-25",
+  "status": "active_litigation",
+  "institutional_author": {
+    "name": "U.S. District Court, N.D. Cal.",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.courtlistener.com/docket/67569326/kadrey-v-meta-platforms-inc/",
+  "summary": "Clarified US summary-judgment fair use doctrine for open-weight LLMs: plaintiffs bear a heavy evidentiary burden to substantiate fourth-factor market dilution from AI-generated substitutes. Essential authority comparing fourth-factor market dilution evidence against transformative AI training defenses.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "c3f145666df95151aad710a39fbdbb32937df39f953d40b76a48c2a701d4fad1",
+    "final_url": "https://www.courtlistener.com/docket/67569326/kadrey-v-meta-platforms-inc/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "d9597cf647023a5fe2be11df9f616fcfbe4fb5769d37a23669c53414d28edc19"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
