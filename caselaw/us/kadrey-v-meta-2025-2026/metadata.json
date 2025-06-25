@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-us-kadrey-meta-2026",
+  "path": "caselaw/us/kadrey-v-meta-2025-2026",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "Kadrey v. Meta Platforms, Inc. (N.D. Cal., Judge Vince Chhabria — June 2025 Fair Use SJ & 2026 Torrent Discovery)",
+  "short_title": "Kadrey v. Meta (Market Dilution Warning)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "N.D. Cal. Kadrey v. Meta (2025/2026)",
+  "stage": "kadrey_sj_2025_2026",
+  "stage_label": "Summary Judgment Opinion & 2026 Discovery Phase",
+  "published_date": "2025-06-25",
+  "in_force_date": "2025-06-25",
+  "status": "pending_litigation",
+  "institutional_author": {
+    "name": "U.S. District Court N.D. Cal. (Judge Vince Chhabria)",
+    "email": "cand@cand.uscourts.gov"
+  },
+  "source_url": "https://www.cand.uscourts.gov/",
+  "summary": "Granted Meta fair use SJ because plaintiffs lacked evidentiary proof of market dilution; warned future plaintiffs who prove market dilution may defeat fair use.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "90351ec1b911a0f0e43b41649792731245fda595a0603806639286c2bda67a24",
+    "final_url": "https://www.cand.uscourts.gov/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:54Z",
+    "sha256_normalized_full_text": "6d60672a4730543ca21c47c7fa0cd9e2631d6bb080195494bb0319d41081d92c"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
