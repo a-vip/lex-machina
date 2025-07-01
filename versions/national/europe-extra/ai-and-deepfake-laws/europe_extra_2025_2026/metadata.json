@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-europe-extra-ai",
+  "path": "national/europe-extra/ai-and-deepfake-laws",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Additional European AI & Data Statutes: Denmark Deepfake/AI Act Bill, Belgium, Czechia, Greece, Portugal, Luxembourg, Serbia, Georgia & Moldova",
+  "short_title": "Europe Extra AI & Data (DK, BE, CZ, GR, PT, LU, RS, GE, MD)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "DK Act 500/2025 / BE / CZ / GR / PT / LU / RS / GE / MD",
+  "stage": "europe_extra_2025_2026",
+  "stage_label": "Consolidated Additional EU Member & Non-EU European AI/Data Laws",
+  "published_date": "2025-07-01",
+  "in_force_date": "2025-07-01",
+  "status": "in_force_phased_application",
+  "institutional_author": {
+    "name": "European National Legislatures",
+    "email": "europe@lex-machina.org"
+  },
+  "source_url": "https://digital-strategy.ec.europa.eu/",
+  "summary": "Captures Denmark's AI Act implementation (Act 500/2025) & pioneering personal voice/likeness deepfake copyright protections, AI Act competent authority designations in BE/CZ/GR/PT/LU, Serbia's PDPL & Ethical AI Guidelines, Georgia's modernized 2023/2024 Data Protection Law, and Moldova's EU-aligned privacy framework.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "7239b840b44307dec204b14a0d52a2171c94a60e87d0891559a905b50b058726",
+    "final_url": "https://digital-strategy.ec.europa.eu/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "beedf1a4b4e30cf96fc6acc5fc544d604139ae1305a71b10ddeaba70883d45a4"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
