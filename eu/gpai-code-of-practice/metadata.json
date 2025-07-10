@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "eu-gpai-code-of-practice",
+  "path": "eu/gpai-code-of-practice",
+  "jurisdiction": "eu",
+  "domain": "ai",
+  "title": "EU General-Purpose AI (GPAI) Code of Practice & AI Office Guidelines (July 10, 2025) and Dec 2, 2026 Enforcement Milestones",
+  "short_title": "EU GPAI Code of Practice (2025/2026)",
+  "type": "regulatory_code",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "EC AI Office GPAI Code (2025)",
+  "stage": "gpai_code_2025_07_10",
+  "stage_label": "Final GPAI Code of Practice & AI Office Signatory Taskforce (July 2025)",
+  "published_date": "2025-07-10",
+  "in_force_date": "2025-08-02",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "European Commission AI Office",
+    "email": "ai-office@ec.europa.eu"
+  },
+  "source_url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+  "summary": "Three-chapter GPAI Code of Practice (Transparency, Copyright, Safety & Security for >10^25 FLOPs models), safe-harbor status, and Aug/Dec 2026 Art. 50/NCII/CSAM milestones.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "887f33385f50a27bd6365afb6d6d36ef5797eee1af2f5542fcb1cee887119c96",
+    "final_url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:54Z",
+    "sha256_normalized_full_text": "acb03ce2f3f8ca332a155fb185c7b8be175733b9338eeac99c6ad712577ee184"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 5,
+    "annexes": 0
+  }
+}
