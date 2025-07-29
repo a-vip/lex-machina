@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "auto-eu-32025r1535",
+  "path": "eu/auto/32025r1535",
+  "jurisdiction": "eu",
+  "domain": "cyber",
+  "title": "[Re: 32024R2847] Commission Delegated Regulation (EU) 2025/1535 of 29 July 2025 supplementing Regulation (EU) 2024/2847 of the European Parliament and of the Council with regard to an exclusion from the application of th",
+  "short_title": "EU 32025R1535",
+  "type": "delegated_regulation",
+  "celex": "32025R1535",
+  "eli": null,
+  "document_symbol": "32025R1535",
+  "stage": "auto_cellar_32025r1535",
+  "stage_label": "Official EUR-Lex CELLAR (32025R1535)",
+  "published_date": "2025-07-29",
+  "in_force_date": "2025-07-29",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "CJEU / European Union",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/5dd0aa6c-b468-11f0-b37f-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R2847] Commission Delegated Regulation (EU) 2025/1535 of 29 July 2025 supplementing Regulation (EU) 2024/2847 of the European Parliament and of the Council with regard to",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "28c824d7b817a83a57e9a92a25681af43c0a23be52bb0ac70086571f475b1efc",
+    "final_url": "http://publications.europa.eu/resource/cellar/5dd0aa6c-b468-11f0-b37f-01aa75ed71a1.0006.03/DOC_1",
+    "eli": null,
+    "celex": "32025R1535",
+    "http_status": 200,
+    "http_etag": "\"Con-20251029030019000\"",
+    "bytes_fetched": 13450,
+    "fetched_utc": "2026-12-25T11:56:50Z",
+    "sha256_normalized_full_text": "b6a7e9c645330ebebef522551427b939ce92913b2ebb35ecc60c5537945ecfe8"
+  },
+  "counts": {
+    "recitals": 4,
+    "articles": 2,
+    "annexes": 0
+  }
+}
