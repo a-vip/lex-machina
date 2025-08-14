@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-il-privacy-ai",
+  "path": "national/il/privacy-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Israel Protection of Privacy Law — Amendment No. 13 (Effective 14 Aug 2025) & Responsible AI Policy",
+  "short_title": "Israel Privacy Amendment 13 & AI Policy",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Israel Protection of Privacy Law Amendment 13",
+  "stage": "israel_privacy_am13_ai",
+  "stage_label": "Israel Privacy Law Amendment 13 (Effective Aug 2025) & PPA AI Guidance",
+  "published_date": "2025-08-14",
+  "in_force_date": "2025-08-14",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Knesset / Israel PPA / Ministry of Innovation",
+    "email": "ppa@justice.gov.il"
+  },
+  "source_url": "https://www.gov.il/en/departments/the_privacy_protection_authority",
+  "summary": "Sweeping 2025 Israeli privacy modernization (mandatory DPOs, up to 5% turnover administrative fines, GDPR-aligned definitions) paired with Israel's sector-specific Responsible AI Policy.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "23bbf31396f2c4dce3986c11017a76b50cd93f3fe760f51865f5bb0fbc5f6458",
+    "final_url": "https://www.gov.il/en/departments/the_privacy_protection_authority",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "3c7be2309d74db9a9b576c38d418693941de33488d3843f190e7cfc9ada09fa5"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
