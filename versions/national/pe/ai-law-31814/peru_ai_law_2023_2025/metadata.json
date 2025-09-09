@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-pe-ai-31814",
+  "path": "national/pe/ai-law-31814",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Peru Law No. 31814 Promoting the Use of AI (2023) & Implementing Regulation Supreme Decree 115-2025-PCM",
+  "short_title": "Peru AI Law No. 31814 & 2025 Regulation",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Peru Law 31814 & DS 115-2025-PCM",
+  "stage": "peru_ai_law_2023_2025",
+  "stage_label": "Peru Law No. 31814 & Implementing Regulation DS 115-2025-PCM",
+  "published_date": "2025-09-09",
+  "in_force_date": "2025-09-09",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Congress of Peru / PCM SGTD",
+    "email": "sgtd@pcm.gob.pe"
+  },
+  "source_url": "https://busquedas.elperuano.pe/",
+  "summary": "Latin America's first enacted national AI statute (Law 31814) and its 2025 risk-tiered Implementing Regulation governing prohibited and high-risk AI in Peru.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "eb39ef5c8686cb7ba64f84190c2de8d94a6392bbe936c90f36ab20a038b1b271",
+    "final_url": "https://busquedas.elperuano.pe/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "d23136d2113bfe8e83f318af61d29d311b639dcae0c7843b23080be217c0a84c"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
