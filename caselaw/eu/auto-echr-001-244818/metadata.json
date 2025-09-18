@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-auto-echr-001-244818",
+  "path": "caselaw/eu/auto-echr-001-244818",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "CASE OF LEKIASHVILLI AND OTHERS v. RUSSIA (21113/21;42307/21;49175/21;49365/21;53975/21;55645/21;55655/21;56500/21;59266/21;2069/22;2138/22;4500/22;6203/22;7515/22;8027/22;8265/22;12281/22;13885/22;39911/22;39914/22;39977/22;40528/22;40705/22;41668/22;41674/22;41677/22;46302/22;46328/22) — European Court of Human Rights (HUDOC)",
+  "short_title": "CASE OF LEKIASHVILLI AND OTHERS v. RUSSIA (21113/21;4...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "echr-001-244818",
+  "stage": "judgment_final",
+  "stage_label": "European Court of Human Rights (HUDOC) (echr-001-244818)",
+  "published_date": "2025-09-18",
+  "in_force_date": "2025-09-18",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "European Court of Human Rights (HUDOC)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://hudoc.echr.coe.int/eng?i=001-244818",
+  "summary": "ECHR judgment involving respondent state RUS. Auto-discovered via European Court of Human Rights (HUDOC) and HTTP-verified by SovDash Case Law Engine.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "20a15c63485e7ed371c9ec92206b47db2ac8ca4a9fdbf20fc9a2c09c3149e2e4",
+    "final_url": "https://hudoc.echr.coe.int/eng?i=001-244818",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:54Z",
+    "sha256_normalized_full_text": "b411576294659f90fc272271d6239c45ca2aa799f7cf1701e080dbc059dc8258"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
