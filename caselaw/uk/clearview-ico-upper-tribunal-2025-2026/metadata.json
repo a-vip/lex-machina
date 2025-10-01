@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-uk-clearview-ut-2026",
+  "path": "caselaw/uk/clearview-ico-upper-tribunal-2025-2026",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "ICO v. Clearview AI Inc. (UK Upper Tribunal Jurisdiction Ruling & Court of Appeal Permission + EUR 90M+ EU DPA Fines)",
+  "short_title": "ICO v. Clearview AI (UK UT / EU €90M+)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "UK Upper Tribunal (ICO v. Clearview AI)",
+  "stage": "uk_ut_clearview_2025_2026",
+  "stage_label": "UK Upper Tribunal Ruling & Court of Appeal Permission (2025–2026)",
+  "published_date": "2025-10-01",
+  "in_force_date": "2025-10-01",
+  "status": "pending_appeal",
+  "institutional_author": {
+    "name": "UK Upper Tribunal (Administrative Appeals Chamber)",
+    "email": "administrativeappeals@justice.gov.uk"
+  },
+  "source_url": "https://ico.org.uk/",
+  "summary": "UK Upper Tribunal ruled largely for the ICO affirming extraterritorial jurisdiction over foreign facial-recognition scrapers; Clearview granted Court of Appeal permission.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "163593205691227f71a037129b29f6813d53d5d2b54393df5af263861423902b",
+    "final_url": "https://ico.org.uk/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:54Z",
+    "sha256_normalized_full_text": "5fa03635e90c0639bf0ea2cb51e498b1807c4481cf2358f775928d3e16897676"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
