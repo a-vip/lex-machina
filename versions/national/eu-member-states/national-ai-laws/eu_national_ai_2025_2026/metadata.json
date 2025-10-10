@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-eu-member-states",
+  "path": "national/eu-member-states/national-ai-laws",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "European National AI Statutes & Supervisory Frameworks: Italy Law 132/2025, Spain AESIA, France CNIL, Germany BNetzA/BSI, Netherlands AP, Ireland DPC, Nordics, Baltics, EEA Norway & Ukraine",
+  "short_title": "EU/EEA National AI Laws (IT, FR, DE, ES, NL, IE, NO, UA+)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Italy Law No. 132/2025 & EU National Competent Authorities",
+  "stage": "eu_national_ai_2025_2026",
+  "stage_label": "Italy Law 132/2025 + National EU/EEA AI Authorities & Ukraine AI Roadmap",
+  "published_date": "2025-10-10",
+  "in_force_date": "2025-10-10",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "EU/EEA National Legislatures & Ukraine MDTU",
+    "email": "eu-national@lex-machina.org"
+  },
+  "source_url": "https://www.normattiva.it/",
+  "summary": "Covers Italy's landmark Law No. 132/2025 (first national EU AI law with deepfake criminal penalties), Spain AESIA, France CNIL/SREN, Germany BNetzA/BSI, Netherlands AP DCA, Ireland DPC, Sweden, Finland, Estonia, Austria, Poland, Norway EEA AI Act, and Ukraine.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "ddd389163e01b9d07a90acdcdfcda066db2020a9e3fa55baa64a4b1d68bcfc8c",
+    "final_url": "https://www.normattiva.it/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "6992cf1e823a9ff6bf7538f6770e85513361f11c636205f8464bcc10d806d237"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 3,
+    "annexes": 0
+  }
+}
