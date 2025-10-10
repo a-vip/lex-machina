@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "it-ai-law-132-2025",
+  "path": "national/it/ai-law-132-2025",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Italy National AI Law No. 132/2025 (First EU Member State Domestic AI Act Implementation)",
+  "short_title": "Italy AI Law No. 132/2025",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Legge n. 132/2025 (IT)",
+  "stage": "law_132_2025_in_force",
+  "stage_label": "Law No. 132/2025 (In Force Oct 10, 2025) & 2026 Legislative Decrees",
+  "published_date": "2025-10-10",
+  "in_force_date": "2025-10-10",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Italian Parliament / AgID / ACN",
+    "email": "parlamento@senato.it"
+  },
+  "source_url": "https://www.gazzettaufficiale.it/",
+  "summary": "Italy's comprehensive human-centric AI statute establishing AgID/ACN oversight, healthcare/judicial human-judgment rules, labor protections, and copyright human-authorship amendments.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "13c4ce30ffd4d17d69a875e34b775f9889092412d7fcd8450f5937d3306386f9",
+    "final_url": "https://www.gazzettaufficiale.it/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:54Z",
+    "sha256_normalized_full_text": "092c78aa1d0ab6ffe953848ca028141945cad41cfbe69d2d801522e84c9e632a"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 5,
+    "annexes": 0
+  }
+}
