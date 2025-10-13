@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-us-take-it-down-companions",
+  "path": "national/us/take-it-down-and-companions",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "US TAKE IT DOWN Act (Pub. L. 119-12), California SB 243 (Companion Chatbots) & Tennessee ELVIS Act",
+  "short_title": "US TAKE IT DOWN Act & CA SB 243 (Deepfakes/Companions)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Pub. L. 119-12 / Cal. SB 243 / Tenn. ELVIS Act",
+  "stage": "take_it_down_sb243_2025_2026",
+  "stage_label": "Pub. L. 119-12 (May 2025) & CA SB 243 (Signed Oct 2025, Eff. Jan 2026)",
+  "published_date": "2025-10-13",
+  "in_force_date": "2025-05-19",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "US Congress & California Legislature",
+    "email": "legislation@congress.gov"
+  },
+  "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/146",
+  "summary": "Enacted federal AI deepfake NCII criminalization and 48-hour takedown mandate (Pub. L. 119-12), California SB 243 companion-chatbot suicide-crisis & minor safeguard law (effective Jan 1, 2026), and Tennessee ELVIS Act voice-cloning protections.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "ecfdece15261db148f6af29111e310ddaa867658e8dae38b1549afeb60793446",
+    "final_url": "https://www.congress.gov/bill/119th-congress/senate-bill/146",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "5f2f56f882476e882d3eda5c9875269784e95a683fa237684c825dddff2bcd42"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
