@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-central-south-asia",
+  "path": "national/central-south-asia/ai-and-data",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Central & South Asia AI & Data Frameworks: Kazakhstan AI Law (2025), Uzbekistan AI Law (2025), Pakistan & Bangladesh",
+  "short_title": "Central & South Asia AI/Data (KZ, UZ, PK, BD)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "KZ AI Law 2025 / UZ AI Law 2025 / PK & BD Frameworks",
+  "stage": "kz_uz_pk_bd_ai_2025",
+  "stage_label": "Kazakhstan & Uzbekistan 2025 AI Laws + Pakistan/Bangladesh Policy & Draft PDPB",
+  "published_date": "2025-11-01",
+  "in_force_date": "2025-11-01",
+  "status": "in_force_phased",
+  "institutional_author": {
+    "name": "Central & South Asian Legislative Authorities",
+    "email": "csa@lex-machina.org"
+  },
+  "source_url": "https://adilet.zan.kz/",
+  "summary": "Covers Kazakhstan's & Uzbekistan's 2025 statutory AI laws (mandatory AI output labeling, human control rules) plus Pakistan's & Bangladesh's AI policies and pending personal data protection bills.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "fc1edb6aae9de06870ef598b532cf22762b51d269943b0cbc10444c0ca3a1f4a",
+    "final_url": "https://adilet.zan.kz/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "3552dabd25bcb2779b571a096b88ba7d09948819465c06047ca3a5a06da2a6c4"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 3,
+    "annexes": 0
+  }
+}
