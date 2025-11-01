@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-us-umg-suno-udio-2026",
+  "path": "caselaw/us/umg-suno-udio-ai-music-2025-2026",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "UMG Recordings / Major Record Labels v. Suno, Inc. & Udio (S.D.N.Y. / D. Mass., 2025–2026 — Generative Audio Copyright Litigation)",
+  "short_title": "UMG v. Suno & Udio (AI Music Litigation)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "S.D.N.Y. / D. Mass. (Suno & Udio)",
+  "stage": "suno_udio_2025_2026",
+  "stage_label": "Active Multi-Label Dockets & Warner–Suno Late-2025 Settlement",
+  "published_date": "2025-11-01",
+  "in_force_date": "2025-11-01",
+  "status": "pending_litigation",
+  "institutional_author": {
+    "name": "U.S. District Courts (S.D.N.Y. & D. Mass.)",
+    "email": "docket@uscourts.gov"
+  },
+  "source_url": "https://www.courtlistener.com/",
+  "summary": "Sweeping sound-recording infringement lawsuits against Suno and Udio; Warner Music reached late-2025 settlement with Suno while other labels expanded joinders in 2026.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "0b11b3e7e871686734c2d37576578f1a9e05edcf9103d69e14630cd637eb5da8",
+    "final_url": "https://www.courtlistener.com/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:54Z",
+    "sha256_normalized_full_text": "4b1862bb95d2cf80b2c48f3bd35f217d4b442a141df274d952890643c864f2b6"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
