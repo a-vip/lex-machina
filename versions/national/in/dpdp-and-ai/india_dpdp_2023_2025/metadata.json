@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-in-dpdp-ai",
+  "path": "national/in/dpdp-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "India Digital Personal Data Protection Act, 2023 (Act No. 22/2023), DPDP Rules 2025 & MeitY AI Governance Guidelines",
+  "short_title": "India DPDP Act 2023 & AI Governance",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "India Act No. 22 of 2023 & MeitY AI Guidelines",
+  "stage": "india_dpdp_2023_2025",
+  "stage_label": "India DPDP Act 2023, DPDP Rules 2025 & MeitY AI Guidelines",
+  "published_date": "2025-11-01",
+  "in_force_date": "2025-11-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Parliament of India / MeitY",
+    "email": "meity@gov.in"
+  },
+  "source_url": "https://www.meity.gov.in/data-protection-framework",
+  "summary": "India's flagship data protection statute (publicly available data AI training exemption Sec. 3(c)(ii), Significant Data Fiduciary DPIAs Sec. 10, penalties up to INR 250 Cr) paired with MeitY AI Governance Guidelines & IT Rules synthetic-media duties.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "c5da2cf968f4ad7f1690e7b9f25c30fdc8d0a24a6c28dcaeedec5fb7a7b5766e",
+    "final_url": "https://www.meity.gov.in/data-protection-framework",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "a6ab28efdc1bf6728026dc826e486c024516e460960f63f6ab0558a07233c979"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 4,
+    "annexes": 0
+  }
+}
