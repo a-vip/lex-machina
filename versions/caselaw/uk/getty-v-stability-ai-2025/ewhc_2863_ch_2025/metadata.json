@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-uk-getty-v-stability",
+  "path": "caselaw/uk/getty-v-stability-ai-2025",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "UK High Court — Getty Images (US) Inc. v. Stability AI Ltd ([2025] EWHC 2863 (Ch) — Model Weights Copyright & Watermark Trademarks)",
+  "short_title": "Getty Images v. Stability AI ([2025] EWHC 2863 (Ch))",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "[2025] EWHC 2863 (Ch)",
+  "stage": "ewhc_2863_ch_2025",
+  "stage_label": "UK High Court (Chancery Division) Judgment [2025] EWHC 2863 (Ch)",
+  "published_date": "2025-11-04",
+  "in_force_date": "2025-11-04",
+  "status": "trial_ruling_or_settled",
+  "institutional_author": {
+    "name": "High Court of Justice of England and Wales (Mrs Justice Joanna Smith)",
+    "email": "judiciary@judiciary.uk"
+  },
+  "source_url": "https://www.judiciary.uk/",
+  "summary": "First substantive UK High Court GenAI judgment: dismissed secondary copyright infringement under CDPA ss. 22-23 holding trained Stable Diffusion weights do not store copies of works, while finding limited trademark infringement for older watermark-bearing outputs.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "ff890d95572e210b099b87de0cbe5884aec73e9dc23a68338f73ae1723bbe803",
+    "final_url": "https://www.judiciary.uk/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "f0e3de5dab271f96d83794da823ab8b5f8c3fd05b5e4c5afbbb3b812b41bd85d"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
