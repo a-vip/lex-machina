@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-de-gema-v-openai",
+  "path": "caselaw/de/gema-v-openai-2025",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "Regional Court of Munich I — GEMA v. OpenAI (Case No. 42 O 14139/24 — AI Memorization of Song Lyrics & TDM Limits)",
+  "short_title": "GEMA v. OpenAI (LG München I — Lyric Memorization)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "LG München I, 42 O 14139/24 (appealed)",
+  "stage": "lg_muenchen_42_o_14139_24_2025",
+  "stage_label": "LG München I Judgment (Case No. 42 O 14139/24, Nov 11, 2025)",
+  "published_date": "2025-11-11",
+  "in_force_date": "2025-11-11",
+  "status": "trial_ruling_or_settled",
+  "institutional_author": {
+    "name": "Landgericht München I",
+    "email": "poststelle@lg-m1.bayern.de"
+  },
+  "source_url": "https://www.justiz.bayern.de/",
+  "summary": "Munich Regional Court I ruled on Nov 11, 2025 (subject to appeal) that memorizing protected German song lyrics in LLM parameters and reproducing them on simple prompts infringes copyright and falls outside German UrhG § 44b / EU DSM Art. 4 TDM exceptions.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "8cfa08a1f154b378b8695d6be434d2ee1b089e4ac3ac2f7f0a116defe1127ab0",
+    "final_url": "https://www.justiz.bayern.de/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "1ae911fcde72abd58ce074796bd9b8475080fbbaf7b40ef5cf23e55d006abbb0"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
