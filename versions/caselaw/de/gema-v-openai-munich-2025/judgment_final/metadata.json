@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-gema-v-openai-munich-2025",
+  "path": "caselaw/de/gema-v-openai-munich-2025",
+  "jurisdiction": "caselaw",
+  "domain": "ai",
+  "title": "GEMA v. OpenAI (Song Lyrics Memorization & EU TDM Exceptions Test) — Landgericht München I (Regional Court Munich I)",
+  "short_title": "GEMA v. OpenAI (Song Lyrics Memorization & EU TDM Exc...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "LG München I (Filed Nov. 2024 / 2025 Proceedings)",
+  "stage": "judgment_final",
+  "stage_label": "Landgericht München I (Regional Court Munich I) (LG München I (Filed Nov. 2024 / 2025 Proceedings))",
+  "published_date": "2025-11-11",
+  "in_force_date": "2025-11-11",
+  "status": "active_litigation",
+  "institutional_author": {
+    "name": "Landgericht München I (Regional Court Munich I)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://www.gesetze-im-internet.de/urhg/__44b.html",
+  "summary": "European collective rights society bellwether testing whether commercial LLMs memorizing verbatim German song lyrics inside model weights qualify under EU DSM Article 4 Text & Data Mining exemptions. Direct European sibling to *Concord v. Anthropic* setting EU TDM limits against weight-level memorization.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "420c0d5b89f8dbbf5af2504ec39662828af5809c75960f7e87c4415f7bac1548",
+    "final_url": "https://www.gesetze-im-internet.de/urhg/__44b.html",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "23bceb247603c9830dc28936d4f74e49db04ab711e438612173648af0530339b"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
