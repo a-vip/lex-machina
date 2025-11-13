@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-auto-echr-001-245866",
+  "path": "caselaw/eu/auto-echr-001-245866",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "CASE OF BOGOMOLOV AND OTHERS v. RUSSIA (9856/16;41138/18;14433/19;10223/20;14714/20;18078/20;31259/20;40597/20;2034/21;2039/21;10439/21;31691/21;43486/21;45172/21;18580/22;45476/22;46044/22;47704/22) — European Court of Human Rights (HUDOC)",
+  "short_title": "CASE OF BOGOMOLOV AND OTHERS v. RUSSIA (9856/16;41138...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "echr-001-245866",
+  "stage": "judgment_final",
+  "stage_label": "European Court of Human Rights (HUDOC) (echr-001-245866)",
+  "published_date": "2025-11-13",
+  "in_force_date": "2025-11-13",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "European Court of Human Rights (HUDOC)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://hudoc.echr.coe.int/eng?i=001-245866",
+  "summary": "ECHR judgment involving respondent state RUS. Auto-discovered via European Court of Human Rights (HUDOC) and HTTP-verified by SovDash Case Law Engine.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "7614afe7cc0ac295b925f9cb936cf0de387ee11b6034d883bda95ce6c0b29422",
+    "final_url": "https://hudoc.echr.coe.int/eng?i=001-245866",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:54Z",
+    "sha256_normalized_full_text": "37088e15e464be40d7fab8a539d6ab6778e6c4c87a090546a0f9baee68ecd607"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
