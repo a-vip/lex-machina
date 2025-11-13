@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "auto-eu-52025ip0278",
+  "path": "eu/auto/52025ip0278",
+  "jurisdiction": "eu",
+  "domain": "ai",
+  "title": "[Re: 32024R1689] P10_TA(2025)0278 – Gender Equality Strategy 2025 – European Parliament resolution of 13 November 2025 on the Gender Equality Strategy 2025 (2024/2125(INI))",
+  "short_title": "EU 52025IP0278",
+  "type": "delegated_regulation",
+  "celex": "52025IP0278",
+  "eli": null,
+  "document_symbol": "52025IP0278",
+  "stage": "auto_cellar_52025ip0278",
+  "stage_label": "Official EUR-Lex CELLAR (52025IP0278)",
+  "published_date": "2025-11-13",
+  "in_force_date": "2025-11-13",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "CJEU / European Union",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/c80239b6-3de5-11f1-814f-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R1689] P10_TA(2025)0278 – Gender Equality Strategy 2025 – European Parliament resolution of 13 November 2025 on the Gender Equality Strategy 2025 (2024/2125(INI))",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "966ce405feeccd7ddaf2947dd3475701bc27953d40f259df41998bd5303621de",
+    "final_url": "http://publications.europa.eu/resource/cellar/c80239b6-3de5-11f1-814f-01aa75ed71a1.0006.03/DOC_1",
+    "eli": null,
+    "celex": "52025IP0278",
+    "http_status": 200,
+    "http_etag": "\"Con-20260422065736000\"",
+    "bytes_fetched": 253826,
+    "fetched_utc": "2026-12-25T11:56:52Z",
+    "sha256_normalized_full_text": "e2ba4005b3d3b5e414a91ddd49cad028ab44a6c610fbe5e7dfc6c68db647fe9a"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
