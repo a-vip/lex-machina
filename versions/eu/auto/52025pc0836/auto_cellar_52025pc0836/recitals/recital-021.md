@@ -1,0 +1,9 @@
+# Recital (21)
+
+- **Instrument**: EU 52025PC0836
+- **Stage**: Official EUR-Lex CELLAR (52025PC0836) (`2025-11-19`)
+- **Akoma Ntoso eId**: `rct_21`
+- **Provenance Mode**: `full_primary_xhtml_akn`
+- **Author**: CJEU / European Union `<oj@publications.europa.eu>`
+
+(21) To provide sufficient time for providers of high-risk AI systems and to clarify applicable rules to the AI systems already placed on the market or put into service before the entry into application of relevant provision s of the Regulation (EU) 2024 /1689, it is appropriate to clarify the application of a grace period provided in Article 111(2) of that Regulation . The grace period , for the purpose of Article 111(2), should apply to a type and model of AI systems already placed in the market . This means that if at least one individual unit of the high-risk AI system has been lawfully placed on the market or put into service before the date specified in Article 111 (2) , other individual units of the same type and model of high-risk AI system are subject to the grace period provided in Article 111(2) and thus may continue to be placed on the market, made available or put into service on the Union market without any additional obligations, requirements or the need for additional certification, as long as the design of that high-risk AI system remains unchanged. For the purposes of application of the grace period provided in Article 111 (2) , the decisive factor is the date on which the first unit of that type and model of high-risk AI system was placed on the market or put into service on the Union market for the first time. Any significant change to the design of that AI system after the date specified in Article 111 (2) should trigger the obligation of the provider to comply fully with all relevant provisions of this Regulation applicable to high-risk AI systems, including the conformity assessment requirements.

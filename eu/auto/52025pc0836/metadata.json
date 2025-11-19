@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "auto-eu-52025pc0836",
+  "path": "eu/auto/52025pc0836",
+  "jurisdiction": "eu",
+  "domain": "ai",
+  "title": "[Re: 32024R1689] Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulations (EU) 2024/1689 and (EU) 2018/1139 as regards the simplification of the implementation of harmonised rules on a",
+  "short_title": "EU 52025PC0836",
+  "type": "delegated_regulation",
+  "celex": "52025PC0836",
+  "eli": null,
+  "document_symbol": "52025PC0836",
+  "stage": "auto_cellar_52025pc0836",
+  "stage_label": "Official EUR-Lex CELLAR (52025PC0836)",
+  "published_date": "2025-11-19",
+  "in_force_date": "2025-11-19",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "CJEU / European Union",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/c8c51d1a-c572-11f0-8da2-01aa75ed71a1.0001.03/DOC_1",
+  "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R1689] Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulations (EU) 2024/1689 and (EU) 2018/1139 as regards the simplification of the",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "fde2732cba2a925d18ee778e6a18e5d42ace878270bfddeb3d2b371a696f0a5b",
+    "final_url": "http://publications.europa.eu/resource/cellar/c8c51d1a-c572-11f0-8da2-01aa75ed71a1.0001.03/DOC_1",
+    "eli": null,
+    "celex": "52025PC0836",
+    "http_status": 200,
+    "http_etag": "W/\"Con-20251119190916000\"",
+    "bytes_fetched": 382362,
+    "fetched_utc": "2026-12-25T11:56:53Z",
+    "sha256_normalized_full_text": "24ee56be07fa3bd6388309fb014ce827341022d5606c04e334b522101bacf625"
+  },
+  "counts": {
+    "recitals": 26,
+    "articles": 3,
+    "annexes": 0
+  }
+}
