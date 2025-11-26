@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "auto-eu-52025ip0299",
+  "path": "eu/auto/52025ip0299",
+  "jurisdiction": "eu",
+  "domain": "ai",
+  "title": "[Re: 32024R1689] P10_TA(2025)0299 – Protection of minors online – European Parliament resolution of 26 November 2025 on the protection of minors online (2025/2060(INI))",
+  "short_title": "EU 52025IP0299",
+  "type": "delegated_regulation",
+  "celex": "52025IP0299",
+  "eli": null,
+  "document_symbol": "52025IP0299",
+  "stage": "auto_cellar_52025ip0299",
+  "stage_label": "Official EUR-Lex CELLAR (52025IP0299)",
+  "published_date": "2025-11-26",
+  "in_force_date": "2025-11-26",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "CJEU / European Union",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/7b2a3e7a-3f77-11f1-8095-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R1689] P10_TA(2025)0299 – Protection of minors online – European Parliament resolution of 26 November 2025 on the protection of minors online (2025/2060(INI))",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "f33e72b8fb31d5b094aaaccdc5ff4ef5ed4b56e3a9eff661aa7aeb2b114a0ef0",
+    "final_url": "http://publications.europa.eu/resource/cellar/7b2a3e7a-3f77-11f1-8095-01aa75ed71a1.0006.03/DOC_1",
+    "eli": null,
+    "celex": "52025IP0299",
+    "http_status": 200,
+    "http_etag": "\"Con-20260424034843000\"",
+    "bytes_fetched": 132919,
+    "fetched_utc": "2026-12-23T12:00:35Z",
+    "sha256_normalized_full_text": "b0e918d516e4216aa82760bd130f99dde5b0da2c3c9be4438352d3fc4f8d236b"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
