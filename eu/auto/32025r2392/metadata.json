@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "auto-eu-32025r2392",
+  "path": "eu/auto/32025r2392",
+  "jurisdiction": "eu",
+  "domain": "cyber",
+  "title": "[Re: 32024R2847] Commission Implementing Regulation (EU) 2025/2392 of 28 November 2025 on the technical description of the categories of important and critical products with digital elements pursuant to Regulation (EU) 2",
+  "short_title": "EU 32025R2392",
+  "type": "delegated_regulation",
+  "celex": "32025R2392",
+  "eli": null,
+  "document_symbol": "32025R2392",
+  "stage": "auto_cellar_32025r2392",
+  "stage_label": "Official EUR-Lex CELLAR (32025R2392)",
+  "published_date": "2025-11-28",
+  "in_force_date": "2025-11-28",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "CJEU / European Union",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/2d4a6388-ce5f-11f0-8da2-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R2847] Commission Implementing Regulation (EU) 2025/2392 of 28 November 2025 on the technical description of the categories of important and critical products with digita",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "8dd48c7990527289ea46b5bd2f3c4dbbac95a89d99de2f3aa5388c3bc9398e0e",
+    "final_url": "http://publications.europa.eu/resource/cellar/2d4a6388-ce5f-11f0-8da2-01aa75ed71a1.0006.03/DOC_1",
+    "eli": null,
+    "celex": "32025R2392",
+    "http_status": 200,
+    "http_etag": "\"Con-20251201040218000\"",
+    "bytes_fetched": 78082,
+    "fetched_utc": "2026-12-23T12:00:36Z",
+    "sha256_normalized_full_text": "b5a798d16fc4484831864be7b1d35176f6fa9aa8a5619f4c19a7bdad582428fd"
+  },
+  "counts": {
+    "recitals": 9,
+    "articles": 3,
+    "annexes": 2
+  }
+}
