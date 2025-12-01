@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-tw-ai-privacy",
+  "path": "national/tw/ai-and-privacy",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Taiwan Artificial Intelligence Basic Act & Personal Data Protection Act (PDPA / PDPC Reform)",
+  "short_title": "Taiwan AI Basic Act & PDPA",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Taiwan AI Basic Act & PDPA",
+  "stage": "taiwan_ai_pdpa_2025",
+  "stage_label": "Taiwan AI Basic Act & PDPA Independent PDPC Reform",
+  "published_date": "2025-12-01",
+  "in_force_date": "2025-12-01",
+  "status": "in_force_phased",
+  "institutional_author": {
+    "name": "Taiwan NSTC / Legislative Yuan",
+    "email": "nstc@nstc.gov.tw"
+  },
+  "source_url": "https://www.nstc.gov.tw/",
+  "summary": "Taiwan's 7-principle risk-based AI Basic Act alongside PDPA reforms establishing an independent Personal Data Protection Commission and raised breach penalties up to NTD 15M.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "017e7f81018ff8140f6d2305a9853165c79edf450425d526953f9ae81d7b3383",
+    "final_url": "https://www.nstc.gov.tw/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "b8c2bf69fd35cac1a22705fbf1875228e5850f0d1fdf741a31a6d67a76737bfd"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
