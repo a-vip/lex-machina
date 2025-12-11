@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-auto-echr-001-247453",
+  "path": "caselaw/eu/auto-echr-001-247453",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "CASE OF POKATILOV AND OTHERS v. RUSSIA (22224/21;24703/21;33779/21;35148/21;38189/21;41146/21;45061/21;45857/21;49611/21;50886/21;51784/21;52295/21;55132/21;58745/21;59686/21;5697/22;14014/22;14344/22;21710/22;24310/22;24618/22) — European Court of Human Rights (HUDOC)",
+  "short_title": "CASE OF POKATILOV AND OTHERS v. RUSSIA (22224/21;2470...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "echr-001-247453",
+  "stage": "judgment_final",
+  "stage_label": "European Court of Human Rights (HUDOC) (echr-001-247453)",
+  "published_date": "2025-12-11",
+  "in_force_date": "2025-12-11",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "European Court of Human Rights (HUDOC)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://hudoc.echr.coe.int/eng?i=001-247453",
+  "summary": "ECHR judgment involving respondent state RUS. Auto-discovered via European Court of Human Rights (HUDOC) and HTTP-verified by SovDash Case Law Engine.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "a7009f50e39f55052763048019ebba02e1e5590847d0fcf2a2168be55ab4f771",
+    "final_url": "https://hudoc.echr.coe.int/eng?i=001-247453",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:54Z",
+    "sha256_normalized_full_text": "19cb6905f654ad59b95e3631d16bac6798fa1ac03b17b2c38777746451d6f830"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
