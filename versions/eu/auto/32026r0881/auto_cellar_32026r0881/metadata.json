@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "auto-eu-32026r0881",
+  "path": "eu/auto/32026r0881",
+  "jurisdiction": "eu",
+  "domain": "cyber",
+  "title": "[Re: 32024R2847] Commission Delegated Regulation (EU) 2026/881 of 11 December 2025 supplementing Regulation (EU) 2024/2847 of the European Parliament and of the Council by specifying the terms and conditions for applying",
+  "short_title": "EU 32026R0881",
+  "type": "delegated_regulation",
+  "celex": "32026R0881",
+  "eli": null,
+  "document_symbol": "32026R0881",
+  "stage": "auto_cellar_32026r0881",
+  "stage_label": "Official EUR-Lex CELLAR (32026R0881)",
+  "published_date": "2025-12-11",
+  "in_force_date": "2025-12-11",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "CJEU / European Union",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/e117d914-3c51-11f1-814f-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R2847] Commission Delegated Regulation (EU) 2026/881 of 11 December 2025 supplementing Regulation (EU) 2024/2847 of the European Parliament and of the Council by specifyi",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "87e373481fb6df59f6634f6e9613a58b26d1617ac603c9f1df8258525911c0a9",
+    "final_url": "http://publications.europa.eu/resource/cellar/e117d914-3c51-11f1-814f-01aa75ed71a1.0006.03/DOC_1",
+    "eli": null,
+    "celex": "32026R0881",
+    "http_status": 200,
+    "http_etag": "\"Con-20260420025601000\"",
+    "bytes_fetched": 29368,
+    "fetched_utc": "2026-12-23T12:00:37Z",
+    "sha256_normalized_full_text": "ba49351dec809f6870ac7a0007121acc119833521e15c6a49dde25357b6aa741"
+  },
+  "counts": {
+    "recitals": 9,
+    "articles": 6,
+    "annexes": 0
+  }
+}
