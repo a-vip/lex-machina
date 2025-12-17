@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "auto-eu-52025ip0337",
+  "path": "eu/auto/52025ip0337",
+  "jurisdiction": "eu",
+  "domain": "ai",
+  "title": "[Re: 32024R1689] P10_TA(2025)0337 – Digitalisation, artificial intelligence and algorithmic management in the workplace – shaping the future of work – European Parliament resolution of 17 December 2025 with recommendatio",
+  "short_title": "EU 52025IP0337",
+  "type": "delegated_regulation",
+  "celex": "52025IP0337",
+  "eli": null,
+  "document_symbol": "52025IP0337",
+  "stage": "auto_cellar_52025ip0337",
+  "stage_label": "Official EUR-Lex CELLAR (52025IP0337)",
+  "published_date": "2025-12-17",
+  "in_force_date": "2025-12-17",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "CJEU / European Union",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/0bf089e6-48e5-11f1-8095-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R1689] P10_TA(2025)0337 – Digitalisation, artificial intelligence and algorithmic management in the workplace – shaping the future of work – European Parliament resolutio",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "cd2292742b50336c5f12ad5ffe0591da15845c0259d7e85fb1cdaf7909a2e94f",
+    "final_url": "http://publications.europa.eu/resource/cellar/0bf089e6-48e5-11f1-8095-01aa75ed71a1.0006.03/DOC_1",
+    "eli": null,
+    "celex": "52025IP0337",
+    "http_status": 200,
+    "http_etag": "\"Con-20260506054935000\"",
+    "bytes_fetched": 121374,
+    "fetched_utc": "2026-12-23T12:00:38Z",
+    "sha256_normalized_full_text": "de13cf7eb33903e36ecfa2e6072f409d67be59759dad332c3e75dacfbd546281"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
