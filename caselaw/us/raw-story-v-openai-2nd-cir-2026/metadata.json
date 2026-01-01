@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-us-raw-story-2nd-cir-2026",
+  "path": "caselaw/us/raw-story-v-openai-2nd-cir-2026",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "Raw Story Media, Inc. & AlterNet Media, Inc. v. OpenAI, Inc. (U.S. 2nd Cir. — Vacated Dismissal & Revived DMCA § 1202(b) Claims)",
+  "short_title": "Raw Story v. OpenAI (2nd Cir. DMCA)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "2d Cir. Raw Story v. OpenAI",
+  "stage": "2nd_cir_vacatur_remand",
+  "stage_label": "U.S. Second Circuit Vacatur & Remand",
+  "published_date": "2026-01-01",
+  "in_force_date": "2026-01-01",
+  "status": "vacated_remanded",
+  "institutional_author": {
+    "name": "U.S. Court of Appeals for the Second Circuit",
+    "email": "ca2@ca2.uscourts.gov"
+  },
+  "source_url": "https://www.ca2.uscourts.gov/",
+  "summary": "Second Circuit vacated SDNY dismissal, holding publishers plausibly pleaded Article III standing and DMCA § 1202(b) CMI-stripping claims tied to training data.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "4dffc3dafe3d2a987a28eed46a577ba707c4257d92bb879c566c9dc9b6a9c248",
+    "final_url": "https://www.ca2.uscourts.gov/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:54Z",
+    "sha256_normalized_full_text": "6e292519a34d04e9d22a854d99a68f2b88e5a55383b85af6818d0af8e59a4dbf"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
