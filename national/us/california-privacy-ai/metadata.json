@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-us-california-privacy-ai",
+  "path": "national/us/california-privacy-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "California CCPA / CPRA, CPPA Automated Decisionmaking Technology (ADMT) Rules, SB 53 (TFAIA) & AB 2013",
+  "short_title": "California CCPA/CPRA, ADMT & SB 53 TFAIA",
+  "type": "subnational_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Cal. Civ. Code 1798.100 & SB 53 / AB 2013",
+  "stage": "ca_ccpa_cpra_admt_2025",
+  "stage_label": "California CCPA/CPRA, CPPA ADMT Rules & SB 53 / AB 2013",
+  "published_date": "2026-01-01",
+  "in_force_date": "2026-01-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "California Legislature & CPPA",
+    "email": "cppa@ca.gov"
+  },
+  "source_url": "https://cppa.ca.gov/regulations/",
+  "summary": "Flagship US state data-privacy & frontier AI safety regime covering CPPA ADMT opt-out/risk-assessment rules, SB 53 CalOES incident reporting & lab whistleblower protections, and AB 2013 training data summaries.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "e4bff9407094e6df485ae227f50372530d71725628274e1d016ca87166a5e340",
+    "final_url": "https://cppa.ca.gov/regulations/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "d62996d0912acaa31a64c339ecc36bc8d0eb6d4955aad5df33bf1bf1ac7277db"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
