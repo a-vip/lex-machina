@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "dk-deepfake-copyright-act",
+  "path": "national/dk/deepfake-copyright-act",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Denmark Copyright Act Amendment — Digital Likeness, Face & Voice Deepfake Neighboring Rights (2025–2026)",
+  "short_title": "Denmark Deepfake Copyright Amendment",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Danish Copyright Act (Deepfake Amend. 2025/2026)",
+  "stage": "dk_copyright_deepfake_2025_2026",
+  "stage_label": "Danish Parliament Amendment Extending IP Protection to Likeness & Voice",
+  "published_date": "2026-01-01",
+  "in_force_date": "2026-01-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Folketinget / Danish Ministry of Culture",
+    "email": "kum@kum.dk"
+  },
+  "source_url": "https://kum.dk/english",
+  "summary": "Pioneering IP amendment granting individuals neighboring/copyright rights over realistic AI imitations of their face, body, and voice.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "d4cd939b7b7010eb7ef77687de590c01eb5f0b53c6cad0abefba2703db6776eb",
+    "final_url": "https://kum.dk/english",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:54Z",
+    "sha256_normalized_full_text": "5ffb673efd374ec81d6b4706154f99179e8d39d7c40db7a947a9b2338500ef08"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
