@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-vn-ai-data",
+  "path": "national/vn/ai-and-data-law",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Vietnam Law on Artificial Intelligence (Law No. 134/2025/QH15), Digital Technology Industry Law & Personal Data Protection Law",
+  "short_title": "Vietnam AI Law (134/2025) & PDP Law",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Vietnam Law 134/2025 & PDP Law 2025",
+  "stage": "vietnam_ai_law_2025_2026",
+  "stage_label": "English Statutory Analysis: Vietnam AI Law 134/2025 & PDP Law/Decree 13",
+  "published_date": "2026-01-01",
+  "in_force_date": "2026-01-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "National Assembly of Vietnam / MPS",
+    "email": "mps@vietnam.gov.vn"
+  },
+  "source_url": "https://static3.luatvietnam.vn/uploaded/others/2025/12/25/luat-134-2025-qh15_2512152052.pdf",
+  "summary": "Structured English statutory brief of Vietnam's comprehensive AI Law, Digital Technology Industry Law, and Personal Data Protection Law / Decree 13 DPIA & TIA filing duties.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "875ad88b8e6b81aef96137c34170a8f7e916445b43529a130b8405722d682546",
+    "final_url": "https://static3.luatvietnam.vn/uploaded/others/2025/12/25/luat-134-2025-qh15_2512152052.pdf",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "1c76d0aa7377e855f5cc7ac0a3ddf563894306e72acb3785d05ec0988ad1e92c"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
