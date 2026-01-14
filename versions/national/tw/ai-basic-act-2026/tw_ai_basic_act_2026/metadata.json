@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "tw-ai-basic-act-2026",
+  "path": "national/tw/ai-basic-act-2026",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Taiwan Artificial Intelligence Basic Act (Passed Dec 23, 2025; Effective Jan 14, 2026)",
+  "short_title": "Taiwan AI Basic Act (2026)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Taiwan AI Basic Act (2026)",
+  "stage": "tw_ai_basic_act_2026",
+  "stage_label": "Promulgated AI Basic Act (Effective Jan 14, 2026)",
+  "published_date": "2026-01-14",
+  "in_force_date": "2026-01-14",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Legislative Yuan / MODA / NSTC",
+    "email": "service@moda.gov.tw"
+  },
+  "source_url": "https://moda.gov.tw/en/",
+  "summary": "Taiwan's enacted framework AI statute establishing seven core principles, MODA/NSTC risk classification, and a 2-year sectoral rulemaking mandate.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "9fe035aaa435119942c5607352db27d0edcbb0333c34cfef5c42e01ad6ffbf3f",
+    "final_url": "https://moda.gov.tw/en/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "d4b7f68dc249140a40b9e606bfdd7afdb613537958605b397d8ad4d5a9d33fab"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 3,
+    "annexes": 0
+  }
+}
