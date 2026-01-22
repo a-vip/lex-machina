@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "pe-ai-decree-115-2025",
+  "path": "national/pe/ai-decree-115-2025",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Peru Supreme Decree No. 115-2025-PCM (Regulating AI Law No. 31814, Eff. Jan 22, 2026) & Criminal AI Law No. 32314/2025",
+  "short_title": "Peru DS 115-2025-PCM & Law 32314 (AI)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "DS 115-2025-PCM / Law 32314",
+  "stage": "ds_115_2025_law_32314",
+  "stage_label": "DS No. 115-2025-PCM (Eff. Jan 22, 2026) & Law No. 32314 (Apr 2025)",
+  "published_date": "2026-01-22",
+  "in_force_date": "2026-01-22",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "Presidency of the Council of Ministers (Peru)",
+    "email": "sgtd@pcm.gob.pe"
+  },
+  "source_url": "https://www.gob.pe/pcm",
+  "summary": "Operationalizing regulations for Peru's risk-based AI Law 31814 plus criminal aggravation and deepfake fraud/defamation/CSAM offenses under Law 32314.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "cb41d0e723b868dc68539d246f300a3dc0da313dbd650624a306711febb8a270",
+    "final_url": "https://www.gob.pe/pcm",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "d514895c7a8149845c4cb04a5944de9891993a5af2941804fb8c54870b308a59"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 3,
+    "annexes": 0
+  }
+}
