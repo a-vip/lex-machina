@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "auto-eu-52026ip0022",
+  "path": "eu/auto/52026ip0022",
+  "jurisdiction": "eu",
+  "domain": "cyber",
+  "title": "[Re: 32022L2555] P10_TA(2026)0022 – European technological sovereignty and digital infrastructure – European Parliament resolution of 22 January 2026 on European technological sovereignty and digital infrastructure (2025",
+  "short_title": "EU 52026IP0022",
+  "type": "delegated_regulation",
+  "celex": "52026IP0022",
+  "eli": null,
+  "document_symbol": "52026IP0022",
+  "stage": "auto_cellar_52026ip0022",
+  "stage_label": "Official EUR-Lex CELLAR (52026IP0022)",
+  "published_date": "2026-01-22",
+  "in_force_date": "2026-01-22",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "CJEU / European Union",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/d4f4259d-9066-11f1-9262-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32022L2555] P10_TA(2026)0022 – European technological sovereignty and digital infrastructure – European Parliament resolution of 22 January 2026 on European technological sove",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "dffb50a424bdd325f79e134e5a2f1ce39200a6a4a76e3da61009eea67a774bda",
+    "final_url": "http://publications.europa.eu/resource/cellar/d4f4259d-9066-11f1-9262-01aa75ed71a1.0006.03/DOC_1",
+    "eli": null,
+    "celex": "52026IP0022",
+    "http_status": 200,
+    "http_etag": "\"Con-20260805054638000\"",
+    "bytes_fetched": 184097,
+    "fetched_utc": "2026-12-22T21:55:14Z",
+    "sha256_normalized_full_text": "aac446cad7805eae8c021bd6a01df1bb0ba0428db599b34e51a9e16079a9fe99"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
