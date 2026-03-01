@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "vn-ai-law-134-2025",
+  "path": "national/vn/ai-law-134-2025",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Vietnam Law on Artificial Intelligence No. 134/2025/QH15 (Eff. Mar 1, 2026) & Law on Digital Technology Industry No. 71/2025/QH15",
+  "short_title": "Vietnam AI Law 134/2025 & DTI Law 71/2025",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Law 134/2025/QH15 & 71/2025/QH15",
+  "stage": "vn_ai_134_dti_71_2025",
+  "stage_label": "Law No. 71/2025/QH15 (June 2025) & AI Law No. 134/2025/QH15 (Eff. Mar 1, 2026)",
+  "published_date": "2026-03-01",
+  "in_force_date": "2026-03-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "National Assembly of Vietnam",
+    "email": "info@quochoi.vn"
+  },
+  "source_url": "https://english.luatvietnam.vn/",
+  "summary": "Vietnam's dual-pillar digital statute framework regulating AI developers, providers, deployers, and business users alongside digital assets and semiconductors.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "17a1554e1a83d09f54a8d6253d6155d29b23e18f424a9a4d048829d582b0741a",
+    "final_url": "https://english.luatvietnam.vn/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "f727c761d7ddf123f5454f9500b2b5f0f66f5405d0aa5129487a521f1b50ae28"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 4,
+    "annexes": 0
+  }
+}
