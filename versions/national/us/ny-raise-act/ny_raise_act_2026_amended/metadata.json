@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "us-ny-raise-act",
+  "path": "national/us/ny-raise-act",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "New York Responsible AI Safety and Education (RAISE) Act (Enacted late 2025, Amended Mar 2026 — Effective Jan 1, 2027)",
+  "short_title": "New York RAISE Act (Frontier AI Safety)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "NY RAISE Act (2025/2026 ch. amends.)",
+  "stage": "ny_raise_act_2026_amended",
+  "stage_label": "Enacted RAISE Act with March 2026 Chapter Amendments",
+  "published_date": "2026-03-15",
+  "in_force_date": "2027-01-01",
+  "status": "passed",
+  "institutional_author": {
+    "name": "New York State Legislature / Governor",
+    "email": "legislation@ny.gov"
+  },
+  "source_url": "https://www.nysenate.gov/legislation/bills",
+  "summary": "Frontier AI developer safety statute (>10^26 FLOPs) with NY DFS oversight, 72h/24h incident reporting, and NY AG civil penalties effective Jan 1, 2027.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "49df2f924585cd2cf66271578a4db0b0438c6fed723d16a6e500d2033f51f984",
+    "final_url": "https://www.nysenate.gov/legislation/bills",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "6d26ae11d51a309eefb3c28044cb3cf65ea9c1f634c4659ddf42a2b3013b8700"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 4,
+    "annexes": 0
+  }
+}
