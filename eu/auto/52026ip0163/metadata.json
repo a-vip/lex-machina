@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "auto-eu-52026ip0163",
+  "path": "eu/auto/52026ip0163",
+  "jurisdiction": "eu",
+  "domain": "ai",
+  "title": "[Re: 32024R1689] P10_TA(2026)0163 – The need for targeted criminal provisions and platforms’ responsibility to effectively address cyberbullying and online harassment – European Parliament resolution of 30 April 2026 on ",
+  "short_title": "EU 52026IP0163",
+  "type": "delegated_regulation",
+  "celex": "52026IP0163",
+  "eli": null,
+  "document_symbol": "52026IP0163",
+  "stage": "auto_cellar_52026ip0163",
+  "stage_label": "Official EUR-Lex CELLAR (52026IP0163)",
+  "published_date": "2026-04-30",
+  "in_force_date": "2026-04-30",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "CJEU / European Union",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/8e976c87-e7d3-11f1-b745-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R1689] P10_TA(2026)0163 – The need for targeted criminal provisions and platforms’ responsibility to effectively address cyberbullying and online harassment – European Pa",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "64f38ae3ae301f368c01119993910e527c713627783cf60896fd0dd602d2ef97",
+    "final_url": "http://publications.europa.eu/resource/cellar/8e976c87-e7d3-11f1-b745-01aa75ed71a1.0006.03/DOC_1",
+    "eli": null,
+    "celex": "52026IP0163",
+    "http_status": 200,
+    "http_etag": "\"Con-20261124080739000\"",
+    "bytes_fetched": 45851,
+    "fetched_utc": "2026-12-22T21:55:16Z",
+    "sha256_normalized_full_text": "4ebd4b80a16d06d5e39664a4df777e7fdfb449e2fec514ef24d84605be010bd0"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
