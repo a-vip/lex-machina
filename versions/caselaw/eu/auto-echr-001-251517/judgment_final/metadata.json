@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-auto-echr-001-251517",
+  "path": "caselaw/eu/auto-echr-001-251517",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "MINTEH v. FRANCE (23624/20) — European Court of Human Rights (HUDOC)",
+  "short_title": "MINTEH v. FRANCE (23624/20)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "echr-001-251517",
+  "stage": "judgment_final",
+  "stage_label": "European Court of Human Rights (HUDOC) (echr-001-251517)",
+  "published_date": "2026-05-19",
+  "in_force_date": "2026-05-19",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "European Court of Human Rights (HUDOC)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://hudoc.echr.coe.int/eng?i=001-251517",
+  "summary": "ECHR judgment involving respondent state FRA. Auto-discovered via European Court of Human Rights (HUDOC) and HTTP-verified by SovDash Case Law Engine.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "636e0686a87488a89270bcd1954b18da927b97b5ce134c7bc9ed24e18928a7fb",
+    "final_url": "https://hudoc.echr.coe.int/eng?i=001-251517",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-18T11:04:07Z",
+    "sha256_normalized_full_text": "0011f6658b30bd2a25a3cc6b6c8254d5e975712a4cfbe2cdb52b6cf00ee47b55"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
