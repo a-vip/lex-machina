@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "auto-eu-52026ip0183",
+  "path": "eu/auto/52026ip0183",
+  "jurisdiction": "eu",
+  "domain": "ai",
+  "title": "[Re: 32024R1689] P10_TA(2026)0183 – Opportunities and challenges presented by a comprehensive artificial intelligence strategy for EU trade – European Parliament resolution of 20 May 2026 on opportunities and challenges ",
+  "short_title": "EU 52026IP0183",
+  "type": "delegated_regulation",
+  "celex": "52026IP0183",
+  "eli": null,
+  "document_symbol": "52026IP0183",
+  "stage": "auto_cellar_52026ip0183",
+  "stage_label": "Official EUR-Lex CELLAR (52026IP0183)",
+  "published_date": "2026-05-20",
+  "in_force_date": "2026-05-20",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "CJEU / European Union",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/6e0d5c95-ed28-11f1-b745-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R1689] P10_TA(2026)0183 – Opportunities and challenges presented by a comprehensive artificial intelligence strategy for EU trade – European Parliament resolution of 20 M",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "b51eaeac23a1dc32da3e43e8e5bff114855dd6d92bf1efcefed835ad07f86da5",
+    "final_url": "http://publications.europa.eu/resource/cellar/6e0d5c95-ed28-11f1-b745-01aa75ed71a1.0006.03/DOC_1",
+    "eli": null,
+    "celex": "52026IP0183",
+    "http_status": 200,
+    "http_etag": "\"Con-20261201031318000\"",
+    "bytes_fetched": 62772,
+    "fetched_utc": "2026-12-22T21:55:17Z",
+    "sha256_normalized_full_text": "c48feee874f0c1bcc5c1119855e58348bd95418b474e3d20f0bb7cce35a1cff4"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
