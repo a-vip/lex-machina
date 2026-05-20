@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "auto-eu-52026dc0234",
+  "path": "eu/auto/52026dc0234",
+  "jurisdiction": "eu",
+  "domain": "ai",
+  "title": "[Re: 32024R1689] REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL REPORT ADOPTED PURSUANT TO ARTICLE 112(1) OF REGULATION (EU) 2024/1689 ON THE NEED TO REVIEW THE LIST OF PROHIBITED AI PRACTICES AND ",
+  "short_title": "EU 52026DC0234",
+  "type": "delegated_regulation",
+  "celex": "52026DC0234",
+  "eli": null,
+  "document_symbol": "52026DC0234",
+  "stage": "auto_cellar_52026dc0234",
+  "stage_label": "Official EUR-Lex CELLAR (52026DC0234)",
+  "published_date": "2026-05-20",
+  "in_force_date": "2026-05-20",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "CJEU / European Union",
+    "email": "oj@publications.europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/97d86437-5425-11f1-b3e2-01aa75ed71a1.0005.03/DOC_1",
+  "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R1689] REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL REPORT ADOPTED PURSUANT TO ARTICLE 112(1) OF REGULATION (EU) 2024/1689 ON THE NEED TO REVIEW ",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "dc007448ab9a96f269c3c6a13fb1990563ae4748d6d6dd107fb30ef622e0b63a",
+    "final_url": "http://publications.europa.eu/resource/cellar/97d86437-5425-11f1-b3e2-01aa75ed71a1.0005.03/DOC_1",
+    "eli": null,
+    "celex": "52026DC0234",
+    "http_status": 200,
+    "http_etag": "W/\"Con-20260520102700000\"",
+    "bytes_fetched": 127326,
+    "fetched_utc": "2026-12-22T21:55:16Z",
+    "sha256_normalized_full_text": "1535c43eeacc6907607aecae11065bd049abc13a9005a8e8a31a538143bfbd5c"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
