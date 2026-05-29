@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-auto-echr-003-8548847-12145859",
+  "path": "caselaw/eu/auto-echr-003-8548847-12145859",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Helga Pedersen Moot Court Competition - 14th edition - Grand Final (ECHR) — European Court of Human Rights (HUDOC)",
+  "short_title": "Helga Pedersen Moot Court Competition - 14th edition ...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "echr-003-8548847-12145859",
+  "stage": "judgment_final",
+  "stage_label": "European Court of Human Rights (HUDOC) (echr-003-8548847-12145859)",
+  "published_date": "2026-05-29",
+  "in_force_date": "2026-05-29",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "European Court of Human Rights (HUDOC)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://hudoc.echr.coe.int/eng?i=003-8548847-12145859",
+  "summary": "ECHR judgment involving respondent state Council of Europe member. Auto-discovered via European Court of Human Rights (HUDOC) and HTTP-verified by SovDash Case Law Engine.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "9e49cb2a34fc7afecb0dd7f3d61b6828b5cb19f52a2dffcaa01fda27f0fb3207",
+    "final_url": "https://hudoc.echr.coe.int/eng?i=003-8548847-12145859",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "926f136a1ad679eee320fa1aefd08c8107af1f0e09a2298cfaf12715120a6656"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
