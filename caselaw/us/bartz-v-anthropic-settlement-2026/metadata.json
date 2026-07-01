@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-us-bartz-settlement-2026",
+  "path": "caselaw/us/bartz-v-anthropic-settlement-2026",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "Bartz v. Anthropic PBC (N.D. Cal., June 2025 Alsup Order & July 2026 $1.5B Final Settlement Approval)",
+  "short_title": "Bartz v. Anthropic ($1.5B Settlement 2026)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "N.D. Cal. Bartz v. Anthropic ($1.5B)",
+  "stage": "bartz_final_approval_2026",
+  "stage_label": "Final Approval of $1.5B Class Settlement (July 2026)",
+  "published_date": "2026-07-01",
+  "in_force_date": "2026-07-01",
+  "status": "settled",
+  "institutional_author": {
+    "name": "U.S. District Court N.D. Cal. (Judges Alsup / Martínez-Olguín)",
+    "email": "cand@cand.uscourts.gov"
+  },
+  "source_url": "https://www.cand.uscourts.gov/",
+  "summary": "Bifurcated fair-use order plus final July 2026 approval of $1.5 billion copyright class settlement—largest in US history—and destruction of pirated files.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "af8e2d49840aa59186d29fd1e3325bd1d89e327e39acbebb06322009f5df3d77",
+    "final_url": "https://www.cand.uscourts.gov/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "536f9532ccc2cbfe675c6b5059690ed0343c0991d057987399b0f300eaea1348"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
