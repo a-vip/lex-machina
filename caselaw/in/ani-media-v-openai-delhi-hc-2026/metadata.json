@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-in-ani-openai-2026",
+  "path": "caselaw/in/ani-media-v-openai-delhi-hc-2026",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "ANI Media Pvt. Ltd. v. OpenAI (Delhi High Court, July 24, 2026 — Public-Interest Fair Dealing; Division Bench Appeal Pending)",
+  "short_title": "ANI Media v. OpenAI (Delhi HC 2026)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Del. HC (July 24, 2026) — ANI v. OpenAI",
+  "stage": "delhi_hc_interim_2026_07_24",
+  "stage_label": "Delhi High Court Single-Judge Order (July 24, 2026)",
+  "published_date": "2026-07-24",
+  "in_force_date": "2026-07-24",
+  "status": "pending_appeal",
+  "institutional_author": {
+    "name": "High Court of Delhi",
+    "email": "delhihighcourt@nic.in"
+  },
+  "source_url": "https://delhihighcourt.nic.in/",
+  "summary": "India's first major LLM copyright order dismissing interim injunction under expanded public-interest fair dealing; Division Bench appeal scheduled into 2027.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "8f15a331c7a59511463b9382b84892e31b3f66228b1d4ca443ff235f118e0ca5",
+    "final_url": "https://delhihighcourt.nic.in/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "133bdcb37161d4a43378ba6352549a4cc626cea3e3884386daffe44b5d95e434"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
