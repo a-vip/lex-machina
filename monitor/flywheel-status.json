@@ -1,0 +1,11 @@
+{
+  "schema_version": "3.1.0",
+  "updated_utc": "2026-12-03T03:54:50Z",
+  "benchmark_cases_total": 150,
+  "flywheel_regressions_active": 0,
+  "verified_failures_logged": 0,
+  "new_failures_this_run": 0,
+  "candidate_regressions_synthesized": 0,
+  "safety_gate": "STRICT_VERIFIED_PR_ONLY_NO_UNVETTED_AUTOMERGE",
+  "recent_failures": []
+}
