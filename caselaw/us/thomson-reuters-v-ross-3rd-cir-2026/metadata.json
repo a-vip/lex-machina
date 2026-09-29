@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-us-ross-3rd-cir-2026",
+  "path": "caselaw/us/thomson-reuters-v-ross-3rd-cir-2026",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "Thomson Reuters Enterprise Centre GmbH v. Ross Intelligence Inc. (U.S. 3rd Cir., Sept 29, 2026 — First Federal Appellate AI Training Ruling)",
+  "short_title": "Thomson Reuters v. Ross (3rd Cir. 2026)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "3d Cir. (Sept 29, 2026)",
+  "stage": "3rd_cir_affirmed_2026_09_29",
+  "stage_label": "U.S. Court of Appeals for the Third Circuit Opinion (Sept 29, 2026)",
+  "published_date": "2026-09-29",
+  "in_force_date": "2026-09-29",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "U.S. Court of Appeals for the Third Circuit",
+    "email": "ca3@ca3.uscourts.gov"
+  },
+  "source_url": "https://www.ca3.uscourts.gov/",
+  "summary": "First US federal appellate ruling on AI training: unanimously affirmed Westlaw headnotes are copyrightable and intermediate AI training copying is NOT fair use.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "f358f06663a9304a586823322852b40033bed13c36306c72445140584b18c079",
+    "final_url": "https://www.ca3.uscourts.gov/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "79d4119e7fc51e74960b30224c8b3fa4bc201ae39f2f70fcdb94d6195aff5658"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
