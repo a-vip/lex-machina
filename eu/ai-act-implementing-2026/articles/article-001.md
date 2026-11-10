@@ -1,12 +1,12 @@
-# Article 1 — Subject matter and scope
+# Article 1 — Scope
 
 - **Instrument**: EU AI Act 2026 Implementing Acts & Guidelines
-- **Stage**: Commission Implementing Regulation (EU) 2026/1755 (`2026-07-20`)
-- **Document Symbol**: `OJ L, 2026/1755`
+- **Stage**: Commission Implementing Regulation (EU) 2026/2487 (`2026-11-10`)
+- **Document Symbol**: `OJ L, 2026/2487`
 - **Akoma Ntoso eId**: `art_1`
 - **Provenance Mode**: `full_primary_xhtml_akn`
 - **Institutional Author**: European Commission `<commission@europa.eu>`
 
-This Regulation lays down:
-(a) detailed arrangements and conditions for evaluations of general-purpose AI models, including the detailed arrangements for involving independent experts and the procedure for the selection thereof, pursuant to Article 92 of Regulation (EU) 2024/1689;
-(b) detailed arrangements and procedural safeguards for proceedings in view of the possible adoption of decisions pursuant to Article 101(1) of Regulation (EU) 2024/1689.
+1. This Regulation sets out common rules and detailed arrangements for the establishment, development, implementation, operation and supervision of all AI regulatory sandboxes established pursuant to Article 57 of Regulation (EU) 2024/1689.
+2. The rules set out in this Regulation shall fully apply to AI regulatory sandboxes established in accordance with Article 57(1), (2),
+(3) and (3a) of Regulation (EU) 2024/1689 and to the competent authorities referred therein.
