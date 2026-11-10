@@ -1,10 +1,10 @@
 # Recital (4)
 
 - **Instrument**: EU AI Act 2026 Implementing Acts & Guidelines
-- **Stage**: Commission Implementing Regulation (EU) 2026/1755 (`2026-07-20`)
+- **Stage**: Commission Implementing Regulation (EU) 2026/2487 (`2026-11-10`)
 - **Akoma Ntoso eId**: `rct_4`
 - **Provenance Mode**: `full_primary_xhtml_akn`
 - **Author**: European Commission `<commission@europa.eu>`
 
 (4)
-Article 41(2)(b) of the Charter of Fundamental Rights recognises the right of every person to have access to his or her file, while respecting the legitimate interests of confidentiality and of professional and business secrecy. While the addressee of preliminary findings should always obtain from the Commission the non-confidential versions of all documents mentioned in those findings, the Commission should be able to decide on a case-by-case basis on the appropriate procedure for granting further access to the file. When granting such access, the Commission should ensure the protection of business secrets and other confidential information. The Commission should be able to request persons that submit or have submitted information or documents in the course of proceedings to identify business secrets or other confidential information. The Commission should, before making this information available to the addressee of its preliminary findings, assess for each individual document whether, with view to an effective exercise of the right to be heard, the need to disclose is greater than the harm to the person who submitted the information or documents which might result from disclosure,
+Services provided in an AI regulatory sandbox typically constitute non-economic activities that include providing regulatory guidance, advice, and supervision by a competent authority of AI system development, testing and validation and support for conformity assessment as special supervisory and regulatory arrangement for regulatory compliance and regulatory learning purposes, to the extent they can be seen as an exercise of public powers. The AI regulatory sandbox must ensure transparent admission criteria and a fair process that focuses on regulatory challenges, time-limited participation, transparency and a wide dissemination of the outcomes for regulatory learning purposes and for the benefit of other participants, the wider (internal) market and the AI innovation ecosystem for trustworthy AI. This is without prejudice to State aid rules, as applicable, for activities and services of an economic nature by the AI regulatory sandbox (if any) provided to participants.
