@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "eu-ai-act-implementing-2026",
+  "path": "eu/ai-act-implementing-2026",
+  "jurisdiction": "eu",
+  "domain": "ai",
+  "title": "EU AI Act 2026 Implementing Regulations (EU) 2026/1755, (EU) 2026/2487 & Nov 2026 Commission Implementation Guidelines (52026XC06005)",
+  "short_title": "EU AI Act 2026 Implementing Acts & Guidelines",
+  "type": "implementing_regulation",
+  "celex": "52026XC06005",
+  "eli": null,
+  "document_symbol": "OJ C, 52026XC06005",
+  "stage": "commission_guidelines_nov_2026",
+  "stage_label": "Commission Guidelines on AI Act Implementation (C/2026/6005)",
+  "published_date": "2026-11-12",
+  "in_force_date": "2026-07-20",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "European Commission",
+    "email": "commission@europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/caabe0cd-de39-11f1-ba80-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Verbatim November 12, 2026 European Commission Communication issuing official Guidelines on implementation of the EU AI Act.",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "f7cc642dea2899326415216a8a8c819076f920ae3c0c65c321b22767aa16008c",
+    "final_url": "http://publications.europa.eu/resource/cellar/caabe0cd-de39-11f1-ba80-01aa75ed71a1.0006.03/DOC_1",
+    "eli": null,
+    "celex": "52026XC06005",
+    "http_status": 200,
+    "http_etag": "\"Con-20261112030450000\"",
+    "bytes_fetched": 396019,
+    "fetched_utc": "2026-12-07T11:23:44Z",
+    "sha256_normalized_full_text": "634eaf4d6b5edf646283c8d98eeaba4b005b70163e56c3959348a7f95d7c8959"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
