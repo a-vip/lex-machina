@@ -1,212 +1,402 @@
 # EU AI Act 2026 Implementing Regulations (EU) 2026/1755, (EU) 2026/2487 & Nov 2026 Commission Implementation Guidelines (52026XC06005)
 
-- **Stage**: Commission Implementing Regulation (EU) 2026/2487 (`implementing_reg_2026_2487`)
-- **Document Symbol**: `OJ L, 2026/2487`
-- **Date**: `2026-11-10`
+- **Stage**: Commission Guidelines on AI Act Implementation (C/2026/6005) (`commission_guidelines_nov_2026`)
+- **Document Symbol**: `OJ C, 52026XC06005`
+- **Date**: `2026-11-12`
 - **Institutional Author**: `European Commission <commission@europa.eu>`
 - **Provenance Mode**: `full_primary_xhtml_akn`
-- **Primary Source SHA-256**: `47e64702ddec788be822abf638cd195608d9a8b97f99f7c70b180711052ee0ba`
-- **Source URL**: http://publications.europa.eu/resource/cellar/e501019f-dd70-11f1-8501-01aa75ed71a1.0006.03/DOC_1
+- **Primary Source SHA-256**: `f7cc642dea2899326415216a8a8c819076f920ae3c0c65c321b22767aa16008c`
+- **Source URL**: http://publications.europa.eu/resource/cellar/caabe0cd-de39-11f1-ba80-01aa75ed71a1.0006.03/DOC_1
 
-> Verbatim November 2026 Commission Implementing Regulation adopted under Regulation (EU) 2024/1689 (EU AI Act).
-
-## Preamble & Recitals
-
-(1)
-In accordance with Regulation (EU) 2024/1689, AI regulatory sandboxes are intended to provide a controlled framework established by competent authorities to enable the development, training, validation and testing, including in real-world conditions, of innovative AI systems pursuant to a sandbox plan under regulatory supervision for a limited time before their placement on the market.
-
-(2)
-To avoid fragmentation across the Union, maximise the benefits of AI regulatory sandboxes for all, and guarantee the consistent implementation of Regulation (EU) 2024/1689, it is important to adopt common rules setting out the detailed arrangements regarding the establishment, development, implementation, operation and supervision of the AI regulatory sandboxes. Such rules should be in line with the objectives of the AI regulatory sandboxes and other relevant provisions set out in Regulation (EU) 2024/1689. These rules should also ensure coherence and complementarity with Union initiatives supporting data-driven innovation and with relevant Union sectoral frameworks governing the development and placing on the market of regulated products and systems.
-
-(3)
-AI regulatory sandboxes aim to enhance legal certainty for innovators and support them in achieving regulatory compliance with Regulation (EU) 2024/1689 and, as appropriate, other Union law, such as Regulation (EU) 2016/679 of the European Parliament and of the Council
-(
-2
-)
-, and Union product safety legislation. They should also promote responsible innovation and competitiveness and accelerate access of innovative AI systems to the Union market by removing barriers for small and medium enterprises (‘SMEs’), including start-ups. AI regulatory sandboxes play a key role in connecting innovators with competent authorities through a collaborative approach and in enhancing the competent authorities’ oversight and understanding of the opportunities, emerging risks and the impacts of AI use. Participation in AI regulatory sandboxes should focus on issues that may raise legal uncertainty for providers and prospective providers to innovate and experiment with AI in the Union.
-
-(4)
-Services provided in an AI regulatory sandbox typically constitute non-economic activities that include providing regulatory guidance, advice, and supervision by a competent authority of AI system development, testing and validation and support for conformity assessment as special supervisory and regulatory arrangement for regulatory compliance and regulatory learning purposes, to the extent they can be seen as an exercise of public powers. The AI regulatory sandbox must ensure transparent admission criteria and a fair process that focuses on regulatory challenges, time-limited participation, transparency and a wide dissemination of the outcomes for regulatory learning purposes and for the benefit of other participants, the wider (internal) market and the AI innovation ecosystem for trustworthy AI. This is without prejudice to State aid rules, as applicable, for activities and services of an economic nature by the AI regulatory sandbox (if any) provided to participants.
-
-(5)
-This Regulation lays down detailed rules as regards the establishment, development, implementation, operation and supervision of AI regulatory sandboxes by competent authorities pursuant to Article 57(1), (2),
-(3) and (3a) of Regulation (EU) 2024/1689. For reasons of uniform application and common interpretation concerning regulatory questions examined in the AI regulatory sandbox, as well as mutual recognition of the results, this Regulation should apply to all AI regulatory sandboxes under Regulation (EU) 2024/1689.
-
-(6)
-AI regulatory sandboxes should be widely available across the Union and enable broad and equal access to providers and prospective providers. Member States should have at least one AI regulatory sandbox at national level as required by Regulation (EU) 2024/1689. To that end, any provider or prospective provider within the scope of Regulation (EU) 2024/1689 should be able to apply and participate in the AI regulatory sandbox as long as the relevant conditions and procedures established in this Regulation are met. Such AI regulatory sandboxes should be established in the Member States by 2 August 2027. Piloting projects are also encouraged before competent authorities under Regulation (EU) 2024/1689 have been formally designated by the Member States. Joint AI regulatory sandboxes may be set up with competent authorities from other Member States for fulfilling the obligation of establishing an AI regulatory sandbox with an equivalent level of national coverage. Member States are encouraged to establish joint AI regulatory sandboxes facilitating cross-border collaboration, streamlining coordination, optimising resources and strengthening consistency in the implementation of Regulation (EU) 2024/1689. Joint AI regulatory sandboxes should be established through appropriate framework agreements, for example a memorandum of understanding. Additional AI regulatory sandboxes may also be established in specific sectors (including jointly with competent authorities of other Member States), at regional or local level, or at Union level. Sector-specific AI regulatory sandboxes may be established at different levels (regional or local, national or jointly) and can be particularly useful in industrial or public areas of particular strategic importance and in areas of notable regulatory implementation challenges that are in need of support, including in the public sector.
-
-(7)
-The European Data Protection Supervisor may establish an AI regulatory sandbox to support the responsible development, testing and use of AI systems provided by the EU institutions, bodies, offices and agencies. Additionally, the AI Office may establish an AI regulatory sandbox at Union level for AI systems covered by Article 75(1) of Regulation (EU) 2024/1689, which is to be implemented in close cooperation with relevant competent authorities.
-
-(8)
-It is important that the terms and conditions for the participation in an AI regulatory sandbox are made clear to the provider or prospective provider as early as possible in a transparent and non-discriminatory manner and agreed upon before entering the sandbox. These can be accepted with an electronic signature.
-
-(9)
-Participation by SMEs, including start-ups, should be free of charge unless exceptional costs are incurred in the AI regulatory sandbox. In those cases, SMEs, including start-ups, should be informed in advance and the exceptional costs recovered in a fair, transparent and proportionate manner, without prejudice to Member States making use of possibilities foreseen under the State aid rules. The same pricing regime should apply to public authorities, bodies and agencies.
-
-(10)
-For all other participants, the costs of participation must be non-discriminatory and transparent. Competent authorities may charge fees that equal the actual costs incurred for the provision of those services. This is without prejudice to State aid rules, as applicable, for services of economic nature provided in the AI regulatory sandbox (if any). The competent authority should therefore communicate the applicable fees to the provider or prospective provider in an AI regulatory sandbox as early as possible and at the latest before the participation starts and when the services are determined, as well as any exceptional costs that may arise. If the competent authority claims exceptional costs, the invoice should be sufficiently detailed that the participant understands which costs have occurred, for what services and how they have been calculated.
-
-(11)
-Competent data protection authorities should be associated to the operation of the AI regulatory sandbox and supervise when personal data is processed for the development, training or testing of the AI system in the context of the AI regulatory sandbox. When the AI regulatory sandbox projects examine issues that otherwise fall under the supervisory remit of other competent authorities, including those supervising the protection of fundamental rights or those providing or supporting access to data, the latter should be associated as appropriate.
-
-(12)
-While aiming to ensure the objective of regulatory learning through the sharing of results of participation in AI regulatory sandboxes, competent authorities should respect the confidentiality of information and data obtained in carrying out tasks connected to the AI regulatory sandbox, in accordance with Article 78 of Regulation (EU) 2024/1689.
-
-(13)
-It is important to avoid fragmentation and to ensure that the necessary procedures, processes, and administrative requirements are clearly described, accessible, streamlined and easy to understand, as well as to ensure mutual recognition of the results. Competent authorities across the Union should apply uniform and common criteria as defined in this Regulation and should apply relevant available templates and guidance material adopted by the European Artificial Intelligence Board (‘the Board’) under Article 66(d) of Regulation (EU) 2024/1689 for participating in all AI regulatory sandboxes. Possible adjustments to these templates by competent authorities in specific AI regulatory sandbox projects within clearly defined cases may be done only where strictly necessary and duly justified due to the specific needs and context of the AI regulatory sandbox, while taking due account of the need to avoid fragmentation, ensure common criteria for and consistency in the implementation of the AI regulatory sandboxes across the Union, keep the process simple and streamlined for participants in an AI regulatory sandboxes and not lead to increased administrative burden. Under Article 66(d) of Regulation (EU) 2024/1689, the Board may decide to amend or update the templates, where appropriate, in light of practical experience gained from their application and policy and technological developments.
-
-(14)
-When selecting participants, competent authorities should review the eligibility of the candidates and the selection criteria laid down in this Regulation, where competent authorities may take into account the available resources and capacity for the number of applicants they can accept. For the selection criteria, this includes the specific regulatory and practical challenges in the proposed sandbox project, such as the lack of (physical, digital or hybrid) testing environments or when there are regulatory challenges related to potential unclarity or challenges for an AI system to meet specific legal requirements. Competent authorities should also review the potential for and scalability of regulatory learning for the specific sector, such as to what extent participation in the AI regulatory sandbox will lead to more regulatory knowledge about the specific sector and the technology, and to what extent the legal questions examined in the sandbox will enhance the learning and the potential of broader uptake and development of AI in the specific sector. When assessing the extent to which the project will contribute to the public interest or societal benefit and Union policy, competent authorities may consider the collective interest, the positive impact to a specific sector and its contribution to competitiveness, which may encompass the benefit to the Union’s AI ecosystem. There may be different levels of maturity in the proposals for an AI regulatory sandbox project, where competent authorities may consider the maturity of the proposal in light of the authority’s available capacity and the other selection criteria. When assessing the innovative character of an AI system in a proposal for an AI regulatory sandbox project, competent authorities should take into account the novelty of the AI system, with such novelty arising in particular either from novel or improved technologies, design, methods, or architectures or other elements throughout any stage of the AI system’s life cycle relative to the current state of the art, or from the novel application or adaptation of existing technology to a new domain or use case. The innovative character may also arise from novel measures aimed to ensure compliance with applicable legal requirements, enhanced fundamental rights safeguards or improved safety performance of the AI system. Any additional selection criteria that may be added by competent authorities should be reasonable, proportionate and duly justified due to the context and objectives of the AI regulatory sandbox and broader national strategies and priorities, while taking into account the aim of AI regulatory sandboxes allowing broad and equal access through national coverage and having uniform and common selection criteria in the Union.
-
-(15)
-The right to appeal decisions made by competent authorities may cover non-compliance with the eligibility criteria or the outcome of the selection procedure. The appeal should be filed in accordance with the relevant Union or national legislation and procedures for appeal of administrative decisions. The appeal procedure should include the right of every person to be heard, the right of every person to have access to his or her file, and the obligation of the administration to give reasons for its decision.
-
-(16)
-Due to their limited administrative resources to navigate the legal landscape and ensure compliance with Regulation (EU) 2024/1689, SMEs, including start-ups, should have priority access to AI regulatory sandboxes if they meet the eligibility and selection criteria, and have a registered office or a branch in the Union. The AI regulatory sandboxes that may be established by the AI Office should provide priority access to SMEs, including start-ups, and small mid-cap enterprises (‘SMCs’), pursuant to Article 57(3a) of Regulation (EU) 2024/1689.
-
-(17)
-In line with broader Union and national AI strategies and priorities, while respecting the aim of achieving national coverage in the AI regulatory sandbox, competent authorities may, in the selection of participants, choose to periodically focus on multiple, specific sectors that are in industrial or public areas of particular strategic importance and in areas of notable regulatory implementation challenges that are in need of support, depending on their capacities, especially in the early implementation phases of the AI regulatory sandbox.
-
-(18)
-Competent authorities are encouraged to offer or refer to digital, physical or hybrid testing infrastructure in the AI regulatory sandbox. In order to adequately leverage available resources and infrastructure at the Union and national level and promote synergies with the AI regulatory sandboxes, competent authorities should, as appropriate, ensure cooperation with and facilitate the involvement of relevant AI ecosystem actors, such as the Testing and Experimentation Facilities, the European Digital Innovation Hubs, AI Factories, and other AI innovation initiatives. Competent authorities should, where appropriate, facilitate involvement of actors such as national or European standardisation organisations, notified bodies, research and experimentation labs and relevant stakeholder and civil society organisations. Involvement of notified bodies in an AI regulatory sandbox should not compromise their tasks nor their compliance with the requirements to which they are subject to under Regulation (EU) 2024/1689, while facilitating early knowledge of the activities performed in the AI regulatory sandbox and their general alignment with the state of the art benchmarks and testing methodologies. Where appropriate, there should be supervision by the competent authority of specific projects within the AI regulatory sandboxes that may be carried out in existing Union and national AI ecosystem initiatives and infrastructure. Member States are encouraged to establish joint AI regulatory sandboxes leveraging these infrastructures and facilitating cross-border collaboration and testing.
-
-(19)
-In order to frame a specific set of actions for developing, training, testing or validating concrete projects of innovative AI systems in the controlled environment of an AI regulatory sandbox and to allocate the necessary resources, the sandbox plan should address the needs of the participants, specifying their objectives, as well as the relevant risk management safeguards and the support to be provided by the competent authorities, and other entities involved.
-
-(20)
-Participation in an AI regulatory sandbox should support a path towards conformity with Regulation (EU) 2024/1689. Participation in and exiting from an AI regulatory sandbox should not be considered an approval by the competent authorities to the provider or prospective provider to place on the market or put into service the AI system supervised in the AI regulatory sandbox under Regulation (EU) 2024/1689. Since exiting an AI regulatory sandbox does not grant presumption of conformity with the legal requirements of Regulation (EU) 2024/1689, market surveillance authorities and notified bodies should positively take into account the exit reports and the written proof provided by the competent authority with a view to accelerating conformity assessment procedure to a reasonable extent.
-
-(21)
-In order to facilitate and accelerate the placing of AI systems onto the Union internal market, testing in real-world conditions may be conducted within the framework of an AI regulatory sandbox. Such testing should not affect other Union and national law on the testing in real-world conditions. With the involvement of the sectoral competent authority under the Union harmonisation legislation listed in Annex I to Regulation (EU) 2024/1689, testing of high-risk AI systems embedded in regulated products or systems that constitute products themselves subject to specific requirements set out in the relevant Union harmonisation law could also be conducted, as appropriate. For AI systems classified as high-risk AI systems in accordance with Article 6(1) or Regulation (EU) 2024/1689 related to products covered by the Union harmonisation legislation listed in Section B of Annex I, such testing may be conducted only in so far as the requirements for high-risk AI systems under Regulation (EU) 2024/1689 have been integrated in that Union harmonisation legislation.
-
-(22)
-Exit reports are useful for regulatory learning and contribute to the dissemination of lessons learned. It is necessary to lay down rules regarding the content of the exit report referred to in Article 57(7) of Regulation (EU) 2024/1689. Publication and dissemination of the results of a specific sandbox project for the benefit of everyone should encourage dialogue among competent authorities, participants and non-participants, such as relevant stakeholders. In order to enable regulatory learning in the Union and the ability of competent authorities in other Member States to consider, among others, the key findings and lessons learned, whenever the written proof and exit report are published, it should be done in one or more of the official languages of the institutions of the Union, as indicated by the competent authority. Competent authorities should possibly ensure that one of the languages determined by them is one which is broadly understood by the largest possible number of cross-border providers or prospective providers.
-
-(23)
-The Board and the Commission should collaborate on the evaluation of the AI regulatory sandboxes established in the Member States or at Union level. This should be done by taking into account the impact an AI regulatory sandbox has had, including the lessons learned, and in terms of evaluating the processes and governance. Such an evaluation may be done by an independent body.
-
-(24)
-AI regulatory sandboxes established under this Regulation are without prejudice to other legislation allowing for the establishment of other sandboxes aiming to ensure compliance with laws other than Regulation (EU) 2024/1689.
-
-(25)
-The European Data Protection Supervisor was consulted in accordance with Article 42(1) and (2) of Regulation (EU) 2018/1725 of the European Parliament and of the Council
-(
-3
-)
-and delivered an opinion on 6 March 2026.
-
-(26)
-The measures provided for in this Regulation are in accordance with the opinion of the Artificial Intelligence Committee,
+> Verbatim November 12, 2026 European Commission Communication issuing official Guidelines on implementation of the EU AI Act.
 
 ## Enacting Terms (Articles)
 
-### Article 1 — Scope
+### Article 1 — Commission Guidelines on AI Act Implementation (C/2026/6005)
 
-1. This Regulation sets out common rules and detailed arrangements for the establishment, development, implementation, operation and supervision of all AI regulatory sandboxes established pursuant to Article 57 of Regulation (EU) 2024/1689.
-2. The rules set out in this Regulation shall fully apply to AI regulatory sandboxes established in accordance with Article 57(1), (2),
-(3) and (3a) of Regulation (EU) 2024/1689 and to the competent authorities referred therein.
-
-### Article 2 — General terms and conditions for access to and participation in an AI regulatory sandbox
-
-1. The terms and conditions set out in paragraphs 2 to 6 shall apply to the participation in an AI regulatory sandbox.
-2. Providers and prospective providers shall have non-discriminatory and transparent access to clear and publicly available information about the scope of the AI regulatory sandbox, and the services offered by the competent authorities within the AI regulatory sandbox.
-3. Access to and participation in an AI regulatory sandbox for SMEs, including start-ups, shall be prioritised and free of charge for services of regulatory guidance, advice and supervision concerning (the compliance with) Regulation (EU) 2024/1689 and other Union and national law supervised in the AI regulatory sandbox, including supervision of the testing in real-world conditions, support for conformity assessment, reliance on relevant regulatory privileges in accordance with Article 57(12) and Article 59 of Regulation (EU) 2024/1689, redirection to pre-deployment services, and supervision of the testing and validating of AI systems. The AI regulatory sandboxes that may be established by the AI Office shall provide priority access to SMEs, including start-ups, and SMCs, pursuant to Article 57(3a) of Regulation (EU) 2024/1689.
-Competent authorities may still recover exceptional costs exceeding those of the services listed in the first subparagraph for which the authority requires additional financial capacity. Such costs shall concern other services that shall be agreed upon between the competent authority or competent authorities and the participant in the sandbox plan.
-The recovery of exceptional costs for other services shall be carried out in a fair, transparent and proportionate manner without prejudice to Member States making use of possibilities foreseen under State aid rules, as applicable. When charging SMEs, including start-ups, a fee for exceptional costs, the invoice shall be sufficiently detailed in order for the participant to understand which exceptional costs have occurred and how they have been calculated. Prospective participants shall be informed about the possibility that exceptional costs might be incurred as early as possible and at least before the participation starts.
-Public authorities, bodies and agencies shall also benefit from the pricing regime specified in this paragraph.
-4. Competent authorities may charge undertakings other than SMEs, including start-ups, a fee equal to the full costs incurred for the services and without prejudice to State aid rules as applicable for services provided in the AI regulatory sandbox of economic nature. In such case, competent authorities shall define and publish the list of fees that apply for participation, when opening the application phase pursuant to Article 3.
-5. Providers or prospective providers who do not have a registered office or a branch in the Union and who have been selected following the fulfilment of the eligibility and selection criteria referred to in Article 3(2) and (3) of this Regulation, shall pay to the competent authority a participation fee and include in the application to participate in an AI regulatory sandbox information about the designated authorised representative established in the Union, through a written mandate, who can represent the provider or prospective provider and be held responsible and liable as a guarantee for the compliance of the provider or prospective provider’s activities in the AI regulatory sandbox.
-6. Without prejudice to their participation in the AI regulatory sandbox, participants in the AI regulatory sandbox remain responsible for ensuring compliance with applicable Union legislation.
-
-### Article 3 — Application and selection
-
-1. Any provider or prospective provider may apply to participate in an AI regulatory sandbox. Competent authorities shall facilitate the application procedure with a form to be made available through easily accessible means. This form shall be filled in with information on the applicant and the project proposed for participation in the AI regulatory sandbox.
-2. A proposal for a sandbox project shall be eligible for consideration in the application procedure for participation in the AI regulatory sandbox if it meets the following cumulative criteria:
-(a) the application is made by a provider or prospective provider, or by an authorised representative for providers or prospective providers who do not have a registered office or a branch in the Union jointly with the third country provider or prospective provider. Providers and prospective providers may also submit applications in partnerships with deployers or other relevant third parties needed for the participation in the AI regulatory sandbox;
-(b) the application relates to (1) an AI system which is not placed on the market or put into service; or (2) to an AI system that has already been placed on the market or put into service, but will be subject to substantial modification pursuant to Article 3(23) of Regulation (EU) 2024/1689; or (3) to an AI system that according to its intended purpose has not been classified as high-risk, but has then been placed on the market or put into service in such a way that the AI system concerned becomes a high-risk AI system pursuant to Article 25(1)(c) of Regulation (EU) 2024/1689.
-Providers or prospective providers are not restricted to apply to an AI regulatory sandbox only in the Member State they are established or located in.
-3. When evaluating a proposal for a sandbox project, the competent authority shall take into consideration at least the following selection criteria:
-(a) the need to participate in the AI regulatory sandbox, due to specific regulatory and other practical challenges in relation to Regulation (EU) 2024/1689 and, where relevant, other applicable Union and national law;
-(b) the potential for and scalability of regulatory learning, including the expected impact and benefits for the specific sector;
-(c) the extent to which the project will contribute to objectives of public interest or societal benefit and Union policy;
-(d) the maturity of the proposal;
-(e) the innovative character of the AI system.
-4. Competent authorities may periodically decide to give more priority to specific sectors in industrial or public areas of particular strategic importance and to areas of notable regulatory implementation challenges that are in need of support for reasons of available resources and capacity of the competent authority, while still respecting the objectives of broad and equal access to the AI regulatory sandbox.
-5. When complying with their obligations under this Article, competent authorities shall apply available templates and guidance material adopted by the Board under Article 66(d) of Regulation (EU) 2024/1689.
-6. The selection procedures shall be transparent, fair and equal while allowing priority access for SMEs, including start-ups, and, where applicable, for SMCs, pursuant to Article 62(1), point (a) and Article 57(3a) of Regulation (EU) 2024/1689.
-7. Competent authorities shall inform the applicant about the outcome of the selection procedure no later than three months after the submission of the complete application to the competent authority or after the submission deadline of a call for application. The applicant has the right to appeal such decisions made by competent authorities, taking into account relevant national legislation and procedures for appeal of administrative decisions.
-
-### Article 4 — Participation
-
-1. Competent authorities shall record in a secure manner in accordance with applicable Union and national law the activities related to participation in an AI regulatory sandbox, and maintain records related to AI systems developed or tested in that sandbox. Where necessary for their monitoring and supervisory tasks, competent authorities shall also be entitled to request additional relevant information from the participants.
-2. Competent authorities shall provide the Commission with all relevant information related to AI regulatory sandboxes as referred to in Article 57(17) of Regulation (EU) 2024/1689 for publication on the single information platform.
-3. Competent authorities may share with the Commission for publication on the single information platform as referred to in Article 57(17) of Regulation (EU) 2024/1689 tools for compliance with Regulation (EU) 2024/1689, such as technical specifications, benchmarks and testing tools developed in AI regulatory sandboxes, provided that those means demonstrate proven relevance for compliance with Regulation (EU) 2024/1689 as confirmed by the Commission after consultation of the Board, without prejudice to the need to observe and protect intellectual property rights and confidential business information and trade secrets in accordance with Union and national law.
-4. The duration of the participation in the AI regulatory sandbox shall be proportionate to the set-up and operation of the sandbox, taking into account, in particular, the following elements:
-(a) the available capacity, resources and priority defined by the competent authorities;
-(b) whether the sandbox project will cover several or all aspects of the conformity assessment referred to in Article 43 of Regulation (EU) 2024/1689 or other obligations set out in that Regulation;
-(c) the complexity, scale and specific needs of the selected sandbox project.
-5. Competent authorities shall cooperate, as appropriate, with and facilitate the involvement of the relevant actors within the AI ecosystem referred to in Article 58(2)(f) of Regulation (EU) 2024/1689, such as the Testing and Experimentation Facilities, the European Digital Innovation Hubs, centres of excellences, and AI Factories. In the implementation of the AI regulatory sandboxes, competent authorities shall, as appropriate, leverage the existing Union and national AI ecosystem initiatives and infrastructure, including through regulatory supervision of specific projects within the AI regulatory sandboxes that may be carried out in those facilities, where appropriate.
-6. Competent authorities shall ensure that any person involved in an AI regulatory sandbox project is bound by appropriate confidentiality obligations, without prejudice to Article 57(7), (8),
-(16) and (17) of Regulation (EU) 2024/1689 and applicable Union or national law on transparency and access to documents.
-
-### Article 5 — Sandbox plan
-
-1. Following the selection of applications in accordance with Article 3, a sandbox plan shall be agreed upon between the provider or prospective provider and the competent authority or authorities supervising the AI regulatory sandbox, as applicable, without undue delay following the selection.
-2. The sandbox plan shall specify at least the following elements concerning the participation in the AI regulatory sandbox:
-(a) information about the applicant and the AI system specified in the selected application;
-(b) the estimated timeline of the sandbox project, including an estimated end date;
-(c) the objectives of the participation, scope of the activities, roles and responsibilities assigned to the provider or prospective provider and, where applicable, to deployers and other third parties participating in the sandbox, and services to be provided by the competent authority or competent authorities, or other actors of the AI ecosystem, including those subject to exceptional costs for SMEs or fees for other participants, to be carried out in the AI regulatory sandbox;
-(d) a description of the requirements and obligations laid down in Regulation (EU) 2024/1689 and, where relevant, in other national or Union legislation, that are supervised and addressed in the context of the sandbox project;
-(e) an indication whether the AI system specified in the selected application involves the processing of personal data and the need for involving the competent data protection authority;
-(f) risk management safeguards and a procedure for monitoring, managing and reporting serious incidents that could occur during the participation in the AI regulatory sandbox, when considered necessary and appropriate given the risks that are likely to arise;
-(g) where applicable, a plan on testing in real world conditions, supervised within the framework of the AI regulatory sandbox.
-3. The provider or prospective provider shall, to the best of their ability, identify which information or data included in the sandbox plan might be confidential pursuant to Article 78 of Regulation (EU) 2024/1689.
-4. The sandbox plan may be updated during the participation in the AI regulatory sandbox if both the competent authority or competent authorities and the provider or prospective provider agree.
-5. When complying with their obligations under this Article, competent authorities shall apply available templates and guidance material adopted by the Board under Article 66(d) of Regulation (EU) 2024/1689.
-6. Subject to Article 2(2) of Regulation (EU) 2024/1689, and as regards testing in real world conditions of AI systems covered by Union harmonisation legislation listed in Section B of Annex I to Regulation (EU) 2024/1689, the design and implementation of sandbox projects and sandbox plans shall take into account the specificities of the AI systems and products tested. Member States may enable testing in real world conditions of those products, including by providing, as necessary, access to physical public infrastructure, with a view of assessing and verifying the conformity with the requirements laid down in Articles 8 to 15 of Regulation (EU) 2024/1689.
-
-### Article 6 — Written proof and exit report
-
-1. After completion of a provider’s or a prospective provider’s participation in the AI regulatory sandbox, the competent authority or competent authorities shall evaluate the admitted project with respect to the activities carried out and the progress in their implementation, in accordance with the objectives in the sandbox plan.
-2. The written proof provided for under Article 57(7) of Regulation (EU) 2024/1689 may, where appropriate, be drafted in collaboration with other relevant authorities and be signed by each authority involved. The written proof shall serve as documentation evidence informing notified bodies and relevant market surveillance authorities, but it shall not have the same status or legal effect as a declaration of conformity within the meaning of Article 47 of Regulation (EU) 2024/1689 or any other legislation supervised in the AI regulatory sandbox where similar declarations of conformity are issued. The written proof shall include at least the following elements:
-(a) types of activities successfully carried out in the sandbox in terms of development, training, validation, and testing of the AI system, as applicable, indicating the sector or sectors in which the AI regulatory sandbox operated;
-(b) the legal requirements and obligations evaluated in the context of the AI regulatory sandbox;
-(c) proof of whether the admitted sandbox project has been completed.
-3. The exit report provided for under Article 57(7) of Regulation (EU) 2024/1689 shall serve for regulatory learning purposes and include at least the following:
-(a) a description of the key regulatory issues examined in the AI regulatory sandbox, how those issues were addressed or resolved, including specific recommendations, good practices, tools, benchmarks or measures tested that could be replicated;
-(b) if applicable, a record of serious incidents within the AI regulatory sandbox;
-(c) best practices and lessons learned that can be scaled up in similar cases.
-The exit report shall be drafted and signed by the competent authority or competent authorities supervising the AI regulatory sandbox project.
-4. When complying with their obligations under this Article, competent authorities shall apply available templates and guidance material adopted by the Board under Article 66(d) of Regulation (EU) 2024/1689.
-5. The exit report shall not have the same status or legal effect as a declaration of conformity within the meaning of Article 47 of Regulation (EU) 2024/1689 or any other legislation supervised in the AI regulatory sandbox where similar declarations of conformity are provided. The relevant competent authority shall provide the participant of the AI regulatory sandbox with the exit report within a reasonable period, but no later than 45 working days after completing participation.
-6. The written proof and exit report shall be drafted in one or more of the official languages of the institutions of the Union, as indicated by the competent authority.
-7. In case both the participant and the competent authority explicitly agree, the exit report may be shared by the competent authority with the Commission for publication on the single and dedicated interface referred to in Article 57(17) of Regulation (EU) 2024/1689.
-8. In cases where the participant does not agree and without prejudice to Union and national law on access to documents, the competent authority may still publish relevant key findings and lessons learned from the exit report, containing only non-confidential information, in order to contribute to legal clarity, regulatory learning and innovation within the internal market. The exchange of information as well as the non-confidential information will not include any sensitive operational data in relation to the activities of law enforcement, border control, immigration or asylum authorities. Unless stated as confidential in the sandbox plan in accordance with Article 5(3) or explicitly indicated as such by the participant before the end of the sandbox project, information shall be presumed to be available for disclosure.
-9. Market surveillance authorities and notified bodies from any Member State shall recognise the exit report and written proof as referred to in Article 57(7) of Regulation (EU) 2024/1689 as documentation of the activities carried out, the related results and the learning outcomes of participation in any AI regulatory sandbox to ensure that this participation is mutually and uniformly recognised across the Union.
-
-### Article 7 — Follow-up activities after participation
-
-A competent authority or competent authorities may decide to undertake follow-up activities for providers or prospective providers having formerly participated in the AI regulatory sandbox and who may agree to engage on a voluntary basis. These follow up activities shall aim to:
-(i) assess the effectiveness of their participation in the AI regulatory sandbox;
-(ii) gain relevant information to boost AI innovation and uptake after exiting from the AI regulatory sandbox; and (iii) contribute to the national annual report.
-
-### Article 8 — Extension and suspension of an AI regulatory sandbox project
-
-1. Until 30 calendar days before the planned participation end date, the competent authority and the provider or prospective provider may decide to extend the duration of the sandbox project if they both agree and such an extension is justified.
-2. Competent authorities may temporarily or permanently suspend the testing process or the participation in an AI regulatory sandbox if no mitigation is possible. Competent authorities may consider that no mitigation is possible if one or more of the following conditions apply:
-(a) where the participation conditions and parameters set out in the sandbox plan have been breached;
-(b) when the conditions for temporary or permanent suspension of the testing process or the participation in the AI regulatory sandbox under Article 57(11) of Regulation (EU) 2024/1689 are fulfilled due to significant risks to health, safety or fundamental rights identified during the development and testing of AI systems that cannot be effectively mitigated;
-(c) at the motivated request of the participant in an AI regulatory sandbox project.
-The competent authorities shall inform the AI Office without undue delay of such a decision and the reasons thereof.
-
-### Article 9 — Evaluation
-
-1. When drafting the annual report under Article 57(16) of Regulation (EU) 2024/1689, the competent authority shall apply the available elements and template provided by the Board under Article 66(d) of Regulation (EU) 2024/1689. These annual reports shall be submitted to the AI Office and the Board.
-2. The competent authorities shall publish the annual reports referred to in paragraph 1 of this Article or abstracts thereof online, and may share the annual reports with the Commission for publication on the single information platform as referred to in Article 57(17) of Regulation (EU) 2024/1689.
-3. The general annual reports from the AI Office shall be made publicly available online by the Commission on the single and dedicated interface referred to in Article 57(17) of Regulation (EU) 2024/1689.
-4. The reports as referred to in this Article will not cover any sensitive operational data in relation to the activities of law enforcement, border control, immigration or asylum authorities.
-
-### Article 10 — Entry into force
-
-This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union .
+C_202606005EN.000101.fmx.xml
+Official Journal
+of the European Union
+EN
+C series
+C/2026/6005
+12.11.2026
+COMMUNICATION FROM THE COMMISSION
+Guidelines on the implementation of the transparency obligations for certain AI systems under Article 50 of Regulation (EU) 2024/1689 (the ‘AI Act’)
+(C/2026/6005)
+Table of Contents
+1.
+BACKGROUND AND OBJECTIVES
+3
+2.
+OVERVIEW OF THE TRANSPARENCY OBLIGATIONS AND HORIZONTAL TOPICS
+3
+2.1.
+Overview of the transparency obligations in Article 50 AI Act
+3
+2.2.
+Rationale and objectives
+4
+2.3.
+Responsible actors under Article 50 AI Act
+5
+2.4.
+Exclusions from the scope of the AI Act
+7
+2.4.1.
+Deployers acting in the context of purely personal non-professional activity
+7
+2.4.2.
+Research & Development
+8
+2.4.3.
+AI released under free and open-source licences
+8
+2.5.
+Interplay with the prohibited practices, the requirements for high-risk AI systems and AI literacy
+9
+2.6.
+Interplay with rules applicable to general-purpose AI models and/or systems
+9
+3.
+ARTICLE 50(1) AI ACT: TRANSPARENCY FOR INTERACTIVE AI SYSTEMS
+9
+3.1.
+Main components, concepts and related transparency obligation(s)
+10
+3.1.1.
+AI systems intended to interact directly with natural persons
+10
+3.1.2.
+Information obligation under Article 50(1) AI Act
+12
+3.2.
+Exceptions to the information obligation under Article 50(1) AI Act
+14
+3.2.1.
+Exception for obvious interaction with an AI system
+14
+3.2.2.
+Exception for AI systems authorised by law for law enforcement purposes
+16
+3.3.
+Interplay with other Union legal acts
+17
+4.
+ARTICLE 50(2) AI ACT: MARKING AND DETECTIONOF AI-GENERATED OR MANIPULATED CONTENT
+18
+4.1.
+Main components and concepts of Article 50(2) AI Act
+18
+4.1.1.
+AI systems generating or manipulating synthetic content
+18
+4.1.2.
+Modalities of synthetic content in scope
+19
+4.1.3.
+Content falling outside the scope of Article 50(2) AI Act
+20
+4.2.
+The marking and detection obligation of Article 50(2) AI Act
+21
+4.2.1.
+The marking obligation
+21
+4.2.2.
+The detection obligation
+22
+4.2.3.
+Compliance with the requirements for technical solutions: effective, interoperable, robust and reliable
+22
+4.3.
+Exceptions to the obligations under Article 50(2) AI Act
+24
+4.4.
+Interplay with other Union legal acts
+25
+5.
+ARTICLE 50(3) AI ACT: EMOTION RECOGNITION SYSTEMS AND BIOMETRIC CATEGORISATION SYSTEMS
+26
+5.1.
+Main components, concepts and related transparency obligation(s) under Article 50(3) AI Act
+27
+5.1.1.
+The notion of an emotion recognition system
+27
+5.1.2.
+The notion of a biometric categorisation system
+27
+5.1.3.
+The information obligation under Article 50(3) AI Act
+27
+5.2.
+Exception for law enforcement purposes
+28
+5.3.
+Interplay with other Union legal acts
+28
+6.
+ARTICLE 50(4): LABELLING OF DEEP FAKES AND CERTAIN TEXT PUBLICATIONS
+28
+6.1.
+Main components, concepts and related transparency obligation(s) for deep fakes under Article 50(4) AI Act
+28
+6.1.1.
+The notion of ‘deep fake’
+29
+6.1.2.
+The disclosure obligation under Article 50(4), first subparagraph, AI Act
+31
+6.1.3.
+Transparency of artistic, creative, satirical, fictional or analogous deep fake content
+32
+6.1.4.
+Exception for law enforcement
+34
+6.1.5.
+Interplay with other Union legal acts
+34
+6.2.
+Main components, concepts and related transparency obligation(s) for AI-generated or manipulated text under Article 50(4) AI Act
+35
+6.2.1.
+Text published with the purpose of informing the public on matters of public interest
+36
+6.2.2.
+The disclosure obligation under Article 50(4), second subparagraph, AI Act
+37
+6.2.3.
+Exception from the transparency obligation for text under human review or editorial control and editorial responsibility
+37
+6.2.4.
+Exception for law enforcement
+38
+6.2.5.
+Interplay with other Union legal acts
+39
+7.
+HORIZONTAL REQUIREMENTS APPLICABLE TO THE INFORMATION PROVIDED UNDER ARTICLE 50(5) AI ACT
+39
+7.1.
+Information provision in a clear and distinguishable manner
+39
+7.2.
+First interaction or exposure
+40
+7.3.
+Compliance with applicable accessibility requirements
+40
+8.
+ENFORCEMENT OF ARTICLE 50 AI ACT
+40
+8.1.
+Effects of adhering to a code of practice assessed as adequate
+41
+8.2.
+Market Surveillance Authorities
+42
+8.3.
+Penalties
+42
+8.4.
+Entry into application
+42
+9.
+REVIEW AND UPDATE OF THE GUIDELINES
+43
+1.
+BACKGROUND AND OBJECTIVES
+(1)
+Regulation (EU) 2024/1689 of the European Parliament and the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending certain regulations (‘the AI Act’) entered into force on 1 August 2024
+(
+1
+)
+. The AI Act lays down harmonised rules for the placing on the market, putting into service, and use of artificial intelligence (‘AI’) in the Union
+(
+2
+)
+. Its aim is to promote innovation in and the uptake of trustworthy AI, while ensuring a high level of protection of health, safety and fundamental rights in the Union, including democracy and the rule of law.
+(2) The AI Act follows a risk-based approach, classifying AI systems into four different risk categories, one of which is AI systems posing transparency risks that are subject to the obligations laid down in Article 50 AI Act. These transparency obligations apply two years after the entry into force of the AI Act, i.e. as from 2 August 2026.
+(3) Pursuant to Article 96(1)(d) AI Act, these Commission Guidelines are issued with the aim to serve as practical guidance to assist competent authorities, as well as providers and deployers of AI systems, in ensuring compliance with the transparency obligations under Article 50 AI Act in a consistent, effective, proportionate and uniform manner.
+(4) The drafting of these Guidelines was informed by input from a variety of stakeholders collected during a broad consultation organised by the Commission and input from the Member States in the AI Board as well as stakeholder input on the draft guidelines that were published for consultation.
+(5) These Guidelines are non-binding. Any authoritative interpretation of the AI Act may ultimately only be given by the Court of Justice of the European Union (‘CJEU’).
+2.
+OVERVIEW OF THE TRANSPARENCY OBLIGATIONS AND HORIZONTAL TOPICS
+2.1.
+Overview of the transparency obligations in Article 50 AI Act
+(6)
+Article 50 AI Act includes four transparency obligations, each applying to different types of AI systems or their outputs.
+Provision
+Type of AI system/output
+Transparency obligation
+Exceptions or special regimes
+Art. 50(1)
+AI systems directly interacting with natural persons
+Providers must develop and design the AI system in such a way that the natural persons concerned are informed they are interacting with an AI system.
+Exceptions 1) if the artificial origin of the interaction is obvious, or 2) the system is authorised by law to detect, prevent, investigate or prosecute criminal offences, unless the system is available to the public to report a criminal offence.
+Art. 50(2)
+AI systems generating or manipulating synthetic image, video, audio or text content
+Providers must ensure the AI system’s outputs are marked in a machine-readable format and detectable as artificially generated or manipulated with technical solutions that are effective, interoperable, robust and reliable.
+Exceptions if 1) the AI system performs an assistive function for standard editing or does not substantially alter the input data or the semantics thereof, or 2) the AI system is authorised by law to detect, prevent, investigate or prosecute criminal offences.
+Art. 50(3)
+Emotion recognition or biometric categorisation AI systems
+Deployers must inform the natural persons exposed to the system of AI system’s operation.
+Exception if the AI system is permitted by law to detect, prevent or investigate criminal offences.
+Art. 50(4)
+AI systems generating or manipulating deep fake or text published to inform the public on matters of public interest
+Deployers must disclose that the content has been artificially generated or manipulated.
+Exceptions if 1) the AI system is authorised by law to detect, prevent, investigate or prosecute criminal offence, or 2) if the text publication has undergone human review or editorial control and is subject to editorial responsibility.
+Special disclosure regime applies to deep fakes part of artistic, creative, fictional, satirical or analogous works or programmes.
+(7) Each of these four obligations is examined in Sections 3 to 6 of these Guidelines. In addition, Article 50(5) AI Act mandates that the information referred to in its paragraphs 1 to 4 shall be provided to the natural persons concerned in a clear and distinguishable manner at the latest at the time of the first interaction or exposure and conform to the applicable accessibility requirements. Section 7 clarifies these requirements.
+(8) The various transparency obligations laid down in Article 50 AI Act may apply cumulatively to (the output of) a single AI system, engaging possibly the responsibility of different actors (providers or deployers). For example, if an AI system generates images as part of a direct interaction with a natural person, then the provider of the system may have to comply with both Article 50(1) and (2) AI Act. Where that system is also able to generate images constituting deep fakes or text published on matters of public interest, the deployer may additionally have to comply with Article 50(4) AI Act.
+2.2.
+Rationale and objectives
+(9)
+As explained in Recitals 132-136 AI Act, the purpose of the transparency obligations is to reduce the risks of impersonation, deception, misinformation, manipulation at scale, and fraud and to mitigate potential adverse impacts on democratic processes and societal trust caused by AI-generated or manipulated content or interaction. Informing individuals about the AI-origin of interaction and content will help them take informed decisions, while also contributing to safeguarding trust and the integrity of the information ecosystem. Transparency is not only a technical compliance requirement but a prerequisite for enabling natural persons to recognise AI-mediated interactions and content or the use of emotion recognition or biometric categorisation systems. Ensuring transparent and trustworthy use of interactive and generative AI systems will also allow to uphold personal autonomy and European values, human dignity and other fundamental rights (e.g. freedom of thought, privacy, equality and non-discrimination, consumer protection, intellectual property etc.), while also preserving the freedom of expression and credibility of media content.
+2.3.
+Responsible actors under Article 50 AI Act
+(10)
+According to Article 3(3) AI Act,
+providers
+are natural or legal persons, public authorities, agencies or other bodies that develop AI systems, or have them developed, and place them on the Union market or put them into service under their own name or trademark, whether for payment or free of charge. Providers must comply with the relevant transparency obligations in Article 50(1) and (2) AI Act applicable to them, irrespective of whether they are established or located within the Union or in a third country
+(
+3
+)
+. Providers established or located outside the Union are also subject to the AI Act if the output of their AI system is used in the Union
+(
+4
+)
+. However, incidental, unforeseeable or unauthorised downstream use should not alone trigger the application of the obligations to such third country providers of interactive or generative AI systems that are not placed on the market or put into service in the Union, without prejudice to the powers for competent market surveillance authorities to consider their outputs as non-compliant with the AI Act.
+(11) Providers must ensure their interactive or generative AI systems have transparency embedded into the system’s design and operation and ensure all relevant transparency obligations in Articles 50(1),
+(2) and (5) AI Act are met at the latest when those systems are placed on the market or put into service. All natural persons interacting with the AI system or exposed to its outputs in scope must be effectively and consistently informed throughout the lifecycle of the AI system, as placed on the market or put into service by that provider (irrespective of who the deployers or other users of the system are).
+For example, a company provides a generative or interactive AI application (e.g. a chatbot, image generator, AI agent) on the Union market under its own name or trademark to consumers, professional users or other legal entities who may directly use the AI system for interaction or content generation (including by integrating the system into their existing processes and using it accordingly without the need for modifications or additional components). The company is a provider responsible for compliance with the transparency obligations in Article 50(1) and/or (2) AI Act, regardless of whether the AI system is provided for free or for payment and regardless of whether the provider is established or located in the Union or in a third country.
+Another example of a provider is a company or another organisation (e.g. a public authority) that has developed an interactive AI system (e.g. chatbot) in-house and puts it into service in the Union for its own use and under its name or trademark.
+If a company takes an already existing generative AI system placed on the market by another provider and modifies that system (e.g. with new training data), which it afterwards puts into service under its own name or trade market, then that company becomes a provider of the new system without prejudice to the responsibility of the provider of the initial AI system for the latter.
+(12) Deployers are natural or legal persons, public authorities, agencies or other bodies using AI systems under their authority, unless the use is for a personal non-professional activity
+(
+5
+)
+. The ‘authority’ over an AI system should be understood as assuming responsibility over the decision to deploy the system and over the manner of the actual use of the system (including its outputs). It does not necessarily require technical control over the operation of the AI system, so long as the deployer takes the decision for what purposes and how to use the AI system (including in decentralised workflows and group corporate structures). Deployers involved in complex content production and distribution value chains should take proportionate measures to ensure that the labelling of the content they have implemented pursuant to Article 50(4) AI Act is displayed in a clear and distinguishable manner for the targeted and foreseeable audience at the point of first exposure in accordance with Article 50(5) AI Act (e.g., via contractual conditions with distributing partners, user experience (UX) settings and interfaces to be displayed).
+(13) Deployers fall within the scope of the transparency obligations in Article 50(3) and (4) AI Act if their place of establishment or location is within the Union, or if they are established or located in a third country where the output of the AI system is used in the Union
+(
+6
+)
+. In the latter case, the transparency obligations apply to entities located or established outside the Union where the deployer itself foresees dissemination and use of the AI outputs in the Union (i.e. by directing or authorising distribution within the Union, including by posting deep fakes on the globally accessible internet). However, third country deployers are not bound by the transparency obligations where the content of the AI system reaches audiences in the Union through channels that are unforeseeable and outside their control.
+(14) Where the deployer of an AI system is a legal person under whose authority the system is used (e.g. an advertising company), the individual employees that act under the instructions and under the control of that legal person (e.g. digital animators, web designers, content creators, journalists) should not be considered as separate deployers for that system. A legal person remains a deployer even if it involves third parties (e.g. contractors, freelancers) in the operation of the system on its behalf and under its responsibility and control.
+For example, a media outlet established in the Union, whose editors use an AI system to support their written coverage of current events with AI-generated text publications on matters of public interests posted on a globally accessible website, is a deployer falling within the scope of the AI Act. Similarly, a company established in a third country that uses an AI system to generate a deep fake of a celebrity featured in an advertisement displayed in the Union is also a deployer falling within the scope of the AI Act.
+By contrast, a company that merely commissions an advertising agency to produce an advertisement, without taking decisions and exercising control over whether and how the advertising agency uses AI in the production process, is not a deployer.
+(15) Operators (e.g. providers and deployers) may fulfil more than one role concurrently in relation to an AI system. For example, a company might develop an in-house generative AI system and use it for the generation of deep fakes. In such a case, it will qualify as both a provider and a deployer that must ensure compliance with the machine-readable marking obligations under Article 50(2) and the requirements for a clear and perceivable labelling of the deep fakes under Article 50(4) AI Act.
+(16) By contrast, other actors (such as providers of hosting services, including online platforms, or broadcasters) whose role is limited to disseminating or transmitting AI-generated or manipulated content created by third parties, or who receive or are exposed to AI-generated or manipulated content without having authority over the use of the AI system for the purpose of the AI content generation or manipulation, are not deployers within the meaning of the AI Act. Without being responsible and liable under the AI Act, those actors may nevertheless play an important role in the value chain to preserve the trust and integrity of the information ecosystem. They are, therefore, strongly encouraged to preserve the marking and labelling implemented pursuant to Article 50 AI Act and implement proportionate and technically feasible measures to enable natural persons to detect the AI-generated or manipulated content, without prejudice to the responsibility of providers and deployers of generative AI systems or any obligations or liability under Regulation (EU) 2022/2065 (the Digital Services Act or ‘DSA’)
+(
+7
+)
+or other applicable Union or national law.
+(17) Other actors acting in their professional capacity and disseminating content (even if not directly engaged under Article 50 AI Act) are also encouraged to take proportionate and appropriate measures, so that the natural persons ultimately exposed to the content are effectively informed and able to detect its artificially generated or manipulated origin. In addition, these parties may be required to label the respective deep fakes or text publications on matters of public interest under other applicable legal or deontological rules (e.g. a broadcaster labelling and showing as part of a TV-programme a deep fake created by a private person). However, the mere fact that an actor labels content or uses labelled content does not mean that the latter qualifies as a ‘deployer’ within the meaning of the AI Act. The AI Act does not extend or affect the legal responsibility of those actors under the applicable legal frameworks, if they do not qualify at the same time as providers or deployers of AI systems.
+2.4.
+Exclusions from the scope of the AI Act
+(18)
+Article 2 AI Act provides a number of general exclusions from the scope of the AI Act which have already been clarified in the Commission Guidelines on prohibited artificial intelligence practices
+(
+8
+)
+. This section will accordingly address only those aspects that are relevant to the transparency obligations in Article 50 AI Act.
+2.4.1.
+Deployers acting in the context of purely personal non-professional activity
+(19)
+According to Article 2(10) AI Act, the regulation ‘does not apply to obligations of deployers who are natural persons using AI systems in the course of a purely personal, non-professional activity’
+(
+9
+)
+. Any activity through which natural persons gain an economic benefit on a regular basis or are otherwise involved in a professional, business, trade, occupational or freelance activity should be considered as a ‘professional’ activity. The specification of ‘purely personal’ is a qualifier of non-professional, meaning that the person should act in both a personal and a non-professional capacity to fall within the scope of the exception. Any use by natural persons acting on behalf or under the authority of a deployer acting in a professional capacity will fall within the scope of the professional deployer’s transparency obligations laid down in Article 50(3) and (4) AI Act.
+Examples of personal non-professional use of AI systems excluded from the scope:
+—
+individuals using an AI system to generate deep fakes of the members of their household;
+—
+individuals using an AI system in a personal capacity to generate text on various topics (e.g. students using AI to write their homework);
+—
+individuals using an AI system in their personal capacity to generate deep fakes disseminated on social media;
+(20) The exclusion in Article 2(10) AI Act applies only as regards the obligations of deployers when using the system for purely personal, non-professional activities. The system as such remains within the scope of the AI Act as regards the obligations of providers placing the system on the market or putting it into service and of deployers using the system for professional use. The exception is also without prejudice to the application of other relevant Union and national law.
+For example, the provider of the AI system used to generate deep fakes to feature on a personal Christmas card should mark those deep fakes in a machine-readable manner in accordance with the transparency obligation laid down in Article 50(2) AI Act. At the same time, the use of the system by natural persons for purely personal, non-professional activities will not be covered by the deployer obligation laid down Article 50(4) AI Act.
+2.4.2.
+Research & Development
+(21)
+Article 2(6) AI Act provides an exclusion for AI systems or AI models, including their outputs, specifically developed and put into service for the sole purpose of scientific research and development. That exclusion is without prejudice to applicable research ethical standards and EU data protection and other legislation. In the context of Article 50 AI Act, this exclusion covers not only interactive AI systems, but also the outputs of generative AI systems (including deep fake content) used in the context of scientific research. However, if those systems are put into service or their outputs are being used for other purposes than for the sole purpose of scientific research and development, the relevant transparency obligations in Article 50 AI Act would still need to be complied with.
+For example, if researchers develop and place on the market or put into service an interactive AI system and wish to investigate whether natural persons are able to distinguish between AI systems and humans when engaging in spoken interaction with that AI system, they do not need to implement the respective transparency obligations under Article 50(1) and (2) AI Act. However, if the same interactive AI system is also put into service for purposes other than research and development, the relevant transparency obligations in Article 50 AI Act would need to be complied with.
+(22) Article 2(8) AI Act furthermore excludes research, testing or development activities regarding AI systems or AI models prior to their placement on the market or putting into service. Testing in real world conditions (inside or outside of AI regulatory sandboxes) is not covered by that exclusion. Furthermore, once an AI system is placed on the market or put into service as a result of such research and testing activities, it should nonetheless comply with the relevant transparency obligations under Article 50 AI Act
+(
+10
+)
+.
+2.4.3.
+AI released under free and open-source licences
+(23)
+According to Article 2(12) AI Act, AI systems released under free and open-source licences are outside the scope of the AI Act provided they do not fall under the prohibitions of Article 5 AI Act or the transparency obligations of Article 50 AI Act, or they are not classified as high-risk
+(
+11
+)
+. This means that providers and deployers of open-source AI systems within the scope of Article 50 AI Act still need to ensure compliance with their respective transparency obligations.
+(24) By contrast, providers of free and open-source AI components that cover software, data, models, tools, services or processes for customisation and integration into an AI system and that do not constitute in themselves (in part or in whole) an AI system, are not subject to the transparency obligations in Article 50 AI Act. Providers of such systems are nevertheless encouraged to design those models, components, and services in a manner described in point 27 below, insofar as this is proportionate and feasible.
+2.5.
+Interplay with the prohibited practices, the requirements for high-risk AI systems and AI literacy
+(25)
+Recital 137 AI Act clarifies that compliance with the transparency obligations under Article 50 AI Act for a particular AI system cannot be interpreted as indicating that the use of that AI system or its output is lawful under the AI Act. In particular, AI systems subject to the obligations in Article 50 AI Act may fall under Article 5 AI Act and thus be prohibited (e.g., such as the use of emotion recognition systems in the area of workplace or education institutions)
+(
+12
+)
+. Furthermore, AI systems falling within the scope of Article 50 AI Act may also be classified as high-risk
+(
+13
+)
+and be subject to the relevant requirements and obligations for such systems. Compliance with Article 50 AI Act therefore does not replace, limit or affect obligations arising under other provisions of the AI Act
+(
+14
+)
+. At the same time, AI systems can also fall within the scope of Article 50 AI Act without being classified as high-risk pursuant to Article 6 AI Act. Literacy requirements under Article 4 AI Act also apply to both providers and deployers of AI systems within the scope of Article 50 AI Act.
+2.6.
+Interplay with rules applicable to general-purpose AI models and/or systems
+(26)
+Article 50 AI Act applies to certain AI systems, which includes general-purpose AI systems (‘GPAI systems’)
+(
+15
+)
+, such as chatbots supporting direct interaction with natural persons or AI systems capable of synthetic content generation or manipulation (including deep fakes)
+(
+16
+)
+.
+(27) Article 50 AI Act does not explicitly apply to GPAI models. However, if an interactive or generative AI system that falls within scope of Article 50(1) or (2) AI Act is built upon a GPAI model provided by the same provider, the transparency measures set out in these Guidelines could also be implemented at the model level (see also Section 4 below). Furthermore, while they fall outside the scope of Article 50 AI Act, providers of other GPAI models and of other generative AI models are also encouraged to implement appropriate transparency measures at the model level for the identification of interactive AI systems and the marking of AI-generated and manipulated content. This is particularly beneficial to facilitate compliance by downstream AI system providers with their obligations under Article 50(1) and (2) AI Act
+(
+17
+)
+and to contribute to preserving the trust and integrity of the information ecosystem. For GPAI models presenting systemic risk, model-level safety measures for the identification of AI interactions and marking of AI-generated or manipulated content may, where appropriate, constitute part of a broader set of mitigating measures that providers may take as part of their obligation to mitigate systemic risks pursuant to Article 55(1)(b) AI Act.
+3.
+ARTICLE 50(1) AI ACT: TRANSPARENCY FOR INTERACTIVE AI SYSTEMS
+(28)
+Article 50(1) AI Act is addressed to providers of AI systems directly interacting with natural persons, who must design and develop their systems in such a way that the natural persons concerned are informed that they are interacting with an AI system. As explained in Recital 132 AI Act, the purpose of this information obligation is to enable those natural persons to take informed decisions regarding the system’s outputs, to avoid overreliance on such systems, and to allow those natural persons to calibrate their trust in the content and the interactions accordingly.
+3.1.
+Main components, concepts and related transparency obligation(s)
+(29)
+The transparency obligation in Article 50(1) AI Act applies to providers of AI systems where the system is intended to interact directly with natural persons and that interaction does not fall under any of the following exceptions:
+(1) it is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect, or (2) the system is authorised by law to detect, prevent, investigate or prosecute criminal offences, unless the system is available for the public to report a criminal offence.
+3.1.1.
+AI systems intended to interact directly with natural persons
+(30)
+Four elements must be present for a system to fall within the scope of Article 50(1) AI Act:
+(i) the system must be an AI system,
+(ii) intended to interact,
+(iii) directly,
+(iv) with natural persons.
+(i) An AI system
+: The system must fulfil the elements of the AI system definition
+(
+18
+)
+, which excludes simple non-AI automated response mechanisms (e.g., traditional out-of-office emails, rule-based quick message answers).
+(ii) Intended to interact:
+The AI system must be intended to interact with natural persons. Interaction entails the capability of a bidirectional exchange of information or actions between natural persons and the AI system with a genuine conversational or responsive character. It can occur in various forms (e.g. auditory, visual and physical). Natural persons should be able to provide input (e.g., written text or other forms of content, voice, or physical actions) to the AI system (e.g. via technical communication means including online interfaces, phone or e-mail, or directly), while the AI system should be capable of responding with contextual output (including any type of content or actions) and vice-versa. The interaction may cover any type of output or format that can be perceived and understood by humans. It does not have to be initiated by a human; it may also cover AI content or actions eliciting a human response. The interaction may be a one-time exchange (e.g. single prompt followed with a single reply) or take place over a certain period time (multi-turn). Systems that only passively collect data and are not capable of engaging in an exchange with natural persons (e.g. automated facial-recognition access controls) or just collect one-time feedback (e.g. spam filters), are not considered to interact with natural persons.
+(iii) Direct interaction:
+The interaction between the AI system and the natural persons must be direct. This typically involves real-time or near real-time interaction (including through capabilities of the system to write and send messages to natural persons or otherwise interact with the physical or virtual environment that can be perceived by natural persons). Direct interaction excludes indirect or mediated human interaction where a natural person is exposed to AI outputs without directly interacting with the system (for example, if customer service representatives use AI assistance tools to help them communicate with natural persons or if the AI output is not made available to the person by the AI system itself, but by another person disseminating the content). However, the mere possibility for humans to intervene or review the AI system’s outputs should not be used to circumvent the application of the disclosure requirement under Article 50(1) AI Act. Cases of products and services blending AI-generated responses with human-curated content fall within the scope of Article 50(1) AI Act and require disclosure for the specific outputs in the interaction that are AI-generated, unless those AI outputs have been properly reviewed and sent by humans as the main interlocutors with the natural persons.
+(iv) With natural persons:
+Article 50(1) AI Act requires that the AI system interacts with natural persons. Those persons may be professional deployers, other users (also using the system for purely personal activities) or other persons using the system on their behalf. AI systems that operate in a closed physical environment (such as part of an industrial machinery set-up), backend machine-to-machine calls between AI systems (including AI agents) whose outputs are not intended to reach natural person, or virtual environments without any direct contact with natural persons are excluded from the scope of the obligation.
+(31) AI agents are covered by Article 50(1) AI Act if they are capable of interacting with the persons instructing them or with other natural persons in the execution of the tasks (e.g. making bookings, managing correspondence, negotiating or concluding contracts, executing purchases, etc). AI agents must be designed and developed in such a way that they disclose both their artificial nature and the person on whose behalf they are acting, considering the need for transparency of the origin and the delegation of authority and accountability for the consequences of their actions. This includes cases where AI agents are capable of interacting in complex multi-agent architectures with other AI agents that directly interact with the natural persons in the execution of the task. Nevertheless, it may not always be possible for the provider of the AI agent to identify in advance individual instances of direct interaction of an AI agent with other natural persons once the AI agent is deployed in different contexts. Where the provider cannot reliably determine whether the AI agent will directly interact with a natural person before placing the AI agent on the market or putting it into service, the agent should be designed at the architecture level, and instructed, to disclose itself as such in every situation where it is reasonably likely that the agent may interact with a natural person (including where a natural person may represent or act for a legal entity). Furthermore, AI agents should also disclose themselves, to the persons instructing them at key steps (e.g. at the point of authorisation, reporting, validation etc., including when the deployed AI agent receives, processes, or relies upon outputs generated by other AI systems rather than directly by a natural person) an
