@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "eu-cra-guidance-2026",
+  "path": "eu/cyber/cra-guidance-2026",
+  "jurisdiction": "eu",
+  "domain": "cyber",
+  "title": "European Commission Guidance on the Application of the Cyber Resilience Act (Nov 2026, CELEX 52026XC06013)",
+  "short_title": "EU CRA 2026 Commission Guidance",
+  "type": "regulatory_guidance",
+  "celex": "52026XC06013",
+  "eli": null,
+  "document_symbol": "OJ C, 52026XC06013",
+  "stage": "commission_guidance_nov_2026",
+  "stage_label": "Commission Guidance on CRA Application (52026XC06013)",
+  "published_date": "2026-11-17",
+  "in_force_date": "2026-11-17",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "European Commission",
+    "email": "commission@europa.eu"
+  },
+  "source_url": "http://publications.europa.eu/resource/cellar/dcbc848b-e227-11f1-aefc-01aa75ed71a1.0006.03/DOC_1",
+  "summary": "Verbatim November 17, 2026 Commission Guidance on the application of Regulation (EU) 2024/2847 (Cyber Resilience Act).",
+  "provenance": {
+    "provenance_mode": "full_primary_xhtml_akn",
+    "sha256_raw": "06a9de5d027f614610ab6716772df90696228b5e23c7ee76676d26cf348eb502",
+    "final_url": "http://publications.europa.eu/resource/cellar/dcbc848b-e227-11f1-aefc-01aa75ed71a1.0006.03/DOC_1",
+    "eli": null,
+    "celex": "52026XC06013",
+    "http_status": 200,
+    "http_etag": "\"Con-20261117025248000\"",
+    "bytes_fetched": 1494723,
+    "fetched_utc": "2026-12-07T11:23:45Z",
+    "sha256_normalized_full_text": "bbae57572576e177bbd1b1d4ccf19af336ac5c308f36cf6cce600224d09adafa"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
