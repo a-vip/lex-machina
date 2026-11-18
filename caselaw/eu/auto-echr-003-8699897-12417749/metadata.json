@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-auto-echr-003-8699897-12417749",
+  "path": "caselaw/eu/auto-echr-003-8699897-12417749",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "Romanian lawyer barred from representing applicants before the Court over unverified AI-generated case-law citations (ECHR) — European Court of Human Rights (HUDOC)",
+  "short_title": "Romanian lawyer barred from representing applicants b...",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "echr-003-8699897-12417749",
+  "stage": "judgment_final",
+  "stage_label": "European Court of Human Rights (HUDOC) (echr-003-8699897-12417749)",
+  "published_date": "2026-11-18",
+  "in_force_date": "2026-11-18",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "European Court of Human Rights (HUDOC)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://hudoc.echr.coe.int/eng?i=003-8699897-12417749",
+  "summary": "ECHR judgment involving respondent state Council of Europe member. Auto-discovered via European Court of Human Rights (HUDOC) and HTTP-verified by SovDash Case Law Engine.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "ef8cc766d59c358b92f90af35b6724d9682d952837ee5b64c4dd5572cdff28c4",
+    "final_url": "https://hudoc.echr.coe.int/eng?i=003-8699897-12417749",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "8f8d1600e168c02f0153ceb3211fea5b6139ba956c370717c9d68b2740901a3c"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
