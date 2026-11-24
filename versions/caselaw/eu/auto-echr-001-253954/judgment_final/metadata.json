@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-auto-echr-001-253954",
+  "path": "caselaw/eu/auto-echr-001-253954",
+  "jurisdiction": "caselaw",
+  "domain": "privacy",
+  "title": "CASE OF C.O.C.G. AND OTHERS v. LITHUANIA (17764/22) — European Court of Human Rights (HUDOC)",
+  "short_title": "CASE OF C.O.C.G. AND OTHERS v. LITHUANIA (17764/22)",
+  "type": "judicial_precedent",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "echr-001-253954",
+  "stage": "judgment_final",
+  "stage_label": "European Court of Human Rights (HUDOC) (echr-001-253954)",
+  "published_date": "2026-11-24",
+  "in_force_date": "2026-11-24",
+  "status": "binding_precedent",
+  "institutional_author": {
+    "name": "European Court of Human Rights (HUDOC)",
+    "email": "caselaw@sovdash.com"
+  },
+  "source_url": "https://hudoc.echr.coe.int/eng?i=001-253954",
+  "summary": "ECHR judgment involving respondent state LTU. Auto-discovered via European Court of Human Rights (HUDOC) and HTTP-verified by SovDash Case Law Engine.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "5d0a3751fecf146276db1a4475861fc13701d4e7d649f558c9de656da424a0d7",
+    "final_url": "https://hudoc.echr.coe.int/eng?i=001-253954",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "5c025addd348f389ddf6c9d623ed5423f6d8c7ced2a25d8d3991268914add097"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
