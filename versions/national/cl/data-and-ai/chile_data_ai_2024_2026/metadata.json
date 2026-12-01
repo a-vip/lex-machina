@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "national-cl-data-ai",
+  "path": "national/cl/data-and-ai",
+  "jurisdiction": "national",
+  "domain": "privacy",
+  "title": "Chile Personal Data Protection Law (Law No. 21.719 — Effective 1 Dec 2026) & Chile Draft AI Bill",
+  "short_title": "Chile Data Protection Law 21.719 (Eff. Dec 2026)",
+  "type": "national_statute",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "Chile Law No. 21.719",
+  "stage": "chile_data_ai_2024_2026",
+  "stage_label": "Chile Law No. 21.719 (Effective 1 Dec 2026) & AI Bill Bulletin 16.821-19",
+  "published_date": "2026-12-01",
+  "in_force_date": "2026-12-01",
+  "status": "in_force",
+  "institutional_author": {
+    "name": "National Congress of Chile",
+    "email": "bcn@bcn.cl"
+  },
+  "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=1209272",
+  "summary": "GDPR-aligned Chilean Data Protection Law entering full force 1 December 2026 with independent Data Protection Agency, Art. 8 bis automated-decision rights, and 4% revenue repeat fines.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "ed22d0e34736cd5247bf5e42401980120777446dede3f3dd452c9633e1cd7af8",
+    "final_url": "https://www.bcn.cl/leychile/navegar?idNorma=1209272",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "a3417c8588c3bca8d5a3ee140dafb8aaec31cb1aa164ce5b89519c54f7fb7542"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
