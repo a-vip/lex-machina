@@ -1,18 +1,20 @@
 """
-Automated Official-Source Regulatory Discovery Radar (`src/monitor/regulatory_radar.py`).
+Automated Official-Source Regulatory Discovery Radar (`src/monitor/regulatory_radar.py` — v3.1.1).
 
-Continuously polls 100% authoritative, free, zero-API-key official government & court feeds
+Continuously polls 5 fast, 100% authoritative, zero-API-key official government & judicial feeds
 across all 5 Lex Machina planetary pillars:
-  1. Global AI Regulation (EU AI Act Delegated/Implementing Acts, US Federal Register, UK Legislation)
-  2. Cyber Law & Cybercrime Treaties (EU CRA/NIS2/DORA updates, UN Hanoi, CoE CETS 225)
-  3. Data Protection & Algorithmic Governance (GDPR/UK DUAA/CJEU)
-  4. Autonomous Systems & International Humanitarian Law (ICJ / UN CCW)
-  5. Binding Tech & AI Case Law (EUR-Lex CELLAR CJEU Judgments + CourtListener Appellate Search)
+  1. EUR-Lex CELLAR RDF Statutory Graph — Delegated/Implementing/Amending Acts & Corrigenda
+     directly based on or amending EU AI Act (32024R1689), CRA (32024R2847), NIS2 (32022L2555), DORA (32022R2554)
+  2. CJEU Binding Case Law & Preliminary Rulings Graph (EUR-Lex CELLAR SPARQL) — New CJEU
+     judgments and preliminary references interpreting EU AI Act (32024R1689) and GDPR (32016R0679)
+  3. US Federal Register Official JSON API — New Presidential AI/Cyber Executive Orders & Final Rules
+  4. UK Legislation.gov.uk & GOV.UK AI Regulation Official Atom Feeds — UK Acts, SIs & DSIT/AISI rules
+  5. NIST AI Standards RSS & ICJ Official Press Releases — US AI standards & international court dockets
 
 Every newly discovered official instrument is deduplicated against `src/catalog.json` and
-`monitor/radar-state.json`, emitted to `monitor/radar-feed.json` (rendered live in the Web
-Explorer and exposed as MCP resource `lex://regulatory-radar`), and packaged into structured
-issue candidates with ready-to-review `catalog.json` stubs — never blindly auto-merged.
+`monitor/radar-state.json`, emitted to `monitor/radar-feed.json` (rendered live in Tab 8 of the
+Web Explorer and exposed via MCP `lex://regulatory-radar`), and packaged into structured review
+issue candidates with ready-to-verify `catalog.json` stubs — never blindly auto-merged.
 """
 
 from __future__ import annotations
@@ -33,17 +35,21 @@ ROOT_DIR = Path(__file__).resolve().parents[2]
 DEFAULT_RAW_STATE = "https://raw.githubusercontent.com/a-vip/lex-machina/corpus/monitor/radar-state.json"
 
 HEADERS = {
-    "User-Agent": "LexMachinaRegulatoryRadar/3.1 (+https://github.com/a-vip/lex-machina)",
-    "Accept": "application/json, application/atom+xml, application/xml, text/html;q=0.8",
+    "User-Agent": (
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 LexMachinaRadar/3.1"
+    ),
+    "Accept": "application/json, application/atom+xml, application/xml, text/html;q=0.9,*/*;q=0.8",
 }
 
-LEGAL_TOPIC_RE = re.compile(
+# Strict title-level matcher prevents non-governance noise (e.g. FDA pathology devices or general school bills)
+STRICT_TITLE_RE = re.compile(
     r"\b("
-    r"artificial\s+intelligence|ai\s+act|ai\s+office|ai\s+system|general[- ]purpose\s+ai|gpai|"
-    r"cyber\s*resilience|cybersecurity|cybercrime|nis\s*2|dora|operational\s+resilience|"
-    r"data\s+protection|gdpr|personal\s+data|automated\s+decision|algorithmic|biometric|"
-    r"autonomous\s+weapon|digital\s+omnibus|data\s*\(use\s+and\s+access\)|online\s+safety|"
-    r"foundation\s+model|deepfake|synthetic\s+content"
+    r"artificial\s+intelligence|ai\s+act|ai\s+office|ai\s+system|ai\s+safety|ai\s+governance|ai\s+security|"
+    r"general[- ]purpose\s+ai|gpai|foundation\s+model|frontier\s+ai|agentic\s+ai|"
+    r"cyber\s*resilience|cybersecurity|cyber\s+security|cybercrime|nis\s*2|dora|operational\s+resilience|"
+    r"data\s+protection|gdpr|data\s*\(use\s+and\s+access\)|automated\s+decision|algorithmic|biometric|"
+    r"autonomous\s+weapon|digital\s+omnibus|export\s+controls?\s+on\s+advanced\s+computing"
     r")\b",
     re.I,
 )
@@ -56,9 +62,9 @@ def stable_item_id(source: str, citation: str, url: str) -> str:
 
 def classify_domain(title: str) -> str:
     t = title.lower()
-    if any(k in t for k in ("judgment", "court of justice", "case c-", "icj", "advisory opinion", " v. ", " v ")):
+    if any(k in t for k in ("judgment", "court of justice", "case c-", "icj", "advisory opinion", "preliminary")):
         return "caselaw"
-    if any(k in t for k in ("autonomous weapon", "humanitarian", "geneva", "armed conflict")):
+    if any(k in t for k in ("autonomous weapon", "humanitarian", "geneva", "armed conflict", "genocide")):
         return "ihl"
     if any(k in t for k in ("cyber", "nis2", "dora", "resilience", "network and information")):
         return "cyber"
@@ -67,28 +73,25 @@ def classify_domain(title: str) -> str:
     return "ai"
 
 
-def collect_eurlex_sparql(client: httpx.Client, since_date: str) -> tuple[list[dict[str, Any]], dict[str, Any]]:
-    """Query official EUR-Lex CELLAR SPARQL endpoint for new EU AI/Cyber/Data acts & CJEU rulings."""
+def collect_eurlex_statutory_graph(client: httpx.Client) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Indexed EUR-Lex CELLAR SPARQL: Delegated/Implementing/Amending acts & corrigenda on AI Act, CRA, NIS2, DORA."""
     endpoint = "https://publications.europa.eu/webapi/rdf/sparql"
-    sparql = f"""
+    sparql = """
 PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-SELECT DISTINCT ?celex ?date ?title WHERE {{
+SELECT DISTINCT ?celex ?date ?title ?citedCelex WHERE {
+  VALUES ?citedCelex { "32024R1689"^^xsd:string "32024R2847"^^xsd:string "32022L2555"^^xsd:string "32022R2554"^^xsd:string }
+  ?cited cdm:resource_legal_id_celex ?citedCelex .
+  ?work (cdm:resource_legal_based_on_resource_legal|cdm:resource_legal_amends_resource_legal|cdm:resource_legal_proposes_to_amend_resource_legal|cdm:resource_legal_corrects_resource_legal) ?cited .
   ?work cdm:resource_legal_id_celex ?celex .
   ?work cdm:work_date_document ?date .
   ?exp cdm:expression_belongs_to_work ?work .
   ?exp cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/ENG> .
   ?exp cdm:expression_title ?title .
-  FILTER(?date >= "{since_date}"^^xsd:date)
-  FILTER(
-    REGEX(STR(?title), "artificial intelligence|cyber resilience|cybersecurity|2024/1689|2016/679|automated decision|biometric|digital omnibus", "i")
-  )
-  FILTER(
-    STRSTARTS(STR(?celex), "3202") || STRSTARTS(STR(?celex), "6202") || STRSTARTS(STR(?celex), "5202")
-  )
-}}
+  FILTER(?date >= "2024-08-01"^^xsd:date)
+}
 ORDER BY DESC(?date)
-LIMIT 35
+LIMIT 30
 """.strip()
 
     items: list[dict[str, Any]] = []
@@ -96,60 +99,119 @@ LIMIT 35
         r = client.post(
             endpoint,
             data={"query": sparql},
-            headers={
-                "Accept": "application/sparql-results+json",
-                "User-Agent": HEADERS["User-Agent"],
-            },
+            headers={"Accept": "application/sparql-results+json", "User-Agent": HEADERS["User-Agent"]},
             timeout=25.0,
         )
         r.raise_for_status()
-        bindings = r.json().get("results", {}).get("bindings", [])
-        for b in bindings:
+        for b in r.json().get("results", {}).get("bindings", []):
             celex = b.get("celex", {}).get("value", "").strip()
             date_s = b.get("date", {}).get("value", "")[:10]
             title = re.sub(r"\s+", " ", b.get("title", {}).get("value", "")).strip()
+            cited = b.get("citedCelex", {}).get("value", "").strip()
             if not celex or not title:
                 continue
-            is_cjeu = celex.startswith("6")
             url = f"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:{celex}"
             cellar_url = f"https://publications.europa.eu/resource/celex/{celex}"
             items.append({
-                "id": stable_item_id("eurlex", celex, url),
-                "source_feed": "EUR-Lex CELLAR SPARQL",
-                "jurisdiction": "caselaw" if is_cjeu else "eu",
-                "domain": "caselaw" if is_cjeu else classify_domain(title),
+                "id": stable_item_id("eurlex_stat", celex, url),
+                "source_feed": "EUR-Lex CELLAR Statutory Graph",
+                "jurisdiction": "eu",
+                "domain": "ai" if cited == "32024R1689" else "cyber",
                 "citation": celex,
                 "date": date_s,
-                "title": title[:260],
+                "title": f"[Re: {cited}] {title}"[:260],
                 "official_url": url,
                 "cellar_url": cellar_url,
-                "source_type_hint": "cjeu_cellar" if is_cjeu else "eurlex_cellar",
+                "source_type_hint": "eurlex_cellar",
             })
-        return items, {"feed": "EUR-Lex CELLAR SPARQL", "status": "OK", "items_found": len(items)}
+        return items, {"feed": "EUR-Lex CELLAR Statutory Graph", "status": "OK", "items_found": len(items)}
     except Exception as exc:
-        return [], {"feed": "EUR-Lex CELLAR SPARQL", "status": "DEGRADED", "error": str(exc)[:180], "items_found": 0}
+        return [], {"feed": "EUR-Lex CELLAR Statutory Graph", "status": "DEGRADED", "error": str(exc)[:180], "items_found": 0}
+
+
+def collect_cjeu_caselaw_graph(client: httpx.Client) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Indexed EUR-Lex CELLAR SPARQL: CJEU judgments & preliminary references interpreting AI Act & GDPR."""
+    endpoint = "https://publications.europa.eu/webapi/rdf/sparql"
+    sparql = """
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?celex ?date ?title ?citedCelex WHERE {
+  VALUES ?citedCelex { "32024R1689"^^xsd:string "32016R0679"^^xsd:string "32024R2847"^^xsd:string }
+  ?cited cdm:resource_legal_id_celex ?citedCelex .
+  ?work (cdm:case-law_interprets_resource_legal|cdm:communication_case_new_submits_preliminary_question_resource_legal) ?cited .
+  ?work cdm:resource_legal_id_celex ?celex .
+  ?work cdm:work_date_document ?date .
+  ?exp cdm:expression_belongs_to_work ?work .
+  ?exp cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/ENG> .
+  ?exp cdm:expression_title ?title .
+  FILTER(?date >= "2025-01-01"^^xsd:date)
+  FILTER(STRSTARTS(STR(?celex), "6202"))
+}
+ORDER BY DESC(?date)
+LIMIT 25
+""".strip()
+
+    items: list[dict[str, Any]] = []
+    try:
+        r = client.post(
+            endpoint,
+            data={"query": sparql},
+            headers={"Accept": "application/sparql-results+json", "User-Agent": HEADERS["User-Agent"]},
+            timeout=25.0,
+        )
+        r.raise_for_status()
+        for b in r.json().get("results", {}).get("bindings", []):
+            celex = b.get("celex", {}).get("value", "").strip()
+            date_s = b.get("date", {}).get("value", "")[:10]
+            title = re.sub(r"\s+", " ", b.get("title", {}).get("value", "")).strip()
+            cited = b.get("citedCelex", {}).get("value", "").strip()
+            if not celex or not title:
+                continue
+            # Keep all AI Act / CRA cases plus GDPR automated-decision/profiling/biometric/AI cases
+            if cited == "32016R0679" and not re.search(
+                r"automated|profiling|scoring|artificial|biometric|transfer|surveillance|algorithm|damages|article 22|article 82",
+                title,
+                re.I,
+            ):
+                continue
+            url = f"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:{celex}"
+            cellar_url = f"https://publications.europa.eu/resource/celex/{celex}"
+            items.append({
+                "id": stable_item_id("cjeu_graph", celex, url),
+                "source_feed": "CJEU Case-Law Graph (CELLAR)",
+                "jurisdiction": "caselaw",
+                "domain": "caselaw",
+                "citation": f"CJEU {celex}",
+                "date": date_s,
+                "title": f"[Interprets {cited}] {title}"[:260],
+                "official_url": url,
+                "cellar_url": cellar_url,
+                "source_type_hint": "cjeu_cellar",
+            })
+        return items, {"feed": "CJEU Case-Law Graph (CELLAR)", "status": "OK", "items_found": len(items)}
+    except Exception as exc:
+        return [], {"feed": "CJEU Case-Law Graph (CELLAR)", "status": "DEGRADED", "error": str(exc)[:180], "items_found": 0}
 
 
 def collect_us_federal_register(client: httpx.Client, since_date: str) -> tuple[list[dict[str, Any]], dict[str, Any]]:
-    """Query official US Federal Register JSON API for new AI & Cybersecurity rules and Executive Orders."""
+    """Query official US Federal Register JSON API for AI & Cybersecurity Executive Orders and Final Rules."""
     url = "https://www.federalregister.gov/api/v1/documents.json"
     params = [
         ("conditions[term]", '"artificial intelligence" OR "cybersecurity"'),
         ("conditions[publication_date][gte]", since_date),
         ("conditions[type][]", "RULE"),
         ("conditions[type][]", "PRESDOCU"),
-        ("per_page", "20"),
+        ("per_page", "25"),
         ("order", "newest"),
     ]
     items: list[dict[str, Any]] = []
     try:
         r = client.get(url, params=params, headers=HEADERS, timeout=20.0)
         r.raise_for_status()
-        docs = r.json().get("results", [])
-        for d in docs:
+        for d in r.json().get("results", []):
             title = (d.get("title") or "").strip()
-            abstract = (d.get("abstract") or "").strip()
-            if not LEGAL_TOPIC_RE.search(f"{title} {abstract}"):
+            # Strict title-level filter eliminates unrelated medical-device / agricultural rules
+            if not STRICT_TITLE_RE.search(title):
                 continue
             doc_num = d.get("document_number") or ""
             html_url = d.get("html_url") or d.get("pdf_url") or ""
@@ -160,7 +222,7 @@ def collect_us_federal_register(client: httpx.Client, since_date: str) -> tuple[
                 "id": stable_item_id("us_fedreg", doc_num or title, html_url),
                 "source_feed": "US Federal Register API",
                 "jurisdiction": "national",
-                "domain": classify_domain(f"{title} {abstract}"),
+                "domain": classify_domain(title),
                 "citation": f"FR {doc_num} ({doc_type})" if doc_num else doc_type,
                 "date": pub_date,
                 "title": f"{title} [{agencies}]"[:260] if agencies else title[:260],
@@ -173,35 +235,37 @@ def collect_us_federal_register(client: httpx.Client, since_date: str) -> tuple[
         return [], {"feed": "US Federal Register API", "status": "DEGRADED", "error": str(exc)[:180], "items_found": 0}
 
 
-def collect_uk_legislation_atom(client: httpx.Client) -> tuple[list[dict[str, Any]], dict[str, Any]]:
-    """Poll official UK Legislation.gov.uk Atom feeds for new AI, Cyber & Data Acts/SIs."""
+def collect_uk_official_feeds(client: httpx.Client) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Poll official UK Legislation.gov.uk & GOV.UK AI Regulation Atom feeds."""
     feeds = [
-        "https://www.legislation.gov.uk/ukpga/data.feed",
-        "https://www.legislation.gov.uk/uksi/data.feed",
+        ("legislation", "https://www.legislation.gov.uk/ukpga/data.feed"),
+        ("legislation", "https://www.legislation.gov.uk/uksi/data.feed"),
+        ("govuk", "https://www.gov.uk/search/all.atom?keywords=artificial+intelligence+regulation"),
     ]
     items: list[dict[str, Any]] = []
     ns = {"atom": "http://www.w3.org/2005/Atom"}
     errors: list[str] = []
-    for feed_url in feeds:
+    for kind, feed_url in feeds:
         try:
             r = client.get(feed_url, headers=HEADERS, timeout=20.0, follow_redirects=True)
             r.raise_for_status()
             root = ET.fromstring(r.content)
-            for entry in root.findall("atom:entry", ns)[:40]:
+            for entry in root.findall("atom:entry", ns)[:35]:
                 title = (entry.findtext("atom:title", "", ns) or "").strip()
-                summary = (entry.findtext("atom:summary", "", ns) or "").strip()
-                if not LEGAL_TOPIC_RE.search(f"{title} {summary}"):
+                # Strict title check avoids unrelated omnibus acts
+                if not STRICT_TITLE_RE.search(title):
                     continue
                 link_el = entry.find("atom:link[@rel='alternate']", ns) or entry.find("atom:link", ns)
                 href = link_el.attrib.get("href", "") if link_el is not None else ""
                 updated = (entry.findtext("atom:updated", "", ns) or "")[:10]
-                entry_id = (entry.findtext("atom:id", "", ns) or href).split("/")[-1]
+                slug = href.rstrip("/").split("/")[-1][:36] if href else "update"
+                cite = f"UK Leg. {slug}" if kind == "legislation" else f"GOV.UK {slug}"
                 items.append({
-                    "id": stable_item_id("uk_leg", entry_id or title, href),
-                    "source_feed": "UK Legislation.gov.uk Atom",
+                    "id": stable_item_id(f"uk_{kind}", cite, href),
+                    "source_feed": "UK Legislation & GOV.UK Atom",
                     "jurisdiction": "national",
-                    "domain": classify_domain(f"{title} {summary}"),
-                    "citation": f"UK {entry_id}" if entry_id else "UK Legislation",
+                    "domain": classify_domain(title),
+                    "citation": cite,
                     "date": updated,
                     "title": title[:260],
                     "official_url": href,
@@ -210,96 +274,77 @@ def collect_uk_legislation_atom(client: httpx.Client) -> tuple[list[dict[str, An
         except Exception as exc:
             errors.append(str(exc)[:120])
     status = "OK" if not errors else ("PARTIAL" if items else "DEGRADED")
-    meta: dict[str, Any] = {"feed": "UK Legislation.gov.uk Atom", "status": status, "items_found": len(items)}
+    meta: dict[str, Any] = {"feed": "UK Legislation & GOV.UK Atom", "status": status, "items_found": len(items)}
     if errors:
         meta["error"] = "; ".join(errors)
     return items, meta
 
 
-def collect_courtlistener_ai(client: httpx.Client, since_date: str) -> tuple[list[dict[str, Any]], dict[str, Any]]:
-    """Query CourtListener public search API for recent published US appellate AI & privacy precedent."""
-    url = "https://www.courtlistener.com/api/rest/v4/search/"
-    params = {
-        "q": '"artificial intelligence" OR "algorithmic decision" OR "biometric privacy"',
-        "type": "o",
-        "filed_after": since_date,
-        "order_by": "dateFiled desc",
-    }
+def collect_nist_and_icj_feeds(client: httpx.Client) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Poll official NIST AI RSS and ICJ Official Press Releases for standards & international court developments."""
     items: list[dict[str, Any]] = []
+    errors: list[str] = []
+
+    # 1. NIST Official AI RSS
     try:
-        r = client.get(url, params=params, headers=HEADERS, timeout=20.0)
-        if r.status_code in (401, 403, 429):
-            return [], {
-                "feed": "CourtListener US Appellate Search",
-                "status": "AUTH_OR_RATE_LIMITED",
-                "http_status": r.status_code,
-                "items_found": 0,
-            }
+        r = client.get("https://www.nist.gov/news-events/artificial-intelligence/rss.xml", headers=HEADERS, timeout=20.0, follow_redirects=True)
         r.raise_for_status()
-        for res in r.json().get("results", [])[:15]:
-            case_name = (res.get("caseName") or "").strip()
-            court = (res.get("court") or "").strip()
-            filed = (res.get("dateFiled") or "")[:10]
-            abs_url = res.get("absolute_url") or ""
-            full_url = f"https://www.courtlistener.com{abs_url}" if abs_url.startswith("/") else abs_url
-            cite = ", ".join(res.get("citation") or []) or res.get("docketNumber") or case_name[:40]
-            if not case_name:
+        root = ET.fromstring(r.content)
+        for item in root.findall(".//item")[:15]:
+            title = (item.findtext("title") or "").strip()
+            link = (item.findtext("link") or "").strip()
+            pub = (item.findtext("pubDate") or "").strip()
+            if not title or not STRICT_TITLE_RE.search(title):
                 continue
+            date_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+            m = re.search(r"(\d{1,2})\s+([A-Za-z]{3})\s+(\d{4})", pub)
+            if m:
+                try:
+                    date_iso = dt.datetime.strptime(f"{m.group(1)} {m.group(2)} {m.group(3)}", "%d %b %Y").strftime("%Y-%m-%d")
+                except ValueError:
+                    pass
             items.append({
-                "id": stable_item_id("courtlistener", cite, full_url),
-                "source_feed": "CourtListener US Appellate Search",
-                "jurisdiction": "caselaw",
-                "domain": "caselaw",
-                "citation": f"{court}: {cite}" if court else cite,
-                "date": filed,
-                "title": case_name[:260],
-                "official_url": full_url,
+                "id": stable_item_id("nist_ai", title[:60], link),
+                "source_feed": "NIST AI & ICJ Official Feeds",
+                "jurisdiction": "standards",
+                "domain": "ai",
+                "citation": f"NIST AI ({date_iso})",
+                "date": date_iso,
+                "title": title[:260],
+                "official_url": link,
                 "source_type_hint": "national_web",
             })
-        return items, {"feed": "CourtListener US Appellate Search", "status": "OK", "items_found": len(items)}
     except Exception as exc:
-        return [], {"feed": "CourtListener US Appellate Search", "status": "DEGRADED", "error": str(exc)[:180], "items_found": 0}
+        errors.append(f"NIST: {str(exc)[:80]}")
 
-
-def collect_coe_cets225_status(client: httpx.Client) -> tuple[list[dict[str, Any]], dict[str, Any]]:
-    """Monitor official Council of Europe CETS 225 ratification page for entry-into-force milestones."""
-    url = "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225"
+    # 2. ICJ Official Press Releases HTML
     try:
-        r = client.get(url, headers=HEADERS, timeout=20.0, follow_redirects=True)
+        r = client.get("https://www.icj-cij.org/press-releases", headers=HEADERS, timeout=20.0, follow_redirects=True)
         r.raise_for_status()
-        text = r.text
-        # Detect entry into force or ratification count change
-        eif_match = re.search(r"Entry into force\s*:?\s*([0-9]{2}/[0-9]{2}/[0-9]{4})", text, re.I)
-        rat_count = len(re.findall(r"\bRatification\b|\bApproval\b|\bAcceptance\b", text, re.I))
-        meta = {
-            "feed": "Council of Europe CETS 225 Treaty Tracker",
-            "status": "OK",
-            "items_found": 1 if eif_match else 0,
-            "ratification_signals_detected": rat_count,
-            "entry_into_force_date": eif_match.group(1) if eif_match else "pending_5_ratifications",
-        }
-        items: list[dict[str, Any]] = []
-        if eif_match:
-            eif = eif_match.group(1)
+        for m in re.finditer(r'href="(/node/\d+)"[^>]*>([^<]{20,220})</a>', r.text):
+            rel, raw_title = m.group(1), re.sub(r"\s+", " ", m.group(2)).strip()
+            if not re.search(r"humanitarian|geneva|weapon|cyber|autonomous|advisory\s+opinion|armed\s+conflict", raw_title, re.I):
+                continue
+            full_url = f"https://www.icj-cij.org{rel}"
             items.append({
-                "id": stable_item_id("coe_cets225", f"eif-{eif}", url),
-                "source_feed": "Council of Europe CETS 225 Treaty Tracker",
-                "jurisdiction": "coe",
-                "domain": "ai",
-                "citation": f"CETS 225 Entry Into Force ({eif})",
+                "id": stable_item_id("icj", rel, full_url),
+                "source_feed": "NIST AI & ICJ Official Feeds",
+                "jurisdiction": "caselaw",
+                "domain": "ihl",
+                "citation": f"ICJ {rel.strip('/')}",
                 "date": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d"),
-                "title": f"Council of Europe Framework Convention on AI (CETS 225) Entry into Force Confirmed: {eif}",
-                "official_url": url,
-                "source_type_hint": "regulatory_supplement",
+                "title": raw_title[:260],
+                "official_url": full_url,
+                "source_type_hint": "un_coe_pdf",
             })
-        return items, meta
     except Exception as exc:
-        return [], {
-            "feed": "Council of Europe CETS 225 Treaty Tracker",
-            "status": "DEGRADED",
-            "error": str(exc)[:180],
-            "items_found": 0,
-        }
+        errors.append(f"ICJ: {str(exc)[:80]}")
+
+    status = "OK" if not errors else ("PARTIAL" if items else "DEGRADED")
+    meta: dict[str, Any] = {"feed": "NIST AI & ICJ Official Feeds", "status": status, "items_found": len(items)}
+    if errors:
+        meta["error"] = "; ".join(errors)
+    return items, meta
 
 
 def collect_existing_identifiers(catalog: dict[str, Any]) -> set[str]:
@@ -324,7 +369,7 @@ def build_catalog_stub(item: dict[str, Any]) -> dict[str, Any]:
         "stage_label": f"Official Publication ({item['source_feed']})",
         "date": item["date"] or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d"),
         "document_symbol": item["citation"],
-        "celex": item["citation"] if item["source_feed"].startswith("EUR-Lex") else "",
+        "celex": item["citation"].replace("CJEU ", "") if "CELLAR" in item["source_feed"] else "",
         "source_type": item.get("source_type_hint", "national_web"),
         "source_url": item.get("cellar_url") or item.get("pdf_url") or item["official_url"],
         "summary": item["title"],
@@ -345,7 +390,7 @@ def render_markdown(feed: dict[str, Any]) -> str:
         "| :--- | :---: | :---: | :--- |",
     ]
     for f in feed["feeds"]:
-        note = f.get("error") or (f"EIF: {f['entry_into_force_date']}" if "entry_into_force_date" in f else "Live primary API")
+        note = f.get("error") or "Live primary API"
         lines.append(f"| {f['feed']} | `{f['status']}` | `{f.get('items_found', 0)}` | {note} |")
 
     lines.append("")
@@ -381,7 +426,6 @@ def main() -> None:
     known_ids = collect_existing_identifiers(catalog)
 
     since_date = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=args.lookback_days)).strftime("%Y-%m-%d")
-    eurlex_since = max("2025-01-01", since_date)
 
     with httpx.Client(http2=False) as client:
         prev_state: dict[str, Any] = {"seen_ids": []}
@@ -400,17 +444,16 @@ def main() -> None:
         feed_health: list[dict[str, Any]] = []
 
         for fn in (
-            lambda: collect_eurlex_sparql(client, eurlex_since),
+            lambda: collect_eurlex_statutory_graph(client),
+            lambda: collect_cjeu_caselaw_graph(client),
             lambda: collect_us_federal_register(client, since_date),
-            lambda: collect_uk_legislation_atom(client),
-            lambda: collect_courtlistener_ai(client, since_date),
-            lambda: collect_coe_cets225_status(client),
+            lambda: collect_uk_official_feeds(client),
+            lambda: collect_nist_and_icj_feeds(client),
         ):
             items, meta = fn()
             all_items.extend(items)
             feed_health.append(meta)
 
-    # Deduplicate by item id and sort newest first
     dedup: dict[str, dict[str, Any]] = {}
     for it in all_items:
         dedup[it["id"]] = it
@@ -418,8 +461,9 @@ def main() -> None:
 
     new_discoveries: list[dict[str, Any]] = []
     for it in ordered:
+        raw_cite = it["citation"].replace("CJEU ", "").strip().lower()
         in_catalog = (
-            it["citation"].strip().lower() in known_ids
+            raw_cite in known_ids
             or it["official_url"].strip().lower() in known_ids
             or (it.get("cellar_url") or "").strip().lower() in known_ids
         )
@@ -428,8 +472,6 @@ def main() -> None:
             it["catalog_stub"] = build_catalog_stub(it)
             new_discoveries.append(it)
 
-    # Mark all discovered IDs seen for next run (only issue candidates up to max_issues will open issues;
-    # keep unseen tail available on future runs if > max_issues)
     issue_candidates = new_discoveries[: args.max_issues]
     for it in ordered:
         if it["in_catalog"]:
@@ -439,7 +481,7 @@ def main() -> None:
 
     now_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     feed_payload = {
-        "schema_version": "3.1.0",
+        "schema_version": "3.1.1",
         "checked_utc": now_iso,
         "since_date": since_date,
         "feeds": feed_health,
