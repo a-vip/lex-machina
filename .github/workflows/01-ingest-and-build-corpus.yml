@@ -17,6 +17,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: "corpus-branch-write"
+  cancel-in-progress: false
+
 jobs:
   build-corpus:
     name: Build Full-Text Bitemporal Legal Corpus & SHA-256 Provenance

@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: "corpus-branch-write"
+  cancel-in-progress: false
+
 jobs:
   run-eval:
     name: Execute 120-Case Preregistered Legal Benchmark & Publish Scorecard

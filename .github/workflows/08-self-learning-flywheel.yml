@@ -14,6 +14,10 @@ permissions:
   issues: read
   pull-requests: write
 
+concurrency:
+  group: "corpus-branch-write"
+  cancel-in-progress: false
+
 jobs:
   flywheel-learn:
     name: Convert Verified Hallucinations into Regression Tests & Skill Guardrails
@@ -78,10 +82,12 @@ jobs:
         run: |
           git config user.name "Lex Machina Flywheel Bot"
           git config user.email "flywheel@lex-machina.org"
-          mkdir -p /tmp/corpus-fw/monitor
-          cp /tmp/flywheel-out/flywheel-status.json /tmp/corpus-fw/monitor/flywheel-status.json
-          cp /tmp/flywheel-out/SKILL_PATCH_PROPOSALS.md /tmp/corpus-fw/monitor/SKILL_PATCH_PROPOSALS.md
           pushd /tmp/corpus-fw
+          git fetch --depth=1 origin refs/heads/corpus:refs/remotes/origin/corpus
+          git reset --hard refs/remotes/origin/corpus
+          mkdir -p monitor
+          cp /tmp/flywheel-out/flywheel-status.json monitor/flywheel-status.json
+          cp /tmp/flywheel-out/SKILL_PATCH_PROPOSALS.md monitor/SKILL_PATCH_PROPOSALS.md
           git add monitor/flywheel-status.json monitor/SKILL_PATCH_PROPOSALS.md
           if ! git diff --cached --quiet; then
             git commit -m "[flywheel] Update self-learning failure & regression status ($(date -u +%Y-%m-%d))"

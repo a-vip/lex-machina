@@ -36,6 +36,10 @@ permissions:
   issues: write
   actions: write
 
+concurrency:
+  group: "corpus-branch-write"
+  cancel-in-progress: false
+
 jobs:
   radar-and-drift:
     name: Poll Official Feeds, Verify Upstream SHA-256 & Publish Monitor State
@@ -101,13 +105,15 @@ jobs:
         run: |
           git config user.name "Lex Machina Regulatory Sentinel"
           git config user.email "radar@lex-machina.org"
-          mkdir -p /tmp/corpus-mon/monitor
-          cp /tmp/monitor-out/drift-audit.json /tmp/corpus-mon/monitor/drift-audit.json
-          cp /tmp/monitor-out/radar-feed.json /tmp/corpus-mon/monitor/radar-feed.json
-          cp /tmp/monitor-out/radar-state.json /tmp/corpus-mon/monitor/radar-state.json
-          cp /tmp/monitor-out/DRIFT_REPORT.md /tmp/corpus-mon/monitor/DRIFT_REPORT.md
-          cp /tmp/monitor-out/RADAR_REPORT.md /tmp/corpus-mon/monitor/RADAR_REPORT.md
           pushd /tmp/corpus-mon
+          git fetch --depth=1 origin refs/heads/corpus:refs/remotes/origin/corpus
+          git reset --hard refs/remotes/origin/corpus
+          mkdir -p monitor
+          cp /tmp/monitor-out/drift-audit.json monitor/drift-audit.json
+          cp /tmp/monitor-out/radar-feed.json monitor/radar-feed.json
+          cp /tmp/monitor-out/radar-state.json monitor/radar-state.json
+          cp /tmp/monitor-out/DRIFT_REPORT.md monitor/DRIFT_REPORT.md
+          cp /tmp/monitor-out/RADAR_REPORT.md monitor/RADAR_REPORT.md
           git add monitor/
           if ! git diff --cached --quiet; then
             git commit -m "[regulatory-radar] Update live drift audit & official discovery feed ($(date -u +%Y-%m-%d))"
