@@ -1,0 +1,96 @@
+{
+  "schema_version": "3.1.0",
+  "description": "High-priority planetary AI, cyber, data protection, IHL, and tech-precedent watchlist monitored continuously alongside official live APIs.",
+  "watch_items": [
+    {
+      "id": "watch-eu-ai-delegated-acts",
+      "jurisdiction": "eu",
+      "domain": "ai",
+      "title": "EU AI Act (2024/1689) Delegated Acts, Implementing Acts & Harmonised Standards (CEN-CENELEC JTC 21)",
+      "status": "monitoring_official_journal",
+      "trigger_condition": "Any new OJ act or AI Office guideline citing CELEX 32024R1689 or Digital Omnibus 2026/1744",
+      "official_url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+    },
+    {
+      "id": "watch-brazil-pl2338",
+      "jurisdiction": "br",
+      "domain": "ai",
+      "title": "Brazil AI Framework Bill PL 2338/2023 (Chamber of Deputies -> Presidential Sanction)",
+      "status": "pending_chamber_vote",
+      "trigger_condition": "Enactment as Lei Ordinaria in Diario Oficial da Uniao (flip status in applicability.json from PENDING to ENFORCEABLE)",
+      "official_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262"
+    },
+    {
+      "id": "watch-india-dpdp-ai",
+      "jurisdiction": "in",
+      "domain": "data_protection",
+      "title": "India Digital Personal Data Protection (DPDP) Act Rules & MeitY AI Governance Framework",
+      "status": "monitoring_gazette",
+      "trigger_condition": "Notification of final DPDP Rules or statutory AI Governance framework by MeitY in Gazette of India",
+      "official_url": "https://www.meity.gov.in/"
+    },
+    {
+      "id": "watch-canada-ai-privacy",
+      "jurisdiction": "ca",
+      "domain": "ai",
+      "title": "Canada Federal AI & Privacy Legislation (Post-Bill C-27 / AIDA Successor)",
+      "status": "monitoring_parliament",
+      "trigger_condition": "Royal Assent of successor federal AI or Consumer Privacy Protection legislation on laws-lois.justice.gc.ca",
+      "official_url": "https://laws-lois.justice.gc.ca/"
+    },
+    {
+      "id": "watch-australia-ai-guardrails",
+      "jurisdiction": "au",
+      "domain": "ai",
+      "title": "Australia Mandatory AI Guardrails for High-Risk Settings & Privacy Act Reform",
+      "status": "monitoring_legislation",
+      "trigger_condition": "Introduction or passage of Mandatory AI Guardrails Bill on legislation.gov.au",
+      "official_url": "https://www.legislation.gov.au/"
+    },
+    {
+      "id": "watch-us-state-ai-wave",
+      "jurisdiction": "us",
+      "domain": "ai",
+      "title": "US State AI Enactments & Rulemaking (CO SB 26-189, CA SB 53 TFAIA, NY RAISE Act, IL/UT Amendments)",
+      "status": "monitoring_enacted_bills",
+      "trigger_condition": "Signed governor enactments or final Attorney General regulations",
+      "official_url": "https://www.federalregister.gov/"
+    },
+    {
+      "id": "watch-un-hanoi-ratifications",
+      "jurisdiction": "un",
+      "domain": "cyber",
+      "title": "UN Convention against Cybercrime (Hanoi Convention, A/RES/79/243) — 40-Ratification Entry-into-Force Gate",
+      "status": "pending_40_ratifications",
+      "trigger_condition": "40th instrument of ratification deposited with UN Secretary-General (+90 days entry into force under Art. 65)",
+      "official_url": "https://treaties.un.org/"
+    },
+    {
+      "id": "watch-coe-cets225-ratifications",
+      "jurisdiction": "coe",
+      "domain": "ai",
+      "title": "Council of Europe Framework Convention on AI (CETS 225) — Ratification & Entry-into-Force Tracker",
+      "status": "monitoring_ratifications",
+      "trigger_condition": "Deposit of 5th ratification (including at least 3 CoE Member States) triggering Art. 30 entry into force",
+      "official_url": "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225"
+    },
+    {
+      "id": "watch-sg-imda-primary-pdf",
+      "jurisdiction": "sg",
+      "domain": "ai",
+      "title": "Singapore IMDA Model AI Governance Framework for Agentic AI (2026) — Direct PDF WAF Unblock Monitor",
+      "status": "monitoring_primary_pdf",
+      "trigger_condition": "IMDA PDF URL returns HTTP 200 application/pdf from cloud runners (auto-upgrades stage from structured_regulatory_brief to full_primary_pdf)",
+      "official_url": "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf"
+    },
+    {
+      "id": "watch-cjeu-echr-us-ai-precedent",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "title": "Binding AI & Algorithmic Precedent (CJEU, ECHR, ICJ, US Appellate Courts)",
+      "status": "monitoring_dockets",
+      "trigger_condition": "Final judgment interpreting EU AI Act, GDPR Art. 22, automated profiling, AI copyright fair use, or LAWS IHL duties",
+      "official_url": "https://curia.europa.eu/"
+    }
+  ]
+}

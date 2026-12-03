@@ -2,6 +2,12 @@ name: "01 - Ingest & Build Legal Git Corpus"
 
 on:
   workflow_dispatch:
+    inputs:
+      force_refresh_stages:
+        description: "Optional comma-separated <inst_id>__<stage> keys (or 'all') to bypass cache and re-fetch fresh official bytes"
+        required: false
+        default: ""
+        type: string
   push:
     branches:
       - main
@@ -36,9 +42,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install httpx beautifulsoup4 lxml pypdf cryptography
 
-      - name: Restore existing pipeline-cache orphan branch (if present)
+      - name: Restore existing pipeline-cache & preserve corpus monitor/trials artifacts
         run: |
-          mkdir -p /tmp/pipeline-cache
+          mkdir -p /tmp/pipeline-cache /tmp/preserve-corpus
           if git ls-remote --exit-code --heads origin pipeline-cache >/dev/null 2>&1; then
             git fetch --depth=1 origin refs/heads/pipeline-cache:refs/heads/pipeline-cache
             git archive refs/heads/pipeline-cache | tar -x -C /tmp/pipeline-cache
@@ -47,11 +53,39 @@ jobs:
             echo "No existing pipeline-cache branch found; starting fresh cache."
           fi
 
+          # Selective or full cache invalidation when upstream drift is detected
+          REFRESH="${{ inputs.force_refresh_stages }}"
+          if [ "$REFRESH" = "all" ]; then
+            echo "Purging all cached payloads for full upstream refresh..."
+            rm -f /tmp/pipeline-cache/*.json.gz
+          elif [ -n "$REFRESH" ]; then
+            IFS=',' read -ra KEYS <<< "$REFRESH"
+            for key in "${KEYS[@]}"; do
+              key_trim=$(echo "$key" | xargs)
+              if [ -n "$key_trim" ]; then
+                echo "Invalidating drifted stage cache: ${key_trim}*"
+                rm -f /tmp/pipeline-cache/${key_trim}*.json.gz
+              fi
+            done
+          fi
+
+          # Preserve live monitor/ and trials/ telemetry from existing refs/heads/corpus
+          if git ls-remote --exit-code --heads origin corpus >/dev/null 2>&1; then
+            git fetch --depth=1 origin refs/heads/corpus:refs/remotes/origin/corpus
+            for keep in monitor trials; do
+              if git ls-tree --name-only refs/remotes/origin/corpus "$keep" | grep -q "$keep"; then
+                git archive refs/remotes/origin/corpus "$keep" | tar -x -C /tmp/preserve-corpus
+                echo "Preserved refs/heads/corpus/$keep/"
+              fi
+            done
+          fi
+
       - name: Run full-text CELLAR/PDF ingestion, BM25 indexing & git fast-import stream
         run: |
           python -m src.history.build_fast_import \
             --catalog src/catalog.json \
             --cache-dir /tmp/pipeline-cache \
+            --preserve-dir /tmp/preserve-corpus \
             --output /tmp/corpus.fast-import
 
       - name: Import deterministic legal history into refs/heads/corpus & verify fsck --strict

@@ -1,0 +1,56 @@
+name: "Report an AI Legal Hallucination or Citation Trap"
+description: "Train the Lex Machina self-learning flywheel by reporting a hallucinated citation, outdated effective date, or legal reasoning error."
+title: "[Hallucination Trap] "
+labels: ["hallucination-report", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every verified legal hallucination submitted here is automatically converted into a **permanent regression test** in `evals/lexmachina_bench.jsonl` and a deterministic guardrail rule in `a-vip/lex-machina-skills` once labeled `verified-failure`.
+  - type: input
+    id: instrument_path
+    attributes:
+      label: "Instrument Path (e.g. eu/ai-act, eu/gdpr, national/us/state-ai-laws, caselaw/cjeu/schufa-c-634-21)"
+      placeholder: "eu/ai-act"
+    validations:
+      required: true
+  - type: input
+    id: provision
+    attributes:
+      label: "Affected Provision or Citation (e.g. articles/article-073.md or fabricated article)"
+      placeholder: "articles/article-073.md"
+    validations:
+      required: true
+  - type: dropdown
+    id: failure_category
+    attributes:
+      label: "Legal Failure Category"
+      options:
+        - "bitemporal_date_trap"
+        - "fabricated_citation_or_quote"
+        - "travaux_renumbering_confusion"
+        - "jurisdictional_crosswalk_error"
+        - "judicial_precedent_misstatement"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong_claim
+    attributes:
+      label: "What the AI Got Wrong (exact prompt or false claim)"
+      placeholder: "Example: AI claimed EU AI Act Annex III high-risk rules apply on August 2, 2026 without citing Digital Omnibus Regulation (EU) 2026/1744."
+    validations:
+      required: true
+  - type: textarea
+    id: correct_authority
+    attributes:
+      label: "Correct Authoritative Rule + Required Facts (comma-separated keywords)"
+      placeholder: "Example: Regulation (EU) 2026/1744, December 2, 2027, 2027-12-02"
+    validations:
+      required: true
+  - type: input
+    id: official_url
+    attributes:
+      label: "Official Government / Court Primary URL"
+      placeholder: "https://eur-lex.europa.eu/..."
+    validations:
+      required: false

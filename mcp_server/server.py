@@ -430,8 +430,26 @@ def resource_concordance() -> str:
 
 @mcp.resource("lex://eval-scorecard")
 def resource_eval_scorecard() -> str:
-    """Latest verified LexMachina-Eval 120-case empirical benchmark scorecard."""
+    """Latest verified LexMachina-Eval 150-case empirical benchmark scorecard."""
     return _fetch_raw_text("eval-scorecard.json") or "{}"
+
+
+@mcp.resource("lex://regulatory-radar")
+def resource_regulatory_radar() -> str:
+    """Live official regulatory discovery feed (EUR-Lex SPARQL, US Federal Register, UK Legislation, Courts, CoE)."""
+    return _fetch_raw_text("monitor/radar-feed.json") or "{}"
+
+
+@mcp.resource("lex://drift-audit")
+def resource_drift_audit() -> str:
+    """Latest automated upstream primary-source SHA-256 drift and freshness audit."""
+    return _fetch_raw_text("monitor/drift-audit.json") or "{}"
+
+
+@mcp.resource("lex://flywheel-status")
+def resource_flywheel_status() -> str:
+    """Self-learning hallucination-to-regression flywheel ledger and active regression count."""
+    return _fetch_raw_text("monitor/flywheel-status.json") or "{}"
 
 
 @mcp.resource("lex://provision/{jurisdiction}/{slug}/{provision}")

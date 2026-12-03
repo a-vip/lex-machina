@@ -4,11 +4,14 @@
 [![02 - Verify Search & Provenance](https://github.com/a-vip/lex-machina/actions/workflows/02-build-search-index.yml/badge.svg)](https://github.com/a-vip/lex-machina/actions/workflows/02-build-search-index.yml)
 [![03 - LexMachina-Eval (150-Case Benchmark)](https://github.com/a-vip/lex-machina/actions/workflows/03-run-legal-evals.yml/badge.svg)](https://github.com/a-vip/lex-machina/actions/workflows/03-run-legal-evals.yml)
 [![05 - Interactive Web Explorer & Registries](https://github.com/a-vip/lex-machina/actions/workflows/05-publish-registries-and-pages.yml/badge.svg)](https://a-vip.github.io/lex-machina/)
+[![07 - Regulatory Discovery Radar & Drift Watchdog](https://github.com/a-vip/lex-machina/actions/workflows/07-regulatory-radar-and-drift.yml/badge.svg)](https://github.com/a-vip/lex-machina/actions/workflows/07-regulatory-radar-and-drift.yml)
+[![08 - Self-Learning Hallucination Flywheel](https://github.com/a-vip/lex-machina/actions/workflows/08-self-learning-flywheel.yml/badge.svg)](https://github.com/a-vip/lex-machina/actions/workflows/08-self-learning-flywheel.yml)
 [![Companion Agent Skills](https://img.shields.io/badge/Skills_Suite-a--vip%2Flex--machina--skills-blueviolet.svg)](https://github.com/a-vip/lex-machina-skills)
 [![Zero Data Retention](https://img.shields.io/badge/Privacy-Zero_Data_Retention_(ZDR)-brightgreen.svg)](WHITEPAPER.md)
 
-**Live Interactive Zero-Data-Retention Explorer**: **[https://a-vip.github.io/lex-machina/](https://a-vip.github.io/lex-machina/)**  
-**`lex-machina` v3.0** is the world's first **planetary, bitemporal, cryptographically verified, full-text Git corpus, judicial precedent index, and deterministic citation-verification Model Context Protocol (MCP) engine** spanning **27 authoritative instruments** across global **AI Regulation**, **Cybersecurity & Cybercrime Treaties**, **Data Protection**, **Full International Humanitarian Law (Geneva Conventions I–IV & Additional Protocols I–II)**, **ISO/IEC 42001**, and **Binding CJEU & ICJ Case Law**.
+**Live 8-Tab Zero-Data-Retention Web Explorer**: **[https://a-vip.github.io/lex-machina/](https://a-vip.github.io/lex-machina/)** *(includes 1-click **Connect & Teach Your AI** + **Live Regulatory Radar & Fact-Check Watchdog**)*  
+**Live Remote Edge MCP Endpoint**: **`https://lex-machina.aviperera0.workers.dev/mcp`** (`GET /health`) · **[How to Teach Any AI Guide](https://github.com/a-vip/lex-machina-skills/blob/main/TEACH_YOUR_AI.md)**  
+**`lex-machina` v3.1** is the world's first **continuously self-monitoring, bitemporal, cryptographically verified, full-text Git corpus, judicial precedent index, and deterministic citation-verification Model Context Protocol (MCP) engine** engineered to own **100% of Global AI Law, Cyber Law, Data Protection, Autonomous Systems/IHL, and Binding Tech/AI Case Law**.
 
 ---
 
@@ -110,7 +113,20 @@ Connect any MCP client (Claude Code, Cursor, Windsurf, ChatGPT, Agensi) directly
   }
 }
 ```
-Pair with [**`a-vip/lex-machina-skills`**](https://github.com/a-vip/lex-machina-skills) (6 `agentskills.io` legal skills + `.claude-plugin/` + ABA Opinion 512 `PostToolUse` hook).
+Pair with [**`a-vip/lex-machina-skills`**](https://github.com/a-vip/lex-machina-skills) (6 `agentskills.io` legal skills + `.claude-plugin/` + ABA Opinion 512 `PostToolUse` hook + [**`TEACH_YOUR_AI.md`**](https://github.com/a-vip/lex-machina-skills/blob/main/TEACH_YOUR_AI.md) no-code guide for lawyers & ChatGPT/Claude/Gemini users).
+
+---
+
+## Autonomous 3-Loop Planetary Evolution & Self-Learning Architecture (`v3.1`)
+
+Lex Machina stays permanently fresh and continuously lowers hallucinations without unverified AI self-poisoning:
+
+1. **Loop 1 — Upstream SHA-256 Drift & Fact-Check Watchdog ([Workflow 07](.github/workflows/07-regulatory-radar-and-drift.yml), Tue & Fri 05:00 UTC)**: Audits every official upstream government/court URL against `provenance.json`, publishes live `monitor/drift-audit.json` (`lex://drift-audit`), and triggers selective cache invalidation on Workflow 01 whenever an official source publishes an amendment or corrigendum.
+2. **Loop 2 — Official Regulatory Discovery Radar ([Workflow 07](.github/workflows/07-regulatory-radar-and-drift.yml), Tue & Fri 05:00 UTC)**: Polls free official feeds (**EUR-Lex CELLAR SPARQL**, **US Federal Register API**, **UK Legislation.gov.uk Atom**, **CourtListener**, and **CoE CETS 225 Treaty Tracker**), publishes `monitor/radar-feed.json` (`lex://regulatory-radar`), and opens deduplicated review issues with ready-to-verify `catalog.json` stubs.
+3. **Loop 3 — Verified Hallucination-to-Regression Self-Learning Flywheel ([Workflow 08](.github/workflows/08-self-learning-flywheel.yml), Sun 06:00 UTC + `verified-failure` issues)**: Converts confirmed LLM trial misses (Workflow 06) and vetted community reports into **permanent regression tests** in `evals/lexmachina_bench.jsonl` and targeted `SKILL.md` guardrail proposals — gated by strict CI verification before merging.
+
+- **[Report an AI Hallucination (Train the Flywheel) ↗](https://github.com/a-vip/lex-machina/issues/new?template=report-hallucination.yml)**
+- **[Propose a New Global AI / Cyber / Data / IHL Law or Landmark Case ↗](https://github.com/a-vip/lex-machina/issues/new?template=propose-new-law.yml)**
 
 ### Zero-Local-Disk Refspec Lock
 ```bash

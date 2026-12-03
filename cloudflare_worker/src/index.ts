@@ -756,10 +756,11 @@ export default {
       return new Response(
         JSON.stringify({
           service: "lex-machina-edge-mcp",
-          version: "3.0.0",
+          version: "3.1.0",
           transport: "streamable-http",
           tools_count: TOOLS_SPEC.length,
           prompts_count: PROMPTS_SPEC.length,
+          resources_count: 7,
           zero_data_retention: true,
           corpus: `${env.LEX_MACHINA_REPO || DEFAULT_REPO}@${env.LEX_MACHINA_BRANCH || DEFAULT_BRANCH}`
         }),
@@ -779,7 +780,7 @@ export default {
         result = {
           protocolVersion: "2025-03-26",
           capabilities: { tools: {}, resources: {}, prompts: {} },
-          serverInfo: { name: "lex-machina", version: "3.0.0" }
+          serverInfo: { name: "lex-machina", version: "3.1.0" }
         };
       } else if (body.method === "tools/list") {
         result = { tools: TOOLS_SPEC };
@@ -792,7 +793,10 @@ export default {
             { uri: "lex://provenance", name: "SHA-256 Provenance Manifest", mimeType: "application/json" },
             { uri: "lex://applicability", name: "Bitemporal Enforceability Schedule", mimeType: "application/json" },
             { uri: "lex://concordance", name: "4-Column Article Concordance", mimeType: "application/json" },
-            { uri: "lex://eval-scorecard", name: "LexMachina-Eval Empirical Scorecard", mimeType: "application/json" }
+            { uri: "lex://eval-scorecard", name: "LexMachina-Eval Empirical Scorecard", mimeType: "application/json" },
+            { uri: "lex://regulatory-radar", name: "Official Regulatory Discovery Radar Feed", mimeType: "application/json" },
+            { uri: "lex://drift-audit", name: "Upstream Primary-Source SHA-256 Drift Audit", mimeType: "application/json" },
+            { uri: "lex://flywheel-status", name: "Self-Learning Hallucination Flywheel Status", mimeType: "application/json" }
           ]
         };
       } else if (body.method === "resources/read") {
@@ -801,7 +805,10 @@ export default {
           "lex://provenance": "provenance.json",
           "lex://applicability": "applicability.json",
           "lex://concordance": "concordance.json",
-          "lex://eval-scorecard": "eval-scorecard.json"
+          "lex://eval-scorecard": "eval-scorecard.json",
+          "lex://regulatory-radar": "monitor/radar-feed.json",
+          "lex://drift-audit": "monitor/drift-audit.json",
+          "lex://flywheel-status": "monitor/flywheel-status.json"
         };
         const file = map[uri];
         const text = file ? await fetchCorpusText(env, file) : null;

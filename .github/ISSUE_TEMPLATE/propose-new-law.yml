@@ -1,0 +1,57 @@
+name: "Propose a New Global AI, Cyber, Data, IHL Law or Landmark Case"
+description: "Submit an enacted statute, official regulatory guideline, treaty, or binding appellate/international judgment for ingestion into Lex Machina."
+title: "[New Law] "
+labels: ["new-law-proposal", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Lex Machina maintains **100% authoritative primary-source coverage** across Global AI Law, Cyber Law, Data Protection, Autonomous Systems/IHL, and Binding Tech/AI Case Law. Submissions must link to an official government gazette, legislature, treaty depositary, or court URL.
+  - type: dropdown
+    id: domain
+    attributes:
+      label: "Legal Pillar"
+      options:
+        - "ai"
+        - "cyber"
+        - "data_protection"
+        - "ihl"
+        - "caselaw"
+        - "standards"
+    validations:
+      required: true
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: "Jurisdiction / Body (e.g. eu, us-state, in, ca, au, uk, cjeu, echr, icj, un)"
+      placeholder: "in"
+    validations:
+      required: true
+  - type: input
+    id: instrument_name
+    attributes:
+      label: "Official Title & Citation"
+      placeholder: "India Digital Personal Data Protection Rules, 2026"
+    validations:
+      required: true
+  - type: input
+    id: official_url
+    attributes:
+      label: "Official Primary Source URL (HTML / XML / PDF)"
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: effective_date
+    attributes:
+      label: "Enactment & Effective / Application Dates (YYYY-MM-DD)"
+      placeholder: "Enacted 2026-01-15; enforceable 2026-07-01"
+    validations:
+      required: true
+  - type: textarea
+    id: key_provisions
+    attributes:
+      label: "Key Provisions & Bitemporal Traps to Verify"
+      placeholder: "Summarize core obligations, penalty ceilings, transitional grace periods, or cross-references to existing corpus instruments."
+    validations:
+      required: false

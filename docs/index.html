@@ -119,6 +119,8 @@
       <button data-tab="bitemporal">4. Bitemporal Enforceability (2026)</button>
       <button data-tab="verifier">5. Live Quote &amp; ABA 512 Verifier</button>
       <button data-tab="eval">6. Empirical Benchmark &amp; SHA-256 Ledger</button>
+      <button data-tab="connect">7. Connect &amp; Teach Your AI</button>
+      <button data-tab="radar">8. Live Radar, Fact-Check &amp; Flywheel</button>
     </div>
   </nav>
 
@@ -236,6 +238,80 @@
         <div style="overflow-x:auto" id="prov-table">Loading <code>provenance.json</code>...</div>
       </div>
     </section>
+
+    <!-- TAB 7: CONNECT & TEACH YOUR AI -->
+    <section id="tab-connect" class="panel">
+      <div class="card" style="margin-bottom:20px">
+        <h3>Connect Any AI Agent in 30 Seconds (Zero Install, Zero Data Retention)</h3>
+        <p style="color:var(--muted);font-size:0.88rem;margin-top:0">
+          Point any MCP-compatible AI directly to the live Cloudflare Edge MCP server — no local Python, no Git clone, zero bytes stored on your laptop, and zero prompts retained on the server.
+        </p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px">
+          <button class="primary" style="margin-top:0" id="edge-ping">Test Live Edge MCP Connection</button>
+          <span id="edge-ping-out" style="font-family:var(--mono);font-size:0.82rem;color:var(--muted)">Endpoint: https://lex-machina.aviperera0.workers.dev/mcp</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px">
+          <div class="card" style="background:var(--surface-2)">
+            <h3>1. Claude Code (Full Skills + Auto-Verifier Hook)</h3>
+            <p style="color:var(--muted);font-size:0.82rem">Installs all 6 legal skills, live Edge MCP, and the automatic ABA Formal Opinion 512 <code>PostToolUse</code> guardrail:</p>
+            <pre id="snip-claude-code">/plugin marketplace add a-vip/lex-machina-skills
+/plugin install lex-machina@lex-machina-marketplace</pre>
+            <button class="ghost" onclick="copyPre('snip-claude-code', this)">Copy Commands</button>
+          </div>
+          <div class="card" style="background:var(--surface-2)">
+            <h3>2. Cursor, Windsurf, Claude Desktop, Antigravity &amp; ChatGPT</h3>
+            <p style="color:var(--muted);font-size:0.82rem">Add to your MCP config (<code>.mcp.json</code> / <code>mcp_config.json</code>) for instant live legal lookups:</p>
+            <pre id="snip-mcp-json">{
+  "mcpServers": {
+    "lex-machina": {
+      "type": "http",
+      "url": "https://lex-machina.aviperera0.workers.dev/mcp"
+    }
+  }
+}</pre>
+            <button class="ghost" onclick="copyPre('snip-mcp-json', this)">Copy MCP JSON</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>3. No-Code Lawyer &amp; Researcher Mode — Teach ANY AI (ChatGPT, Claude Projects, Gemini Gems)</h3>
+        <p style="color:var(--muted);font-size:0.86rem;margin-top:0">
+          Don't use a terminal or MCP client? Copy this dynamically generated <b>Lex Machina Legal Grounding &amp; ABA Opinion 512 System Prompt</b> (auto-synced with live 2026–2028 bitemporal traps) and paste it into Custom Instructions, a Claude Project, or a Gemini Gem.
+        </p>
+        <pre id="snip-nocode-prompt">Loading live bitemporal rules...</pre>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="primary" style="margin-top:0" onclick="copyPre('snip-nocode-prompt', this)">Copy Universal AI Legal Skill Prompt</button>
+          <a class="badge" style="padding:8px 14px;text-decoration:none" href="https://github.com/a-vip/lex-machina-skills/blob/main/TEACH_YOUR_AI.md" target="_blank">Full Multi-Platform Setup Guide ↗</a>
+          <a class="badge" style="padding:8px 14px;text-decoration:none" href="https://github.com/a-vip/lex-machina-skills" target="_blank">Browse All 6 agentskills.io Skills ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 8: LIVE RADAR, FACT-CHECK & SELF-LEARNING FLYWHEEL -->
+    <section id="tab-radar" class="panel">
+      <div class="stat-row" id="radar-stats"></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px">
+        <a class="badge ok" style="padding:9px 14px;text-decoration:none" href="https://github.com/a-vip/lex-machina/issues/new?template=report-hallucination.yml" target="_blank">+ Report an AI Hallucination (Train the Self-Learning Flywheel) ↗</a>
+        <a class="badge" style="padding:9px 14px;text-decoration:none" href="https://github.com/a-vip/lex-machina/issues/new?template=propose-new-law.yml" target="_blank">+ Propose a New Global Law or Landmark Case ↗</a>
+      </div>
+      <div class="card" style="margin-bottom:20px">
+        <h3>Official Government &amp; Court Feeds (Automated Twice-Weekly Discovery Radar)</h3>
+        <div style="overflow-x:auto" id="radar-feeds-table">Loading <code>monitor/radar-feed.json</code>...</div>
+      </div>
+      <div class="card" style="margin-bottom:20px">
+        <h3>Latest Official Laws, Delegated Acts &amp; Judicial Rulings Detected</h3>
+        <div style="overflow-x:auto" id="radar-discoveries-table">Loading live official discoveries...</div>
+      </div>
+      <div class="card" style="margin-bottom:20px">
+        <h3>Planetary Expansion Watchlist (Pending Statutes &amp; Ratification Gates)</h3>
+        <div style="overflow-x:auto" id="radar-watchlist-table">Loading watchlist...</div>
+      </div>
+      <div class="card">
+        <h3>Upstream Primary-Source SHA-256 Drift &amp; Freshness Watchdog</h3>
+        <div style="overflow-x:auto" id="drift-table">Loading <code>monitor/drift-audit.json</code>...</div>
+      </div>
+    </section>
   </main>
 
   <script>
@@ -299,12 +375,15 @@
     });
 
     async function init() {
-      const [cat, conc, app, prov, ev] = await Promise.all([
+      const [cat, conc, app, prov, ev, drift, radar, fw] = await Promise.all([
         getJson("catalog.json"),
         getJson("concordance.json"),
         getJson("applicability.json"),
         getJson("provenance.json"),
-        getJson("eval-scorecard.json")
+        getJson("eval-scorecard.json"),
+        getJson("monitor/drift-audit.json"),
+        getJson("monitor/radar-feed.json"),
+        getJson("monitor/flywheel-status.json")
       ]);
       state.catalog = cat; state.concordance = conc; state.applicability = app; state.provenance = prov; state.evalScore = ev;
 
@@ -319,6 +398,9 @@
       } else {
         document.getElementById("badge-eval").textContent = "LexMachina-Eval: CI Verified";
       }
+
+      renderNoCodePrompt(app, prov);
+      renderRadarAndDrift(drift, radar, fw);
 
       const instOpts = (cat?.instruments || []).map(i => `<option value="${i.path}">[${i.jurisdiction.toUpperCase()}] ${i.short_title} (${i.path})</option>`).join("");
       ["exp-inst", "diff-inst", "bt-inst"].forEach(id => document.getElementById(id).innerHTML = instOpts);
@@ -520,6 +602,97 @@
         `<tr><td><code>${s.instrument_path}</code></td><td>${s.stage}</td><td>${s.date}</td><td><code>${s.provenance_mode}</code></td><td>${s.counts?.articles||0}a / ${s.counts?.recitals||0}r / ${s.counts?.annexes||0}x</td><td><code>${(s.sha256_raw||"").slice(0,16)}…</code></td></tr>`
       ).join("");
       document.getElementById("prov-table").innerHTML = `<table><thead><tr><th>Instrument</th><th>Stage</th><th>Date</th><th>Provenance Mode</th><th>Counts</th><th>SHA-256 Digest</th></tr></thead><tbody>${rows}</tbody></table>`;
+    }
+
+    window.copyPre = async function(id, btn) {
+      const text = document.getElementById(id).textContent;
+      try {
+        await navigator.clipboard.writeText(text);
+        const orig = btn.textContent;
+        btn.textContent = "Copied!";
+        setTimeout(() => btn.textContent = orig, 1600);
+      } catch (e) {
+        alert("Copy failed — please select and copy manually.");
+      }
+    };
+
+    document.getElementById("edge-ping").addEventListener("click", async () => {
+      const out = document.getElementById("edge-ping-out");
+      out.textContent = "Pinging https://lex-machina.aviperera0.workers.dev/health ...";
+      const t0 = performance.now();
+      try {
+        const r = await fetch("https://lex-machina.aviperera0.workers.dev/health");
+        const ms = Math.round(performance.now() - t0);
+        const j = await r.json();
+        out.innerHTML = `<span class="pill PASS">ONLINE ${r.status} · ${ms} ms</span> v${j.version} · ${j.tools_count} tools · ${j.resources_count || 4} resources · ZDR=${j.zero_data_retention}`;
+      } catch (e) {
+        out.innerHTML = `<span class="pill FAIL">UNREACHABLE</span> ${e.message}`;
+      }
+    });
+
+    function renderNoCodePrompt(app, prov) {
+      const el = document.getElementById("snip-nocode-prompt");
+      const today = new Date().toISOString().slice(0, 10);
+      const count = prov?.total_indexed_provisions || 1831;
+      el.textContent =
+`You are operating under the LEX MACHINA v3.1 LEGAL GROUNDING & ABA FORMAL OPINION 512 PROTOCOL (synced ${today}, ${count} verified primary provisions across 27 planetary instruments).
+
+MANDATORY ANTI-HALLUCINATION RULES:
+1. NEVER invent article numbers, penalties, or verbatim quotes from memory. If a citation is not verified against the official text (or via Lex Machina MCP tools get_provision / check_applicability / verify_citations), explicitly state "UNVERIFIED — REQUIRES PRIMARY SOURCE CHECK".
+2. BITEMPORAL ENFORCEABILITY CHECK (CRITICAL 2025-2026 TRAPS):
+   - EU AI Act (2024/1689) as amended by Digital Omnibus Regulation (EU) 2026/1744: Annex III high-risk deferred to 2027-12-02 (NOT Aug 2, 2026); Annex I to 2028-08-02; Art. 5 prohibitions & NCII/CSAM expansion apply 2026-12-02.
+   - US Executive Order 14110: FORMALLY REVOKED on 2025-01-20. Never cite it as active US law; cite Texas TRAIGA (HB 149, effective 2026-01-01), Colorado SB 24-205 / SB 26-189, California AB 2013 / SB 53, and NIST AI RMF 100-1/600-1.
+   - Brazil PL 2338/2023: Senate-approved Dec 2024, still PENDING Chamber of Deputies Special Committee review — NOT YET ENACTED.
+   - EU CRA (2024/2847): Art. 14 ENISA vulnerability reporting live 2026-09-11; full compliance 2027-12-11. DORA (2022/2554) is lex specialis over NIS2 for financial entities.
+   - UN Hanoi Cybercrime Convention (A/RES/79/243): Open for signature; enters into force 90 days after 40th ratification (Art. 65).
+   - South Korea AI Basic Act: enforceable 2026-01-22. Japan AI Promotion Act: in force 2025-09-01. China CAC Labeling Measures (GB 45438-2025): enforceable 2025-09-01.
+3. BINDING CASE LAW GROUNDING: Cite verbatim holdings from CJEU SCHUFA (C-634/21), Schrems II (C-311/18), Meta v Bundeskartellamt (C-252/21), La Quadrature du Net (C-511/18), and ICJ Nuclear Weapons (1996) on the Martens Clause.
+4. OUTPUT STRUCTURE: Use FIRAC (Facts, Issue, Rule + Effective Date, Application, Conclusion) and append an ABA Formal Opinion 512 Verification Footer listing every cited provision and any verification gaps.
+5. VERIFY LIVE AT: https://a-vip.github.io/lex-machina/ (Tab 5 Live Verifier) or MCP endpoint https://lex-machina.aviperera0.workers.dev/mcp`;
+    }
+
+    function renderRadarAndDrift(drift, radar, fw) {
+      const dSum = drift?.summary || {};
+      const feeds = radar?.feeds || [];
+      const okFeeds = feeds.filter(f => f.status === "OK" || f.status === "PARTIAL").length;
+      const watch = radar?.watchlist || [];
+      document.getElementById("radar-stats").innerHTML = `
+        <div class="stat"><div class="val">${dSum.verified_unchanged ?? "—"} / ${dSum.total_stages ?? "—"}</div><div class="lbl">Upstream Stages Verified (${(drift?.checked_utc || "pending").slice(0,10)})</div></div>
+        <div class="stat"><div class="val">${okFeeds} / ${feeds.length || 5}</div><div class="lbl">Live Official Gov/Court Feeds OK</div></div>
+        <div class="stat"><div class="val">${watch.length || 10}</div><div class="lbl">Planetary Expansion Watchlist Items</div></div>
+        <div class="stat"><div class="val">${fw?.benchmark_cases_total ?? 150} (+${fw?.flywheel_regressions_active ?? 0})</div><div class="lbl">Flywheel Verified Regression Guardrails</div></div>`;
+
+      if (feeds.length) {
+        document.getElementById("radar-feeds-table").innerHTML = `<table><thead><tr><th>Official Feed</th><th>Status</th><th>Relevant Items</th><th>Checked (UTC)</th></tr></thead><tbody>${
+          feeds.map(f => `<tr><td><b>${f.feed}</b></td><td><span class="pill ${f.status === "OK" ? "PASS" : "WARN"}">${f.status}</span></td><td>${f.items_found ?? 0}</td><td><code>${radar.checked_utc}</code></td></tr>`).join("")
+        }</tbody></table>`;
+      } else {
+        document.getElementById("radar-feeds-table").innerHTML = "<p style='color:var(--muted)'>First automated Regulatory Radar scan is queued on GitHub Actions (Workflow 07).</p>";
+      }
+
+      const disc = radar?.discoveries || [];
+      if (disc.length) {
+        document.getElementById("radar-discoveries-table").innerHTML = `<table><thead><tr><th>Date</th><th>Source</th><th>Citation</th><th>Official Title</th><th>Catalog Status</th></tr></thead><tbody>${
+          disc.slice(0, 25).map(d => `<tr><td><code>${d.date || "—"}</code></td><td>${d.source_feed}</td><td><code>${d.citation}</code></td><td><a href="${d.official_url}" target="_blank">${(d.title || "").replace(/</g,"&lt;")} ↗</a></td><td><span class="pill ${d.in_catalog ? "VERIFIED" : "WARN"}">${d.in_catalog ? "IN_CORPUS" : "CANDIDATE"}</span></td></tr>`).join("")
+        }</tbody></table>`;
+      } else {
+        document.getElementById("radar-discoveries-table").innerHTML = "<p style='color:var(--muted)'>No live feed items cached yet — run Workflow 07 to populate.</p>";
+      }
+
+      if (watch.length) {
+        document.getElementById("radar-watchlist-table").innerHTML = `<table><thead><tr><th>Jurisdiction</th><th>Domain</th><th>Monitored Statute / Milestone</th><th>Trigger Condition</th></tr></thead><tbody>${
+          watch.map(w => `<tr><td><code>${w.jurisdiction.toUpperCase()}</code></td><td><code>${w.domain}</code></td><td><a href="${w.official_url}" target="_blank">${w.title} ↗</a></td><td style="color:var(--muted)">${w.trigger_condition}</td></tr>`).join("")
+        }</tbody></table>`;
+      }
+
+      const dres = drift?.results || [];
+      if (dres.length) {
+        document.getElementById("drift-table").innerHTML = `<table><thead><tr><th>Stage Key</th><th>HTTP</th><th>Status</th><th>SHA-256</th><th>Watchdog Note</th></tr></thead><tbody>${
+          dres.map(r => `<tr><td><code>${r.stage_key}</code></td><td><code>${r.http_status ?? "—"}</code></td><td><span class="pill ${r.drift_detected ? "WARN" : (r.status === "LINK_DEGRADED" ? "FAIL" : "VERIFIED")}">${r.status}</span></td><td><code>${r.live_sha256 || r.recorded_sha256 || "—"}</code></td><td style="color:var(--muted)">${r.note}</td></tr>`).join("")
+        }</tbody></table>`;
+      } else {
+        document.getElementById("drift-table").innerHTML = "<p style='color:var(--muted)'>First Upstream Drift Watchdog audit pending Workflow 07.</p>";
+      }
     }
     init();
   </script>

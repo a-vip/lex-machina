@@ -1,0 +1,199 @@
+name: "07 - Regulatory Discovery Radar & Upstream Drift Fact-Checker"
+
+on:
+  workflow_dispatch:
+    inputs:
+      deep_hash:
+        description: "Force full SHA-256 GET check on every primary stage (slower, thorough)"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+      open_issues:
+        description: "Open deduplicated GitHub Issues for net-new official laws/rulings"
+        required: false
+        default: "true"
+        type: choice
+        options:
+          - "true"
+          - "false"
+      auto_trigger_rebuild:
+        description: "Automatically trigger Workflow 01 refresh if genuine upstream drift is detected"
+        required: false
+        default: "true"
+        type: choice
+        options:
+          - "true"
+          - "false"
+  schedule:
+    # Twice weekly: Tuesdays & Fridays at 05:00 UTC
+    - cron: "0 5 * * 2,5"
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+jobs:
+  radar-and-drift:
+    name: Poll Official Feeds, Verify Upstream SHA-256 & Publish Monitor State
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout main branch (shallow)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install lightweight HTTP client
+        run: pip install httpx
+
+      - name: Fetch existing refs/heads/corpus monitor state
+        run: |
+          mkdir -p /tmp/monitor-in /tmp/monitor-out
+          git fetch --depth=1 origin refs/heads/corpus:refs/remotes/origin/corpus
+          git worktree add -B corpus /tmp/corpus-mon refs/remotes/origin/corpus
+          cp /tmp/corpus-mon/provenance.json /tmp/monitor-in/provenance.json 2>/dev/null || true
+          cp /tmp/corpus-mon/monitor/drift-audit.json /tmp/monitor-in/drift-audit.json 2>/dev/null || true
+          cp /tmp/corpus-mon/monitor/radar-state.json /tmp/monitor-in/radar-state.json 2>/dev/null || true
+
+      - name: Loop 1 — Run Upstream Primary-Source Drift & Fact-Check Watchdog
+        run: |
+          DEEP_FLAG=""
+          if [ "${{ inputs.deep_hash }}" = "true" ]; then
+            DEEP_FLAG="--deep-hash"
+          fi
+          python -m src.monitor.drift_watchdog \
+            --catalog src/catalog.json \
+            --provenance /tmp/monitor-in/provenance.json \
+            --prev-audit /tmp/monitor-in/drift-audit.json \
+            $DEEP_FLAG \
+            --output-json /tmp/monitor-out/drift-audit.json \
+            --output-md /tmp/monitor-out/DRIFT_REPORT.md \
+            --invalidate-out /tmp/monitor-out/invalidate.txt
+          cat /tmp/monitor-out/DRIFT_REPORT.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Loop 2 — Run Official Regulatory Discovery Radar (EUR-Lex, US FR, UK, Courts, CoE)
+        run: |
+          python -m src.monitor.regulatory_radar \
+            --catalog src/catalog.json \
+            --watchlist src/monitor/watchlist.json \
+            --state-in /tmp/monitor-in/radar-state.json \
+            --state-out /tmp/monitor-out/radar-state.json \
+            --output-json /tmp/monitor-out/radar-feed.json \
+            --output-md /tmp/monitor-out/RADAR_REPORT.md \
+            --new-issues-json /tmp/monitor-out/new-issues.json \
+            --lookback-days 120 \
+            --max-issues 5
+          cat /tmp/monitor-out/RADAR_REPORT.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Persist monitor/drift-audit.json & monitor/radar-feed.json onto refs/heads/corpus
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "Lex Machina Regulatory Sentinel"
+          git config user.email "radar@lex-machina.org"
+          mkdir -p /tmp/corpus-mon/monitor
+          cp /tmp/monitor-out/drift-audit.json /tmp/corpus-mon/monitor/drift-audit.json
+          cp /tmp/monitor-out/radar-feed.json /tmp/corpus-mon/monitor/radar-feed.json
+          cp /tmp/monitor-out/radar-state.json /tmp/corpus-mon/monitor/radar-state.json
+          cp /tmp/monitor-out/DRIFT_REPORT.md /tmp/corpus-mon/monitor/DRIFT_REPORT.md
+          cp /tmp/monitor-out/RADAR_REPORT.md /tmp/corpus-mon/monitor/RADAR_REPORT.md
+          pushd /tmp/corpus-mon
+          git add monitor/
+          if ! git diff --cached --quiet; then
+            git commit -m "[regulatory-radar] Update live drift audit & official discovery feed ($(date -u +%Y-%m-%d))"
+            git push origin HEAD:refs/heads/corpus
+          fi
+          popd
+
+      - name: Open deduplicated GitHub Issues for verified net-new official laws/rulings
+        if: ${{ inputs.open_issues != 'false' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - << 'EOF'
+          import json, subprocess, sys
+          from pathlib import Path
+
+          candidates_file = Path("/tmp/monitor-out/new-issues.json")
+          if not candidates_file.exists():
+              sys.exit(0)
+          candidates = json.loads(candidates_file.read_text(encoding="utf-8"))
+          if not candidates:
+              print("No net-new official discoveries requiring review issues.")
+              sys.exit(0)
+
+          # Ensure labels exist gracefully
+          for lbl, color, desc in [
+              ("regulatory-radar", "0ea5e9", "Automated official government/court feed discovery"),
+              ("needs-review", "f59e0b", "Requires legal & CI verification before catalog merge"),
+          ]:
+              subprocess.run(
+                  ["gh", "label", "create", lbl, "--color", color, "--description", desc, "--force"],
+                  capture_output=True, text=True
+              )
+
+          existing = subprocess.run(
+              ["gh", "issue", "list", "--state", "all", "--label", "regulatory-radar", "--limit", "200", "--json", "title"],
+              capture_output=True, text=True
+          )
+          existing_titles = set()
+          if existing.returncode == 0 and existing.stdout.strip():
+              existing_titles = {it["title"] for it in json.loads(existing.stdout)}
+
+          opened = 0
+          for item in candidates:
+              title = f"[Radar][{item['jurisdiction'].upper()}] {item['citation']} — {item['title'][:90]}"
+              if title in existing_titles:
+                  print(f"Skipping duplicate issue: {title}")
+                  continue
+              stub_json = json.dumps(item.get("catalog_stub", {}), indent=2, ensure_ascii=False)
+              body = (
+                  f"### Official Regulatory Discovery Radar Alert\n\n"
+                  f"- **Official Feed**: `{item['source_feed']}`\n"
+                  f"- **Jurisdiction / Domain**: `{item['jurisdiction']}` / `{item['domain']}`\n"
+                  f"- **Citation**: `{item['citation']}`\n"
+                  f"- **Publication Date**: `{item['date']}`\n"
+                  f"- **Official Primary URL**: {item['official_url']}\n"
+                  f"- **Discovery Hash ID**: `{item['id']}`\n\n"
+                  f"#### Full Official Title\n> {item['title']}\n\n"
+                  f"#### Candidate `src/catalog.json` Stage Stub (Review Before Merging)\n"
+                  f"```json\n{stub_json}\n```\n\n"
+                  f"#### Verification Checklist (Human + CI Gate)\n"
+                  f"- [ ] Confirm authoritative primary text & effective/application date in `src/applicability.json`\n"
+                  f"- [ ] Add stage/instrument to `src/catalog.json` and add regression test(s) in `evals/lexmachina_bench.jsonl`\n"
+                  f"- [ ] Confirm `LexMachina-Eval` passes 100% before merging\n"
+              )
+              res = subprocess.run(
+                  ["gh", "issue", "create", "--title", title, "--body", body, "--label", "regulatory-radar,needs-review"],
+                  capture_output=True, text=True
+              )
+              if res.returncode == 0:
+                  opened += 1
+                  print(f"Opened issue: {res.stdout.strip()}")
+              else:
+                  print(f"Issue create warning: {res.stderr.strip()}")
+          print(f"Opened {opened} new regulatory-radar issue(s).")
+          EOF
+
+      - name: Auto-trigger Workflow 01 selective refresh if upstream primary drift detected
+        if: ${{ inputs.auto_trigger_rebuild != 'false' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -s /tmp/monitor-out/invalidate.txt ]; then
+            KEYS=$(tr '\n' ',' < /tmp/monitor-out/invalidate.txt | sed 's/,$//')
+            echo "Detected upstream drift on stages: $KEYS -> triggering Workflow 01 selective refresh!"
+            gh workflow run 01-ingest-and-build-corpus.yml -f force_refresh_stages="$KEYS" || echo "Note: workflow_dispatch trigger returned non-zero (will refresh on next scheduled run)."
+          else
+            echo "Zero upstream drift detected — all primary sources match recorded SHA-256 digests."
+          fi

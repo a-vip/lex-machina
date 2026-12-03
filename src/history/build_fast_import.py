@@ -218,6 +218,7 @@ def generate_fast_import_stream(
     catalog_path: Path,
     cache_dir: Path | None = None,
     include_sqlite: bool = True,
+    preserve_dir: Path | None = None,
 ) -> bytes:
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     concordance_path = catalog_path.parent / "concordance.json"
@@ -439,6 +440,13 @@ def generate_fast_import_stream(
         sqlite_bytes = build_sqlite_fts5_bytes(search_index_data)
         write_fast_import_blob_and_modify(stream_parts, "search-index.sqlite", sqlite_bytes)
 
+    # Atomically preserve existing monitor/ and trials/ telemetry from prior corpus tip
+    if preserve_dir and preserve_dir.exists():
+        for preserved_file in sorted(preserve_dir.rglob("*")):
+            if preserved_file.is_file():
+                rel = preserved_file.relative_to(preserve_dir).as_posix()
+                write_fast_import_blob_and_modify(stream_parts, rel, preserved_file.read_bytes())
+
     stream_parts.append(b"\ndone\n")
     return b"".join(stream_parts)
 
@@ -449,6 +457,7 @@ def main() -> None:
     )
     parser.add_argument("--catalog", type=Path, default=ROOT_DIR / "src" / "catalog.json")
     parser.add_argument("--cache-dir", type=Path, default=None)
+    parser.add_argument("--preserve-dir", type=Path, default=None)
     parser.add_argument("--output", type=Path, default=None)
     parser.add_argument("--no-sqlite", action="store_true")
     args = parser.parse_args()
@@ -457,6 +466,7 @@ def main() -> None:
         catalog_path=args.catalog,
         cache_dir=args.cache_dir,
         include_sqlite=not args.no_sqlite,
+        preserve_dir=args.preserve_dir,
     )
 
     if args.output:

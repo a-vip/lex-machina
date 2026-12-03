@@ -1,0 +1,117 @@
+name: "08 - Self-Learning Hallucination-to-Regression & Skill Flywheel"
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Weekly on Sundays at 06:00 UTC
+    - cron: "0 6 * * 0"
+  issues:
+    types:
+      - labeled
+
+permissions:
+  contents: write
+  issues: read
+  pull-requests: write
+
+jobs:
+  flywheel-learn:
+    name: Convert Verified Hallucinations into Regression Tests & Skill Guardrails
+    runs-on: ubuntu-latest
+    if: ${{ github.event_name != 'issues' || github.event.label.name == 'verified-failure' }}
+
+    steps:
+      - name: Checkout main branch (shallow)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install lightweight dependencies
+        run: pip install httpx mcp
+
+      - name: Collect verified-failure GitHub Issues & latest Workflow 06 trial results
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p /tmp/flywheel-in /tmp/flywheel-out
+          gh issue list --state open --label "verified-failure" --limit 50 --json number,title,body > /tmp/flywheel-in/verified-issues.json || echo "[]" > /tmp/flywheel-in/verified-issues.json
+          git fetch --depth=1 origin refs/heads/corpus:refs/remotes/origin/corpus
+          git worktree add -B corpus /tmp/corpus-fw refs/remotes/origin/corpus
+          if [ -d /tmp/corpus-fw/trials ]; then
+            LATEST_TRIAL=$(ls -t /tmp/corpus-fw/trials/*results*.json 2>/dev/null | head -n 1 || true)
+            if [ -n "$LATEST_TRIAL" ]; then
+              cp "$LATEST_TRIAL" /tmp/flywheel-in/trial-results.json
+            fi
+          fi
+
+      - name: Run Verified Hallucination-to-Regression Flywheel Engine
+        id: fw
+        run: |
+          TRIAL_ARG=""
+          if [ -f /tmp/flywheel-in/trial-results.json ]; then
+            TRIAL_ARG="--trial-results /tmp/flywheel-in/trial-results.json"
+          fi
+          python evals/flywheel_learn.py \
+            --bench evals/lexmachina_bench.jsonl \
+            --registry evals/failure_registry.jsonl \
+            --issues-json /tmp/flywheel-in/verified-issues.json \
+            $TRIAL_ARG \
+            --candidate-bench-out /tmp/flywheel-out/candidate-regressions.jsonl \
+            --proposals-md-out /tmp/flywheel-out/SKILL_PATCH_PROPOSALS.md \
+            --status-json-out /tmp/flywheel-out/flywheel-status.json
+          cat /tmp/flywheel-out/SKILL_PATCH_PROPOSALS.md >> "$GITHUB_STEP_SUMMARY"
+          if [ -s /tmp/flywheel-out/candidate-regressions.jsonl ]; then
+            echo "has_candidates=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_candidates=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish monitor/flywheel-status.json onto refs/heads/corpus
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "Lex Machina Flywheel Bot"
+          git config user.email "flywheel@lex-machina.org"
+          mkdir -p /tmp/corpus-fw/monitor
+          cp /tmp/flywheel-out/flywheel-status.json /tmp/corpus-fw/monitor/flywheel-status.json
+          cp /tmp/flywheel-out/SKILL_PATCH_PROPOSALS.md /tmp/corpus-fw/monitor/SKILL_PATCH_PROPOSALS.md
+          pushd /tmp/corpus-fw
+          git add monitor/flywheel-status.json monitor/SKILL_PATCH_PROPOSALS.md
+          if ! git diff --cached --quiet; then
+            git commit -m "[flywheel] Update self-learning failure & regression status ($(date -u +%Y-%m-%d))"
+            git push origin HEAD:refs/heads/corpus
+          fi
+          popd
+
+      - name: Validate & open reviewable Pull Request if new regression tests were synthesized
+        if: steps.fw.outputs.has_candidates == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cat /tmp/flywheel-out/candidate-regressions.jsonl >> evals/lexmachina_bench.jsonl
+          python evals/run_eval.py \
+            --bench evals/lexmachina_bench.jsonl \
+            --output-json /tmp/flywheel-out/verified-eval.json \
+            --output-md /tmp/flywheel-out/verified-eval.md \
+            --min-pass-rate 0.98
+          BRANCH="flywheel/regression-$(date -u +%Y%m%d-%H%M)"
+          git config user.name "Lex Machina Flywheel Bot"
+          git config user.email "flywheel@lex-machina.org"
+          git checkout -b "$BRANCH"
+          git add evals/lexmachina_bench.jsonl evals/failure_registry.jsonl
+          if ! git diff --cached --quiet; then
+            git commit -m "test(flywheel): add verified anti-hallucination regression cases"
+            git push origin "$BRANCH"
+            gh pr create \
+              --title "[Flywheel] Add verified anti-hallucination regression test(s)" \
+              --body-file /tmp/flywheel-out/SKILL_PATCH_PROPOSALS.md \
+              --base main \
+              --head "$BRANCH"
+          fi
