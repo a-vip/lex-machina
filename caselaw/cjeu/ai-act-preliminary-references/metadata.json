@@ -9,33 +9,31 @@
   "type": "pending_judicial_reference",
   "celex": "62026CN0829",
   "eli": null,
-  "document_symbol": "Case C-829/26 (Mobilguru)",
-  "stage": "mobilguru_c829_26_cellar",
-  "stage_label": "CJEU Case C-829/26 Mobilguru (Official OJ C Notice, CELEX 62026CN0829)",
-  "published_date": "2026-07-28",
+  "document_symbol": "Cases C-829/26, C-245/25 & C-159/25",
+  "stage": "ai_act_refs_2025_2026",
+  "stage_label": "Consolidated 2025–2026 EU AI Act Preliminary References (Mobilguru, DZI, Rowicz)",
+  "published_date": "2026-12-04",
   "in_force_date": "2026-07-28",
   "status": "pending_adjudication",
   "institutional_author": {
     "name": "Court of Justice of the European Union (CJEU)",
     "email": "cjeu@curia.europa.eu"
   },
-  "source_url": "http://publications.europa.eu/resource/cellar/65f59bcb-e189-11f1-aefc-01aa75ed71a1.0006.03/DOC_1",
-  "summary": "Verbatim OJ C notice of CJEU preliminary reference Case C-829/26 (Mobilguru) interpreting Regulation (EU) 2024/1689.",
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026CN0829",
+  "summary": "Consolidated docket of the first national-court CJEU preliminary references testing Regulation (EU) 2024/1689 (pending final judgment).",
   "provenance": {
-    "provenance_mode": "full_primary_xhtml_akn",
-    "sha256_raw": "864ca2b851fcfe6ae0db78949a9d43330f3fa2fe0d70455c7c0b13bbbf114a98",
-    "final_url": "http://publications.europa.eu/resource/cellar/65f59bcb-e189-11f1-aefc-01aa75ed71a1.0006.03/DOC_1",
-    "eli": null,
-    "celex": "62026CN0829",
-    "http_status": 200,
-    "http_etag": "\"Con-20261116094535000\"",
-    "bytes_fetched": 42373,
-    "fetched_utc": "2026-12-07T11:23:43Z",
-    "sha256_normalized_full_text": "843b4d2aea20aa78bb31648f738476bea14499d7c6430cb12bdec045e019b439"
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "f142abf2678d0113613afa18e677f738c57bfbf139df65c54746031020ea26df",
+    "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026CN0829",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "76fdf8bb8290a9acf2c0311b766f1fc0bc59b278e66b09083840f4e4c4d3bf18"
   },
   "counts": {
     "recitals": 0,
-    "articles": 1,
+    "articles": 2,
     "annexes": 0
   }
 }

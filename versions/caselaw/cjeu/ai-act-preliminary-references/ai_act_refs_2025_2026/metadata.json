@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "caselaw-cjeu-ai-act-refs",
+  "path": "caselaw/cjeu/ai-act-preliminary-references",
+  "jurisdiction": "caselaw",
+  "domain": "caselaw",
+  "title": "First CJEU Preliminary References Interpreting the EU AI Act (2025–2026): Mobilguru (C-829/26), DZI (C-245/25) & Rowicz (C-159/25)",
+  "short_title": "CJEU EU AI Act Preliminary References (2025–2026)",
+  "type": "pending_judicial_reference",
+  "celex": "62026CN0829",
+  "eli": null,
+  "document_symbol": "Cases C-829/26, C-245/25 & C-159/25",
+  "stage": "ai_act_refs_2025_2026",
+  "stage_label": "Consolidated 2025–2026 EU AI Act Preliminary References (Mobilguru, DZI, Rowicz)",
+  "published_date": "2026-12-04",
+  "in_force_date": "2026-07-28",
+  "status": "pending_adjudication",
+  "institutional_author": {
+    "name": "Court of Justice of the European Union (CJEU)",
+    "email": "cjeu@curia.europa.eu"
+  },
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026CN0829",
+  "summary": "Consolidated docket of the first national-court CJEU preliminary references testing Regulation (EU) 2024/1689 (pending final judgment).",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "f142abf2678d0113613afa18e677f738c57bfbf139df65c54746031020ea26df",
+    "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026CN0829",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-11T21:51:02Z",
+    "sha256_normalized_full_text": "76fdf8bb8290a9acf2c0311b766f1fc0bc59b278e66b09083840f4e4c4d3bf18"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 2,
+    "annexes": 0
+  }
+}
