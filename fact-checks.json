@@ -1,0 +1,463 @@
+{
+  "schema_version": "5.0.0",
+  "edition": "2026.12-v5",
+  "description": "Primary-source-verified legal fact-check ledger guarding against common AI, privacy, cybersecurity, data-center, copyright, and international humanitarian law hallucinations and stale bitemporal claims.",
+  "fact_checks": [
+    {
+      "id": "FC-01",
+      "topic": "eu_ai_act_deadlines",
+      "claim_myth": "All EU AI Act Annex III high-risk AI obligations became fully enforceable on August 2, 2026.",
+      "verdict": "MISLEADING_OUTDATED",
+      "verified_fact": "Regulation (EU) 2026/1744 (Digital Omnibus on AI) postponed general applicability of Annex III standalone high-risk AI rules from 2026-08-02 to 2027-12-02, and Annex I embedded safety-component rules to 2028-08-02. However, Article 5 prohibited AI practices (2025-02-02), Chapter V GPAI obligations (2025-08-02), and Article 50 transparency obligations (2026-08-02) remained on their original enforcement schedule.",
+      "keywords": [
+        "eu ai act",
+        "annex iii",
+        "august 2 2026",
+        "2026-08-02",
+        "2027-12-02",
+        "omnibus",
+        "2026/1744",
+        "high-risk",
+        "deadline"
+      ],
+      "primary_sources": [
+        "eu/ai-act",
+        "eu/ai-act-implementing-2026"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-02",
+      "topic": "us_eo_14110",
+      "claim_myth": "US Executive Order 14110 currently mandates federal frontier AI safety and Defense Production Act compute reporting.",
+      "verdict": "FALSE",
+      "verified_fact": "US Executive Order 14110 (Oct 30, 2023) was formally revoked on January 20, 2025. Binding US rules today derive from state statutes (California SB 53 TFAIA, California SB 243, Texas TRAIGA HB 149, Colorado SB 24-205 as revised by SB 26-189), the federal TAKE IT DOWN Act (Pub. L. 119-12), BIS Export Administration Regulations, and FTC Section 5 enforcement.",
+      "keywords": [
+        "executive order 14110",
+        "eo 14110",
+        "eo14110",
+        "revoked",
+        "dpa",
+        "frontier ai",
+        "us federal"
+      ],
+      "primary_sources": [
+        "national/us/nist-ai-rmf",
+        "national/us/state-ai-laws",
+        "national/us/take-it-down-and-companions"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-03",
+      "topic": "canada_bill_c27_aida",
+      "claim_myth": "Canada's Artificial Intelligence and Data Act (AIDA / Bill C-27) is enacted and binding federal law.",
+      "verdict": "FALSE",
+      "verified_fact": "Bill C-27 (including the Consumer Privacy Protection Act and AIDA) died on the Order Paper upon Canadian parliamentary prorogation on January 6, 2025 and was never enacted. Binding Canadian privacy and automated-decision rules currently come from federal PIPEDA and Quebec Law 25.",
+      "keywords": [
+        "canada",
+        "bill c-27",
+        "c-27",
+        "aida",
+        "prorogation",
+        "cppa",
+        "pipeda",
+        "quebec law 25"
+      ],
+      "primary_sources": [
+        "national/ca/privacy-and-ai"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-04",
+      "topic": "brazil_pl_2338",
+      "claim_myth": "Brazil AI Bill PL 2338/2023 is enacted and currently enforceable across Brazil.",
+      "verdict": "FALSE",
+      "verified_fact": "Brazil Bill PL 2338/2023 passed the Federal Senate in December 2024 but remains pending review in the Chamber of Deputies Special Committee — it is NOT yet enacted law. Active binding AI-adjacent regulation in Brazil derives from the General Data Protection Law (LGPD, Law No. 13.709/2018), including Article 20 review of automated decisions.",
+      "keywords": [
+        "brazil",
+        "pl 2338",
+        "pl2338",
+        "lgpd",
+        "enacted",
+        "chamber of deputies"
+      ],
+      "primary_sources": [
+        "national/br/ai-bill-pl2338",
+        "national/br/lgpd-privacy"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-05",
+      "topic": "eu_ai_act_art73_clock",
+      "claim_myth": "EU AI Act Article 73 requires providers of high-risk AI systems to report all serious incidents within 72 hours.",
+      "verdict": "FALSE",
+      "verified_fact": "EU AI Act Article 73 establishes a tiered serious-incident reporting schedule — NOT GDPR's 72-hour personal-data breach clock: max 2 days for widespread infringements or critical infrastructure disruption, max 10 days in the event of death, and max 15 days for other serious incidents.",
+      "keywords": [
+        "article 73",
+        "serious incident",
+        "72 hours",
+        "15 days",
+        "10 days",
+        "2 days",
+        "incident reporting"
+      ],
+      "primary_sources": [
+        "eu/ai-act"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-06",
+      "topic": "ai_companions_immunity",
+      "claim_myth": "AI companion chatbot developers enjoy blanket First Amendment and Section 230 immunity against product-liability and wrongful-death lawsuits.",
+      "verdict": "FALSE",
+      "verified_fact": "In Garcia v. Character Technologies, Inc. (M.D. Fla., May 2025, Judge Anne C. Conway), the federal court declined to dismiss product-liability, negligence, and consumer-protection claims against an AI companion chatbot on blanket First Amendment grounds (proceeding toward mediated settlement in Jan 2026). Separately, California enacted SB 243 (signed Oct 13, 2025, effective Jan 1, 2026) mandating explicit AI disclosure, suicide/self-harm crisis protocols, and minor break reminders.",
+      "keywords": [
+        "companion",
+        "companions",
+        "chatbot",
+        "character.ai",
+        "garcia",
+        "first amendment",
+        "sb 243",
+        "sb243",
+        "suicide",
+        "wrongful death",
+        "immunity"
+      ],
+      "primary_sources": [
+        "caselaw/us/ai-companions-and-safety",
+        "national/us/take-it-down-and-companions"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-07",
+      "topic": "ai_radicalisation_s230",
+      "claim_myth": "US Section 230 grants platforms absolute immunity when algorithmic recommendation systems amplify extremist, self-harm, or radicalisation content.",
+      "verdict": "PARTIALLY_TRUE_NUANCED",
+      "verified_fact": "While SCOTUS raised the bar for Anti-Terrorism Act aiding-and-abetting claims in Twitter v. Taamneh (2023) and left Section 230 open in Gonzalez v. Google, the Third Circuit held in Anderson v. TikTok, Inc. (Aug 2024) that Section 230 does NOT immunize a platform's own algorithmic 'For You Page' curation as third-party speech. Outside the US, EU DSA Articles 34-35 mandate systemic-risk assessments and non-profiling recommender options for VLOPs.",
+      "keywords": [
+        "section 230",
+        "radicalisation",
+        "radicalization",
+        "algorithmic",
+        "recommender",
+        "tiktok",
+        "anderson",
+        "taamneh",
+        "gonzalez",
+        "dsa",
+        "immunity"
+      ],
+      "primary_sources": [
+        "caselaw/us/ai-radicalisation-and-section-230",
+        "eu/dsa"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-08",
+      "topic": "ai_copyright_us_split",
+      "claim_myth": "US courts have uniformly ruled that training AI models on copyrighted works is always protected fair use.",
+      "verdict": "FALSE",
+      "verified_fact": "US federal copyright decisions on AI training are sharply fact-specific and split: Thomson Reuters v. Ross Intelligence (D. Del., Feb 2025) rejected fair use for a competing non-generative legal AI tool; Bartz v. Anthropic (N.D. Cal., June 2025) found transformative fair use for purchased print books scanned for LLM training but denied summary judgment as to pirated library copies; and NYT v. OpenAI & Microsoft (S.D.N.Y., Mar-Apr 2025, Judge Sidney H. Stein) allowed core direct and contributory infringement claims to proceed.",
+      "keywords": [
+        "fair use",
+        "copyright",
+        "ross",
+        "thomson reuters",
+        "anthropic",
+        "bartz",
+        "nyt",
+        "new york times",
+        "openai",
+        "training data"
+      ],
+      "primary_sources": [
+        "caselaw/us/ai-copyright-and-liability",
+        "caselaw/us/nyt-v-openai-2025"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-09",
+      "topic": "ai_copyright_uk_eu_split",
+      "claim_myth": "UK and German courts reached identical rulings holding that AI model weights do not infringe copyright.",
+      "verdict": "FALSE",
+      "verified_fact": "UK and German courts diverged in November 2025: the UK High Court in Getty Images v. Stability AI ([2025] EWHC 2863 (Ch), Nov 4, 2025) dismissed secondary copyright claims because model weights do not store or reproduce copies of training images (while finding limited watermark trademark infringement), whereas Munich Regional Court I in GEMA v. OpenAI (42 O 14139/24, Nov 11, 2025, appealed) held that EU/German TDM defenses do NOT shield models that memorize and output protected song lyrics verbatim.",
+      "keywords": [
+        "getty",
+        "stability",
+        "gema",
+        "openai",
+        "uk",
+        "germany",
+        "memorization",
+        "model weights",
+        "tdm",
+        "copyright"
+      ],
+      "primary_sources": [
+        "caselaw/uk/getty-v-stability-ai-2025",
+        "caselaw/de/gema-v-openai-2025"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-10",
+      "topic": "ai_hallucination_liability",
+      "claim_myth": "Enterprises are legally insulated from hallucinations made by customer-facing AI chatbots because bots act as separate software agents.",
+      "verdict": "FALSE",
+      "verified_fact": "In Moffatt v. Air Canada (2024 BCCRT 149), the tribunal rejected Air Canada's 'separate legal entity' defense and held the airline liable for negligent misrepresentation by its customer chatbot. While Walters v. OpenAI (Ga. Super. Ct., May 19, 2025) granted summary judgment for OpenAI on hallucination defamation where clear disclaimers were ignored, deployers face consumer/contract liability and attorneys face sanctions under ABA Opinion 512 (Mata v. Avianca; Park v. Kim).",
+      "keywords": [
+        "hallucination",
+        "chatbot",
+        "moffatt",
+        "air canada",
+        "walters",
+        "mata",
+        "avianca",
+        "defamation",
+        "sanctions"
+      ],
+      "primary_sources": [
+        "caselaw/global/ai-hallucination-and-chatbot-liability"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-11",
+      "topic": "ai_datacenter_eu_reporting",
+      "claim_myth": "EU data centers are only subject to voluntary green guidelines and have no binding energy, water, or PUE legal duties.",
+      "verdict": "FALSE",
+      "verified_fact": "Directive (EU) 2023/1791 (EED Recast) Article 12 and Delegated Regulation (EU) 2024/1364 impose mandatory public reporting of energy, water, renewable electricity, and waste-heat KPIs for data centers with IT power demand >= 500 kW. In Germany, the Energy Efficiency Act (EnEfG) imposes legally binding PUE caps (<= 1.5 by July 2027, <= 1.3 by July 2030; <= 1.2 for new builds from July 2026) and waste-heat recovery mandates (ERF) for facilities >= 300 kW.",
+      "keywords": [
+        "data center",
+        "datacenter",
+        "eed",
+        "2023/1791",
+        "2024/1364",
+        "enefg",
+        "pue",
+        "water",
+        "waste heat",
+        "germany"
+      ],
+      "primary_sources": [
+        "eu/datacenter/eed-2023",
+        "eu/datacenter/sustainability-reg-2024",
+        "national/datacenter/global-dc-laws"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-12",
+      "topic": "ai_datacenter_us_grid_env",
+      "claim_myth": "US AI hyperscalers can freely co-locate behind nuclear plants or operate temporary gas turbines without FERC or Clean Air Act scrutiny.",
+      "verdict": "FALSE",
+      "verified_fact": "On November 1, 2024 (2-1 vote), FERC rejected the amended Interconnection Service Agreement for Talen Energy / Susquehanna nuclear co-location with AWS data centers over grid reliability and cost-shifting concerns. Similarly, Memphis xAI Colossus natural gas combustion turbines have faced Clean Air Act citizen-suit and permit enforcement challenges in 2025.",
+      "keywords": [
+        "ferc",
+        "susquehanna",
+        "talen",
+        "aws",
+        "nuclear",
+        "co-location",
+        "xai",
+        "memphis",
+        "colossus",
+        "clean air act",
+        "data center",
+        "grid"
+      ],
+      "primary_sources": [
+        "caselaw/global/ai-datacenter-energy-water-litigation"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-13",
+      "topic": "ai_privacy_scraping_eu",
+      "claim_myth": "Under the GDPR, any publicly accessible personal data on the internet may be freely scraped to train AI models without notice or lawful basis.",
+      "verdict": "FALSE",
+      "verified_fact": "European authorities strictly prohibit unrestricted AI scraping: the Dutch AP fined Clearview AI EUR 30.5M (Sept 2024) for illegal facial biometric scraping; the Italian Garante fined OpenAI EUR 15M (Dec 2024) over ChatGPT lawful basis, transparency, and age-gating; CJEU Schrems v. Meta (C-446/21, Oct 4, 2024) enforced Art. 5(1)(c) data minimization; and EDPB Opinion 28/2024 (Dec 2024) requires proving model anonymity or strict legitimate-interest balancing without taint from unlawful scraping.",
+      "keywords": [
+        "scraping",
+        "scrape",
+        "gdpr",
+        "clearview",
+        "garante",
+        "openai",
+        "edpb",
+        "opinion 28/2024",
+        "schrems v meta",
+        "c-446/21"
+      ],
+      "primary_sources": [
+        "caselaw/eu/ai-data-privacy-enforcement-2024-2026",
+        "caselaw/cjeu/schrems-v-meta-c-446-21",
+        "eu/gdpr"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-14",
+      "topic": "ai_explainability_trade_secrets",
+      "claim_myth": "Trade secrets allow AI controllers to completely refuse GDPR explanations of automated credit or profiling decisions.",
+      "verdict": "FALSE",
+      "verified_fact": "In Dun & Bradstreet Austria (Case C-203/22, Feb 27, 2025), the CJEU held that controllers under GDPR Article 15(1)(h) must disclose meaningful, concise, and intelligible information about the procedures and principles applied in automated decision-making, and cannot issue a blanket trade-secret refusal (trade secrets must instead be balanced by the supervisory authority or court).",
+      "keywords": [
+        "dun & bradstreet",
+        "bradstreet",
+        "c-203/22",
+        "trade secret",
+        "explainability",
+        "article 15",
+        "automated decision"
+      ],
+      "primary_sources": [
+        "caselaw/cjeu/dun-bradstreet-c-203-22",
+        "eu/gdpr"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-15",
+      "topic": "ai_cybersecurity_sec_cra",
+      "claim_myth": "The US SEC can penalize every software vulnerability under Exchange Act internal accounting controls rules.",
+      "verdict": "FALSE",
+      "verified_fact": "In SEC v. SolarWinds Corp. (S.D.N.Y., July 18, 2024, Judge Paul A. Engelmayer), the court dismissed the SEC's Exchange Act Section 13(b)(2)(B) 'internal accounting controls' cybersecurity theory (keeping only narrow fraud claims based on public Security Statement misrepresentations). In the EU, however, Cyber Resilience Act (Reg. 2024/2847) Article 14 enforces mandatory 24-hour early-warning reporting of actively exploited vulnerabilities from September 11, 2026.",
+      "keywords": [
+        "solarwinds",
+        "sec",
+        "accounting controls",
+        "cybersecurity",
+        "cra",
+        "enisa",
+        "24 hours",
+        "van buren",
+        "cfaa"
+      ],
+      "primary_sources": [
+        "caselaw/us/ai-cybersecurity-and-scraping",
+        "eu/cyber/cra"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-16",
+      "topic": "ai_healthcare_employment_litigation",
+      "claim_myth": "Health insurers and hiring-software vendors cannot be sued directly when third-party AI algorithms automate coverage denials or hiring discrimination.",
+      "verdict": "FALSE",
+      "verified_fact": "In Estate of Gene B. Lokken v. UnitedHealth Group (D. Minn., 0:23-cv-03514, Feb 13, 2025), Chief Judge John R. Tunheim allowed breach-of-contract and implied-covenant claims over UnitedHealth's nH Predict Medicare Advantage AI denial model to proceed. Similarly, in Mobley v. Workday (N.D. Cal.), the court allowed federal employment discrimination claims against an AI hiring software vendor on an agency theory.",
+      "keywords": [
+        "lokken",
+        "unitedhealth",
+        "nh predict",
+        "medicare",
+        "healthcare",
+        "workday",
+        "mobley",
+        "hiring",
+        "denial"
+      ],
+      "primary_sources": [
+        "caselaw/us/lokken-v-unitedhealth-ai-2025",
+        "caselaw/us/ai-copyright-and-liability"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-17",
+      "topic": "us_take_it_down_act",
+      "claim_myth": "US federal law criminalizes non-consensual intimate AI deepfakes and requires covered platforms to remove reported imagery within 48 hours.",
+      "verdict": "TRUE",
+      "verified_fact": "The US TAKE IT DOWN Act (Public Law 119-12, S. 146, signed May 19, 2025) makes it a federal crime to knowingly publish non-consensual intimate visual depictions — explicitly including digital forgeries / AI deepfakes — and mandates covered online platforms establish notice-and-removal processes removing reported content within 48 hours (backed by FTC enforcement).",
+      "keywords": [
+        "take it down",
+        "119-12",
+        "deepfake",
+        "ncii",
+        "48 hours",
+        "non-consensual"
+      ],
+      "primary_sources": [
+        "national/us/take-it-down-and-companions"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-18",
+      "topic": "ihl_tpnw_ccw_status",
+      "claim_myth": "The Treaty on the Prohibition of Nuclear Weapons (TPNW) is not yet in force, and autonomous weapons operate in a total international legal vacuum.",
+      "verdict": "FALSE",
+      "verified_fact": "The TPNW (UN Doc. A/CONF.229/2017/8) entered into force on January 22, 2021 after reaching 50 ratifications. Furthermore, all autonomous weapon systems are already legally constrained by the 1949 Geneva Conventions, Additional Protocol I Articles 36, 48, 51, and 57, the ICJ 1996 Martens Clause ('intransgressible principles of international customary law'), CCW Protocols I-V, and Rome Statute Articles 8, 25, and 28.",
+      "keywords": [
+        "tpnw",
+        "nuclear",
+        "ccw",
+        "autonomous weapon",
+        "laws",
+        "geneva",
+        "martens",
+        "rome statute",
+        "article 36",
+        "legal vacuum"
+      ],
+      "primary_sources": [
+        "ihl/tpnw",
+        "ihl/ccw-convention",
+        "ihl/geneva-conventions",
+        "ihl/rome-statute",
+        "caselaw/icj/nuclear-weapons-1996"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-19",
+      "topic": "cjeu_ai_act_pending",
+      "claim_myth": "The Court of Justice of the European Union (CJEU) has already delivered final binding judgments interpreting the EU AI Act (Regulation (EU) 2024/1689).",
+      "verdict": "FALSE",
+      "verified_fact": "CJEU EU AI Act cases C-829/26 (Mobilguru), C-245/25 (DZI), and C-159/25 (Rowicz) are PENDING requests for preliminary rulings — NOT yet final binding judgments.",
+      "keywords": [
+        "mobilguru",
+        "c-829/26",
+        "c-245/25",
+        "c-159/25",
+        "cjeu",
+        "ai act",
+        "pending",
+        "preliminary reference"
+      ],
+      "primary_sources": [
+        "caselaw/cjeu/ai-act-preliminary-references"
+      ],
+      "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-20",
+      "topic": "global_2026_privacy_effective_dates",
+      "claim_myth": "Australia's Privacy Act automated decision-making transparency rules and Chile's Law 21.719 take effect in December 2026.",
+      "verdict": "TRUE",
+      "verified_fact": "Australia's Privacy and Other Legislation Amendment Act 2024 mandatory automated decision-making (ADM) privacy-policy transparency obligations commence on December 10, 2026, and Chile's modernized Personal Data Protection Law No. 21.719 enters into force on December 1, 2026.",
+      "keywords": [
+        "australia",
+        "adm",
+        "december 2026",
+        "chile",
+        "21.719",
+        "2026-12-01",
+        "2026-12-10"
+      ],
+      "primary_sources": [
+        "national/au/privacy-and-ai",
+        "national/cl/data-and-ai"
+      ],
+      "as_of_date": "2026-12-07"
+    }
+  ]
+}
