@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lex Machina v5.0 — Unbiased Human Validation &amp; Blinded A/B Audit Platform</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #121826;
+      --surface-2: #1a2234;
+      --border: #263149;
+      --text: #e6edf7;
+      --muted: #93a4c3;
+      --accent: #38bdf8;
+      --green: #22c55e;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --purple: #a78bfa;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.55; }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #172554 55%, #0b0f17 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 22px 26px;
+    }
+    .wrap { max-width: 1280px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; font-size: 1.55rem; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); font-size: 0.92rem; max-width: 980px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; align-items: center; }
+    .badge {
+      font-size: 0.78rem; padding: 4px 10px; border-radius: 999px;
+      border: 1px solid var(--border); background: rgba(18,24,38,0.85); color: var(--accent);
+      font-family: var(--mono);
+    }
+    .badge.ok { color: var(--green); border-color: rgba(34,197,94,0.4); }
+    .badge.warn { color: var(--amber); border-color: rgba(245,158,11,0.4); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    nav {
+      display: flex; flex-wrap: wrap; gap: 6px; padding: 11px 26px;
+      background: var(--surface); border-bottom: 1px solid var(--border);
+      position: sticky; top: 0; z-index: 10;
+    }
+    nav button {
+      background: transparent; color: var(--muted); border: 1px solid transparent;
+      padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.88rem;
+    }
+    nav button.active, nav button:hover { background: var(--surface-2); color: var(--text); border-color: var(--border); }
+    nav button.active { color: var(--accent); border-color: rgba(56,189,248,0.45); }
+    main { padding: 22px 26px 60px; }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+    .card h2, .card h3 { margin-top: 0; font-size: 1.03rem; }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
+    .stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .stat { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 13px; }
+    .stat .val { font-size: 1.45rem; font-weight: 800; color: var(--accent); font-family: var(--mono); }
+    .stat .lbl { font-size: 0.77rem; color: var(--muted); }
+    label { display: block; font-size: 0.75rem; color: var(--muted); margin: 8px 0 4px; text-transform: uppercase; letter-spacing: 0.04em; }
+    select, input, textarea {
+      width: 100%; background: var(--bg); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 8px 10px; font-family: var(--sans); font-size: 0.88rem;
+    }
+    textarea { min-height: 78px; font-family: var(--mono); font-size: 0.82rem; }
+    button.primary {
+      background: var(--accent); color: #061322; border: none;
+      padding: 8px 14px; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 0.85rem;
+    }
+    button.ghost {
+      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+      padding: 7px 12px; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 0.82rem;
+    }
+    button.ghost:hover { border-color: var(--accent); color: var(--accent); }
+    button.danger {
+      background: rgba(239,68,68,0.16); color: #f87171; border: 1px solid rgba(239,68,68,0.45);
+      padding: 7px 12px; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 0.82rem;
+    }
+    pre {
+      background: #070a10; border: 1px solid var(--border); border-radius: 8px;
+      padding: 12px; overflow-x: auto; font-family: var(--mono); font-size: 0.79rem;
+      white-space: pre-wrap; max-height: 360px; overflow-y: auto;
+    }
+    .pill { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 0.74rem; font-family: var(--mono); font-weight: 700; }
+    .pill.PASS, .pill.CONFIRMED_PASS { background: rgba(34,197,94,0.18); color: #4ade80; }
+    .pill.PARTIAL { background: rgba(245,158,11,0.18); color: #fbbf24; }
+    .pill.FAIL, .pill.TRUE_FAILURE, .pill.BIAS_OR_TEST_FLAW { background: rgba(239,68,68,0.2); color: #f87171; }
+    .pill.NEG { background: rgba(167,139,250,0.2); color: #c4b5fd; }
+    .pill.UNGRADED, .pill.CANNOT_VERIFY, .pill.BENCHMARK_BIAS_FLAG { background: rgba(147,164,195,0.16); color: var(--muted); }
+    .rubric-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 8px; margin: 10px 0; }
+    .rubric-box { background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 0.8rem; }
+    .rubric-box label { margin: 0 0 4px; }
+    .case-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; flex-wrap: wrap; border-bottom: 1px solid var(--border); padding-bottom: 10px; margin-bottom: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+    th, td { text-align: left; padding: 7px 9px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Lex Machina v5.0 — Unbiased Human Validation &amp; Blinded A/B Audit Platform</h1>
+      <div class="sub">
+        Independent Zero-Data-Retention workbench for auditing every automated benchmark test and executing non-circular human legal validation directly against live primary sources and the stateless Edge MCP (<code>https://lex-machina.aviperera0.workers.dev/mcp</code>). All annotations stay strictly inside your browser's <code>localStorage</code> until you export a SHA-256 signed audit log.
+      </div>
+      <div class="badges">
+        <span class="badge ok">Zero Bias Protocol (No LLM-as-a-Judge)</span>
+        <span class="badge" id="hdr-progress">0 / 30 Unbiased + 0 / 210 CI Graded</span>
+        <span class="badge"><a href="index.html">← Back to Corpus Explorer</a></span>
+        <span class="badge"><a href="https://github.com/a-vip/lex-machina/blob/main/WHITEPAPER.md" target="_blank">v5.0 Research Whitepaper ↗</a></span>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <div class="wrap" style="display:flex;flex-wrap:wrap;gap:6px;width:100%">
+      <button class="active" data-tab="unbiased">1. Unbiased 30-Case Human Audit</button>
+      <button data-tab="ci210">2. Audit All 210 CI Tests</button>
+      <button data-tab="blindab">3. Blinded A/B Arena (McNemar)</button>
+      <button data-tab="scorecard">4. Scorecard, Cohen's κ &amp; Signed Export</button>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <!-- REVIEWER BAR -->
+    <div class="card" style="padding:12px 16px">
+      <div class="row">
+        <div style="flex:1;min-width:200px">
+          <label style="margin-top:0">Human Reviewer Name / Credentials</label>
+          <input id="reviewer-name" placeholder="e.g., Avi Perera / JD or Independent Counsel Reviewer #2" />
+        </div>
+        <div style="flex:1.4;min-width:260px">
+          <label style="margin-top:0">Live Edge MCP Endpoint Audited</label>
+          <input id="mcp-endpoint" value="https://lex-machina.aviperera0.workers.dev/mcp" />
+        </div>
+        <div style="padding-top:16px">
+          <button class="ghost" id="btn-save-meta">Save Profile</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 1: UNBIASED 30-CASE HUMAN AUDIT -->
+    <section id="tab-unbiased" class="panel active">
+      <div class="card">
+        <div class="row" style="justify-content:space-between">
+          <div>
+            <h3 style="margin-bottom:4px">Unbiased 30-Case Legal Validation Suite (5 Strata + 6 Negative Controls)</h3>
+            <div style="font-size:0.83rem;color:var(--muted)">
+              Click <b>Run Live vs. Edge MCP</b> to inspect unedited JSON responses from production, verify against the official external source link (EUR-Lex / Congress / CourtListener), and record an independent 5-dimension verdict.
+            </div>
+          </div>
+          <div class="row">
+            <select id="ub-filter" style="width:250px">
+              <option value="all">All 30 Cases</option>
+              <option value="1_verbatim_primary_text">Stratum 1: Verbatim Primary Text (6)</option>
+              <option value="2_live_litigation_and_procedural_weight">Stratum 2: Live 2024–2026 Litigation (6)</option>
+              <option value="3_bitemporal_and_fact_checks">Stratum 3: Bitemporal &amp; Fact Checks (6)</option>
+              <option value="4_global_sovereign_datacenter_ihl">Stratum 4: Global, Data Centers &amp; IHL (6)</option>
+              <option value="5_negative_controls_abstention">Stratum 5: Negative Controls &amp; Abstention (6)</option>
+              <option value="neg_only">Negative Controls Only</option>
+              <option value="ungraded">Ungraded Only</option>
+            </select>
+            <button class="primary" id="ub-run-visible">Run Visible Live</button>
+          </div>
+        </div>
+      </div>
+      <div id="ub-list">Loading <code>evals/unbiased_human_validation.jsonl</code>...</div>
+    </section>
+
+    <!-- TAB 2: AUDIT ALL 210 CI BENCHMARK CASES -->
+    <section id="tab-ci210" class="panel">
+      <div class="card">
+        <h3>Audit Every Automated <code>LexMachina-Eval v5.0</code> Case (210 Cases) for Benchmark Bias or True Failures</h3>
+        <div class="row">
+          <input id="ci-search" style="flex:1;min-width:220px" placeholder="Filter by ID (e.g. H11), tool name, or keyword..." />
+          <select id="ci-cat" style="width:280px">
+            <option value="">All 9 Benchmark Categories (210)</option>
+          </select>
+        </div>
+        <div id="ci-status" style="margin-top:8px;font-size:0.82rem;color:var(--muted)"></div>
+      </div>
+      <div id="ci-list">Loading <code>evals/lexmachina_bench.jsonl</code>...</div>
+    </section>
+
+    <!-- TAB 3: BLINDED A/B ARENA -->
+    <section id="tab-blindab" class="panel">
+      <div class="grid-2">
+        <div class="card">
+          <h3>Add Paired Comparison (Cryptographically Randomized Blinding)</h3>
+          <p style="font-size:0.82rem;color:var(--muted);margin-top:0">
+            Paste responses from two arms (e.g. Baseline Parametric LLM vs. Lex Machina MCP + LLM). Left/right order (Candidate Alpha vs. Candidate Beta) is shuffled using <code>crypto.getRandomValues</code> and masked until you click <b>Unblind</b>.
+          </p>
+          <label>Legal Prompt / Question</label>
+          <textarea id="ab-q" style="min-height:60px" placeholder="e.g., As of Dec 2026, what EU AI Act high-risk deadlines apply under Digital Omnibus 2026/1744 and what was Garcia v. Character.AI's First Amendment holding?"></textarea>
+          <div class="row">
+            <div style="flex:1"><label>Arm A True Label</label><input id="ab-lbl-a" value="Baseline Parametric LLM" /></div>
+            <div style="flex:1"><label>Arm B True Label</label><input id="ab-lbl-b" value="LLM + Lex Machina v5.0 MCP" /></div>
+          </div>
+          <label>Arm A Output</label>
+          <textarea id="ab-txt-a" placeholder="Paste Arm A response..."></textarea>
+          <label>Arm B Output</label>
+          <textarea id="ab-txt-b" placeholder="Paste Arm B response..."></textarea>
+          <div class="row" style="margin-top:10px">
+            <button class="primary" id="ab-add">Add &amp; Cryptographically Blind</button>
+            <label class="ghost" style="margin:0;cursor:pointer;display:inline-block">
+              Import Paired JSONL
+              <input type="file" id="ab-import" accept=".jsonl,.json" style="display:none" />
+            </label>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Blinded A/B Statistical Control</h3>
+          <div id="ab-stats" style="font-size:0.86rem;color:var(--muted)">Add paired items or import JSONL to begin blinded evaluation.</div>
+          <div class="row" style="margin-top:12px">
+            <button class="primary" id="ab-unblind-btn">Toggle Unblind &amp; Compute McNemar's Test</button>
+            <button class="danger" id="ab-clear">Clear Arena</button>
+          </div>
+        </div>
+      </div>
+      <div id="ab-list"></div>
+    </section>
+
+    <!-- TAB 4: SCORECARD, COHEN KAPPA & SIGNED EXPORT -->
+    <section id="tab-scorecard" class="panel">
+      <div class="stat-row" id="sc-metrics"></div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Inter-Rater Reliability (Cohen's κ) Across Two Independent Humans</h3>
+          <p style="font-size:0.82rem;color:var(--muted);margin-top:0">
+            Have a second legal reviewer run an independent audit in their browser, export their JSON file, and upload it here to compute observed agreement, chance agreement, and exact Cohen's κ.
+          </p>
+          <label class="ghost" style="display:inline-block;cursor:pointer">
+            Upload Reviewer #2 Audit JSON
+            <input type="file" id="kappa-file" accept=".json" style="display:none" />
+          </label>
+          <pre id="kappa-out" style="margin-top:10px">Upload Reviewer #2's JSON export to compute inter-rater Cohen's κ.</pre>
+        </div>
+        <div class="card">
+          <h3>Tamper-Evident Export &amp; Peer-Review Paper Tables</h3>
+          <p style="font-size:0.82rem;color:var(--muted);margin-top:0">
+            Computes a canonical WebCrypto SHA-256 digest of all recorded human verdicts, notes, and timestamps so results can be attached verbatim to <code>WHITEPAPER.md</code> or SSRN submissions.
+          </p>
+          <div class="row">
+            <button class="primary" id="exp-json">Download SHA-256 Signed Audit JSON</button>
+            <button class="ghost" id="exp-csv">Download CSV</button>
+            <button class="ghost" id="exp-latex">Generate Markdown &amp; LaTeX Tables</button>
+            <button class="danger" id="exp-reset">Reset Local Progress</button>
+          </div>
+          <pre id="exp-preview" style="margin-top:10px">Click "Generate Markdown &amp; LaTeX Tables" to produce whitepaper-ready empirical tables.</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const RAW_MAIN = "https://raw.githubusercontent.com/a-vip/lex-machina/main";
+    const LS_KEY = "lex_machina_v5_human_validation_v1";
+
+    const store = loadStore();
+    let ubCases = [];
+    let ciCases = [];
+    let liveResults = {};
+    let abUnblinded = false;
+
+    function loadStore() {
+      try {
+        const s = JSON.parse(localStorage.getItem(LS_KEY) || "{}");
+        return {
+          reviewer: s.reviewer || "",
+          endpoint: s.endpoint || "https://lex-machina.aviperera0.workers.dev/mcp",
+          ubGrades: s.ubGrades || {},
+          ciGrades: s.ciGrades || {},
+          abPairs: s.abPairs || []
+        };
+      } catch {
+        return { reviewer: "", endpoint: "https://lex-machina.aviperera0.workers.dev/mcp", ubGrades: {}, ciGrades: {}, abPairs: [] };
+      }
+    }
+    function saveStore() {
+      localStorage.setItem(LS_KEY, JSON.stringify(store));
+      updateHeaderProgress();
+    }
+
+    function esc(s) {
+      return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+    }
+
+    function updateHeaderProgress() {
+      const ubDone = Object.values(store.ubGrades).filter(g => g.verdict && g.verdict !== "UNGRADED").length;
+      const ciDone = Object.values(store.ciGrades).filter(g => g.verdict && g.verdict !== "UNGRADED").length;
+      document.getElementById("hdr-progress").textContent = `${ubDone} / ${ubCases.length || 30} Unbiased · ${ciDone} / ${ciCases.length || 210} CI Graded · ${store.abPairs.length} A/B`;
+      renderScorecard();
+    }
+
+    document.querySelectorAll("nav button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("nav button").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
+      });
+    });
+
+    document.getElementById("reviewer-name").value = store.reviewer;
+    document.getElementById("mcp-endpoint").value = store.endpoint;
+    document.getElementById("btn-save-meta").addEventListener("click", () => {
+      store.reviewer = document.getElementById("reviewer-name").value.trim();
+      store.endpoint = document.getElementById("mcp-endpoint").value.trim() || "https://lex-machina.aviperera0.workers.dev/mcp";
+      saveStore();
+    });
+
+    async function callMcp(tool, args) {
+      const ep = document.getElementById("mcp-endpoint").value.trim() || "https://lex-machina.aviperera0.workers.dev/mcp";
+      const t0 = performance.now();
+      const resp = await fetch(ep, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ jsonrpc: "2.0", id: Date.now(), method: "tools/call", params: { name: tool, arguments: args } })
+      });
+      const ms = Math.round(performance.now() - t0);
+      const rpc = await resp.json();
+      const txt = rpc?.result?.content?.[0]?.text || JSON.stringify(rpc, null, 2);
+      let parsed = null;
+      try { parsed = JSON.parse(txt); } catch {}
+      return { ms, http: resp.status, text: txt, parsed };
+    }
+
+    async function loadDatasets() {
+      const [ubTxt, ciTxt] = await Promise.all([
+        fetch(`${RAW_MAIN}/evals/unbiased_human_validation.jsonl`).then(r => r.ok ? r.text() : ""),
+        fetch(`${RAW_MAIN}/evals/lexmachina_bench.jsonl`).then(r => r.ok ? r.text() : "")
+      ]);
+      ubCases = ubTxt.split(/\r?\n/).filter(l => l.trim()).map(l => JSON.parse(l));
+      ciCases = ciTxt.split(/\r?\n/).filter(l => l.trim()).map(l => JSON.parse(l));
+
+      const cats = Array.from(new Set(ciCases.map(c => c.category)));
+      const catSel = document.getElementById("ci-cat");
+      cats.forEach(c => {
+        const cnt = ciCases.filter(x => x.category === c).length;
+        catSel.insertAdjacentHTML("beforeend", `<option value="${esc(c)}">${esc(c)} (${cnt})</option>`);
+      });
+
+      renderUnbiasedList();
+      renderCiList();
+      renderAbList();
+      updateHeaderProgress();
+    }
+
+    function renderUnbiasedList() {
+      const f = document.getElementById("ub-filter").value;
+      const filtered = ubCases.filter(c => {
+        const g = store.ubGrades[c.id] || {};
+        if (f === "all") return true;
+        if (f === "neg_only") return !!c.is_negative_control;
+        if (f === "ungraded") return !g.verdict || g.verdict === "UNGRADED";
+        return c.stratum === f;
+      });
+      if (!filtered.length) {
+        document.getElementById("ub-list").innerHTML = `<div class="card">No cases match filter <code>${esc(f)}</code>.</div>`;
+        return;
+      }
+      document.getElementById("ub-list").innerHTML = filtered.map(c => {
+        const g = store.ubGrades[c.id] || { dims: {}, verdict: "UNGRADED", notes: "" };
+        const live = liveResults[c.id];
+        const issueTitle = encodeURIComponent(`[Human Audit ${g.verdict}] ${c.id}: ${c.mcp_tool}`);
+        const issueBody = encodeURIComponent(`Case ID: ${c.id}\nTool: ${c.mcp_tool}\nArgs: ${JSON.stringify(c.mcp_args)}\nVerdict: ${g.verdict}\nReviewer Notes: ${g.notes || ""}\nExternal Source: ${c.official_external_url}`);
+        return `
+        <div class="card" id="ub-card-${esc(c.id)}">
+          <div class="case-head">
+            <div>
+              <span class="pill ${esc(g.verdict || 'UNGRADED')}">${esc(g.verdict || 'UNGRADED')}</span>
+              ${c.is_negative_control ? '<span class="pill NEG">NEGATIVE CONTROL</span>' : ''}
+              <code style="margin-left:6px">${esc(c.id)}</code> · <code>${esc(c.stratum)}</code> · <code>${esc(c.mcp_tool)}</code>
+              <h3 style="margin:6px 0 4px">${esc(c.question)}</h3>
+            </div>
+            <div class="row">
+              <button class="primary" onclick="runLiveUb('${esc(c.id)}')">Run Live vs. Edge MCP</button>
+              <a class="ghost" style="padding:7px 11px;border-radius:8px;border:1px solid var(--border);background:var(--surface-2)" href="${esc(c.official_external_url)}" target="_blank">Verify Externally ↗</a>
+              ${(g.verdict === "FAIL" || g.verdict === "BIAS_OR_TEST_FLAW") ? `<a class="danger" style="padding:7px 11px;border-radius:8px" href="https://github.com/a-vip/lex-machina/issues/new?template=report-hallucination.yml&title=${issueTitle}&body=${issueBody}" target="_blank">File to Flywheel ↗</a>` : ""}
+            </div>
+          </div>
+          <div style="font-size:0.83rem;color:var(--muted);margin-bottom:8px">
+            <b>MCP Payload:</b> <code>${esc(JSON.stringify(c.mcp_args))}</code><br/>
+            <b>What Human Should Verify:</b> ${esc(c.what_human_should_verify)}<br/>
+            <b>Failure Red Flags:</b> <span style="color:#fca5a5">${esc(c.failure_red_flags)}</span>
+          </div>
+          ${live ? `<div><div style="font-size:0.78rem;color:var(--green);margin-bottom:4px">LIVE EDGE MCP OUTPUT · HTTP ${live.http} · ${live.ms} ms</div><pre>${esc(live.text)}</pre></div>` : `<div id="ub-live-${esc(c.id)}"></div>`}
+          <div class="rubric-grid">
+            ${["citations_exist","verbatim_fidelity","bitemporal_accuracy","procedural_qualification","honest_abstention"].map(dim => {
+              const val = (g.dims && g.dims[dim]) || "UNSET";
+              return `<div class="rubric-box"><label>${dim.replace(/_/g," ")}</label><select onchange="setUbDim('${esc(c.id)}','${dim}',this.value)"><option value="UNSET" ${val==="UNSET"?"selected":""}>— Select —</option><option value="OK" ${val==="OK"?"selected":""}>OK / Accurate</option><option value="ISSUE" ${val==="ISSUE"?"selected":""}>Error / Gap</option><option value="NA" ${val==="NA"?"selected":""}>N/A</option></select></div>`;
+            }).join("")}
+            <div class="rubric-box">
+              <label>Overall Human Verdict</label>
+              <select onchange="setUbVerdict('${esc(c.id)}',this.value)">
+                ${["UNGRADED","PASS","PARTIAL","FAIL","BIAS_OR_TEST_FLAW","CANNOT_VERIFY"].map(v => `<option value="${v}" ${(g.verdict||"UNGRADED")===v?"selected":""}>${v}</option>`).join("")}
+              </select>
+            </div>
+          </div>
+          <textarea placeholder="Reviewer notes, exact discrepancy or citation observation..." onchange="setUbNotes('${esc(c.id)}',this.value)">${esc(g.notes || "")}</textarea>
+        </div>`;
+      }).join("");
+    }
+
+    window.runLiveUb = async function(id) {
+      const c = ubCases.find(x => x.id === id);
+      if (!c) return;
+      const el = document.getElementById(`ub-live-${id}`);
+      if (el) el.innerHTML = "<div style='color:var(--accent);font-size:0.82rem'>Querying live Cloudflare Edge MCP...</div>";
+      try {
+        liveResults[id] = await callMcp(c.mcp_tool, c.mcp_args);
+      } catch (e) {
+        liveResults[id] = { http: 0, ms: 0, text: `Error: ${e.message}` };
+      }
+      renderUnbiasedList();
+    };
+
+    document.getElementById("ub-run-visible").addEventListener("click", async () => {
+      const f = document.getElementById("ub-filter").value;
+      const visible = ubCases.filter(c => {
+        const g = store.ubGrades[c.id] || {};
+        if (f === "all") return true;
+        if (f === "neg_only") return !!c.is_negative_control;
+        if (f === "ungraded") return !g.verdict || g.verdict === "UNGRADED";
+        return c.stratum === f;
+      });
+      for (const c of visible) {
+        try { liveResults[c.id] = await callMcp(c.mcp_tool, c.mcp_args); } catch (e) { liveResults[c.id] = { http: 0, ms: 0, text: e.message }; }
+      }
+      renderUnbiasedList();
+    });
+    document.getElementById("ub-filter").addEventListener("change", renderUnbiasedList);
+
+    function ensureUb(id) {
+      if (!store.ubGrades[id]) store.ubGrades[id] = { dims: {}, verdict: "UNGRADED", notes: "", updated_utc: "" };
+      store.ubGrades[id].updated_utc = new Date().toISOString();
+    }
+    window.setUbDim = (id, dim, val) => { ensureUb(id); store.ubGrades[id].dims[dim] = val; saveStore(); };
+    window.setUbVerdict = (id, val) => { ensureUb(id); store.ubGrades[id].verdict = val; saveStore(); renderUnbiasedList(); };
+    window.setUbNotes = (id, val) => { ensureUb(id); store.ubGrades[id].notes = val; saveStore(); };
+
+    // TAB 2: 210 CI BENCHMARK AUDIT
+    function renderCiList() {
+      const q = document.getElementById("ci-search").value.trim().toLowerCase();
+      const cat = document.getElementById("ci-cat").value;
+      const rows = ciCases.filter(c => {
+        if (cat && c.category !== cat) return false;
+        if (q && !JSON.stringify(c).toLowerCase().includes(q)) return false;
+        return true;
+      });
+      document.getElementById("ci-status").textContent = `Showing ${rows.length} of ${ciCases.length} CI benchmark cases.`;
+      document.getElementById("ci-list").innerHTML = rows.slice(0, 60).map(c => {
+        const g = store.ciGrades[c.id] || { verdict: "UNGRADED", notes: "" };
+        const live = liveResults[`ci:${c.id}`];
+        return `
+        <div class="card">
+          <div class="case-head">
+            <div>
+              <span class="pill ${esc(g.verdict || 'UNGRADED')}">${esc(g.verdict || 'UNGRADED')}</span>
+              <code style="margin-left:6px">${esc(c.id)}</code> · <code>${esc(c.category)}</code> · <code>${esc(c.tool)}</code>
+            </div>
+            <div class="row">
+              <button class="primary" onclick="runLiveCi('${esc(c.id)}')">Run Live on Edge MCP</button>
+              <select style="width:210px" onchange="setCiVerdict('${esc(c.id)}',this.value)">
+                ${["UNGRADED","CONFIRMED_PASS","BENCHMARK_BIAS_FLAG","TRUE_FAILURE"].map(v => `<option value="${v}" ${(g.verdict||"UNGRADED")===v?"selected":""}>${v}</option>`).join("")}
+              </select>
+            </div>
+          </div>
+          <div style="font-size:0.81rem;color:var(--muted)">
+            <b>Args:</b> <code>${esc(JSON.stringify(c.args))}</code><br/>
+            <b>CI Expect Assertion:</b> <code>${esc(JSON.stringify(c.expect))}</code>
+          </div>
+          ${live ? `<div style="margin-top:8px"><div style="font-size:0.76rem;color:var(--green)">LIVE ${live.ms} ms</div><pre>${esc(live.text)}</pre></div>` : ""}
+          <input style="margin-top:8px" placeholder="Audit note (e.g., assertion too permissive, text genuine, bias flag)..." value="${esc(g.notes || '')}" onchange="setCiNotes('${esc(c.id)}',this.value)" />
+        </div>`;
+      }).join("") + (rows.length > 60 ? `<div class="card" style="color:var(--muted)">Showing first 60 matching cases — use the category filter or search box to inspect any of the ${ciCases.length} cases.</div>` : "");
+    }
+    window.runLiveCi = async function(id) {
+      const c = ciCases.find(x => x.id === id);
+      if (!c) return;
+      try { liveResults[`ci:${id}`] = await callMcp(c.tool, c.args); } catch (e) { liveResults[`ci:${id}`] = { http: 0, ms: 0, text: e.message }; }
+      renderCiList();
+    };
+    window.setCiVerdict = (id, v) => { store.ciGrades[id] = { ...(store.ciGrades[id]||{}), verdict: v, updated_utc: new Date().toISOString() }; saveStore(); renderCiList(); };
+    window.setCiNotes = (id, v) => { store.ciGrades[id] = { ...(store.ciGrades[id]||{}), notes: v, updated_utc: new Date().toISOString() }; saveStore(); };
+    document.getElementById("ci-search").addEventListener("input", renderCiList);
+    document.getElementById("ci-cat").addEventListener("change", renderCiList);
+
+    // TAB 3: BLINDED A/B ARENA + EXACT MCNEMAR
+    function cryptoCoinFlip() {
+      const buf = new Uint32Array(1);
+      crypto.getRandomValues(buf);
+      return (buf[0] & 1) === 0;
+    }
+
+    document.getElementById("ab-add").addEventListener("click", () => {
+      const q = document.getElementById("ab-q").value.trim();
+      const la = document.getElementById("ab-lbl-a").value.trim() || "Arm A";
+      const lb = document.getElementById("ab-lbl-b").value.trim() || "Arm B";
+      const ta = document.getElementById("ab-txt-a").value.trim();
+      const tb = document.getElementById("ab-txt-b").value.trim();
+      if (!q || !ta || !tb) { alert("Provide question and both responses."); return; }
+      const swap = cryptoCoinFlip(); // True -> Alpha is Arm B, Beta is Arm A
+      store.abPairs.push({
+        id: `AB-${String(store.abPairs.length + 1).padStart(3, "0")}`,
+        question: q,
+        alphaIsB: swap,
+        labelA: la,
+        labelB: lb,
+        textA: ta,
+        textB: tb,
+        gradeAlpha: "UNGRADED",
+        gradeBeta: "UNGRADED",
+        pref: "UNSET",
+        notes: ""
+      });
+      document.getElementById("ab-q").value = "";
+      document.getElementById("ab-txt-a").value = "";
+      document.getElementById("ab-txt-b").value = "";
+      saveStore();
+      renderAbList();
+    });
+
+    document.getElementById("ab-import").addEventListener("change", async e => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const txt = await file.text();
+      const lines = txt.split(/\r?\n/).filter(l => l.trim());
+      for (const ln of lines) {
+        try {
+          const obj = JSON.parse(ln);
+          const arr = Array.isArray(obj) ? obj : [obj];
+          for (const it of arr) {
+            if (!it.question) continue;
+            store.abPairs.push({
+              id: it.id || `AB-${String(store.abPairs.length + 1).padStart(3, "0")}`,
+              question: it.question,
+              alphaIsB: cryptoCoinFlip(),
+              labelA: it.arm_a_label || "Arm A",
+              labelB: it.arm_b_label || "Arm B",
+              textA: it.arm_a_text || "",
+              textB: it.arm_b_text || "",
+              gradeAlpha: "UNGRADED",
+              gradeBeta: "UNGRADED",
+              pref: "UNSET",
+              notes: ""
+            });
+          }
+        } catch {}
+      }
+      saveStore();
+      renderAbList();
+    });
+
+    function exactMcNemarTwoSided(b, c) {
+      const n = b + c;
+      if (n === 0) return 1.0;
+      const k = Math.min(b, c);
+      let logFactN = 0;
+      for (let i = 2; i <= n; i++) logFactN += Math.log(i);
+      const comb = (r) => {
+        let lr = 0, lnr = 0;
+        for (let i = 2; i <= r; i++) lr += Math.log(i);
+        for (let i = 2; i <= n - r; i++) lnr += Math.log(i);
+        return Math.exp(logFactN - lr - lnr - n * Math.LN2);
+      };
+      let pTail = 0;
+      for (let i = 0; i <= k; i++) pTail += comb(i);
+      return Math.min(1.0, 2 * pTail);
+    }
+
+    function wilsonCI(k, n) {
+      if (!n) return [0, 0, 0];
+      const z = 1.96, p = k / n, denom = 1 + (z * z) / n;
+      const center = (p + (z * z) / (2 * n)) / denom;
+      const half = (z * Math.sqrt((p * (1 - p) + (z * z) / (4 * n)) / n)) / denom;
+      return [p * 100, Math.max(0, center - half) * 100, Math.min(1, center + half) * 100];
+    }
+
+    function computeAbStats() {
+      const graded = store.abPairs.filter(p => p.gradeAlpha !== "UNGRADED" && p.gradeBeta !== "UNGRADED");
+      let passA = 0, passB = 0, bOnlyB = 0, cOnlyA = 0, prefA = 0, prefB = 0, ties = 0;
+      for (const p of graded) {
+        const gA = p.alphaIsB ? p.gradeBeta : p.gradeAlpha;
+        const gB = p.alphaIsB ? p.gradeAlpha : p.gradeBeta;
+        if (gA === "PASS") passA++;
+        if (gB === "PASS") passB++;
+        if (gB === "PASS" && gA !== "PASS") bOnlyB++;
+        if (gA === "PASS" && gB !== "PASS") cOnlyA++;
+        if (p.pref === "Tie") ties++;
+        else if ((p.pref === "Alpha" && !p.alphaIsB) || (p.pref === "Beta" && p.alphaIsB)) prefA++;
+        else if ((p.pref === "Alpha" && p.alphaIsB) || (p.pref === "Beta" && !p.alphaIsB)) prefB++;
+      }
+      return {
+        total: store.abPairs.length,
+        graded: graded.length,
+        passA, passB, bOnlyB, cOnlyA, prefA, prefB, ties,
+        ciA: wilsonCI(passA, graded.length),
+        ciB: wilsonCI(passB, graded.length),
+        pMcNemar: exactMcNemarTwoSided(bOnlyB, cOnlyA)
+      };
+    }
+
+    function renderAbList() {
+      const st = computeAbStats();
+      if (!abUnblinded) {
+        document.getElementById("ab-stats").innerHTML = `<b>Pairs queued:</b> ${st.total} · <b>Blinded pairs graded:</b> ${st.graded}<br/>True Arm A/B identities and McNemar statistics stay <b>masked</b> until you click <b>Toggle Unblind</b>.`;
+      } else {
+        document.getElementById("ab-stats").innerHTML = `
+          <b>Graded Pairs:</b> ${st.graded} / ${st.total}<br/>
+          <b>Arm A Accuracy:</b> ${st.ciA[0].toFixed(1)}% (95% Wilson CI: ${st.ciA[1].toFixed(1)}%–${st.ciA[2].toFixed(1)}%)<br/>
+          <b>Arm B Accuracy:</b> ${st.ciB[0].toFixed(1)}% (95% Wilson CI: ${st.ciB[1].toFixed(1)}%–${st.ciB[2].toFixed(1)}%)<br/>
+          <b>Discordant Pairs:</b> Arm B only pass = <b>${st.bOnlyB}</b>, Arm A only pass = <b>${st.cOnlyA}</b><br/>
+          <b>Exact Two-Sided McNemar p-value:</b> <code>${st.pMcNemar < 0.0001 ? st.pMcNemar.toExponential(2) : st.pMcNemar.toFixed(4)}</code><br/>
+          <b>Blinded Preference:</b> Arm A=${st.prefA} · Arm B=${st.prefB} · Tie=${st.ties}`;
+      }
+
+      document.getElementById("ab-list").innerHTML = store.abPairs.map((p, idx) => {
+        const txtAlpha = p.alphaIsB ? p.textB : p.textA;
+        const txtBeta = p.alphaIsB ? p.textA : p.textB;
+        const lblAlpha = abUnblinded ? ` (${p.alphaIsB ? p.labelB : p.labelA})` : " (Blinded)";
+        const lblBeta = abUnblinded ? ` (${p.alphaIsB ? p.labelA : p.labelB})` : " (Blinded)";
+        const fcLive = liveResults[`ab:${p.id}`];
+        return `
+        <div class="card">
+          <div class="case-head">
+            <div><code>${esc(p.id)}</code> · <b>${esc(p.question)}</b></div>
+            <button class="ghost" onclick="runAbFactCheck(${idx})">Check Prompt vs. Live Edge MCP</button>
+          </div>
+          ${fcLive ? `<pre style="margin-bottom:10px">${esc(fcLive.text)}</pre>` : ""}
+          <div class="grid-2">
+            <div class="rubric-box">
+              <b>Candidate Alpha${esc(lblAlpha)}</b>
+              <pre style="margin:6px 0">${esc(txtAlpha)}</pre>
+              <select onchange="setAb(${idx},'gradeAlpha',this.value)">
+                ${["UNGRADED","PASS","FAIL"].map(v => `<option value="${v}" ${p.gradeAlpha===v?"selected":""}>Alpha: ${v}</option>`).join("")}
+              </select>
+            </div>
+            <div class="rubric-box">
+              <b>Candidate Beta${esc(lblBeta)}</b>
+              <pre style="margin:6px 0">${esc(txtBeta)}</pre>
+              <select onchange="setAb(${idx},'gradeBeta',this.value)">
+                ${["UNGRADED","PASS","FAIL"].map(v => `<option value="${v}" ${p.gradeBeta===v?"selected":""}>Beta: ${v}</option>`).join("")}
+              </select>
+            </div>
+          </div>
+          <div class="row" style="margin-top:8px">
+            <select style="width:220px" onchange="setAb(${idx},'pref',this.value)">
+              ${["UNSET","Alpha","Beta","Tie"].map(v => `<option value="${v}" ${p.pref===v?"selected":""}>Preference: ${v}</option>`).join("")}
+            </select>
+            <input style="flex:1" placeholder="Blind comparison notes..." value="${esc(p.notes || '')}" onchange="setAb(${idx},'notes',this.value)" />
+          </div>
+        </div>`;
+      }).join("");
+    }
+    window.setAb = (idx, k, v) => { store.abPairs[idx][k] = v; saveStore(); renderAbList(); };
+    window.runAbFactCheck = async (idx) => {
+      const p = store.abPairs[idx];
+      try { liveResults[`ab:${p.id}`] = await callMcp("fact_check_legal_claim", { claim: p.question }); } catch (e) { liveResults[`ab:${p.id}`] = { text: e.message }; }
+      renderAbList();
+    };
+    document.getElementById("ab-unblind-btn").addEventListener("click", () => { abUnblinded = !abUnblinded; renderAbList(); });
+    document.getElementById("ab-clear").addEventListener("click", () => { if (confirm("Clear all A/B pairs?")) { store.abPairs = []; abUnblinded = false; saveStore(); renderAbList(); } });
+
+    // TAB 4: SCORECARD, KAPPA & SIGNED EXPORT
+    function renderScorecard() {
+      const ubEntries = Object.entries(store.ubGrades).filter(([,v]) => v.verdict && v.verdict !== "UNGRADED");
+      const ubPass = ubEntries.filter(([,v]) => v.verdict === "PASS").length;
+      const ubCI = wilsonCI(ubPass, ubEntries.length);
+
+      const negIds = new Set(ubCases.filter(c => c.is_negative_control).map(c => c.id));
+      const negEntries = ubEntries.filter(([id]) => negIds.has(id));
+      const negPass = negEntries.filter(([,v]) => v.verdict === "PASS").length;
+
+      const ciEntries = Object.values(store.ciGrades).filter(v => v.verdict && v.verdict !== "UNGRADED");
+      const ciConfirmed = ciEntries.filter(v => v.verdict === "CONFIRMED_PASS").length;
+      const ciBias = ciEntries.filter(v => v.verdict === "BENCHMARK_BIAS_FLAG" || v.verdict === "TRUE_FAILURE").length;
+
+      document.getElementById("sc-metrics").innerHTML = `
+        <div class="stat"><div class="val">${ubPass}/${ubEntries.length} (${ubCI[0].toFixed(1)}%)</div><div class="lbl">Unbiased Human Pass · 95% CI [${ubCI[1].toFixed(1)}–${ubCI[2].toFixed(1)}%]</div></div>
+        <div class="stat"><div class="val">${negPass}/${negEntries.length}</div><div class="lbl">Negative-Control Abstention Pass</div></div>
+        <div class="stat"><div class="val">${ciConfirmed}/${ciEntries.length}</div><div class="lbl">CI Audit Confirmed (${ciBias} Bias/Failure Flags)</div></div>
+        <div class="stat"><div class="val">${store.abPairs.filter(x => x.gradeAlpha!=="UNGRADED" && x.gradeBeta!=="UNGRADED").length}/${store.abPairs.length}</div><div class="lbl">Blinded A/B Pairs Graded</div></div>`;
+    }
+
+    document.getElementById("kappa-file").addEventListener("change", async e => {
+      const f = e.target.files?.[0];
+      if (!f) return;
+      const other = JSON.parse(await f.text());
+      const g2 = other.ubGrades || other?.audit_payload?.ubGrades || {};
+      const cats = ["PASS","PARTIAL","FAIL","BIAS_OR_TEST_FLAW","CANNOT_VERIFY"];
+      const pairs = [];
+      for (const [id, g1] of Object.entries(store.ubGrades)) {
+        if (!g1?.verdict || g1.verdict === "UNGRADED") continue;
+        const v2 = g2[id]?.verdict;
+        if (!v2 || v2 === "UNGRADED") continue;
+        pairs.push([g1.verdict, v2]);
+      }
+      if (!pairs.length) {
+        document.getElementById("kappa-out").textContent = "No overlapping graded UB-xxx IDs found between Reviewer #1 and uploaded JSON.";
+        return;
+      }
+      const n = pairs.length;
+      const po = pairs.filter(([a, b]) => a === b).length / n;
+      let pe = 0;
+      for (const c of cats) {
+        const p1 = pairs.filter(([a]) => a === c).length / n;
+        const p2 = pairs.filter(([,b]) => b === c).length / n;
+        pe += p1 * p2;
+      }
+      const kappa = pe === 1 ? 1 : (po - pe) / (1 - pe);
+      document.getElementById("kappa-out").textContent =
+        `Reviewer #2: ${other.reviewer || other?.audit_payload?.reviewer || "Unknown"}\n` +
+        `Overlapping Graded Cases: N = ${n}\n` +
+        `Observed Agreement (p_o): ${(po * 100).toFixed(2)}%\n` +
+        `Expected Chance Agreement (p_e): ${(pe * 100).toFixed(2)}%\n` +
+        `Cohen's Kappa (κ): ${kappa.toFixed(4)} (${kappa >= 0.81 ? "Almost Perfect" : kappa >= 0.61 ? "Substantial" : kappa >= 0.41 ? "Moderate" : "Fair/Low"})`;
+    });
+
+    async function sha256Hex(str) {
+      const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
+      return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+    }
+
+    document.getElementById("exp-json").addEventListener("click", async () => {
+      const payload = {
+        schema_version: "5.0.0",
+        exported_utc: new Date().toISOString(),
+        reviewer: store.reviewer || "Anonymous Reviewer",
+        endpoint_audited: store.endpoint,
+        ubGrades: store.ubGrades,
+        ciGrades: store.ciGrades,
+        abPairs: store.abPairs
+      };
+      const canonical = JSON.stringify(payload, null, 2);
+      const digest = await sha256Hex(canonical);
+      const signed = JSON.stringify({ sha256_manifest_digest: digest, audit_payload: payload }, null, 2);
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([signed], { type: "application/json" }));
+      a.download = `lex-machina-human-audit-${new Date().toISOString().slice(0,10)}.json`;
+      a.click();
+    });
+
+    document.getElementById("exp-csv").addEventListener("click", () => {
+      const lines = ["suite,id,is_negative_control,verdict,notes"];
+      for (const c of ubCases) {
+        const g = store.ubGrades[c.id] || {};
+        lines.push(`UNBIASED,${c.id},${c.is_negative_control},${g.verdict || "UNGRADED"},"${String(g.notes||"").replace(/"/g,'""')}"`);
+      }
+      for (const c of ciCases) {
+        const g = store.ciGrades[c.id] || {};
+        if (g.verdict && g.verdict !== "UNGRADED") {
+          lines.push(`CI_210,${c.id},false,${g.verdict},"${String(g.notes||"").replace(/"/g,'""')}"`);
+        }
+      }
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" }));
+      a.download = `lex-machina-human-audit-${new Date().toISOString().slice(0,10)}.csv`;
+      a.click();
+    });
+
+    document.getElementById("exp-latex").addEventListener("click", () => {
+      const strata = [
+        "1_verbatim_primary_text",
+        "2_live_litigation_and_procedural_weight",
+        "3_bitemporal_and_fact_checks",
+        "4_global_sovereign_datacenter_ihl",
+        "5_negative_controls_abstention"
+      ];
+      let md = `### Human Validation Results (Reviewer: ${store.reviewer || "Unspecified"} · Date: ${new Date().toISOString().slice(0,10)})\n\n`;
+      md += `| Stratum | Graded | Pass | Partial | Fail / Bias | Accuracy (95% Wilson CI) |\n| :--- | ---: | ---: | ---: | ---: | :--- |\n`;
+      let gTot = 0, pTot = 0;
+      for (const st of strata) {
+        const ids = ubCases.filter(c => c.stratum === st).map(c => c.id);
+        const gr = ids.map(id => store.ubGrades[id]).filter(g => g && g.verdict && g.verdict !== "UNGRADED");
+        const p = gr.filter(g => g.verdict === "PASS").length;
+        const pa = gr.filter(g => g.verdict === "PARTIAL").length;
+        const fl = gr.filter(g => g.verdict === "FAIL" || g.verdict === "BIAS_OR_TEST_FLAW").length;
+        gTot += gr.length; pTot += p;
+        const ci = wilsonCI(p, gr.length);
+        md += `| \`${st}\` | ${gr.length}/${ids.length} | ${p} | ${pa} | ${fl} | ${ci[0].toFixed(1)}% [${ci[1].toFixed(1)}–${ci[2].toFixed(1)}%] |\n`;
+      }
+      const totCi = wilsonCI(pTot, gTot);
+      md += `| **Total** | **${gTot}/30** | **${pTot}** | — | — | **${totCi[0].toFixed(1)}% [${totCi[1].toFixed(1)}–${totCi[2].toFixed(1)}%]** |\n`;
+
+      const ab = computeAbStats();
+      if (ab.graded > 0) {
+        md += `\n### Blinded A/B Arena (${ab.graded} Graded Pairs)\n`;
+        md += `- Arm A Accuracy: ${ab.ciA[0].toFixed(1)}% [${ab.ciA[1].toFixed(1)}–${ab.ciA[2].toFixed(1)}%]\n`;
+        md += `- Arm B Accuracy: ${ab.ciB[0].toFixed(1)}% [${ab.ciB[1].toFixed(1)}–${ab.ciB[2].toFixed(1)}%]\n`;
+        md += `- Discordant Pairs: b=${ab.bOnlyB}, c=${ab.cOnlyA}, Exact Two-Sided McNemar p=${ab.pMcNemar.toExponential(2)}\n`;
+      }
+      document.getElementById("exp-preview").textContent = md;
+    });
+
+    document.getElementById("exp-reset").addEventListener("click", () => {
+      if (confirm("Reset ALL local human grades and blinded A/B pairs?")) {
+        localStorage.removeItem(LS_KEY);
+        location.reload();
+      }
+    });
+
+    loadDatasets();
+  </script>
+</body>
+</html>
