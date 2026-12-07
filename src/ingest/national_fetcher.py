@@ -450,7 +450,7 @@ def fetch_national_stage(
     bytes_fetched = 0
     fetched_utc = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
-    if httpx is not None and source_type != "regulatory_supplement" and source_url.startswith("http"):
+    if httpx is not None and source_type not in ("regulatory_supplement", "global_dossier") and source_url.startswith("http"):
         try:
             with httpx.Client(timeout=45.0, follow_redirects=True) as client:
                 accept = "application/pdf,*/*;q=0.8" if source_type in ("national_pdf", "framework_pdf") else "text/html,application/xhtml+xml;q=0.9"

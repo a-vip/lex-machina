@@ -1,4 +1,4 @@
-# `lex-machina` v4.0 — The Planetary 80-Instrument AI, Privacy, Cyber, Disarmament (CCW & TPNW), IHL & Case Law Bitemporal Git Corpus + MCP Engine
+# `lex-machina` v5.0 — The Planetary 110-Instrument AI, Data Center, Privacy, Cyber, Disarmament (CCW & TPNW), IHL & 30-Case Litigation Git Corpus + MCP Engine
 
 [![01 - Ingest & Build Corpus](https://github.com/a-vip/lex-machina/actions/workflows/01-ingest-and-build-corpus.yml/badge.svg)](https://github.com/a-vip/lex-machina/actions/workflows/01-ingest-and-build-corpus.yml)
 [![02 - Verify Search & Provenance](https://github.com/a-vip/lex-machina/actions/workflows/02-build-search-index.yml/badge.svg)](https://github.com/a-vip/lex-machina/actions/workflows/02-build-search-index.yml)
@@ -9,9 +9,9 @@
 [![Companion Agent Skills](https://img.shields.io/badge/Skills_Suite-a--vip%2Flex--machina--skills-blueviolet.svg)](https://github.com/a-vip/lex-machina-skills)
 [![Zero Data Retention](https://img.shields.io/badge/Privacy-Zero_Data_Retention_(ZDR)-brightgreen.svg)](WHITEPAPER.md)
 
-**Live 8-Tab Zero-Data-Retention Web Explorer**: **[https://a-vip.github.io/lex-machina/](https://a-vip.github.io/lex-machina/)** *(includes 1-click **Connect & Teach Your AI** + **Live Regulatory Radar & Fact-Check Watchdog**)*  
-**Live Remote Edge MCP Endpoint**: **`https://lex-machina.aviperera0.workers.dev/mcp`** (`GET /health`) · **[How to Teach Any AI Guide](https://github.com/a-vip/lex-machina-skills/blob/main/TEACH_YOUR_AI.md)**  
-**`lex-machina` v4.0** is the world's first **continuously self-monitoring, bitemporal, cryptographically verified, full-text Git corpus, judicial precedent index, REST/MCP edge engine, and deterministic citation-verifier** spanning **80 authoritative global instruments** across **all 60 SovDash jurisdictions** — uniting **AI Regulation**, **Data Protection & Privacy Laws**, **Cybersecurity & Cybercrime Treaties**, **Disarmament & Full IHL (Geneva I–IV, AP I–II, CCW 1980 & Protocols I–V, TPNW 2017, Rome Statute)**, **ISO/IEC 42001 / OECD / UNESCO / ASEAN / AU Malabo**, and **15 Landmark Global Court Cases (CJEU, ECHR, ICJ, UK, NL, US)**, verified by **180 automated `LexMachina-Eval` CI cases**.
+**Live 8-Tab Zero-Data-Retention Web Explorer**: **[https://a-vip.github.io/lex-machina/](https://a-vip.github.io/lex-machina/)** *(includes 1-click **Connect & Teach Your AI** + **Live Regulatory Radar & 20-Entry Fact-Check Ledger**)*  
+**Live Remote Edge MCP Endpoint**: **`https://lex-machina.aviperera0.workers.dev/mcp`** (`GET /health`, `12` MCP tools, `8` REST endpoints) · **[How to Teach Any AI Guide](https://github.com/a-vip/lex-machina-skills/blob/main/TEACH_YOUR_AI.md)**  
+**`lex-machina` v5.0** is the world's first **continuously self-monitoring, bitemporal, cryptographically verified, full-text Git corpus, AI litigation analyzer, REST/MCP edge engine, and deterministic fact-checker** spanning **110 authoritative global instruments** across **90+ jurisdictions** — uniting **AI Regulation**, **Data Center & Energy Mandates** (`EU EED Art. 12`, `Reg. 2024/1364`, `DE EnEfG`, `FERC Susquehanna`, `xAI Memphis`), **Data Protection & Digital Markets** (`GDPR`, `DMA`, `DGA`, `DSA`, `Data Act`, `India DPDP`, `Brazil LGPD`, `Turkey KVKK`, `HK PDPO`, `Sri Lanka PDPA`), **Cybersecurity & Export Controls** (`CRA`, `NIS2`, `DORA`, `CER`, `US BIS EAR`, `UN Hanoi`, `Budapest`), **Disarmament & Full IHL (Geneva I–IV, AP I–II, CCW, TPNW, Rome Statute)**, **30 Landmark Global Court Cases & Ongoing Litigation Dossiers** (*Garcia v. Character.AI*, *Anderson v. TikTok*, *SEC v. SolarWinds*, *Getty v. Stability AI*, *GEMA v. OpenAI*, *NYT v. OpenAI*, *Lokken v. UnitedHealth*, *Moffatt v. Air Canada*, *Walters v. OpenAI*, 9 verbatim CJEU Grand Chamber/Chamber rulings incl. *Schrems v. Meta* & *Lindenapotheke*, ECHR, ICJ), and **20 Primary-Source Fact Checks**, verified by **210 automated `LexMachina-Eval` CI cases**.
 
 ---
 
@@ -75,17 +75,20 @@ Read the complete technical specification in [**`WHITEPAPER.md`**](WHITEPAPER.md
 
 ---
 
-## 9 Read-Only MCP Tools + 4 MCP Prompts + MCP Resources (`mcp_server/server.py` & `cloudflare_worker/`)
+## 12 Read-Only MCP Tools + 8 MCP Resources + 8 Public REST Endpoints (`mcp_server/server.py` & `cloudflare_worker/`)
 
-1. `list_instruments(jurisdiction, domain)` — Inventory across all 27 instruments (`eu`, `caselaw`, `coe`, `un`, `ihl`, `national`, `standards`).
-2. `get_provision(instrument_path, provision, as_of)` — Fast 3 KB per-stage retrieval with concordance resolution, linked recitals, and SHA-256 provenance.
-3. `diff_provisions(instrument_path, provision, stage_a, stage_b)` — Concordance-aware legislative redline diffs.
-4. `blame_provision(instrument_path, provision)` — Token- and clause-level institutional authorship (`SequenceMatcher` in Python; flat-array LCS in Cloudflare Edge).
-5. `search_corpus(query, jurisdiction, domain)` — BM25 with UK↔US spelling normalization & legal acronym expansion (`FRIA`, `SCHUFA`, `Schrems`, `IMDA`, `DUAA`, `ISO42001`).
-6. `get_citation_graph(instrument_path)` — Cross-instrument citations, judicial precedent links, and Recital-to-Article mappings.
-7. `check_applicability(instrument_path, provision, as_of_date, placed_on_market_date)` — Bitemporal enforceability engine across 2025–2028 global dates.
-8. `verify_citations(draft_text, as_of_date)` — Deterministic ABA Formal Opinion 512 verifier checking compound citations, verbatim quotes, revoked EO 14110, and pending Brazil PL 2338.
-9. `get_provenance_audit(instrument_path)` — Full SHA-256 primary-source audit ledger.
+1. `list_instruments(jurisdiction, domain, country)` — Inventory across all 110 instruments (`eu`, `caselaw`, `coe`, `un`, `ihl`, `national`, `standards`).
+2. `get_jurisdiction_brief(country_or_slug, include_multilateral, include_caselaw, as_of_date)` — Complete sovereign legal dossier for any of 90+ countries or SovDash slugs.
+3. `get_provision(instrument_path, provision, as_of)` — Fast 3 KB per-stage retrieval with concordance resolution, linked recitals, and SHA-256 provenance.
+4. `diff_provisions(instrument_path, provision, stage_a, stage_b)` — Concordance-aware legislative redline diffs.
+5. `blame_provision(instrument_path, provision)` — Token- and clause-level institutional authorship (`SequenceMatcher` in Python; flat-array LCS in Cloudflare Edge).
+6. `search_corpus(query, jurisdiction, country, domain)` — BM25 with UK↔US spelling normalization & legal acronym expansion across all 110 instruments & 30 cases.
+7. `get_citation_graph(instrument_path)` — Cross-instrument citations, judicial precedent links, and Recital-to-Article mappings.
+8. `check_applicability(instrument_path, provision, as_of_date, placed_on_market_date)` — Bitemporal enforceability engine across 2025–2028 global dates.
+9. `verify_citations(draft_text, as_of_date)` — Deterministic ABA Formal Opinion 512 verifier checking compound citations, verbatim quotes, revoked EO 14110, prorogued Canada C-27, pending CJEU cases, and pending Brazil PL 2338.
+10. `get_provenance_audit(instrument_path)` — Full SHA-256 primary-source audit ledger.
+11. `fact_check_legal_claim(claim, as_of_date)` — Combines `verify_citations` with the 20-entry primary-source `fact-checks.json` ledger (also `GET /api/fact-check`).
+12. `analyze_ai_case(issue_or_scenario, topic, jurisdiction)` — Structured litigation & precedent analyzer across 9 AI domains (companions, radicalisation/s.230, cyber, data centers, privacy/scraping, copyright, hallucinations, healthcare/hiring, IHL) returning controlling vs. persuasive/pending rulings and primary excerpts (also `GET /api/case-analysis`, `GET /api/caselaw`).
 
 ### 1-Click Installation (Zero Local Corpus Storage)
 

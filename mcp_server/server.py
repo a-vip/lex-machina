@@ -64,16 +64,15 @@ READ_ONLY_ANNOTATIONS = (
 mcp = _MCPServer(
     "lex-machina",
     instructions=(
-        "Authoritative bitemporal legal-informatics and deterministic citation-verification "
-        "MCP server (v3.0) covering global AI regulation (EU AI Act as amended by Digital Omnibus "
-        "2026/1744 + EC 2025 Guidelines, GDPR, CoE CETS 225, US NIST AI RMF, US State AI Laws incl. "
-        "verbatim Texas TRAIGA HB 149, China CAC verbatim statutes incl. 2025 Labeling Measures, "
-        "UK AI/DUAA 2025, South Korea AI Basic Act 2026, Japan AI Promotion Act 2025, Brazil PL 2338, "
-        "Singapore IMDA Agentic AI Framework 2026, ISO/IEC 42001), Cyber Law (EU CRA, NIS2, DORA, "
-        "UN Hanoi Cybercrime Convention, Budapest Convention), Full International Humanitarian Law "
-        "(1949 Geneva Conventions I–IV, 1977 Additional Protocols I & II, UN CCW LAWS), and Binding "
-        "Judicial Precedent (CJEU SCHUFA C-634/21, Schrems II C-311/18, Meta C-252/21, La Quadrature "
-        "du Net C-511/18, and ICJ 1996 Nuclear Weapons Advisory Opinion)."
+        "Authoritative bitemporal legal-informatics, case-law analyzer, and deterministic citation-verification "
+        "MCP server (v5.0) with 12 tools covering 110 planetary instruments across 90+ jurisdictions: global AI "
+        "regulation (EU AI Act as amended by Digital Omnibus 2026/1744, US TAKE IT DOWN Act, CA SB 243, TX TRAIGA, "
+        "China CAC, UK DUAA, KR AI Basic Act, JP AI Promotion Act, SG Agentic AI, CoE CETS 225, ISO/IEC 42001), "
+        "Data Center & Energy laws (EU EED 2023/1791 Art. 12, Reg. 2024/1364, DE EnEfG, FERC/xAI), Privacy & Digital "
+        "Markets (GDPR, DSA, DMA, DGA, Data Act, India DPDP, Brazil LGPD, Turkey KVKK, HK PDPO, Sri Lanka PDPA), Cyber "
+        "Law (CRA, NIS2, DORA, CER, US BIS EAR, UN Hanoi, Budapest), Full IHL (Geneva I-IV, AP I-II, CCW, TPNW, Rome "
+        "Statute), 30 Landmark Judicial Precedents & Litigation Dossiers (CJEU, ECHR, ICJ, UK, DE, US, CA), and 20 "
+        "Primary-Source Verified Legal Fact Checks."
     ),
 )
 
@@ -156,6 +155,10 @@ def _load_applicability() -> dict[str, Any]:
 
 def _load_provenance() -> dict[str, Any]:
     return _fetch_raw_json("provenance.json") or {"stages": []}
+
+
+def _load_fact_checks() -> dict[str, Any]:
+    return _fetch_raw_json("fact-checks.json", LOCAL_SRC_DIR / "fact_checks.json") or {"fact_checks": []}
 
 
 def _find_instrument(catalog: dict[str, Any], instrument_path: str) -> dict[str, Any] | None:
@@ -302,6 +305,109 @@ LEGAL_QUERY_SYNONYMS: dict[str, list[str]] = {
     "duaa": ["data", "use", "access", "2025", "automated"],
     "imda": ["singapore", "agentic", "governance", "framework"],
     "iso42001": ["42001", "management", "system", "aims"],
+    "dsa": ["digital", "services", "act", "vlop", "recommender", "2022"],
+    "dma": ["digital", "markets", "act", "gatekeeper", "2022", "1925"],
+    "dga": ["data", "governance", "act", "intermediation", "2022", "868"],
+    "cer": ["critical", "entities", "resilience", "2022", "2557", "physical"],
+    "eed": ["2023", "1791", "article", "12", "datacenter", "500"],
+    "enefg": ["germany", "pue", "waste", "heat", "erf", "datacenter"],
+    "datacenter": ["eed", "1364", "enefg", "ferc", "pue", "xai", "memphis", "grid", "water"],
+    "datacenters": ["eed", "1364", "enefg", "ferc", "pue", "xai", "memphis", "grid"],
+    "garcia": ["character", "companion", "chatbot", "suicide", "first", "amendment"],
+    "character": ["garcia", "companion", "chatbot", "minor", "liability"],
+    "companion": ["garcia", "character", "chatbot", "sb243", "suicide", "disclosure"],
+    "companions": ["garcia", "character", "chatbot", "sb243", "minor"],
+    "radicalisation": ["tiktok", "anderson", "taamneh", "section", "230", "dsa", "recommender"],
+    "radicalization": ["tiktok", "anderson", "taamneh", "section", "230", "dsa", "recommender"],
+    "tiktok": ["anderson", "section", "230", "recommender", "feed"],
+    "anderson": ["tiktok", "section", "230", "algorithmic", "curation"],
+    "taamneh": ["twitter", "gonzalez", "terrorism", "aiding", "abetting"],
+    "netchoice": ["moody", "editorial", "first", "amendment", "curation"],
+    "solarwinds": ["sec", "accounting", "controls", "security", "statement", "cyber"],
+    "vanburen": ["cfaa", "authorized", "access", "gates"],
+    "hiq": ["linkedin", "scraping", "cfaa", "public"],
+    "ferc": ["susquehanna", "talen", "nuclear", "aws", "colocation", "grid"],
+    "susquehanna": ["ferc", "talen", "nuclear", "aws", "datacenter"],
+    "xai": ["colossus", "memphis", "clean", "air", "turbine", "datacenter"],
+    "memphis": ["xai", "colossus", "clean", "air", "turbine"],
+    "garante": ["openai", "italy", "15", "chatgpt", "gdpr"],
+    "edpb": ["opinion", "28", "2024", "anonymity", "scraping", "ai"],
+    "getty": ["stability", "ewhc", "2863", "weights", "watermark", "trademark"],
+    "stability": ["getty", "ewhc", "2863", "weights", "diffusion"],
+    "gema": ["openai", "munich", "lyrics", "memorization", "tdm", "urhg"],
+    "nyt": ["new", "york", "times", "openai", "microsoft", "memorization", "copyright"],
+    "lokken": ["unitedhealth", "nh", "predict", "medicare", "denial", "healthcare"],
+    "unitedhealth": ["lokken", "nh", "predict", "medicare", "denial"],
+    "moffatt": ["air", "canada", "chatbot", "hallucination", "misrepresentation"],
+    "walters": ["openai", "defamation", "hallucination", "disclaimer"],
+    "mata": ["avianca", "sanctions", "hallucination", "park", "kim"],
+    "sb243": ["california", "companion", "chatbot", "suicide", "disclosure"],
+    "elvis": ["tennessee", "voice", "cloning", "deepfake"],
+    "bis": ["export", "controls", "ear", "3a090", "4a090", "chips"],
+    "kvkk": ["turkey", "6698", "7499", "scc", "transfer"],
+    "pdpo": ["hong", "kong", "pcpd", "486", "dpp"],
+    "pcpd": ["hong", "kong", "pdpo", "ai", "framework"],
+    "lindenapotheke": ["competitor", "standing", "health", "data", "article", "9"],
+    "breyer": ["dynamic", "ip", "address", "personal", "data"],
+    "hallucination": ["moffatt", "walters", "mata", "avianca", "chatbot", "sanctions"],
+    "deepfake": ["take", "it", "down", "119", "12", "ncii", "denmark", "elvis"],
+}
+
+CASE_PLAYBOOKS: dict[str, dict[str, list[str]]] = {
+    "ai_companions": {
+        "triggers": ["companion", "chatbot", "character.ai", "character ai", "garcia", "suicide", "self-harm", "sb 243", "sb243", "emotional", "minor", "teen", "take it down", "deepfake"],
+        "cases": ["caselaw/us/ai-companions-and-safety", "caselaw/global/ai-hallucination-and-chatbot-liability"],
+        "statutes": ["national/us/take-it-down-and-companions", "eu/ai-act", "eu/dsa", "national/uk/dpa-and-online-safety"],
+        "fact_checks": ["FC-06", "FC-17"],
+    },
+    "ai_radicalisation": {
+        "triggers": ["radicalis", "radicaliz", "extremis", "terror", "section 230", "s.230", "tiktok", "anderson", "taamneh", "gonzalez", "netchoice", "recommender", "amplif", "feed", "mdl 3047"],
+        "cases": ["caselaw/us/ai-radicalisation-and-section-230", "caselaw/us/ai-companions-and-safety"],
+        "statutes": ["eu/dsa", "national/uk/dpa-and-online-safety", "eu/ai-act", "un/iccpr-and-ungps"],
+        "fact_checks": ["FC-07", "FC-06"],
+    },
+    "ai_cybersecurity": {
+        "triggers": ["cyber", "solarwinds", "sec ", "cfaa", "van buren", "hiq", "breach", "vulnerab", "enisa", "cra", "nis2", "dora", "export control", "bis", "ear", "chip", "cisa", "ransomware", "supply chain"],
+        "cases": ["caselaw/us/ai-cybersecurity-and-scraping", "caselaw/cjeu/digital-rights-ireland-c-293-12"],
+        "statutes": ["eu/cyber/cra", "eu/cyber/nis2", "eu/cyber/dora", "eu/cyber/cer", "national/us/bis-ai-export-controls", "coe/budapest-convention", "un/cybercrime-convention"],
+        "fact_checks": ["FC-15", "FC-05"],
+    },
+    "ai_data_centers": {
+        "triggers": ["data center", "data centre", "datacenter", "datacentre", "pue", "water", "nuclear", "ferc", "susquehanna", "talen", "xai", "colossus", "memphis", "turbine", "clean air", "enefg", "eed", "1364", "waste heat", "grid", "eirgrid", "zeewolde"],
+        "cases": ["caselaw/global/ai-datacenter-energy-water-litigation"],
+        "statutes": ["eu/datacenter/eed-2023", "eu/datacenter/sustainability-reg-2024", "national/datacenter/global-dc-laws", "eu/cyber/cer"],
+        "fact_checks": ["FC-11", "FC-12"],
+    },
+    "ai_privacy_scraping": {
+        "triggers": ["privacy", "gdpr", "scrap", "biometric", "facial", "clearview", "garante", "edpb", "schrems", "bradstreet", "schufa", "lindenapotheke", "breyer", "explainab", "trade secret", "profiling", "consent", "cookie", "planet49", "personal data"],
+        "cases": ["caselaw/eu/ai-data-privacy-enforcement-2024-2026", "caselaw/cjeu/schrems-v-meta-c-446-21", "caselaw/cjeu/dun-bradstreet-c-203-22", "caselaw/cjeu/schufa-c-634-21", "caselaw/cjeu/lindenapotheke-c-21-23", "caselaw/cjeu/breyer-c-582-14", "caselaw/cjeu/schrems-ii-c-311-18"],
+        "statutes": ["eu/gdpr", "eu/dga", "eu/data-act", "national/us/california-privacy-ai"],
+        "fact_checks": ["FC-13", "FC-14"],
+    },
+    "ai_copyright": {
+        "triggers": ["copyright", "fair use", "getty", "stability", "gema", "nyt", "new york times", "ross", "thomson reuters", "bartz", "anthropic", "kadrey", "thaler", "memoriz", "lyrics", "watermark", "trademark", "tdm", "training data"],
+        "cases": ["caselaw/uk/getty-v-stability-ai-2025", "caselaw/de/gema-v-openai-2025", "caselaw/us/nyt-v-openai-2025", "caselaw/us/ai-copyright-and-liability"],
+        "statutes": ["eu/ai-act", "national/us/california-privacy-ai"],
+        "fact_checks": ["FC-08", "FC-09"],
+    },
+    "ai_hallucination_liability": {
+        "triggers": ["hallucinat", "moffatt", "air canada", "walters", "defam", "mata", "avianca", "park v", "sanction", "misrepresent", "fabricat"],
+        "cases": ["caselaw/global/ai-hallucination-and-chatbot-liability", "caselaw/us/ai-companions-and-safety"],
+        "statutes": ["eu/product-liability", "eu/ai-act"],
+        "fact_checks": ["FC-10"],
+    },
+    "ai_healthcare_employment": {
+        "triggers": ["health", "medicare", "lokken", "unitedhealth", "nh predict", "insur", "denial", "hiring", "employ", "workday", "mobley", "discriminat", "welfare", "syri"],
+        "cases": ["caselaw/us/lokken-v-unitedhealth-ai-2025", "caselaw/us/ai-copyright-and-liability", "caselaw/cjeu/schufa-c-634-21", "caselaw/nl/njcm-v-netherlands-syri"],
+        "statutes": ["eu/ai-act", "national/us/state-ai-laws", "national/us/ny-utah-illinois-ai"],
+        "fact_checks": ["FC-16", "FC-01"],
+    },
+    "ai_weapons_ihl": {
+        "triggers": ["weapon", "autonomous", "laws", "ihl", "geneva", "tpnw", "nuclear", "ccw", "rome statute", "martens", "military", "targeting", "article 36", "war crime"],
+        "cases": ["caselaw/icj/nuclear-weapons-1996", "caselaw/icj/ihl-and-genocide-obligations"],
+        "statutes": ["ihl/geneva-conventions", "ihl/ccw-convention", "un/ccw-laws", "ihl/tpnw", "ihl/rome-statute", "national/us/dod-3000-09"],
+        "fact_checks": ["FC-18"],
+    },
 }
 
 
@@ -450,6 +556,12 @@ def resource_drift_audit() -> str:
 def resource_flywheel_status() -> str:
     """Self-learning hallucination-to-regression flywheel ledger and active regression count."""
     return _fetch_raw_text("monitor/flywheel-status.json") or "{}"
+
+
+@mcp.resource("lex://fact-checks")
+def resource_fact_checks() -> str:
+    """Primary-source verified legal fact-check ledger (20 entries across bitemporal & case-law traps)."""
+    return json.dumps(_load_fact_checks(), indent=2)
 
 
 @mcp.resource("lex://provision/{jurisdiction}/{slug}/{provision}")
@@ -615,6 +727,11 @@ def get_jurisdiction_brief(
         "spain": "es", "italy": "it", "poland": "pl", "ireland": "ie", "norway": "no", "finland": "fi",
         "thailand": "th", "pakistan": "pk", "kazakhstan": "kz", "uzbekistan": "uz", "new zealand": "nz",
         "bangladesh": "bd", "oman": "om", "qatar": "qa", "morocco": "ma", "ghana": "gh",
+        "turkey": "tr", "turkiye": "tr", "hong kong": "hk", "sri lanka": "lk", "denmark": "dk", "belgium": "be",
+        "czechia": "cz", "czech republic": "cz", "greece": "gr", "portugal": "pt", "luxembourg": "lu", "serbia": "rs",
+        "georgia": "ge", "moldova": "md", "bahrain": "bh", "jordan": "jo", "kuwait": "kw", "tunisia": "tn",
+        "ethiopia": "et", "uganda": "ug", "tanzania": "tz", "senegal": "sn", "botswana": "bw",
+        "uruguay": "uy", "ecuador": "ec", "panama": "pa", "dominican republic": "do", "paraguay": "py",
     }
     cc = aliases.get(country_or_slug.strip().lower(), country_or_slug.strip().lower())
     query_date = as_of_date or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
@@ -1093,12 +1210,22 @@ def verify_citations(
     instrument_detectors: list[tuple[str, str]] = [
         (r"EU\s+AI\s+Act|Regulation\s*\(EU\)\s*2024/1689", "eu/ai-act"),
         (r"\bGDPR\b|Regulation\s*\(EU\)\s*2016/679", "eu/gdpr"),
+        (r"Digital\s+Services\s+Act|\bDSA\b|Regulation\s*\(EU\)\s*2022/2065", "eu/dsa"),
+        (r"Digital\s+Markets\s+Act|\bDMA\b|Regulation\s*\(EU\)\s*2022/1925", "eu/dma"),
+        (r"Data\s+Governance\s+Act|\bDGA\b|Regulation\s*\(EU\)\s*2022/868", "eu/dga"),
+        (r"EU\s+Data\s+Act|Regulation\s*\(EU\)\s*2023/2854", "eu/data-act"),
+        (r"Product\s+Liability\s+Directive|Directive\s*\(EU\)\s*2024/2853", "eu/product-liability"),
+        (r"Energy\s+Efficiency\s+Directive|\bEED\b|Directive\s*\(EU\)\s*2023/1791", "eu/datacenter/eed-2023"),
+        (r"Critical\s+Entities\s+Resilience|\bCER\b|Directive\s*\(EU\)\s*2022/2557", "eu/cyber/cer"),
         (r"Cyber\s+Resilience\s+Act|\bCRA\b|Regulation\s*\(EU\)\s*2024/2847", "eu/cyber/cra"),
         (r"NIS\s*2|Directive\s*\(EU\)\s*2022/2555", "eu/cyber/nis2"),
         (r"\bDORA\b|Regulation\s*\(EU\)\s*2022/2554", "eu/cyber/dora"),
         (r"CETS\s*(?:No\.?\s*)?225|CoE\s+AI\s+Convention", "coe/ai-convention"),
         (r"Additional\s+Protocol\s+II|\bAP\s*II\b", "ihl/additional-protocol-ii"),
         (r"Additional\s+Protocol\s+I\b|\bAP\s*I\b|Geneva\s+Conventions?", "ihl/geneva-conventions"),
+        (r"\bTPNW\b|Treaty\s+on\s+the\s+Prohibition\s+of\s+Nuclear\s+Weapons", "ihl/tpnw"),
+        (r"Rome\s+Statute", "ihl/rome-statute"),
+        (r"\bICCPR\b|International\s+Covenant\s+on\s+Civil\s+and\s+Political\s+Rights", "un/iccpr-and-ungps"),
         (r"UN\s+Cybercrime\s+Convention|Hanoi\s+Convention|A/RES/79/243", "un/cybercrime-convention"),
         (r"Budapest\s+Convention|ETS\s*(?:No\.?\s*)?185", "coe/budapest-convention"),
     ]
@@ -1256,6 +1383,197 @@ def get_provenance_audit(instrument_path: str | None = None) -> dict[str, Any]:
         "full_primary_text_stages": full_primary_count,
         "structured_milestone_stages": len(stages) - full_primary_count,
         "stages": stages,
+    }
+
+
+@_tool_decorator()
+def fact_check_legal_claim(
+    claim: str,
+    as_of_date: str | None = None,
+) -> dict[str, Any]:
+    """
+    Deterministic primary-source legal fact-checker combining ABA Formal Opinion 512
+    citation/quote auditing (`verify_citations`) with the 20-entry verified fact-check
+    ledger (`fact-checks.json`) to flag outdated bitemporal claims and AI litigation myths.
+    """
+    claim_clean = claim.strip()
+    query_date = as_of_date or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    citation_audit = verify_citations(claim_clean, as_of_date=query_date)
+    fc_data = _load_fact_checks()
+    claim_low = claim_clean.lower()
+    raw_toks = [_normalize_search_token(t) for t in re.findall(r"[a-z0-9]{2,}", claim_low)]
+    expanded = set(raw_toks)
+    for t in raw_toks:
+        if t in LEGAL_QUERY_SYNONYMS:
+            expanded.update(LEGAL_QUERY_SYNONYMS[t])
+
+    scored: list[tuple[float, dict[str, Any]]] = []
+    for entry in fc_data.get("fact_checks", []):
+        sc = 0.0
+        for kw in entry.get("keywords", []):
+            kw_low = kw.lower()
+            if kw_low in claim_low:
+                sc += 4.0 if " " in kw_low else 2.5
+            elif _normalize_search_token(kw_low) in expanded:
+                sc += 1.2
+        for tt in str(entry.get("topic", "")).split("_"):
+            if len(tt) > 2 and tt in claim_low:
+                sc += 1.0
+        if sc >= 2.5:
+            scored.append((round(sc, 2), entry))
+
+    scored.sort(key=lambda kv: -kv[0])
+    matched = [
+        {
+            "relevance_score": sc,
+            "id": e["id"],
+            "topic": e["topic"],
+            "verdict": e["verdict"],
+            "claim_myth": e["claim_myth"],
+            "verified_fact": e["verified_fact"],
+            "primary_sources": e.get("primary_sources", []),
+            "as_of_date": e.get("as_of_date"),
+        }
+        for sc, e in scored[:5]
+    ]
+
+    verdict = "NO_MATCHING_LEDGER_ENTRY_USE_SEARCH"
+    if citation_audit.get("aba_formal_opinion_512_audit") == "REQUIRES_ATTORNEY_CORRECTION" or any(
+        m["verdict"] in ("FALSE", "MISLEADING_OUTDATED") for m in matched
+    ):
+        verdict = "CLAIM_CONTRADICTED_OR_OUTDATED"
+    elif any(m["verdict"] == "PARTIALLY_TRUE_NUANCED" for m in matched):
+        verdict = "NUANCED_REQUIRES_CONTEXT"
+    elif any(m["verdict"] == "TRUE" for m in matched):
+        verdict = "CONSISTENT_WITH_PRIMARY_LAW"
+
+    return {
+        "claim": claim_clean,
+        "as_of_date": query_date,
+        "verdict": verdict,
+        "matched_count": len(matched),
+        "matched_fact_checks": matched,
+        "citation_audit": citation_audit,
+    }
+
+
+@_tool_decorator()
+def analyze_ai_case(
+    issue_or_scenario: str,
+    topic: str | None = None,
+    jurisdiction: str | None = None,
+) -> dict[str, Any]:
+    """
+    Structured AI litigation & precedent analyzer for ongoing or new legal disputes
+    (AI companions, algorithmic radicalisation/s.230, AI cybersecurity, AI data centers,
+    AI privacy/scraping, AI copyright, AI hallucination liability, AI healthcare/hiring,
+    and autonomous weapons/IHL).
+    """
+    scenario = issue_or_scenario.strip()
+    scen_low = scenario.lower()
+    explicit_topic = topic.strip().lower() if topic else None
+    jur_filter = jurisdiction.strip().lower() if jurisdiction else None
+
+    detected_topics: list[str] = []
+    if explicit_topic and explicit_topic in CASE_PLAYBOOKS:
+        detected_topics.append(explicit_topic)
+
+    topic_scores: list[tuple[str, float]] = []
+    for t_key, pb in CASE_PLAYBOOKS.items():
+        if t_key in detected_topics:
+            continue
+        sc = 0.0
+        for trig in pb["triggers"]:
+            if trig in scen_low:
+                sc += 3.0 if " " in trig else 1.5
+        if sc > 0:
+            topic_scores.append((t_key, sc))
+    topic_scores.sort(key=lambda kv: -kv[1])
+    for t_key, _ in topic_scores[:2]:
+        detected_topics.append(t_key)
+
+    case_paths: list[str] = []
+    statute_paths: list[str] = []
+    fc_ids: set[str] = set()
+    for t_key in detected_topics:
+        pb = CASE_PLAYBOOKS[t_key]
+        for c in pb["cases"]:
+            if c not in case_paths:
+                case_paths.append(c)
+        for s in pb["statutes"]:
+            if s not in statute_paths:
+                statute_paths.append(s)
+        fc_ids.update(pb["fact_checks"])
+
+    catalog = _load_catalog()
+    app_rules = _load_applicability().get("rules", [])
+    fc_data = _load_fact_checks()
+    bm25_res = search_corpus(scenario)
+
+    for h in bm25_res.get("results", [])[:8]:
+        hp = h["instrument_path"]
+        if h.get("jurisdiction") == "caselaw":
+            if hp not in case_paths and len(case_paths) < 6:
+                case_paths.append(hp)
+        else:
+            if hp not in statute_paths and len(statute_paths) < 5:
+                statute_paths.append(hp)
+
+    def _enrich(ipath: str) -> dict[str, Any] | None:
+        inst = _find_instrument(catalog, ipath)
+        if not inst:
+            return None
+        rule = next((r for r in app_rules if r["instrument_path"].lower() == inst["path"].lower()), None)
+        latest_ver = _resolve_stage(inst, None)
+        return {
+            "path": inst["path"],
+            "short_title": inst.get("short_title", inst["title"]),
+            "title": inst["title"],
+            "jurisdiction": inst["jurisdiction"],
+            "domain": inst.get("domain"),
+            "procedural_or_legal_status": inst.get("status"),
+            "country_codes": inst.get("country_codes", []),
+            "effective_date": (rule or {}).get("entry_into_application") or inst.get("in_force_date"),
+            "penalty_ceiling": (rule or {}).get("penalty_ceiling"),
+            "bitemporal_note": (rule or {}).get("scope_note") or latest_ver.get("summary", ""),
+            "source_url": latest_ver.get("source_url", ""),
+        }
+
+    precedents = [x for x in (_enrich(p) for p in case_paths) if x is not None]
+    statutes = [x for x in (_enrich(p) for p in statute_paths) if x is not None]
+    matched_fcs = [f for f in fc_data.get("fact_checks", []) if f["id"] in fc_ids]
+
+    excerpts: list[dict[str, Any]] = []
+    for item in precedents[:3] + statutes[:2]:
+        inst = _find_instrument(catalog, item["path"])
+        if not inst:
+            continue
+        ver = _resolve_stage(inst, None)
+        md, res_prov = _fetch_provision_at_stage(inst, ver, "articles/article-001.md")
+        if md:
+            body = " ".join(_extract_body_lines(md))
+            excerpts.append({
+                "instrument_path": inst["path"],
+                "short_title": inst.get("short_title", inst["title"]),
+                "status": inst.get("status"),
+                "provision": res_prov,
+                "excerpt": body[:950],
+            })
+
+    return {
+        "query": scenario,
+        "jurisdiction_filter": jur_filter,
+        "detected_topics": detected_topics,
+        "precedents_count": len(precedents),
+        "precedents": precedents,
+        "governing_statutes": statutes,
+        "fact_checks": matched_fcs,
+        "primary_excerpts": excerpts,
+        "bm25_hits": bm25_res.get("results", [])[:5],
+        "procedural_caution": (
+            "Distinguish binding appellate/CJEU/ICJ precedent ('binding_precedent') from trial-level "
+            "rulings/settled disputes ('trial_ruling_or_settled') and active pre-merits cases ('pending_litigation')."
+        ),
     }
 
 

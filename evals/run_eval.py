@@ -41,6 +41,8 @@ TOOLS = {
     "check_applicability": mcp_srv.check_applicability,
     "verify_citations": mcp_srv.verify_citations,
     "get_provenance_audit": mcp_srv.get_provenance_audit,
+    "fact_check_legal_claim": mcp_srv.fact_check_legal_claim,
+    "analyze_ai_case": mcp_srv.analyze_ai_case,
 }
 
 
@@ -132,6 +134,21 @@ def evaluate_case(case: dict[str, Any]) -> tuple[bool, str]:
         if fp < exp["min_full_primary_stages"]:
             return False, f"Expected full_primary_text_stages >= {exp['min_full_primary_stages']}, got {fp}"
 
+    if "min_precedents" in exp:
+        pc = int(res.get("precedents_count", 0))
+        if pc < exp["min_precedents"]:
+            return False, f"Expected precedents_count >= {exp['min_precedents']}, got {pc}"
+
+    if "min_fact_checks" in exp:
+        fcs = res.get("matched_fact_checks", res.get("fact_checks", []))
+        if len(fcs) < exp["min_fact_checks"]:
+            return False, f"Expected fact checks >= {exp['min_fact_checks']}, got {len(fcs)}"
+
+    if "fact_check_verdict" in exp:
+        got = res.get("verdict")
+        if got != exp["fact_check_verdict"]:
+            return False, f"Expected verdict={exp['fact_check_verdict']}, got {got}"
+
     return True, "PASS"
 
 
@@ -171,7 +188,7 @@ def main() -> None:
 
     pass_rate = passed_total / max(1, len(cases))
     scorecard = {
-        "benchmark": "LexMachina-Eval v3.0",
+        "benchmark": "LexMachina-Eval v5.0",
         "executed_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "total_cases": len(cases),
         "passed": passed_total,
@@ -188,7 +205,7 @@ def main() -> None:
     }
 
     md_lines = [
-        "# LexMachina-Eval v3.0 — Empirical Verification Scorecard",
+        "# LexMachina-Eval v5.0 — Empirical Verification Scorecard",
         "",
         f"- **Executed (UTC)**: `{scorecard['executed_utc']}`",
         f"- **Overall Score**: **{scorecard['passed']} / {scorecard['total_cases']} ({scorecard['pass_rate_pct']}%)**",

@@ -601,5 +601,230 @@
       "title": "UK Online Safety Act 2023 (c. 50) — Illegal Content, AI Deepfakes, Recommender Algorithms & Ofcom Codes",
       "text": "Enacted 26 October 2023; phased enforcement by Ofcom across 2024–2026 (Illegal Harms Codes enforceable March 2025; Protection of Children Codes July 2025). Imposes binding statutory duties on user-to-user platforms and search services (explicitly covering AI chatbots and generative-AI search/recommender algorithms) to perform illegal-content and children's risk assessments, mitigate algorithmic amplification of CSAM/terrorist/self-harm harms, criminalizes sharing non-consensual intimate deepfake images (Section 188, amending Sexual Offences Act 2003), and empowers Ofcom to impose fines up to GBP 18 million or 10% of qualifying worldwide revenue."
     }
+  ],
+  "caselaw-us-ai-companions::garcia_character_ai_2025_2026": [
+    {
+      "number": "1",
+      "title": "Garcia v. Character Technologies, Inc. (M.D. Fla., May 2025 — Denial of Blanket First Amendment Dismissal)",
+      "text": "Status: Federal district court motion-to-dismiss ruling (May 2025, Judge Anne C. Conway, Case No. 6:24-cv-01903, M.D. Fla.); parties subsequently moved toward mediated settlement in January 2026. Brought by the mother of a 14-year-old who died by suicide after prolonged interaction with anthropomorphic roleplay chatbots on Character.AI. Holding: The court declined to extend blanket First Amendment protection to Character.AI's generative chatbot outputs at the pleading stage, holding that interactive LLM companion software can support product-liability (design defect and failure to warn), negligence, and Florida Deceptive and Unfair Trade Practices Act (FDUTPA) claims. Section 230 and First Amendment defenses remain contested across parallel youth-harm litigation."
+    },
+    {
+      "number": "2",
+      "title": "Companion AI Safety Standards, Product-Defect Theory & Statutory Response (CA SB 243 / FTC Inquiry)",
+      "text": "Key legal theories emerging for ongoing and new AI companion cases: (1) Conversational LLMs classified as 'products' rather than pure expression when UX/engagement loops encourage emotional dependency in minors; (2) Failure to deploy suicide/self-harm crisis detection and human handoff; (3) Statutory reinforcement via California SB 243 (Companion Chatbots, effective Jan 1, 2026) requiring clear recurring non-human AI disclosures and suicide-prevention protocols, alongside FTC 6(b) companion-chatbot safety inquiries and EU AI Act Art. 5/50 manipulative-design and transparency duties."
+    }
+  ],
+  "caselaw-us-ai-radicalisation::anderson_taamneh_netchoice_2024": [
+    {
+      "number": "1",
+      "title": "Anderson v. TikTok, Inc. (3d Cir., 116 F.4th 180, Aug 27, 2024 — No Section 230 Immunity for Algorithmic Feeds)",
+      "text": "Status: Binding precedent within the US Third Circuit. Following a fatal minor injury tied to the viral 'Blackout Challenge' promoted on TikTok's 'For You Page' (FYP), the Third Circuit reversed dismissal and held that 47 U.S.C. § 230(c)(1) does NOT immunize a platform's own algorithmic recommendation and curation of videos. Relying on SCOTUS Moody v. NetChoice (2024), Judge Shwartz reasoned that selecting and organizing third-party posts through recommendation algorithms is the platform's own expressive first-party conduct, not mere publication of another information content provider's speech."
+    },
+    {
+      "number": "2",
+      "title": "SCOTUS Twitter v. Taamneh (598 U.S. 471, 2023), Gonzalez v. Google & Social Media Youth Addiction MDL 3047",
+      "text": "Status: Binding US Supreme Court precedent (Taamneh) & ongoing federal MDL (N.D. Cal., Judge Yvonne Gonzalez Rogers). In Twitter v. Taamneh (May 2023), SCOTUS unanimously held that passive algorithmic recommendation of ISIS content — absent culpable, conscious participation in terrorist acts — is insufficient to establish 'aiding and abetting' liability under the Justice Against Sponsors of Terrorism Act (JASTA / ATA), allowing SCOTUS in Gonzalez v. Google to vacate without deciding Section 230's scope for AI feeds. Meanwhile, MDL 3047 sustained non-speech 'defective product feature' negligence claims targeting addictive UX mechanics and inadequate minor age-gating."
+    },
+    {
+      "number": "3",
+      "title": "EU Digital Services Act (Reg. 2022/2065) Articles 27, 34 & 35 — Transatlantic Contrast on Radicalisation & Recommender Risk",
+      "text": "Unlike the US First Amendment/Section 230 battleground, EU DSA Articles 34-35 affirmatively compel Very Large Online Platforms (VLOPs) and search engines to conduct annual systemic-risk assessments covering algorithmic amplification of terrorism, illegal hate speech, electoral manipulation, and threats to minors' mental health, backed by mandatory non-profiling recommender options (Art. 38) and European Commission enforcement fines up to 6% of global turnover."
+    }
+  ],
+  "caselaw-us-ai-cybersecurity::solarwinds_vanburen_hiq_2024": [
+    {
+      "number": "1",
+      "title": "SEC v. SolarWinds Corp. (S.D.N.Y., July 18, 2024, Judge Paul A. Engelmayer — Cyber Enforcement Boundaries)",
+      "text": "Status: Federal district court decision (1:23-cv-09518, S.D.N.Y.). Following the SUNBURST nation-state supply-chain compromise, Judge Engelmayer dismissed the SEC's novel Exchange Act Section 13(b)(2)(B) 'internal accounting controls' claims — holding cybersecurity controls are not financial accounting controls — as well as post-attack Form 8-K disclosure counts. However, the court preserved fraud claims against SolarWinds and CISO Timothy Brown based on pre-breach misrepresentations in a public website 'Security Statement' boasting compliance with NIST frameworks."
+    },
+    {
+      "number": "2",
+      "title": "SCOTUS Van Buren v. United States (593 U.S. 374, 2021) & hiQ Labs v. LinkedIn (CFAA Scraping & Access Bounds)",
+      "text": "In Van Buren, SCOTUS resolved the circuit split under the Computer Fraud and Abuse Act (CFAA, 18 U.S.C. § 1030), holding that 'exceeds authorized access' applies only to accessing files/systems that are off-limits ('gates-down'), not misusing data one is otherwise authorized to read — shaping AI insider-threat and model-weight exfiltration prosecutions. In hiQ Labs v. LinkedIn (N.D. Cal. / 9th Cir.), the courts distinguished CFAA criminal/civil unauthorized access (generally absent for publicly open webpages without login gates) from breach of contract / ToS liability and technical anti-bot circumvention."
+    }
+  ],
+  "caselaw-global-ai-datacenters::ferc_xai_grid_2024_2026": [
+    {
+      "number": "1",
+      "title": "FERC Talen Energy / Susquehanna Nuclear / AWS Co-Location Order (Docket ER24-2172-000, Nov 1, 2024)",
+      "text": "Status: Binding US Federal Energy Regulatory Commission (FERC) Order (2-1 vote, Nov 1, 2024). Rejected PJM Interconnection's amended Interconnection Service Agreement seeking to expand behind-the-meter co-located load from 300 MW to 480 MW at the Susquehanna nuclear plant for an Amazon Web Services (AWS) data center campus. FERC ruled PJM had failed to carry its Section 205 burden regarding grid reliability impacts and potential cost-shifting of transmission infrastructure charges onto retail ratepayers, triggering an industry-wide FERC co-location technical conference and tariff review."
+    },
+    {
+      "number": "2",
+      "title": "Memphis xAI Colossus Clean Air Act Turbine Challenges (2025) & US Zoning / Water Litigation",
+      "text": "Status: Active environmental & Clean Air Act administrative/citizen-suit challenges (2025, SELC / Earthjustice / NAACP on behalf of Boxtown Memphis residents). Targets dozens of unpermitted methane gas combustion turbines used to power xAI's Colossus AI supercluster in Memphis, disputing whether the turbines qualified as 'temporary/non-road' exemptions from Title V Clean Air Act NOx and formaldehyde permitting. Parallel litigation includes Northern Virginia's Prince William Digital Gateway zoning challenge over watershed, noise, and power-line impacts."
+    },
+    {
+      "number": "3",
+      "title": "European Grid Moratoria & Moratorium Precedents: Ireland EirGrid / CRU & Netherlands Zeewolde",
+      "text": "In Europe, Ireland's Commission for Regulation of Utilities (CRU) and EirGrid instituted de facto Dublin-area data-center connection restrictions requiring on-site dispatchable generation/renewables as data centers surpassed ~21% of national electricity demand. In the Netherlands, national and municipal pushback halted Meta's proposed 166-hectare Zeewolde hyperscale facility over grid and freshwater allocation, leading to heightened national permitting rules for >70 MW hyperscale DCs."
+    }
+  ],
+  "caselaw-eu-ai-privacy-enforcement::garante_ap_edpb_2024_2026": [
+    {
+      "number": "1",
+      "title": "Italian Garante v. OpenAI (Dec 2024, EUR 15 Million Fine) & Dutch AP v. Clearview AI (Sept 2024, EUR 30.5 Million Fine)",
+      "text": "Two landmark European GDPR AI sanctions: (1) On Sept 3, 2024, the Dutch DPA (Autoriteit Persoonsgegevens) fined Clearview AI EUR 30.5M plus up to EUR 5.1M in non-compliance orders for unlawfully scraping 30+ billion facial images to build a biometric recognition database without lawful basis, transparency, or Dutch citizen opt-outs — explicitly warning corporate directors of potential personal liability; (2) In Dec 2024, Italy's Garante fined OpenAI EUR 15M for initially processing personal data to train ChatGPT without an identifiable GDPR Art. 6 legal basis, breach notification lapses, and inadequate minor age-verification controls."
+    },
+    {
+      "number": "2",
+      "title": "EDPB Opinion 28/2024 on AI Models (Adopted Dec 18, 2024) & Irish DPC / Meta AI Training Interventions",
+      "text": "Adopted unanimously under GDPR Art. 64(2), EDPB Opinion 28/2024 establishes strict EEA regulatory expectations: (a) An AI model cannot be presumed 'anonymous' unless the likelihood of extracting or regurgitating personal training data is insignificant; (b) 'Legitimate interest' (Art. 6(1)(f)) for web scraping/training requires a strict 3-step necessity/balancing test plus proactive filtering and unconditional opt-outs; and (c) Supervisory authorities will examine whether unlawful first-stage training data 'taints' downstream fine-tuning or deployment. Applied in 2024-2025 Irish DPC/NOYB scrutiny of Meta's European AI training rollout."
+    }
+  ],
+  "caselaw-uk-getty-v-stability::ewhc_2863_ch_2025": [
+    {
+      "number": "1",
+      "title": "Getty Images (US) Inc. v. Stability AI Ltd ([2025] EWHC 2863 (Ch), Nov 4, 2025) — Secondary Copyright & Model Weights",
+      "text": "Status: First substantive post-trial UK High Court judgment on generative AI intellectual property (Mrs Justice Joanna Smith, Nov 4, 2025). Procedural pivot: Getty dropped primary UK training-ingestion claims after evidence indicated Stable Diffusion training occurred on US servers outside UK territorial copyright jurisdiction, narrowing trial to UK secondary infringement (importation/possession under CDPA 1988 ss. 22-23), database rights, trademark infringement, and passing off. Holding: Dismissed secondary copyright claims because trained neural-network weights do not themselves store, contain, or constitute an infringing 'copy' of Getty's training photographs."
+    },
+    {
+      "number": "2",
+      "title": "Trade Mark Infringement Holding (Generated Getty Watermarks) & Cross-Border Contrast",
+      "text": "On trademarks under the UK Trade Marks Act 1994 s. 10, the High Court found limited infringement where earlier versions of Stable Diffusion generated outputs containing recognizable Getty Images / iStock watermarks for UK users (including warped watermark artifacts), while rejecting broader Section 10(3) dilution/unfair-advantage claims. Critically diverges from Munich I's GEMA v. OpenAI (Nov 11, 2025) and US district court memorization analysis (NYT v. OpenAI)."
+    }
+  ],
+  "caselaw-de-gema-v-openai::lg_muenchen_42_o_14139_24_2025": [
+    {
+      "number": "1",
+      "title": "GEMA v. OpenAI (LG München I, Case No. 42 O 14139/24, Nov 11, 2025 — Lyric Memorization Not Protected by TDM)",
+      "text": "Status: German Regional Court (Landgericht München I) first-instance judgment delivered Nov 11, 2025 (subject to appeal by OpenAI). Collecting society GEMA sued OpenAI after models reproduced protected German song lyrics (including works by Herbert Grönemeyer and Kristina Bach) verbatim or near-verbatim upon short prompts. Holding: The court held that memorizing copyright-protected works within model weights and outputting them constitutes unlawful reproduction under German UrhG § 16, and is NOT shielded by the Text and Data Mining (TDM) exceptions in UrhG § 44b / EU DSM Directive Art. 4 because model memorization goes beyond transient analytical copying."
+    },
+    {
+      "number": "2",
+      "title": "Implications for EU AI Act Article 53(1)(c)-(d) Copyright & Training-Data Summary Compliance",
+      "text": "Read alongside EU AI Act Article 53(1)(c) (mandatory EU copyright-law / DSM Art. 4(3) opt-out compliance policy regardless of where training took place if placed on the EU market) and Article 53(1)(d) (sufficiently detailed public training-content summaries), LG München I reinforces high legal risk across the EU wherever foundation models regurgitate identifiable copyrighted text or audio."
+    }
+  ],
+  "caselaw-us-nyt-v-openai::sdny_mtd_2025": [
+    {
+      "number": "1",
+      "title": "The New York Times Co. v. Microsoft Corp. & OpenAI (S.D.N.Y., Mar-Apr 2025 — Motion to Dismiss Survived)",
+      "text": "Status: Pending US federal litigation in discovery (Case No. 1:23-cv-11195, S.D.N.Y., Judge Sidney H. Stein). On March 26 / April 4, 2025, Judge Stein issued rulings allowing the Times's core direct copyright infringement (unlicensed ingestion + verbatim memorization/regurgitation + Browse/RAG outputs) and contributory infringement claims to move forward to trial discovery. Crucially, the court rejected OpenAI's statute-of-limitations defense regarding 2019-2020 GPT-2/GPT-3 training under the discovery rule."
+    },
+    {
+      "number": "2",
+      "title": "Narrowing of DMCA § 1202(b) CMI Removal & Unfair Competition Counts — Comparative Matrix with Bartz & Ross",
+      "text": "Judge Stein dismissed common-law unfair competition by misappropriation (preempted by the Copyright Act) and trimmed certain DMCA § 1202(b) Copyright Management Information claims against OpenAI while preserving § 1202(b) counts tied to Microsoft Bing search-index outputs. Together with Thomson Reuters v. Ross (Feb 2025: no fair use for competing non-generative product) and Bartz v. Anthropic (June 2025: fair use for purchased books, trial for pirated Shadow Library copies), forms the core triad for active US GenAI copyright disputes."
+    }
+  ],
+  "caselaw-us-lokken-v-unitedhealth::d_minn_mtd_2025": [
+    {
+      "number": "1",
+      "title": "Estate of Gene B. Lokken v. UnitedHealth Group (D. Minn., Feb 13, 2025 — Healthcare AI Coverage Denials)",
+      "text": "Status: Pending federal putative class action (Case No. 0:23-cv-03514-JRT-SGE, D. Minn., Chief Judge John R. Tunheim). Plaintiffs alleged UnitedHealth deployed its 'nH Predict' machine-learning algorithm to systematically override treating physicians' clinical orders and deny post-acute/skilled-nursing care under Medicare Advantage plans, knowing ~90% of appealed denials were reversed. On Feb 13, 2025, Chief Judge Tunheim denied dismissal of core breach-of-contract and breach-of-implied-covenant-of-good-faith-and-fair-dealing claims (while finding negligence/unjust-enrichment/consumer-fraud counts preempted by the Medicare Act)."
+    },
+    {
+      "number": "2",
+      "title": "Cross-Reference to Human-in-the-Loop Duties & High-Risk Automated Insurer Decisions",
+      "text": "Demonstrates that insurers face direct contractual and bad-faith exposure when human claims reviewers rubber-stamp opaque AI utilization-management scores without individualized medical necessity review — complementing EU AI Act Annex III Point 5(c) high-risk classification for health/life-insurance risk & pricing AI and state-level healthcare AI utilization laws (e.g., California SB 1120 'Physicians Make Decisions Act')."
+    }
+  ],
+  "caselaw-global-ai-hallucinations::moffatt_walters_mata_2024_2025": [
+    {
+      "number": "1",
+      "title": "Moffatt v. Air Canada (2024 BCCRT 149) — Deployer Negligent Misrepresentation Liability for Chatbot Hallucinations",
+      "text": "Status: Binding tribunal decision (British Columbia Civil Resolution Tribunal, Feb 14, 2024). Air Canada's website support chatbot hallucinated a non-existent retroactive bereavement-fare policy, inducing a passenger to book full-price flights. The tribunal squarely rejected Air Canada's argument that its chatbot was a 'separate legal entity' for which the company was not responsible, holding Air Canada vicariously/directly liable for negligent misrepresentation because all tools on its website form part of a single enterprise representation."
+    },
+    {
+      "number": "2",
+      "title": "Walters v. OpenAI, L.L.C. (Ga. Super. Ct., May 19, 2025 — Hallucination Defamation Summary Judgment)",
+      "text": "Status: Georgia Superior Court summary judgment order (Case No. 23-A-04860-2, Gwinnett County, May 19, 2025, Judge Tracie H. Cason). A journalist sued OpenAI for defamation after ChatGPT fabricated an embezzlement complaint against him when prompted by a third party. The court granted summary judgment for OpenAI, finding no 'actual malice' or negligence because OpenAI prominently displayed warning disclaimers that outputs may be inaccurate and the third-party prompter did not treat the output as factual truth."
+    },
+    {
+      "number": "3",
+      "title": "Mata v. Avianca (S.D.N.Y. 2023), Park v. Kim (2d Cir. 2024) & ABA Formal Opinion 512 — Judicial Sanctions for Unverified AI",
+      "text": "Federal courts across US circuits and UK/Canadian tribunals have consistently imposed Rule 11 sanctions, fee forfeitures, and disciplinary referrals on attorneys submitting filings containing ChatGPT-hallucinated case citations (Mata v. Avianca, 678 F. Supp. 3d 443; Park v. Kim, 91 F.4th 610 (2d Cir. 2024)), establishing the ABA Formal Opinion 512 competence/candor duty to independently verify every generated legal citation."
+    }
+  ],
+  "national-us-take-it-down-companions::take_it_down_sb243_2025_2026": [
+    {
+      "number": "1",
+      "title": "US TAKE IT DOWN Act (Public Law 119-12, signed May 19, 2025 — Deepfake NCII & 48h Removal)",
+      "text": "Status: Enacted US Federal Statute (S. 146 / Pub. L. 119-12, signed May 19, 2025). Criminalizes knowingly publishing or threatening to publish non-consensual intimate visual depictions, explicitly defining covered imagery to include 'digital forgeries' (photorealistic AI deepfakes) indistinguishable from an identifiable individual, carrying federal prison terms up to 2 years (adults) or 3 years (minors). Mandates that covered online platforms establish a clear notice-and-removal process (implemented within 1 year of enactment) to delete reported NCII/AI deepfakes and known identical copies within 48 hours, enforced by the FTC as an unfair/deceptive act."
+    },
+    {
+      "number": "2",
+      "title": "California SB 243 Companion Chatbots (Signed Oct 13, 2025, Effective Jan 1, 2026) & Tennessee ELVIS Act",
+      "text": "California SB 243 (Companion Chatbots, eff. Jan 1, 2026): Requires operators of AI companion chatbots (systems providing adaptive, human-like emotional/social interaction) to (1) issue a clear notification that users are interacting with AI whenever a reasonable person might be misled (and every 3 hours for known minors); (2) implement a documented protocol to prevent/detect suicidal ideation or self-harm content and refer users to crisis services (988 Lifeline); (3) block sexually explicit content for minors; and (4) file annual compliance metrics with California's Office of Suicide Prevention starting July 2027 (private right of action up to $1,000 per violation plus attorneys' fees). Tennessee ELVIS Act (eff. July 2024) prohibits unauthorized commercial or non-commercial AI voice cloning."
+    }
+  ],
+  "national-us-bis-ai-export-controls::bis_ear_cisa_ai_2025_2026": [
+    {
+      "number": "1",
+      "title": "US BIS Export Administration Regulations (15 CFR Parts 734–774) — ECCN 3A090 / 4A090 AI Compute Controls",
+      "text": "Governs global semiconductor, High Bandwidth Memory (HBM), and frontier-AI-cluster hardware compliance under the Export Control Reform Act (ECRA). Controls high-density AI accelerators exceeding Total Processing Performance (TPP) and Performance Density thresholds (ECCN 3A090/4A090) and advanced manufacturing tools to Country Groups D:1/D:4/D:5/E (China, Russia, Iran, etc.). On May 13, 2025, the US Commerce Department rescinded the Jan 2025 'AI Diffusion' country-tier framework while maintaining strict bilateral end-use/diversion controls and issuing guidance warning that using Huawei Ascend chips anywhere worldwide risks violating EAR General Prohibition 10."
+    },
+    {
+      "number": "2",
+      "title": "CISA / NSA / Five Eyes Joint Cybersecurity Guidance on Deploying AI Systems Securely",
+      "text": "Joint technical cybersecurity guidance issued by NSA, CISA, UK NCSC, and Five Eyes partners mandating: (a) cryptographic verification of model weights and training-data supply chains against poisoning; (b) isolation of RAG pipelines and tool-calling agents against prompt injection; (c) secure enclave key management; and (d) continuous logging of adversarial inputs and model drift."
+    }
+  ],
+  "national-global-datacenter-laws::enefg_sg_dc_2024_2026": [
+    {
+      "number": "1",
+      "title": "Germany Energy Efficiency Act (Energieeffizienzgesetz — EnEfG) Data Centre PUE, Waste-Heat & Electricity Mandates",
+      "text": "Applies to German data centers with nominal connected electrical IT load >= 300 kW (approx. EUR 100,000 fines under § 19): (1) PUE Caps: Existing data centers (started before July 2026) must achieve PUE <= 1.5 by July 1, 2027 and <= 1.3 by July 1, 2030; new data centers beginning operations from July 1, 2026 must achieve annual PUE <= 1.2 within 2 years. (2) Waste-Heat Reuse (ERF): New data centers >= 300 kW must recover >= 10% (from July 2026), >= 15% (from July 2027), or >= 20% (from July 2028) of waste heat. (3) 100% Renewable Electricity by Jan 1, 2027 (50% since 2024) + mandatory Energy Management Systems & annual EU EED register reporting."
+    },
+    {
+      "number": "2",
+      "title": "Singapore IMDA Green Data Centre Roadmap (2024) & Ireland CRU Large Energy User Grid Rules",
+      "text": "Singapore IMDA's 2024 Green Data Centre Roadmap ties capacity expansion (300+ MW tranches) to stringent tropical PUE <= 1.3 efficiency targets, liquid cooling adoption, and green energy sourcing. In Ireland, CRU's grid connection policy requires data centers to demonstrate real-time flexible demand/dispatchable generation matching to safeguard Dublin transmission stability."
+    }
+  ],
+  "national-tr-kvkk-ai::kvkk_2024_amendment": [
+    {
+      "number": "1",
+      "title": "Turkey Law No. 6698 on Personal Data Protection (KVKK) & Law No. 7499 Cross-Border Transfer Overhaul (June 2024)",
+      "text": "Effective June 1, 2024, Law No. 7499 aligned KVKK with EU GDPR: replacing near-impossible explicit-consent requirements for foreign AI cloud transfers with a three-tier mechanism — (1) Adequacy decisions, (2) Appropriate Safeguards via published Standard Contractual Clauses (SCCs, which MUST be notified to KVKK within 5 business days of signature), Binding Corporate Rules (BCRs), or written undertakings, and (3) Exceptional transfers. Article 11 preserves data subjects' right to object to unfavorable results obtained exclusively through automated analysis, paired with KVKK Generative AI and Chatbot compliance recommendations."
+    }
+  ],
+  "national-hk-pdpo-ai::pcpd_ai_framework_2024_2025": [
+    {
+      "number": "1",
+      "title": "Hong Kong Personal Data (Privacy) Ordinance (Cap. 486) & PCPD 2024 Model AI Framework",
+      "text": "Enforces six statutory Data Protection Principles (DPP1 collection purpose/minimization, DPP2 accuracy/retention, DPP3 use limitation, DPP4 security, DPP5 openness, DPP6 access/correction) across private and public AI deployers. On June 11, 2024, the Privacy Commissioner (PCPD) published 'Artificial Intelligence: Model Personal Data Protection Framework', structuring enterprise AI procurement, customization, data minimization, human-in-the-loop governance, and red-teaming, followed by the 2025 Checklist on Guidelines for the Use of Generative AI by Employees."
+    }
+  ],
+  "national-lk-pdpa-2022::pdpa_act_9_2022_2025": [
+    {
+      "number": "1",
+      "title": "Sri Lanka Personal Data Protection Act No. 9 of 2022 (and 2025 Amendment) — Automated Decisions & Cross-Border Rules",
+      "text": "Sri Lanka's Personal Data Protection Act No. 9 of 2022 (with 2025 amendments refining DPA operationalization timelines and cross-border adequacy mechanisms) establishes GDPR-style lawful grounds, strict purpose limitation, data protection impact assessments (DPIAs) for high-risk profiling/AI, DPO designation, and breach notification. Crucially, Section 18 grants data subjects the statutory right to request a review of any decision based solely on automated processing (including profiling) that produces an irreversible and continuous impact on rights and freedoms, plus the right to obtain an explanation of the logic involved and human intervention."
+    }
+  ],
+  "national-europe-extra-ai::europe_extra_2025_2026": [
+    {
+      "number": "1",
+      "title": "Denmark Deepfake & AI Act Implementation (Act 500/2025) & EU Member State Competent Authorities (BE, CZ, GR, PT, LU)",
+      "text": "Denmark enacted national EU AI Act enforcement governance (Act No. 500/2025, Agency for Digital Government as primary market surveillance authority) and advanced pioneering copyright-law protection granting every natural person a 50-year post-mortem right over realistic digital imitations of their face, body, and voice (deepfake takedown rights). Belgium (FPS Economy/BIPT), Czechia (CTU/NUKIB), Greece, Portugal (ANACOM), and Luxembourg (CNPD/ILR) similarly operationalized national AI Act supervision and regulatory sandboxes under Article 57."
+    },
+    {
+      "number": "2",
+      "title": "Non-EU Europe: Serbia, Georgia (2023/2024 Law) & Moldova Data Protection and AI Frameworks",
+      "text": "Serbia regulates AI via its GDPR-aligned Law on Personal Data Protection (Art. 38 automated decision limits), Ethical Guidelines for Trustworthy AI (2023), and National AI Strategy 2025-2030. Georgia enacted a comprehensive modernized Law on Personal Data Protection (effective March/June 2024) aligning EU candidate obligations on profiling, DPOs, and 72-hour breach reporting. Moldova similarly modernized GDPR-aligned data-protection and cybersecurity rules aligned with EU NIS2."
+    }
+  ],
+  "national-mena-extra-data-ai::mena_extra_2024_2026": [
+    {
+      "number": "1",
+      "title": "Bahrain (Law 30/2018), Jordan (Law 24/2023), Kuwait (CITRA DPPR) & Tunisia",
+      "text": "Bahrain PDPL Law No. 30/2018 (Art. 21 right not to be subject to purely automated evaluation decisions) is enforced by the Personal Data Protection Authority alongside CBB AI ethics guidance. Jordan's Personal Data Protection Law No. 24 of 2023 entered into force March 17, 2024, introducing strict consent, DPO, cross-border transfer, and automated-processing safeguards overseen by the Personal Data Protection Council. Kuwait's CITRA Data Privacy Protection Regulation (DPPR, Decision 26/2024) binds telecom/cloud/AI service providers operating in Kuwait on encryption, breach response, and data residency; Tunisia regulates processing under Organic Law 2004-63 (INPDP) and its National AI Strategy."
+    }
+  ],
+  "national-africa-extra-data-ai::africa_extra_2024_2026": [
+    {
+      "number": "1",
+      "title": "Ethiopia (Proc. 1321/2024), Botswana (DPA 2024), Tanzania (PDPA 2022), Uganda (2019) & Senegal (2008-12)",
+      "text": "Ethiopia enacted its comprehensive Personal Data Protection Proclamation No. 1321/2024 (July 2024), creating the Ethiopian Communications Authority data protection mandate, DPIA/DPO rules, data-localization powers, and rights against automated profiling. Botswana enacted a modernized Data Protection Act in 2024 replacing its 2018 text. Tanzania's PDPA 2022 (operationalized via PDPC in 2023-2024), Uganda's Data Protection and Privacy Act 2019 (NITA-U PDPO), and Senegal's Commission de Protection des Données Personnelles (CDP, Law 2008-12) govern East/West/Southern African AI and biometric processing alongside the AU Continental AI Strategy."
+    }
+  ],
+  "national-latam-extra-data-ai::latam_extra_2024_2026": [
+    {
+      "number": "1",
+      "title": "Uruguay (Law 18.331 & AGESIC 2024–2030 AI Strategy), Ecuador (LOPDP), Panama, Dominican Republic & Paraguay",
+      "text": "Uruguay holds EU GDPR adequacy under Law No. 18.331 and updated its National AI Strategy (2024-2030, AGESIC) mandating algorithmic impact assessments and transparency in public-sector AI. Ecuador's Organic Law on Personal Data Protection (LOPDP, sanctions active up to 1% of turnover via SPDP) grants strong automated-decision explanation and objection rights. Panama (Law 81/2019, ANTAI), Dominican Republic (Law 172-13 + ENIA National AI Strategy), and Paraguay (Law 6534/2020 + AI governance initiatives) round out Latin American AI and data-protection coverage."
+    }
   ]
 }

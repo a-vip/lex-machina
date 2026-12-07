@@ -1,6 +1,6 @@
 {
-  "schema_version": "4.0.0",
-  "description": "Bitemporal legal applicability schedule separating publication time from legal enforceability time across EU (post-Digital Omnibus 2026/1744), US Federal & States, China, UK, South Korea, Japan, Brazil, Singapore, ISO/IEC 42001, IHL, Cyber treaties, and binding CJEU/ICJ judicial precedent.",
+  "schema_version": "5.0.0",
+  "description": "Bitemporal legal applicability schedule separating publication time from legal enforceability time across EU (post-Digital Omnibus 2026/1744 + EED/DMA/DGA/CER), US Federal & States (incl. TAKE IT DOWN Act, CA SB 243, BIS), Germany EnEfG, global national data/AI statutes, ISO/IEC 42001, IHL/CCW/TPNW, and 30 judicial/regulatory precedents.",
   "rules": [
     {
       "instrument_path": "eu/ai-act",
@@ -978,6 +978,345 @@
       "published_date": "2024-05-24",
       "entry_into_force": "2024-05-24",
       "entry_into_application": "2024-05-24"
+    },
+    {
+      "instrument_path": "eu/datacenter/eed-2023",
+      "rule_id": "eu-eed-art12",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Mandatory annual reporting to the EU Data Centre Database for facilities with IT power demand >= 500 kW.",
+      "published_date": "2023-09-20",
+      "entry_into_force": "2023-10-10",
+      "entry_into_application": "2024-05-15"
+    },
+    {
+      "instrument_path": "eu/datacenter/sustainability-reg-2024",
+      "rule_id": "eu-dc-reg-2024-1364",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Directly applicable Delegated Regulation requiring standardized reporting of PUE, WUE, ERF, and REF sustainability KPIs.",
+      "published_date": "2024-05-17",
+      "entry_into_force": "2024-06-06",
+      "entry_into_application": "2024-06-06"
+    },
+    {
+      "instrument_path": "eu/dma",
+      "rule_id": "eu-dma-full",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Digital Markets Act gatekeeper duties (AI/OS interoperability, data combination consent, ranking fairness).",
+      "published_date": "2022-10-12",
+      "entry_into_force": "2022-11-01",
+      "entry_into_application": "2023-05-02",
+      "penalty_ceiling": "Up to 10% (20% repeat) of total worldwide annual turnover (Article 30)"
+    },
+    {
+      "instrument_path": "eu/dga",
+      "rule_id": "eu-dga-full",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Data Governance Act (public-sector data reuse for AI research, data intermediation & non-personal data transfer safeguards).",
+      "published_date": "2022-06-03",
+      "entry_into_force": "2022-06-23",
+      "entry_into_application": "2023-09-24"
+    },
+    {
+      "instrument_path": "eu/cyber/cer",
+      "rule_id": "eu-cer-full",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Critical Entities Resilience Directive governing physical resilience of energy grids, cloud, and data-centre infrastructure.",
+      "published_date": "2022-12-27",
+      "entry_into_force": "2023-01-16",
+      "entry_into_application": "2024-10-18"
+    },
+    {
+      "instrument_path": "caselaw/cjeu/digital-rights-ireland-c-293-12",
+      "rule_id": "cjeu-dri",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Binding CJEU Grand Chamber precedent: invalidates blanket bulk metadata retention under EU Charter Arts. 7 & 8.",
+      "published_date": "2014-04-08",
+      "entry_into_force": "2014-04-08",
+      "entry_into_application": "2014-04-08"
+    },
+    {
+      "instrument_path": "caselaw/cjeu/schrems-i-c-362-14",
+      "rule_id": "cjeu-schrems-i",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Binding CJEU Grand Chamber precedent: invalidated EU-US Safe Harbour over bulk surveillance and lack of Charter Art. 47 redress.",
+      "published_date": "2015-10-06",
+      "entry_into_force": "2015-10-06",
+      "entry_into_application": "2015-10-06"
+    },
+    {
+      "instrument_path": "caselaw/cjeu/breyer-c-582-14",
+      "rule_id": "cjeu-breyer",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Binding CJEU precedent: dynamic IP addresses constitute personal data where third-party legal identification means exist.",
+      "published_date": "2016-10-19",
+      "entry_into_force": "2016-10-19",
+      "entry_into_application": "2016-10-19"
+    },
+    {
+      "instrument_path": "caselaw/cjeu/schrems-v-meta-c-446-21",
+      "rule_id": "cjeu-schrems-meta",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Binding CJEU precedent (4 Oct 2024): GDPR Art. 5(1)(c) data minimization prohibits indefinite aggregation/retention of personal data for AI ad targeting.",
+      "published_date": "2024-10-04",
+      "entry_into_force": "2024-10-04",
+      "entry_into_application": "2024-10-04"
+    },
+    {
+      "instrument_path": "caselaw/cjeu/lindenapotheke-c-21-23",
+      "rule_id": "cjeu-lindenapotheke",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Binding CJEU Grand Chamber precedent (4 Oct 2024): Competitors can enforce GDPR breaches via unfair-competition law; broad Art. 9 inferred health data scope.",
+      "published_date": "2024-10-04",
+      "entry_into_force": "2024-10-04",
+      "entry_into_application": "2024-10-04"
+    },
+    {
+      "instrument_path": "caselaw/us/ai-companions-and-safety",
+      "rule_id": "us-garcia-character-ai",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "M.D. Fla. May 2025 denial of blanket First Amendment dismissal against Character.AI (advancing toward Jan 2026 settlement); persuasive US federal trial precedent on AI companion liability.",
+      "published_date": "2025-05-21",
+      "entry_into_force": "2025-05-21",
+      "entry_into_application": "2025-05-21"
+    },
+    {
+      "instrument_path": "caselaw/us/ai-radicalisation-and-section-230",
+      "rule_id": "us-anderson-taamneh-230",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "3d Cir. binding in Circuit (Anderson v. TikTok, Aug 2024: no Section 230 immunity for algorithmic curation) + SCOTUS Twitter v. Taamneh & Moody v. NetChoice.",
+      "published_date": "2024-08-27",
+      "entry_into_force": "2024-08-27",
+      "entry_into_application": "2024-08-27"
+    },
+    {
+      "instrument_path": "caselaw/us/ai-cybersecurity-and-scraping",
+      "rule_id": "us-solarwinds-vanburen",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "SEC v. SolarWinds (S.D.N.Y. July 2024) + SCOTUS Van Buren (2021) CFAA + hiQ Labs scraping boundaries.",
+      "published_date": "2024-07-18",
+      "entry_into_force": "2024-07-18",
+      "entry_into_application": "2024-07-18"
+    },
+    {
+      "instrument_path": "caselaw/global/ai-datacenter-energy-water-litigation",
+      "rule_id": "global-dc-litigation",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Active regulatory orders & litigation: FERC Susquehanna/AWS nuclear rejection (Nov 2024), xAI Memphis Clean Air Act challenges (2025), VA Digital Gateway, IE EirGrid, NL Zeewolde.",
+      "published_date": "2024-11-01",
+      "entry_into_force": "2024-11-01",
+      "entry_into_application": "2024-11-01"
+    },
+    {
+      "instrument_path": "caselaw/eu/ai-data-privacy-enforcement-2024-2026",
+      "rule_id": "eu-ai-dpa-enforcement",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Italian Garante OpenAI EUR 15M fine (Dec 2024), Dutch AP Clearview AI EUR 30.5M fine (Sept 2024), EDPB Opinion 28/2024 & Irish DPC Meta AI rulings.",
+      "published_date": "2024-12-20",
+      "entry_into_force": "2024-12-20",
+      "entry_into_application": "2024-12-20",
+      "penalty_ceiling": "EUR 15M (Garante/OpenAI); EUR 30.5M (Dutch AP/Clearview AI)"
+    },
+    {
+      "instrument_path": "caselaw/uk/getty-v-stability-ai-2025",
+      "rule_id": "uk-getty-stability-2025",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "UK High Court judgment ([2025] EWHC 2863 (Ch), 4 Nov 2025): dismissed secondary copyright infringement on model weights; upheld limited watermark trademark infringement.",
+      "published_date": "2025-11-04",
+      "entry_into_force": "2025-11-04",
+      "entry_into_application": "2025-11-04"
+    },
+    {
+      "instrument_path": "caselaw/de/gema-v-openai-2025",
+      "rule_id": "de-gema-openai-2025",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Munich Regional Court I judgment (42 O 14139/24, 11 Nov 2025, under appeal): AI lyric memorization infringes copyright outside UrhG § 44b TDM exception.",
+      "published_date": "2025-11-11",
+      "entry_into_force": "2025-11-11",
+      "entry_into_application": "2025-11-11"
+    },
+    {
+      "instrument_path": "caselaw/us/nyt-v-openai-2025",
+      "rule_id": "us-nyt-openai-2025",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "S.D.N.Y. motion-to-dismiss ruling (Mar-Apr 2025, pending merits): core direct & contributory copyright claims on LLM training/RAG survive.",
+      "published_date": "2025-04-04",
+      "entry_into_force": "2025-04-04",
+      "entry_into_application": "2025-04-04",
+      "status_override": "PENDING_LITIGATION_IN_DISCOVERY"
+    },
+    {
+      "instrument_path": "caselaw/us/lokken-v-unitedhealth-ai-2025",
+      "rule_id": "us-lokken-uhg-2025",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "D. Minn. order (13 Feb 2025, pending merits): nH Predict AI Medicare Advantage denial contract & implied-covenant claims proceed.",
+      "published_date": "2025-02-13",
+      "entry_into_force": "2025-02-13",
+      "entry_into_application": "2025-02-13"
+    },
+    {
+      "instrument_path": "caselaw/global/ai-hallucination-and-chatbot-liability",
+      "rule_id": "global-hallucination-cases",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Moffatt v. Air Canada (2024 BCCRT 149) deployer liability, Walters v. OpenAI (May 2025) defamation defense, Mata v. Avianca & Park v. Kim attorney sanctions.",
+      "published_date": "2025-05-19",
+      "entry_into_force": "2025-05-19",
+      "entry_into_application": "2025-05-19"
+    },
+    {
+      "instrument_path": "national/us/take-it-down-and-companions",
+      "rule_id": "us-take-it-down-sb243",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Federal TAKE IT DOWN Act (Pub. L. 119-12, signed May 19, 2025; 48h platform takedown); California SB 243 companion chatbot law effective Jan 1, 2026.",
+      "published_date": "2025-10-13",
+      "entry_into_force": "2025-05-19",
+      "entry_into_application": "2026-01-01",
+      "penalty_ceiling": "Up to 2-3 years federal imprisonment & FTC Section 5 civil penalties (Pub. L. 119-12); up to $250,000+ civil remedies (CA SB 243)"
+    },
+    {
+      "instrument_path": "national/us/bis-ai-export-controls",
+      "rule_id": "us-bis-ear-ai",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Binding US Export Administration Regulations (15 CFR 734-774) on advanced AI accelerators + CISA secure AI guidance.",
+      "published_date": "2025-05-13",
+      "entry_into_force": "2025-05-13",
+      "entry_into_application": "2025-05-13",
+      "penalty_ceiling": "Criminal fines up to $1M & 20 years or 2x transaction value civil penalties (ECRA)"
+    },
+    {
+      "instrument_path": "national/datacenter/global-dc-laws",
+      "rule_id": "global-dc-enefg",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Germany EnEfG binding data center PUE (<=1.2 new builds July 2026; <=1.5 July 2027) and 10-20% waste heat (ERF) mandates + Singapore IMDA PUE <=1.3 roadmap.",
+      "published_date": "2023-11-16",
+      "entry_into_force": "2023-11-17",
+      "entry_into_application": "2024-07-01",
+      "penalty_ceiling": "Up to EUR 100,000 per violation under EnEfG § 19 + SG capacity allocation conditions"
+    },
+    {
+      "instrument_path": "national/tr/kvkk-and-ai",
+      "rule_id": "tr-kvkk-2024",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Turkey Law 6698 as amended by Law 7499 (eff. 1 June 2024): GDPR-aligned SCCs, adequacy, and KVKK AI guidelines.",
+      "published_date": "2024-03-12",
+      "entry_into_force": "2024-06-01",
+      "entry_into_application": "2024-06-01",
+      "penalty_ceiling": "Indexed administrative fines up to TRY 13.6M+ per violation (Law 6698 Art. 18)"
+    },
+    {
+      "instrument_path": "national/hk/pdpo-and-ai",
+      "rule_id": "hk-pdpo-2024",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Hong Kong PDPO (Cap. 486) binding Data Protection Principles & PCPD 2024 Model AI Personal Data Framework.",
+      "published_date": "2024-06-11",
+      "entry_into_force": "1996-12-20",
+      "entry_into_application": "2024-06-11"
+    },
+    {
+      "instrument_path": "national/lk/pdpa-2022",
+      "rule_id": "lk-pdpa-2025",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Sri Lanka PDPA No. 9 of 2022 (and 2025 amendment): Section 18 right to review automated decisions & cross-border rules.",
+      "published_date": "2022-03-19",
+      "entry_into_force": "2025-03-18",
+      "entry_into_application": "2025-03-18",
+      "penalty_ceiling": "Up to LKR 10,000,000 per penalty under PDPA Part VII"
+    },
+    {
+      "instrument_path": "national/europe-extra/ai-and-deepfake-laws",
+      "rule_id": "europe-extra-2025",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Denmark Act 500/2025 & deepfake likeness protections, BE/CZ/GR/PT/LU AI Act authorities, Serbia/Georgia/Moldova data & AI laws.",
+      "published_date": "2025-07-01",
+      "entry_into_force": "2025-07-01",
+      "entry_into_application": "2025-07-01"
+    },
+    {
+      "instrument_path": "national/mena-extra/bh-jo-kw-tn",
+      "rule_id": "mena-extra-2024",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Bahrain PDPL 30/2018, Jordan PDPL 24/2023 (eff. Mar 2024), Kuwait CITRA DPPR & Tunisia data law.",
+      "published_date": "2023-09-17",
+      "entry_into_force": "2024-03-17",
+      "entry_into_application": "2024-03-17"
+    },
+    {
+      "instrument_path": "national/africa-extra/et-ug-tz-sn-bw",
+      "rule_id": "africa-extra-2024",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Ethiopia Proc. 1321/2024 (eff. July 2024), Botswana DPA 2024, Tanzania PDPA 2022, Uganda 2019 & Senegal Law 2008-12.",
+      "published_date": "2024-07-24",
+      "entry_into_force": "2024-07-24",
+      "entry_into_application": "2024-07-24"
+    },
+    {
+      "instrument_path": "national/latam-extra/uy-ec-pa-do-py",
+      "rule_id": "latam-extra-2024",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Uruguay Law 18.331 & AGESIC 2024-2030 AI Strategy, Ecuador LOPDP, Panama Law 81/2019, Dominican Republic Law 172-13 & Paraguay.",
+      "published_date": "2024-05-26",
+      "entry_into_force": "2023-05-26",
+      "entry_into_application": "2024-05-26",
+      "penalty_ceiling": "Up to 1% of annual business volume (Ecuador LOPDP Art. 68)"
     }
   ]
 }

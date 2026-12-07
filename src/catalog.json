@@ -1,8 +1,8 @@
 {
-  "schema_version": "4.0.0",
+  "schema_version": "5.0.0",
   "repository": "a-vip/lex-machina",
-  "corpus_edition": "2026.12-v4",
-  "description": "Planetary, bitemporal, cryptographically hashed Git corpus spanning 80 authoritative instruments across all 60 SovDash global jurisdictions: AI laws, data protection & privacy statutes, cyber treaties, full IHL (Geneva I-IV, AP I-II, CCW 1980 & Protocols I-V, TPNW 2017, Rome Statute), multilateral standards, and 15 landmark court cases.",
+  "corpus_edition": "2026.12-v5",
+  "description": "Planetary, bitemporal, cryptographically hashed Git corpus spanning 110 authoritative instruments (AI laws, data-center & energy mandates, privacy statutes, cyber treaties, full IHL including TPNW/CCW/Rome Statute, 90+ global jurisdictions, 30 landmark court judgments/dossiers, and 20 verified legal fact checks).",
   "instruments": [
     {
       "id": "eu-ai-act",
@@ -3859,6 +3859,1299 @@
           "source_url": "https://www.icj-cij.org/case/192",
           "summary": "Authoritative ICJ jurisprudence on concurrent IHL/IHRL applicability, Common Article 1 erga omnes duties to ensure respect for IHL, and binding Article 41 provisional measures under the Genocide Convention relevant to military AI exports and targeting DSS.",
           "commit_subject": "[2024-05-24] Consolidate ICJ Wall Advisory Opinion (2004) & South Africa v. Israel Orders (2024)"
+        }
+      ]
+    },
+    {
+      "id": "eu-eed-2023",
+      "path": "eu/datacenter/eed-2023",
+      "jurisdiction": "eu",
+      "domain": "datacenter",
+      "country_codes": [
+        "eu",
+        "de",
+        "fr",
+        "ie",
+        "nl",
+        "es",
+        "it",
+        "pl",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "dk",
+        "be",
+        "cz",
+        "gr",
+        "pt",
+        "lu"
+      ],
+      "title": "Directive (EU) 2023/1791 — Energy Efficiency Directive (Recast, Art. 12 Mandatory Data Centre Reporting)",
+      "short_title": "EU Energy Efficiency Directive (Data Centres Art. 12)",
+      "type": "directive",
+      "celex": "32023L1791",
+      "eli": "http://data.europa.eu/eli/dir/2023/1791/oj",
+      "status": "in_force",
+      "in_force_date": "2023-10-10",
+      "cross_references": [
+        {
+          "target": "eu/datacenter/sustainability-reg-2024",
+          "relationship": "delegates_to",
+          "provisions": [
+            "Article 12"
+          ],
+          "note": "Article 12 mandates EU database reporting on energy, water, and waste-heat KPIs detailed in Delegated Regulation (EU) 2024/1364."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "directive_enacted_2023",
+          "stage_label": "Official Journal Enacted Text (Directive (EU) 2023/1791)",
+          "date": "2023-09-13",
+          "document_symbol": "Directive (EU) 2023/1791",
+          "celex": "32023L1791",
+          "eli": "http://data.europa.eu/eli/dir/2023/1791/oj",
+          "author_name": "European Parliament and Council",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/32023L1791",
+          "fallback_urls": [
+            "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023L1791"
+          ],
+          "summary": "Article 12 imposes mandatory annual EU database reporting on energy consumption, power usage effectiveness (PUE), water usage, renewable energy, and waste-heat utilization for data centres with installed IT power demand >= 500 kW.",
+          "commit_subject": "[2023-09-13] Enact EU Energy Efficiency Directive (EU) 2023/1791 (Data Centres Art. 12)"
+        }
+      ]
+    },
+    {
+      "id": "eu-datacenter-reg-2024",
+      "path": "eu/datacenter/sustainability-reg-2024",
+      "jurisdiction": "eu",
+      "domain": "datacenter",
+      "country_codes": [
+        "eu",
+        "de",
+        "fr",
+        "ie",
+        "nl",
+        "es",
+        "it",
+        "pl",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "dk",
+        "be",
+        "cz",
+        "gr",
+        "pt",
+        "lu"
+      ],
+      "title": "Commission Delegated Regulation (EU) 2024/1364 — EU Data Centre Sustainability Rating Scheme",
+      "short_title": "EU Data Centre Sustainability Reg (2024/1364)",
+      "type": "delegated_regulation",
+      "celex": "32024R1364",
+      "eli": "http://data.europa.eu/eli/reg_del/2024/1364/oj",
+      "status": "in_force",
+      "in_force_date": "2024-06-06",
+      "cross_references": [
+        {
+          "target": "eu/datacenter/eed-2023",
+          "relationship": "implements",
+          "provisions": [
+            "Article 1",
+            "Annex I",
+            "Annex II"
+          ],
+          "note": "Operationalizes mandatory KPIs (PUE, WUE, ERF, REF) under EED Article 12."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "delegated_reg_2024",
+          "stage_label": "Official Journal Delegated Regulation (EU) 2024/1364",
+          "date": "2024-03-14",
+          "document_symbol": "Reg. (EU) 2024/1364",
+          "celex": "32024R1364",
+          "eli": "http://data.europa.eu/eli/reg_del/2024/1364/oj",
+          "author_name": "European Commission",
+          "author_email": "commission@europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/32024R1364",
+          "fallback_urls": [
+            "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1364"
+          ],
+          "summary": "First phase establishing the EU-wide data centre sustainability rating scheme: mandatory annual reporting of PUE, Water Usage Effectiveness (WUE), Energy Reuse Factor (ERF), Renewable Energy Factor (REF), and floor-space/IT-load metrics >= 500 kW.",
+          "commit_subject": "[2024-03-14] Adopt Commission Delegated Regulation (EU) 2024/1364 on Data Centre Sustainability KPIs"
+        }
+      ]
+    },
+    {
+      "id": "eu-dma",
+      "path": "eu/dma",
+      "jurisdiction": "eu",
+      "domain": "ai",
+      "country_codes": [
+        "eu",
+        "de",
+        "fr",
+        "ie",
+        "nl",
+        "es",
+        "it",
+        "pl",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "dk",
+        "be",
+        "cz",
+        "gr",
+        "pt",
+        "lu"
+      ],
+      "title": "Regulation (EU) 2022/1925 — Digital Markets Act (DMA)",
+      "short_title": "EU Digital Markets Act (DMA)",
+      "type": "regulation",
+      "celex": "32022R1925",
+      "eli": "http://data.europa.eu/eli/reg/2022/1925/oj",
+      "status": "in_force",
+      "in_force_date": "2022-11-01",
+      "cross_references": [
+        {
+          "target": "eu/ai-act",
+          "relationship": "complements",
+          "provisions": [
+            "Article 5",
+            "Article 6",
+            "Article 7"
+          ],
+          "note": "Governs gatekeeper core platform services, cloud/AI OS interoperability, ranking fairness, and cross-service data combination limits."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "official_journal_final",
+          "stage_label": "Official Journal Enacted Text (Reg. (EU) 2022/1925)",
+          "date": "2022-09-14",
+          "document_symbol": "Reg. (EU) 2022/1925 (DMA)",
+          "celex": "32022R1925",
+          "eli": "http://data.europa.eu/eli/reg/2022/1925/oj",
+          "author_name": "European Parliament and Council",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/32022R1925",
+          "fallback_urls": [
+            "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R1925"
+          ],
+          "summary": "Ex-ante competition rules for designated digital gatekeepers covering AI assistant integration, search/ranking data access, cross-use personal data consent, and up to 10% (20% repeat) global turnover fines.",
+          "commit_subject": "[2022-09-14] Enact EU Digital Markets Act (Regulation (EU) 2022/1925)"
+        }
+      ]
+    },
+    {
+      "id": "eu-dga",
+      "path": "eu/dga",
+      "jurisdiction": "eu",
+      "domain": "privacy",
+      "country_codes": [
+        "eu",
+        "de",
+        "fr",
+        "ie",
+        "nl",
+        "es",
+        "it",
+        "pl",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "dk",
+        "be",
+        "cz",
+        "gr",
+        "pt",
+        "lu"
+      ],
+      "title": "Regulation (EU) 2022/868 — Data Governance Act (DGA)",
+      "short_title": "EU Data Governance Act (DGA)",
+      "type": "regulation",
+      "celex": "32022R0868",
+      "eli": "http://data.europa.eu/eli/reg/2022/868/oj",
+      "status": "in_force",
+      "in_force_date": "2022-06-23",
+      "cross_references": [
+        {
+          "target": "eu/data-act",
+          "relationship": "complements",
+          "provisions": [
+            "Article 5",
+            "Article 12",
+            "Article 31"
+          ],
+          "note": "Establishes trusted data intermediation services, data altruism, and public-sector protected data reuse for AI research."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "official_journal_final",
+          "stage_label": "Official Journal Enacted Text (Reg. (EU) 2022/868)",
+          "date": "2022-05-30",
+          "document_symbol": "Reg. (EU) 2022/868 (DGA)",
+          "celex": "32022R0868",
+          "eli": "http://data.europa.eu/eli/reg/2022/868/oj",
+          "author_name": "European Parliament and Council",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/32022R0868",
+          "fallback_urls": [
+            "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R0868"
+          ],
+          "summary": "Governs reuse of protected public-sector datasets for AI/research, neutral data intermediation services, data altruism organizations, and non-personal data international transfer safeguards.",
+          "commit_subject": "[2022-05-30] Enact EU Data Governance Act (Regulation (EU) 2022/868)"
+        }
+      ]
+    },
+    {
+      "id": "eu-cer",
+      "path": "eu/cyber/cer",
+      "jurisdiction": "eu",
+      "domain": "cyber",
+      "country_codes": [
+        "eu",
+        "de",
+        "fr",
+        "ie",
+        "nl",
+        "es",
+        "it",
+        "pl",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "dk",
+        "be",
+        "cz",
+        "gr",
+        "pt",
+        "lu"
+      ],
+      "title": "Directive (EU) 2022/2557 — Critical Entities Resilience Directive (CER)",
+      "short_title": "EU Critical Entities Resilience Directive (CER)",
+      "type": "directive",
+      "celex": "32022L2557",
+      "eli": "http://data.europa.eu/eli/dir/2022/2557/oj",
+      "status": "in_force",
+      "in_force_date": "2023-01-16",
+      "cross_references": [
+        {
+          "target": "eu/cyber/nis2",
+          "relationship": "interlocks_with",
+          "provisions": [
+            "Article 1",
+            "Article 13",
+            "Annex"
+          ],
+          "note": "Companion to NIS2 governing physical resilience of energy grids, cloud computing, IXPs, and data centres."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "official_journal_final",
+          "stage_label": "Official Journal Enacted Text (Directive (EU) 2022/2557)",
+          "date": "2022-12-14",
+          "document_symbol": "Directive (EU) 2022/2557 (CER)",
+          "celex": "32022L2557",
+          "eli": "http://data.europa.eu/eli/dir/2022/2557/oj",
+          "author_name": "European Parliament and Council",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/32022L2557",
+          "fallback_urls": [
+            "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2557"
+          ],
+          "summary": "Mandates all-hazards physical risk assessments, resilience measures, background checks, and 24-hour incident notifications for critical energy, digital infrastructure, cloud, and data-centre operators.",
+          "commit_subject": "[2022-12-14] Enact EU Critical Entities Resilience Directive (Directive (EU) 2022/2557)"
+        }
+      ]
+    },
+    {
+      "id": "cjeu-digital-rights-ireland",
+      "path": "caselaw/cjeu/digital-rights-ireland-c-293-12",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "eu",
+        "ie",
+        "at",
+        "global",
+        "caselaw"
+      ],
+      "title": "CJEU Grand Chamber — Digital Rights Ireland & Seitlinger (Joined Cases C-293/12 & C-594/12 — Blanket Data Retention Invalidated)",
+      "short_title": "CJEU Digital Rights Ireland (C-293/12)",
+      "type": "judicial_precedent",
+      "celex": "62012CJ0293",
+      "eli": "http://data.europa.eu/eli/treaty/charter_2012/art_7/jurisprudence/62012CJ0293",
+      "status": "binding_precedent",
+      "in_force_date": "2014-04-08",
+      "cross_references": [
+        {
+          "target": "eu/gdpr",
+          "relationship": "foundational_charter_precedent",
+          "provisions": [
+            "Charter Art. 7 & 8"
+          ],
+          "note": "Established strict necessity/proportionality bar against generalized metadata retention."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "grand_chamber_2014",
+          "stage_label": "CJEU Grand Chamber Judgment (Joined Cases C-293/12 & C-594/12)",
+          "date": "2014-04-08",
+          "document_symbol": "ECLI:EU:C:2014:238 (C-293/12)",
+          "celex": "62012CJ0293",
+          "author_name": "Court of Justice of the European Union (Grand Chamber)",
+          "author_email": "cjeu@curia.europa.eu",
+          "source_type": "cjeu_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/62012CJ0293",
+          "summary": "Foundational Grand Chamber ruling declaring the EU Data Retention Directive invalid for violating EU Charter Articles 7, 8, and 52(1) via indiscriminate bulk retention.",
+          "commit_subject": "[2014-04-08] Deliver CJEU Grand Chamber Judgment in Digital Rights Ireland (C-293/12)"
+        }
+      ]
+    },
+    {
+      "id": "cjeu-schrems-i",
+      "path": "caselaw/cjeu/schrems-i-c-362-14",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "eu",
+        "ie",
+        "us",
+        "global",
+        "caselaw"
+      ],
+      "title": "CJEU Grand Chamber — Maximillian Schrems v Data Protection Commissioner (Case C-362/14 — Safe Harbour Invalidated)",
+      "short_title": "CJEU Schrems I (C-362/14 — Safe Harbour)",
+      "type": "judicial_precedent",
+      "celex": "62014CJ0362",
+      "status": "binding_precedent",
+      "in_force_date": "2015-10-06",
+      "cross_references": [
+        {
+          "target": "caselaw/cjeu/schrems-ii-c-311-18",
+          "relationship": "precursor_to",
+          "provisions": [
+            "Adequacy & Surveillance"
+          ],
+          "note": "Invalidated US Safe Harbour; led directly to Schrems II."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "grand_chamber_2015",
+          "stage_label": "CJEU Grand Chamber Judgment (Case C-362/14)",
+          "date": "2015-10-06",
+          "document_symbol": "ECLI:EU:C:2015:650 (C-362/14)",
+          "celex": "62014CJ0362",
+          "author_name": "Court of Justice of the European Union (Grand Chamber)",
+          "author_email": "cjeu@curia.europa.eu",
+          "source_type": "cjeu_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/62014CJ0362",
+          "summary": "Invalidated the EU-US Safe Harbour Decision (2000/520) due to US bulk intelligence surveillance and lack of effective judicial redress under Charter Art. 47.",
+          "commit_subject": "[2015-10-06] Deliver CJEU Grand Chamber Judgment in Schrems I (C-362/14)"
+        }
+      ]
+    },
+    {
+      "id": "cjeu-breyer",
+      "path": "caselaw/cjeu/breyer-c-582-14",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "eu",
+        "de",
+        "global",
+        "caselaw"
+      ],
+      "title": "CJEU — Patrick Breyer v Bundesrepublik Deutschland (Case C-582/14 — Dynamic IP Addresses as Personal Data)",
+      "short_title": "CJEU Patrick Breyer (C-582/14 — Dynamic IPs)",
+      "type": "judicial_precedent",
+      "celex": "62014CJ0582",
+      "status": "binding_precedent",
+      "in_force_date": "2016-10-19",
+      "cross_references": [
+        {
+          "target": "eu/gdpr",
+          "relationship": "authoritatively_interprets",
+          "provisions": [
+            "Article 4(1)"
+          ],
+          "note": "Governs relative identifiability of dynamic IP addresses, server logs, and web scraping datasets."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "judgment_2016",
+          "stage_label": "CJEU Second Chamber Judgment (Case C-582/14)",
+          "date": "2016-10-19",
+          "document_symbol": "ECLI:EU:C:2016:779 (C-582/14)",
+          "celex": "62014CJ0582",
+          "author_name": "Court of Justice of the European Union",
+          "author_email": "cjeu@curia.europa.eu",
+          "source_type": "cjeu_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/62014CJ0582",
+          "summary": "Held that dynamic IP addresses constitute personal data where the online service provider has legal means enabling identification via a third party (ISP), shaping AI telemetry and GDPR identifiability rules.",
+          "commit_subject": "[2016-10-19] Deliver CJEU Judgment in Patrick Breyer (C-582/14)"
+        }
+      ]
+    },
+    {
+      "id": "cjeu-schrems-v-meta",
+      "path": "caselaw/cjeu/schrems-v-meta-c-446-21",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "eu",
+        "at",
+        "ie",
+        "us",
+        "global",
+        "caselaw"
+      ],
+      "title": "CJEU — Maximilian Schrems v Meta Platforms Ireland (Case C-446/21 — GDPR Data Minimisation & Public Sexual-Orientation Data)",
+      "short_title": "CJEU Schrems v Meta (C-446/21 — Minimization)",
+      "type": "judicial_precedent",
+      "celex": "62021CJ0446",
+      "status": "binding_precedent",
+      "in_force_date": "2024-10-04",
+      "cross_references": [
+        {
+          "target": "eu/gdpr",
+          "relationship": "authoritatively_interprets",
+          "provisions": [
+            "Article 5(1)(c)",
+            "Article 9(2)(e)"
+          ],
+          "note": "Bars indefinite retention/aggregation of personal data for targeted AI advertising; public statement does not permit processing unrelated sensitive data."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "judgment_2024",
+          "stage_label": "CJEU Fourth Chamber Judgment (Case C-446/21)",
+          "date": "2024-10-04",
+          "document_symbol": "ECLI:EU:C:2024:834 (C-446/21)",
+          "celex": "62021CJ0446",
+          "author_name": "Court of Justice of the European Union",
+          "author_email": "cjeu@curia.europa.eu",
+          "source_type": "cjeu_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/62021CJ0446",
+          "summary": "Binding Oct 4, 2024 CJEU ruling holding GDPR Art. 5(1)(c) data minimization bars indefinite aggregation of all personal data for personalized advertising/AI profiling, and manifestly publicizing sexual orientation on a panel does not authorize off-platform ad profiling.",
+          "commit_subject": "[2024-10-04] Deliver CJEU Judgment in Schrems v Meta (C-446/21)"
+        }
+      ]
+    },
+    {
+      "id": "cjeu-lindenapotheke",
+      "path": "caselaw/cjeu/lindenapotheke-c-21-23",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "eu",
+        "de",
+        "global",
+        "caselaw"
+      ],
+      "title": "CJEU Grand Chamber — Lindenapotheke (Case C-21/23 — Competitor Standing for GDPR Violations & Inferred Health Data)",
+      "short_title": "CJEU Lindenapotheke (C-21/23 — Health Data & Standing)",
+      "type": "judicial_precedent",
+      "celex": "62023CJ0021",
+      "status": "binding_precedent",
+      "in_force_date": "2024-10-04",
+      "cross_references": [
+        {
+          "target": "eu/gdpr",
+          "relationship": "authoritatively_interprets",
+          "provisions": [
+            "Article 9(1)",
+            "Chapter VIII"
+          ],
+          "note": "Confirms competitors can bring unfair-competition injunctions for GDPR breaches and broadly defines inferred Art. 9 health data."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "grand_chamber_2024",
+          "stage_label": "CJEU Grand Chamber Judgment (Case C-21/23)",
+          "date": "2024-10-04",
+          "document_symbol": "ECLI:EU:C:2024:846 (C-21/23)",
+          "celex": "62023CJ0021",
+          "author_name": "Court of Justice of the European Union (Grand Chamber)",
+          "author_email": "cjeu@curia.europa.eu",
+          "source_type": "cjeu_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/62023CJ0021",
+          "summary": "Binding Oct 4, 2024 Grand Chamber judgment ruling that GDPR Chapter VIII does not preclude national laws allowing business competitors to sue over GDPR breaches as unfair commercial practices, and confirming broad Art. 9 special-category protection for health-related inference data.",
+          "commit_subject": "[2024-10-04] Deliver CJEU Grand Chamber Judgment in Lindenapotheke (C-21/23)"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-us-ai-companions",
+      "path": "caselaw/us/ai-companions-and-safety",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "us",
+        "us-ca",
+        "global",
+        "caselaw"
+      ],
+      "title": "US AI Companion Chatbot Liability: Garcia v. Character Technologies, Inc. (M.D. Fla. 2025–2026) & Youth Safety Litigation",
+      "short_title": "Garcia v. Character.AI (AI Companions Liability)",
+      "type": "judicial_precedent",
+      "status": "trial_ruling_or_settled",
+      "in_force_date": "2025-05-21",
+      "cross_references": [
+        {
+          "target": "national/us/take-it-down-and-companions",
+          "relationship": "catalyzed_regulation",
+          "provisions": [
+            "CA SB 243"
+          ],
+          "note": "Companion safety claims directly shaped California SB 243."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "garcia_character_ai_2025_2026",
+          "stage_label": "Garcia v. Character Technologies (M.D. Fla. May 2025 MTD Order & Jan 2026 Settlement Track)",
+          "date": "2025-05-21",
+          "document_symbol": "Case No. 6:24-cv-01903 (M.D. Fla.)",
+          "author_name": "US District Court, Middle District of Florida",
+          "author_email": "courts@uscourts.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.courtlistener.com/",
+          "summary": "Judge Anne C. Conway declined in May 2025 to extend blanket First Amendment immunity to Character.AI outputs in wrongful-death and product-liability claims arising from teen suicide, permitting negligence, product-liability, and FDUTPA claims to proceed (advancing toward mediated settlement in Jan 2026).",
+          "commit_subject": "[2025-05-21] Record Garcia v. Character Technologies AI Companion Ruling (M.D. Fla.)"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-us-ai-radicalisation",
+      "path": "caselaw/us/ai-radicalisation-and-section-230",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "us",
+        "eu",
+        "global",
+        "caselaw"
+      ],
+      "title": "Algorithmic Radicalisation, Recommender Engines & Section 230: Anderson v. TikTok (3d Cir. 2024), Twitter v. Taamneh, Moody v. NetChoice & MDL 3047",
+      "short_title": "Anderson v. TikTok & Taamneh (AI Radicalisation / s.230)",
+      "type": "judicial_precedent",
+      "status": "binding_precedent",
+      "in_force_date": "2024-08-27",
+      "cross_references": [
+        {
+          "target": "eu/dsa",
+          "relationship": "comparative_framework",
+          "provisions": [
+            "Articles 27, 34, 35"
+          ],
+          "note": "EU DSA independently mandates systemic-risk mitigation for algorithmic amplification."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "anderson_taamneh_netchoice_2024",
+          "stage_label": "Anderson v. TikTok (3d Cir. 2024) & SCOTUS Recommender Trilogy",
+          "date": "2024-08-27",
+          "document_symbol": "116 F.4th 180 (3d Cir. 2024) / 598 U.S. 471",
+          "author_name": "US Court of Appeals (3d Cir.) & US Supreme Court",
+          "author_email": "courts@uscourts.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.courtlistener.com/",
+          "summary": "Landmark Third Circuit ruling holding Section 230(c)(1) does NOT immunize TikTok's algorithmic 'For You Page' curation (reading Moody v. NetChoice as treating curated feeds as platform expression), juxtaposed with SCOTUS Twitter v. Taamneh (ATA limits) and MDL 3047 youth social-media addiction defect claims.",
+          "commit_subject": "[2024-08-27] Consolidate Anderson v. TikTok (3d Cir.) & SCOTUS Recommender Radicalisation Precedents"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-us-ai-cybersecurity",
+      "path": "caselaw/us/ai-cybersecurity-and-scraping",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "us",
+        "global",
+        "caselaw"
+      ],
+      "title": "US Cyber Liability & Scraping Law: SEC v. SolarWinds (S.D.N.Y. 2024), Van Buren v. US (SCOTUS) & hiQ Labs v. LinkedIn",
+      "short_title": "SEC v. SolarWinds, Van Buren & hiQ (Cyber & Scraping)",
+      "type": "judicial_precedent",
+      "status": "binding_precedent",
+      "in_force_date": "2024-07-18",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "solarwinds_vanburen_hiq_2024",
+          "stage_label": "SEC v. SolarWinds (S.D.N.Y. July 2024), Van Buren & hiQ Labs",
+          "date": "2024-07-18",
+          "document_symbol": "1:23-cv-09518 (S.D.N.Y.) / 593 U.S. 374",
+          "author_name": "S.D.N.Y. / US Supreme Court / 9th Cir.",
+          "author_email": "courts@uscourts.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.courtlistener.com/",
+          "summary": "Judge Paul A. Engelmayer dismissed the SEC's Exchange Act internal-accounting-controls cyber theory in SolarWinds while sustaining Security Statement fraud claims; paired with Van Buren CFAA 'gates-up/gates-down' rule and hiQ Labs public-web scraping limits.",
+          "commit_subject": "[2024-07-18] Consolidate SEC v. SolarWinds, Van Buren & hiQ Cybersecurity/Scraping Rulings"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-global-ai-datacenters",
+      "path": "caselaw/global/ai-datacenter-energy-water-litigation",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "us",
+        "ie",
+        "nl",
+        "de",
+        "eu",
+        "global",
+        "caselaw"
+      ],
+      "title": "Global AI Data Center Litigation & Regulatory Orders: FERC Susquehanna/AWS, xAI Memphis Clean Air Act, VA Gateway, Ireland EirGrid & NL Zeewolde",
+      "short_title": "AI Data Center Grid & Env Disputes (FERC, xAI, EirGrid)",
+      "type": "judicial_precedent",
+      "status": "trial_ruling_or_settled",
+      "in_force_date": "2024-11-01",
+      "cross_references": [
+        {
+          "target": "eu/datacenter/eed-2023",
+          "relationship": "contrasts_with",
+          "provisions": [
+            "Article 12"
+          ],
+          "note": "Parallels US/EU grid, water, and clean-air enforcement actions on hyperscale AI clusters."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "ferc_xai_grid_2024_2026",
+          "stage_label": "FERC Susquehanna Order (Nov 2024) & Memphis xAI / EU Data Center Disputes",
+          "date": "2024-11-01",
+          "document_symbol": "FERC ER24-2172-000 & W.D. Tenn. / CAA (2025)",
+          "author_name": "FERC / Federal Courts / EU Regulators",
+          "author_email": "dockets@ferc.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.ferc.gov/",
+          "summary": "Covers FERC's 2-1 rejection of the Talen/Susquehanna/AWS co-located nuclear ISA (Nov 1, 2024), Clean Air Act challenges over Memphis xAI Colossus gas turbines (2025), Northern Virginia Digital Gateway zoning litigation, and Dublin EirGrid / Dutch Zeewolde hyperscale restrictions.",
+          "commit_subject": "[2024-11-01] Consolidate Global AI Data Center Grid, Nuclear & Clean Air Act Litigation"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-eu-ai-privacy-enforcement",
+      "path": "caselaw/eu/ai-data-privacy-enforcement-2024-2026",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "eu",
+        "it",
+        "nl",
+        "ie",
+        "fr",
+        "de",
+        "global",
+        "caselaw"
+      ],
+      "title": "European AI Data Privacy Enforcement (2024–2026): Garante v. OpenAI (€15M), Dutch AP v. Clearview AI (€30.5M), EDPB Opinion 28/2024 & Meta AI Training",
+      "short_title": "EU AI Privacy Enforcement (Garante, Clearview, EDPB 28/2024)",
+      "type": "regulatory_enforcement",
+      "status": "binding_precedent",
+      "in_force_date": "2024-12-20",
+      "cross_references": [
+        {
+          "target": "eu/gdpr",
+          "relationship": "enforces",
+          "provisions": [
+            "Article 5",
+            "Article 6",
+            "Article 9",
+            "Article 12"
+          ],
+          "note": "Governs web scraping lawful basis, model anonymity, and underage AI safeguards across the EEA."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "garante_ap_edpb_2024_2026",
+          "stage_label": "Garante OpenAI (€15M), Dutch AP Clearview (€30.5M) & EDPB Opinion 28/2024",
+          "date": "2024-12-20",
+          "document_symbol": "EDPB Opinion 28/2024 & Garante / AP Orders",
+          "author_name": "EDPB / Italian Garante / Dutch AP / Irish DPC",
+          "author_email": "edpb@edpb.europa.eu",
+          "source_type": "global_dossier",
+          "source_url": "https://www.edpb.europa.eu/",
+          "summary": "Key European DPA enforcement & guidance: Dutch AP €30.5M Clearview AI biometric scraping fine (Sept 2024), Italian Garante €15M OpenAI ChatGPT sanction (Dec 2024), EDPB Opinion 28/2024 on AI model anonymity & unlawful-data taint, and EU-wide Meta AI training opt-out interventions.",
+          "commit_subject": "[2024-12-20] Consolidate Garante OpenAI, Dutch AP Clearview & EDPB Opinion 28/2024 Enforcement"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-uk-getty-v-stability",
+      "path": "caselaw/uk/getty-v-stability-ai-2025",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "gb",
+        "global",
+        "caselaw"
+      ],
+      "title": "UK High Court — Getty Images (US) Inc. v. Stability AI Ltd ([2025] EWHC 2863 (Ch) — Model Weights Copyright & Watermark Trademarks)",
+      "short_title": "Getty Images v. Stability AI ([2025] EWHC 2863 (Ch))",
+      "type": "judicial_precedent",
+      "status": "trial_ruling_or_settled",
+      "in_force_date": "2025-11-04",
+      "cross_references": [
+        {
+          "target": "caselaw/de/gema-v-openai-2025",
+          "relationship": "contrasts_with",
+          "provisions": [
+            "Model Weights vs Memorization"
+          ],
+          "note": "UK High Court rejected secondary infringement on weights lacking stored copies, whereas Munich I held lyric memorization infringed."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "ewhc_2863_ch_2025",
+          "stage_label": "UK High Court (Chancery Division) Judgment [2025] EWHC 2863 (Ch)",
+          "date": "2025-11-04",
+          "document_symbol": "[2025] EWHC 2863 (Ch)",
+          "author_name": "High Court of Justice of England and Wales (Mrs Justice Joanna Smith)",
+          "author_email": "judiciary@judiciary.uk",
+          "source_type": "global_dossier",
+          "source_url": "https://www.judiciary.uk/",
+          "summary": "First substantive UK High Court GenAI judgment: dismissed secondary copyright infringement under CDPA ss. 22-23 holding trained Stable Diffusion weights do not store copies of works, while finding limited trademark infringement for older watermark-bearing outputs.",
+          "commit_subject": "[2025-11-04] Record UK High Court Judgment in Getty Images v. Stability AI ([2025] EWHC 2863)"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-de-gema-v-openai",
+      "path": "caselaw/de/gema-v-openai-2025",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "de",
+        "eu",
+        "global",
+        "caselaw"
+      ],
+      "title": "Regional Court of Munich I — GEMA v. OpenAI (Case No. 42 O 14139/24 — AI Memorization of Song Lyrics & TDM Limits)",
+      "short_title": "GEMA v. OpenAI (LG München I — Lyric Memorization)",
+      "type": "judicial_precedent",
+      "status": "trial_ruling_or_settled",
+      "in_force_date": "2025-11-11",
+      "cross_references": [
+        {
+          "target": "caselaw/uk/getty-v-stability-ai-2025",
+          "relationship": "contrasts_with",
+          "provisions": [
+            "UrhG § 44b / EU DSM Art. 4"
+          ],
+          "note": "Sharp EU vs UK divergence on AI model memorization."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "lg_muenchen_42_o_14139_24_2025",
+          "stage_label": "LG München I Judgment (Case No. 42 O 14139/24, Nov 11, 2025)",
+          "date": "2025-11-11",
+          "document_symbol": "LG München I, 42 O 14139/24 (appealed)",
+          "author_name": "Landgericht München I",
+          "author_email": "poststelle@lg-m1.bayern.de",
+          "source_type": "global_dossier",
+          "source_url": "https://www.justiz.bayern.de/",
+          "summary": "Munich Regional Court I ruled on Nov 11, 2025 (subject to appeal) that memorizing protected German song lyrics in LLM parameters and reproducing them on simple prompts infringes copyright and falls outside German UrhG § 44b / EU DSM Art. 4 TDM exceptions.",
+          "commit_subject": "[2025-11-11] Record Munich Regional Court Judgment in GEMA v. OpenAI (42 O 14139/24)"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-us-nyt-v-openai",
+      "path": "caselaw/us/nyt-v-openai-2025",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "us",
+        "us-ny",
+        "global",
+        "caselaw"
+      ],
+      "title": "S.D.N.Y. — The New York Times Company v. Microsoft Corp. & OpenAI (2025 Motion to Dismiss Decision — Core Copyright Claims Proceed)",
+      "short_title": "NYT v. OpenAI & Microsoft (S.D.N.Y. 2025 MTD)",
+      "type": "judicial_precedent",
+      "status": "pending_litigation",
+      "in_force_date": "2025-04-04",
+      "cross_references": [
+        {
+          "target": "caselaw/us/ai-copyright-and-liability",
+          "relationship": "complements",
+          "provisions": [
+            "17 U.S.C. § 107 / § 1202(b)"
+          ],
+          "note": "Key ongoing fair-use, memorization, and RAG retrieval test case alongside Bartz and Kadrey."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "sdny_mtd_2025",
+          "stage_label": "S.D.N.Y. Judge Sidney H. Stein Motion-to-Dismiss Ruling (Mar–Apr 2025)",
+          "date": "2025-04-04",
+          "document_symbol": "1:23-cv-11195 (S.D.N.Y.)",
+          "author_name": "US District Court, Southern District of New York",
+          "author_email": "courts@uscourts.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.courtlistener.com/",
+          "summary": "Judge Sidney H. Stein sustained core direct and contributory copyright claims (including training memorization and RAG Browse outputs) and rejected statute-of-limitations bars on GPT-2/3 while trimming OpenAI DMCA § 1202(b) and unfair-competition counts; litigation remains active.",
+          "commit_subject": "[2025-04-04] Record S.D.N.Y. Motion-to-Dismiss Opinion in NYT v. OpenAI & Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-us-lokken-v-unitedhealth",
+      "path": "caselaw/us/lokken-v-unitedhealth-ai-2025",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "us",
+        "global",
+        "caselaw"
+      ],
+      "title": "D. Minn. — Estate of Gene B. Lokken v. UnitedHealth Group (Case No. 0:23-cv-03514 — Healthcare AI Denial Algorithm Accountability)",
+      "short_title": "Lokken v. UnitedHealth Group (nH Predict AI Denials)",
+      "type": "judicial_precedent",
+      "status": "pending_litigation",
+      "in_force_date": "2025-02-13",
+      "cross_references": [
+        {
+          "target": "eu/ai-act",
+          "relationship": "comparative_framework",
+          "provisions": [
+            "Annex III 5(c) & Art. 14"
+          ],
+          "note": "Parallels EU high-risk AI classification for health-insurance automated risk/benefit decisions."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "d_minn_mtd_2025",
+          "stage_label": "D. Minn. Order Denying in Part Motion to Dismiss (Feb 13, 2025)",
+          "date": "2025-02-13",
+          "document_symbol": "0:23-cv-03514-JRT-SGE (D. Minn.)",
+          "author_name": "US District Court, District of Minnesota (Chief Judge John R. Tunheim)",
+          "author_email": "courts@uscourts.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.courtlistener.com/",
+          "summary": "Permitted breach-of-contract and implied-covenant claims to proceed alleging UnitedHealth overrode physician judgment with the flawed nH Predict AI model to cut off Medicare Advantage post-acute care coverage.",
+          "commit_subject": "[2025-02-13] Record D. Minn. Ruling in Lokken v. UnitedHealth (nH Predict AI Denials)"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-global-ai-hallucinations",
+      "path": "caselaw/global/ai-hallucination-and-chatbot-liability",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "ca",
+        "us",
+        "gb",
+        "global",
+        "caselaw"
+      ],
+      "title": "Global AI Hallucination Liability: Moffatt v. Air Canada (2024 BCCRT 149), Walters v. OpenAI (2025), Mata v. Avianca & Park v. Kim",
+      "short_title": "AI Hallucination Liability (Moffatt, Walters, Mata)",
+      "type": "judicial_precedent",
+      "status": "binding_precedent",
+      "in_force_date": "2025-05-19",
+      "cross_references": [
+        {
+          "target": "eu/product-liability",
+          "relationship": "complements",
+          "provisions": [
+            "Art. 4 & 7"
+          ],
+          "note": "Intersects with software defect liability and ABA Formal Opinion 512 verification duties."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "moffatt_walters_mata_2024_2025",
+          "stage_label": "Consolidated AI Hallucination & Chatbot Rulings (2023–2025)",
+          "date": "2025-05-19",
+          "document_symbol": "2024 BCCRT 149 / Ga. Super. Ct. 23-A-04860-2 / S.D.N.Y.",
+          "author_name": "BC CRT / Georgia Superior Court / US Federal Courts",
+          "author_email": "courts@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://decisions.civilresolutionbc.ca/",
+          "summary": "Defines deployer vs. frontier-developer vs. counsel liability for LLM hallucinations: Air Canada bound by its bereavement-fare chatbot (Moffatt); OpenAI won summary judgment on defamation due to explicit warning disclaimers (Walters); lawyers sanctioned for unverified hallucinated citations (Mata; Park v. Kim).",
+          "commit_subject": "[2025-05-19] Consolidate Moffatt v. Air Canada, Walters v. OpenAI & Mata AI Hallucination Rulings"
+        }
+      ]
+    },
+    {
+      "id": "national-us-take-it-down-companions",
+      "path": "national/us/take-it-down-and-companions",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "us",
+        "us-ca"
+      ],
+      "title": "US TAKE IT DOWN Act (Pub. L. 119-12), California SB 243 (Companion Chatbots) & Tennessee ELVIS Act",
+      "short_title": "US TAKE IT DOWN Act & CA SB 243 (Deepfakes/Companions)",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2025-05-19",
+      "cross_references": [
+        {
+          "target": "caselaw/us/ai-companions-and-safety",
+          "relationship": "addresses",
+          "provisions": [
+            "CA SB 243"
+          ],
+          "note": "Statutorily mandates crisis intervention & AI disclosures highlighted in Garcia v. Character.AI."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "take_it_down_sb243_2025_2026",
+          "stage_label": "Pub. L. 119-12 (May 2025) & CA SB 243 (Signed Oct 2025, Eff. Jan 2026)",
+          "date": "2025-10-13",
+          "document_symbol": "Pub. L. 119-12 / Cal. SB 243 / Tenn. ELVIS Act",
+          "author_name": "US Congress & California Legislature",
+          "author_email": "legislation@congress.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.congress.gov/bill/119th-congress/senate-bill/146",
+          "summary": "Enacted federal AI deepfake NCII criminalization and 48-hour takedown mandate (Pub. L. 119-12), California SB 243 companion-chatbot suicide-crisis & minor safeguard law (effective Jan 1, 2026), and Tennessee ELVIS Act voice-cloning protections.",
+          "commit_subject": "[2025-10-13] Enact US TAKE IT DOWN Act (Pub. L. 119-12) & California SB 243 Companion Chatbot Law"
+        }
+      ]
+    },
+    {
+      "id": "national-us-bis-ai-export-controls",
+      "path": "national/us/bis-ai-export-controls",
+      "jurisdiction": "national",
+      "domain": "cyber",
+      "country_codes": [
+        "us",
+        "global"
+      ],
+      "title": "US BIS Export Administration Regulations (15 CFR 734–774 AI Chip Controls) & CISA/NSA AI Security Guidelines",
+      "short_title": "US BIS AI Compute Export Controls & CISA AI Security",
+      "type": "national_regulation",
+      "status": "in_force",
+      "in_force_date": "2025-05-13",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "bis_ear_cisa_ai_2025_2026",
+          "stage_label": "BIS ECCN 3A090/4A090 Compute Controls & CISA Secure AI Guidance (2025–2026)",
+          "date": "2025-05-13",
+          "document_symbol": "15 CFR Parts 734-774 / CISA-NSA CSI",
+          "author_name": "US Dept. of Commerce (BIS) & CISA/NSA",
+          "author_email": "bis@doc.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.bis.gov/",
+          "summary": "Tracks US export controls on frontier AI accelerators (3A090/4A090, HBM, cloud KYC/diversion rules after May 2025 AI Diffusion Rule rescission) and CISA/NSA AI infrastructure cybersecurity guidance.",
+          "commit_subject": "[2025-05-13] Consolidate US BIS AI Compute Export Controls & CISA/NSA AI Security Rules"
+        }
+      ]
+    },
+    {
+      "id": "national-global-datacenter-laws",
+      "path": "national/datacenter/global-dc-laws",
+      "jurisdiction": "national",
+      "domain": "datacenter",
+      "country_codes": [
+        "de",
+        "sg",
+        "us",
+        "ie",
+        "nl",
+        "eu",
+        "global"
+      ],
+      "title": "Global Data Center Laws & Grid/Energy Mandates: Germany EnEfG (PUE/Waste Heat), Singapore Green DC Roadmap, Ireland CRU & US State Rules",
+      "short_title": "Global Data Center Laws (DE EnEfG, SG IMDA, IE CRU)",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2024-07-01",
+      "cross_references": [
+        {
+          "target": "eu/datacenter/eed-2023",
+          "relationship": "stricter_national_implementation",
+          "provisions": [
+            "EnEfG §§ 11-12"
+          ],
+          "note": "Germany EnEfG adds binding PUE caps and waste-heat reuse percentages beyond EU EED reporting."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "enefg_sg_dc_2024_2026",
+          "stage_label": "Germany EnEfG (PUE/ERF Mandates), Singapore Green DC & Grid Allocation Rules",
+          "date": "2024-07-01",
+          "document_symbol": "DE EnEfG (BGBl. 2023 I Nr. 309) / SG Green DC 2024",
+          "author_name": "BMWE (Germany) / IMDA (Singapore) / CRU (Ireland)",
+          "author_email": "datacenter@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://www.gesetze-im-internet.de/enefg/",
+          "summary": "Covers Germany's Energy Efficiency Act (EnEfG >= 300 kW: PUE <= 1.2 for new DCs from July 2026, PUE <= 1.5/1.3 for existing DCs, 10-20% waste heat, 100% renewables by 2027), Singapore IMDA Green DC PUE <= 1.3 roadmap, Ireland CRU Large Energy User connection duties, and US state water/power rules.",
+          "commit_subject": "[2024-07-01] Consolidate Global Data Center Laws (Germany EnEfG, Singapore IMDA, Ireland CRU)"
+        }
+      ]
+    },
+    {
+      "id": "national-tr-kvkk-ai",
+      "path": "national/tr/kvkk-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "tr"
+      ],
+      "title": "Turkey: Personal Data Protection Law No. 6698 (KVKK, as amended by Law No. 7499/2024) & AI Guidelines",
+      "short_title": "Turkey KVKK (Law 6698 / 2024 SCC Reform) & AI",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2024-06-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "kvkk_2024_amendment",
+          "stage_label": "Law No. 7499 Amendment Effective (June 1, 2024) & KVKK AI Guidance",
+          "date": "2024-06-01",
+          "document_symbol": "Law No. 6698 (amended by Law No. 7499)",
+          "author_name": "Turkish Grand National Assembly & KVKK Authority",
+          "author_email": "kvkk@kvkk.gov.tr",
+          "source_type": "global_dossier",
+          "source_url": "https://www.kvkk.gov.tr/",
+          "summary": "GDPR-aligned 2024 overhaul of cross-border data transfers (adequacy, Standard Contractual Clauses notified within 5 business days, BCRs), expanded special-category processing bases, and KVKK Generative AI / Automated Decision-Making guidance.",
+          "commit_subject": "[2024-06-01] Consolidate Turkey KVKK (Law 6698 / 7499) & AI Governance Framework"
+        }
+      ]
+    },
+    {
+      "id": "national-hk-pdpo-ai",
+      "path": "national/hk/pdpo-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "hk"
+      ],
+      "title": "Hong Kong: Personal Data (Privacy) Ordinance (Cap. 486) & PCPD AI Model Personal Data Protection Framework (2024–2025)",
+      "short_title": "Hong Kong PDPO (Cap. 486) & PCPD AI Framework",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2024-06-11",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "pcpd_ai_framework_2024_2025",
+          "stage_label": "PDPO Cap. 486 & PCPD 2024 Model AI Framework + 2025 GenAI Checklist",
+          "date": "2024-06-11",
+          "document_symbol": "Cap. 486 / PCPD AI Framework (June 2024)",
+          "author_name": "Office of the Privacy Commissioner for Personal Data (Hong Kong)",
+          "author_email": "pcpd@pcpd.org.hk",
+          "source_type": "global_dossier",
+          "source_url": "https://www.pcpd.org.hk/",
+          "summary": "Establishes six binding Data Protection Principles under PDPO Cap. 486 alongside PCPD's four-area AI governance framework (AI strategy, risk/human oversight, data minimization/customization, and stakeholder communication) and 2025 GenAI employee checklist.",
+          "commit_subject": "[2024-06-11] Consolidate Hong Kong PDPO Cap. 486 & PCPD AI Framework"
+        }
+      ]
+    },
+    {
+      "id": "national-lk-pdpa-2022",
+      "path": "national/lk/pdpa-2022",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "lk"
+      ],
+      "title": "Sri Lanka: Personal Data Protection Act No. 9 of 2022 (and 2025 Amendment)",
+      "short_title": "Sri Lanka PDPA (Act No. 9 of 2022 / 2025 Amend.)",
+      "type": "national_statute",
+      "status": "in_force_phased_application",
+      "in_force_date": "2025-03-18",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "pdpa_act_9_2022_2025",
+          "stage_label": "Sri Lanka PDPA No. 9 of 2022 & 2025 Cross-Border / Operationalization Amendments",
+          "date": "2025-03-18",
+          "document_symbol": "Act No. 9 of 2022 (LK PDPA)",
+          "author_name": "Parliament of Sri Lanka & Data Protection Authority",
+          "author_email": "dpa@gov.lk",
+          "source_type": "global_dossier",
+          "source_url": "https://www.parliament.lk/",
+          "summary": "South Asia's first comprehensive data protection statute: establishes lawful processing obligations, Section 18 right to request human review of solely automated decisions/profiling, DPO requirements, breach reporting, and cross-border adequacy/contractual safeguards updated in 2025.",
+          "commit_subject": "[2025-03-18] Consolidate Sri Lanka Personal Data Protection Act No. 9 of 2022 (2025 Amend.)"
+        }
+      ]
+    },
+    {
+      "id": "national-europe-extra-ai",
+      "path": "national/europe-extra/ai-and-deepfake-laws",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "dk",
+        "be",
+        "cz",
+        "gr",
+        "pt",
+        "lu",
+        "rs",
+        "ge",
+        "md"
+      ],
+      "title": "Additional European AI & Data Statutes: Denmark Deepfake/AI Act Bill, Belgium, Czechia, Greece, Portugal, Luxembourg, Serbia, Georgia & Moldova",
+      "short_title": "Europe Extra AI & Data (DK, BE, CZ, GR, PT, LU, RS, GE, MD)",
+      "type": "national_statute",
+      "status": "in_force_phased_application",
+      "in_force_date": "2025-07-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "europe_extra_2025_2026",
+          "stage_label": "Consolidated Additional EU Member & Non-EU European AI/Data Laws",
+          "date": "2025-07-01",
+          "document_symbol": "DK Act 500/2025 / BE / CZ / GR / PT / LU / RS / GE / MD",
+          "author_name": "European National Legislatures",
+          "author_email": "europe@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://digital-strategy.ec.europa.eu/",
+          "summary": "Captures Denmark's AI Act implementation (Act 500/2025) & pioneering personal voice/likeness deepfake copyright protections, AI Act competent authority designations in BE/CZ/GR/PT/LU, Serbia's PDPL & Ethical AI Guidelines, Georgia's modernized 2023/2024 Data Protection Law, and Moldova's EU-aligned privacy framework.",
+          "commit_subject": "[2025-07-01] Consolidate Extra European AI, Deepfake & Privacy Statutes (DK–MD)"
+        }
+      ]
+    },
+    {
+      "id": "national-mena-extra-data-ai",
+      "path": "national/mena-extra/bh-jo-kw-tn",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "bh",
+        "jo",
+        "kw",
+        "tn"
+      ],
+      "title": "MENA Additional Privacy & AI Governance: Bahrain (PDPL 30/2018), Jordan (Law 24/2023), Kuwait (CITRA DPPR) & Tunisia",
+      "short_title": "MENA Extra Data & AI (BH, JO, KW, TN)",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2024-03-17",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "mena_extra_2024_2026",
+          "stage_label": "Bahrain PDPL, Jordan Law 24/2023, Kuwait CITRA DPPR & Tunisia Frameworks",
+          "date": "2024-03-17",
+          "document_symbol": "BH 30/2018 / JO 24/2023 / KW CITRA / TN 2004-63",
+          "author_name": "Bahrain PDPA / Jordan PDP Council / Kuwait CITRA / Tunisia INPDP",
+          "author_email": "mena@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://www.pdp.gov.bh/",
+          "summary": "Extends Middle East & North Africa coverage to Bahrain PDPL Law 30/2018 (explicit automated decision rights), Jordan's Personal Data Protection Law No. 24 of 2023 (in force March 17, 2024), Kuwait CITRA Data Privacy Protection Regulation (mandatory local/encryption/AI-cloud rules), and Tunisia's INPDP data regime.",
+          "commit_subject": "[2024-03-17] Consolidate Bahrain, Jordan, Kuwait & Tunisia Privacy/AI Statutes"
+        }
+      ]
+    },
+    {
+      "id": "national-africa-extra-data-ai",
+      "path": "national/africa-extra/et-ug-tz-sn-bw",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "et",
+        "ug",
+        "tz",
+        "sn",
+        "bw"
+      ],
+      "title": "Sub-Saharan Africa Additional Data & AI Laws: Ethiopia (Proc. 1321/2024), Uganda (2019), Tanzania (2022), Senegal (CDP) & Botswana (2024)",
+      "short_title": "Africa Extra Data & AI (ET, UG, TZ, SN, BW)",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2024-07-24",
+      "cross_references": [
+        {
+          "target": "intl/african-union/malabo-and-ai",
+          "relationship": "implements_regionally",
+          "provisions": [
+            "Malabo Art. 8-14"
+          ],
+          "note": "Implements African Union data-protection and digital sovereignty principles."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "africa_extra_2024_2026",
+          "stage_label": "Ethiopia Proc. 1321/2024, Botswana DPA 2024, Tanzania, Uganda & Senegal",
+          "date": "2024-07-24",
+          "document_symbol": "ET Proc. 1321/2024 / BW DPA 2024 / TZ / UG / SN",
+          "author_name": "National Parliaments & Data Protection Commissions",
+          "author_email": "africa@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://www.ethiopian-law.com/",
+          "summary": "Covers Ethiopia Personal Data Protection Proclamation No. 1321/2024 (rights on automated profiling, data sovereignty, ECA oversight), Botswana Data Protection Act 2024, Tanzania PDPA 2022 (PDPC enforcement), Uganda Data Protection and Privacy Act 2019, and Senegal Law 2008-12.",
+          "commit_subject": "[2024-07-24] Consolidate Ethiopia, Botswana, Tanzania, Uganda & Senegal Data/AI Laws"
+        }
+      ]
+    },
+    {
+      "id": "national-latam-extra-data-ai",
+      "path": "national/latam-extra/uy-ec-pa-do-py",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "uy",
+        "ec",
+        "pa",
+        "do",
+        "py"
+      ],
+      "title": "Latin America Additional Data & AI Frameworks: Uruguay (Law 18.331 & AGESIC AI Strategy), Ecuador (LOPDP), Panama (Law 81), Dominican Republic & Paraguay",
+      "short_title": "LATAM Extra Data & AI (UY, EC, PA, DO, PY)",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2024-05-26",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "latam_extra_2024_2026",
+          "stage_label": "Uruguay 18.331/AGESIC AI, Ecuador LOPDP, Panama Law 81, DR & Paraguay",
+          "date": "2024-05-26",
+          "document_symbol": "UY 18.331 / EC LOPDP / PA 81/2019 / DO / PY",
+          "author_name": "Uruguay URCDP-AGESIC / Ecuador SPDP / Panama ANTAI",
+          "author_email": "latam@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/",
+          "summary": "Extends Latin American coverage to EU-adequate Uruguay (Law 18.331 + 2024-2030 AGESIC AI Strategy), Ecuador's LOPDP (sanctions up to 1% turnover active), Panama Law 81/2019, Dominican Republic Law 172-13 & National AI Strategy, and Paraguay credit/data/AI rules.",
+          "commit_subject": "[2024-05-26] Consolidate Uruguay, Ecuador, Panama, Dominican Republic & Paraguay Data/AI Laws"
         }
       ]
     }

@@ -223,8 +223,10 @@ def generate_fast_import_stream(
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     concordance_path = catalog_path.parent / "concordance.json"
     applicability_path = catalog_path.parent / "applicability.json"
+    fact_checks_path = catalog_path.parent / "fact_checks.json"
     concordance = json.loads(concordance_path.read_text(encoding="utf-8")) if concordance_path.exists() else {}
     applicability = json.loads(applicability_path.read_text(encoding="utf-8")) if applicability_path.exists() else {}
+    fact_checks = json.loads(fact_checks_path.read_text(encoding="utf-8")) if fact_checks_path.exists() else {"fact_checks": []}
 
     raw_events: list[dict[str, Any]] = []
     for inst in catalog.get("instruments", []):
@@ -395,8 +397,8 @@ def generate_fast_import_stream(
 
     index_commit_mark = mark_id
     index_msg = (
-        b"[corpus-index-v2] Build provenance.json, concordance.json, applicability.json, "
-        b"bm25-index.json, graph.json, search-index.json & SQLite FTS5\n"
+        b"[corpus-index-v5] Build provenance.json, concordance.json, applicability.json, "
+        b"fact-checks.json, bm25-index.json, graph.json, search-index.json & SQLite FTS5\n"
     )
     stream_parts.append(b"commit refs/heads/corpus\n")
     stream_parts.append(f"mark :{index_commit_mark}\n".encode("utf-8"))
@@ -415,6 +417,7 @@ def generate_fast_import_stream(
         ("catalog.json", catalog),
         ("concordance.json", concordance),
         ("applicability.json", applicability),
+        ("fact-checks.json", fact_checks),
         ("provenance.json", provenance_manifest),
         ("graph.json", graph_data),
         ("search-index.json", search_index_data),

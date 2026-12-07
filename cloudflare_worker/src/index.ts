@@ -35,7 +35,7 @@ const READ_ONLY = {
 const TOOLS_SPEC = [
   {
     name: "list_instruments",
-    description: "List all 80 tracked planetary AI, privacy/data-protection, cyber, full IHL (Geneva I-IV, AP I-II, CCW, TPNW, Rome Statute), global national (all 60 SovDash jurisdictions), ISO/IEC 42001, and 15 CJEU/ECHR/ICJ/US case law instruments with SHA-256 provenance.",
+    description: "List all 110 tracked planetary AI, data-center/energy, privacy/data-protection, cyber, full IHL (Geneva I-IV, AP I-II, CCW, TPNW, Rome Statute), global national (90+ jurisdictions), ISO/IEC 42001, and 30 landmark court judgments/litigation dossiers with SHA-256 provenance.",
     annotations: READ_ONLY,
     inputSchema: {
       type: "object",
@@ -105,7 +105,7 @@ const TOOLS_SPEC = [
   },
   {
     name: "search_corpus",
-    description: "BM25 legal search with UK<->US spelling normalization and planetary legal acronym expansion across all 80 statutes, privacy laws, disarmament treaties (CCW, TPNW, Rome Statute, Geneva), and 15 landmark court cases.",
+    description: "BM25 legal search with UK<->US spelling normalization and planetary legal acronym expansion across all 110 statutes, data-center laws, privacy laws, disarmament treaties (CCW, TPNW, Rome Statute, Geneva), and 30 landmark court cases.",
     annotations: READ_ONLY,
     inputSchema: {
       type: "object",
@@ -167,6 +167,33 @@ const TOOLS_SPEC = [
       type: "object",
       properties: {
         instrument_path: { type: "string" }
+      }
+    }
+  },
+  {
+    name: "fact_check_legal_claim",
+    description: "Deterministic primary-source legal fact-checker combining ABA Formal Opinion 512 citation/quote auditing with the 20-entry verified legal fact-check ledger (fact-checks.json) to catch outdated bitemporal claims (EO 14110, Digital Omnibus 2026/1744, Canada Bill C-27, Brazil PL 2338) and AI litigation myths.",
+    annotations: READ_ONLY,
+    inputSchema: {
+      type: "object",
+      required: ["claim"],
+      properties: {
+        claim: { type: "string", description: "Legal claim, myth, or statement to fact-check against primary law and verified precedents" },
+        as_of_date: { type: "string", description: "Optional YYYY-MM-DD bitemporal date (defaults to today UTC)" }
+      }
+    }
+  },
+  {
+    name: "analyze_ai_case",
+    description: "Structured AI litigation & precedent analyzer for ongoing or new legal disputes (AI companions, algorithmic radicalisation/s.230, AI cybersecurity, AI data centers/grid/water, AI privacy/scraping, AI copyright, AI hallucination liability, AI healthcare/hiring, and autonomous weapons/IHL). Returns controlling vs. persuasive/pending cases with live primary excerpts, governing statutes, penalties, and relevant fact checks.",
+    annotations: READ_ONLY,
+    inputSchema: {
+      type: "object",
+      required: ["issue_or_scenario"],
+      properties: {
+        issue_or_scenario: { type: "string", description: "Fact pattern, legal dispute, or ongoing AI case scenario to analyze" },
+        topic: { type: "string", description: "Optional domain playbook: ai_companions, ai_radicalisation, ai_cybersecurity, ai_data_centers, ai_privacy_scraping, ai_copyright, ai_hallucination_liability, ai_healthcare_employment, ai_weapons_ihl" },
+        jurisdiction: { type: "string", description: "Optional country or region filter (e.g., us, eu, gb, de, ca, global)" }
       }
     }
   }
@@ -262,7 +289,52 @@ const LEGAL_SYNONYMS: Record<string, string[]> = {
   aida: ["canada", "c27", "prorogued", "died", "quebec"],
   malabo: ["african", "union", "cyber", "data", "protection", "continental"],
   oecd: ["principles", "2024", "unesco", "hiroshima", "asean"],
-  asean: ["southeast", "asia", "generative", "guide", "governance"]
+  asean: ["southeast", "asia", "generative", "guide", "governance"],
+  garcia: ["character", "companion", "chatbot", "suicide", "first", "amendment"],
+  character: ["garcia", "companion", "chatbot", "minor", "liability"],
+  companion: ["garcia", "character", "chatbot", "sb243", "suicide", "disclosure"],
+  companions: ["garcia", "character", "chatbot", "sb243", "minor"],
+  radicalisation: ["tiktok", "anderson", "taamneh", "section", "230", "dsa", "recommender"],
+  radicalization: ["tiktok", "anderson", "taamneh", "section", "230", "dsa", "recommender"],
+  tiktok: ["anderson", "section", "230", "recommender", "feed"],
+  anderson: ["tiktok", "section", "230", "algorithmic", "curation"],
+  taamneh: ["twitter", "gonzalez", "terrorism", "aiding", "abetting"],
+  netchoice: ["moody", "editorial", "first", "amendment", "curation"],
+  solarwinds: ["sec", "accounting", "controls", "security", "statement", "cyber"],
+  vanburen: ["cfaa", "authorized", "access", "gates"],
+  hiq: ["linkedin", "scraping", "cfaa", "public"],
+  ferc: ["susquehanna", "talen", "nuclear", "aws", "colocation", "grid"],
+  susquehanna: ["ferc", "talen", "nuclear", "aws", "datacenter"],
+  enefg: ["germany", "pue", "waste", "heat", "erf", "datacenter"],
+  eed: ["2023", "1791", "article", "12", "datacenter", "500"],
+  datacenter: ["eed", "1364", "enefg", "ferc", "pue", "xai", "memphis", "grid", "water"],
+  datacenters: ["eed", "1364", "enefg", "ferc", "pue", "xai", "memphis", "grid"],
+  xai: ["colossus", "memphis", "clean", "air", "turbine", "datacenter"],
+  memphis: ["xai", "colossus", "clean", "air", "turbine"],
+  garante: ["openai", "italy", "15", "chatgpt", "gdpr"],
+  edpb: ["opinion", "28", "2024", "anonymity", "scraping", "ai"],
+  getty: ["stability", "ewhc", "2863", "weights", "watermark", "trademark"],
+  stability: ["getty", "ewhc", "2863", "weights", "diffusion"],
+  gema: ["openai", "munich", "lyrics", "memorization", "tdm", "urhg"],
+  nyt: ["new", "york", "times", "openai", "microsoft", "memorization", "copyright"],
+  lokken: ["unitedhealth", "nh", "predict", "medicare", "denial", "healthcare"],
+  unitedhealth: ["lokken", "nh", "predict", "medicare", "denial"],
+  moffatt: ["air", "canada", "chatbot", "hallucination", "misrepresentation"],
+  walters: ["openai", "defamation", "hallucination", "disclaimer"],
+  mata: ["avianca", "sanctions", "hallucination", "park", "kim"],
+  sb243: ["california", "companion", "chatbot", "suicide", "disclosure"],
+  elvis: ["tennessee", "voice", "cloning", "deepfake"],
+  bis: ["export", "controls", "ear", "3a090", "4a090", "chips"],
+  dma: ["digital", "markets", "act", "gatekeeper", "2022", "1925"],
+  dga: ["data", "governance", "act", "intermediation", "2022", "868"],
+  cer: ["critical", "entities", "resilience", "2022", "2557", "physical"],
+  kvkk: ["turkey", "6698", "7499", "scc", "transfer"],
+  pdpo: ["hong", "kong", "pcpd", "486", "dpp"],
+  pcpd: ["hong", "kong", "pdpo", "ai", "framework"],
+  lindenapotheke: ["competitor", "standing", "health", "data", "article", "9"],
+  breyer: ["dynamic", "ip", "address", "personal", "data"],
+  hallucination: ["moffatt", "walters", "mata", "avianca", "chatbot", "sanctions"],
+  deepfake: ["take", "it", "down", "119", "12", "ncii", "denmark", "elvis"]
 };
 
 const COUNTRY_NAME_TO_CODE: Record<string, string> = {
@@ -278,7 +350,69 @@ const COUNTRY_NAME_TO_CODE: Record<string, string> = {
   "colombia": "co", "mexico": "mx", "ukraine": "ua", "argentina": "ar", "peru": "pe", "netherlands": "nl",
   "spain": "es", "italy": "it", "poland": "pl", "ireland": "ie", "norway": "no", "finland": "fi", "thailand": "th",
   "pakistan": "pk", "kazakhstan": "kz", "uzbekistan": "uz", "new zealand": "nz", "bangladesh": "bd",
-  "oman": "om", "qatar": "qa", "morocco": "ma", "ghana": "gh", "council of europe": "coe", "ihl": "ihl", "caselaw": "caselaw"
+  "oman": "om", "qatar": "qa", "morocco": "ma", "ghana": "gh", "council of europe": "coe", "ihl": "ihl", "caselaw": "caselaw",
+  "turkey": "tr", "turkiye": "tr", "hong kong": "hk", "sri lanka": "lk", "denmark": "dk", "belgium": "be",
+  "czechia": "cz", "czech republic": "cz", "greece": "gr", "portugal": "pt", "luxembourg": "lu", "serbia": "rs",
+  "georgia": "ge", "moldova": "md", "bahrain": "bh", "jordan": "jo", "kuwait": "kw", "tunisia": "tn",
+  "ethiopia": "et", "uganda": "ug", "tanzania": "tz", "senegal": "sn", "botswana": "bw",
+  "uruguay": "uy", "ecuador": "ec", "panama": "pa", "dominican republic": "do", "paraguay": "py"
+};
+
+const CASE_PLAYBOOKS: Record<string, { triggers: string[]; cases: string[]; statutes: string[]; fact_checks: string[] }> = {
+  ai_companions: {
+    triggers: ["companion", "chatbot", "character.ai", "character ai", "garcia", "suicide", "self-harm", "sb 243", "sb243", "emotional", "minor", "teen", "take it down", "deepfake"],
+    cases: ["caselaw/us/ai-companions-and-safety", "caselaw/global/ai-hallucination-and-chatbot-liability"],
+    statutes: ["national/us/take-it-down-and-companions", "eu/ai-act", "eu/dsa", "national/uk/dpa-and-online-safety"],
+    fact_checks: ["FC-06", "FC-17"]
+  },
+  ai_radicalisation: {
+    triggers: ["radicalis", "radicaliz", "extremis", "terror", "section 230", "s.230", "tiktok", "anderson", "taamneh", "gonzalez", "netchoice", "recommender", "amplif", "feed", "mdl 3047"],
+    cases: ["caselaw/us/ai-radicalisation-and-section-230", "caselaw/us/ai-companions-and-safety"],
+    statutes: ["eu/dsa", "national/uk/dpa-and-online-safety", "eu/ai-act", "un/iccpr-and-ungps"],
+    fact_checks: ["FC-07", "FC-06"]
+  },
+  ai_cybersecurity: {
+    triggers: ["cyber", "solarwinds", "sec ", "cfaa", "van buren", "hiq", "breach", "vulnerab", "enisa", "cra", "nis2", "dora", "export control", "bis", "ear", "chip", "cisa", "ransomware", "supply chain"],
+    cases: ["caselaw/us/ai-cybersecurity-and-scraping", "caselaw/cjeu/digital-rights-ireland-c-293-12"],
+    statutes: ["eu/cyber/cra", "eu/cyber/nis2", "eu/cyber/dora", "eu/cyber/cer", "national/us/bis-ai-export-controls", "coe/budapest-convention", "un/cybercrime-convention"],
+    fact_checks: ["FC-15", "FC-05"]
+  },
+  ai_data_centers: {
+    triggers: ["data center", "data centre", "datacenter", "datacentre", "pue", "water", "nuclear", "ferc", "susquehanna", "talen", "xai", "colossus", "memphis", "turbine", "clean air", "enefg", "eed", "1364", "waste heat", "grid", "eirgrid", "zeewolde"],
+    cases: ["caselaw/global/ai-datacenter-energy-water-litigation"],
+    statutes: ["eu/datacenter/eed-2023", "eu/datacenter/sustainability-reg-2024", "national/datacenter/global-dc-laws", "eu/cyber/cer"],
+    fact_checks: ["FC-11", "FC-12"]
+  },
+  ai_privacy_scraping: {
+    triggers: ["privacy", "gdpr", "scrap", "biometric", "facial", "clearview", "garante", "edpb", "schrems", "bradstreet", "schufa", "lindenapotheke", "breyer", "explainab", "trade secret", "profiling", "consent", "cookie", "planet49", "personal data"],
+    cases: ["caselaw/eu/ai-data-privacy-enforcement-2024-2026", "caselaw/cjeu/schrems-v-meta-c-446-21", "caselaw/cjeu/dun-bradstreet-c-203-22", "caselaw/cjeu/schufa-c-634-21", "caselaw/cjeu/lindenapotheke-c-21-23", "caselaw/cjeu/breyer-c-582-14", "caselaw/cjeu/schrems-ii-c-311-18"],
+    statutes: ["eu/gdpr", "eu/dga", "eu/data-act", "national/us/california-privacy-ai"],
+    fact_checks: ["FC-13", "FC-14"]
+  },
+  ai_copyright: {
+    triggers: ["copyright", "fair use", "getty", "stability", "gema", "nyt", "new york times", "ross", "thomson reuters", "bartz", "anthropic", "kadrey", "thaler", "memoriz", "lyrics", "watermark", "trademark", "tdm", "training data"],
+    cases: ["caselaw/uk/getty-v-stability-ai-2025", "caselaw/de/gema-v-openai-2025", "caselaw/us/nyt-v-openai-2025", "caselaw/us/ai-copyright-and-liability"],
+    statutes: ["eu/ai-act", "national/us/california-privacy-ai"],
+    fact_checks: ["FC-08", "FC-09"]
+  },
+  ai_hallucination_liability: {
+    triggers: ["hallucinat", "moffatt", "air canada", "walters", "defam", "mata", "avianca", "park v", "sanction", "misrepresent", "fabricat"],
+    cases: ["caselaw/global/ai-hallucination-and-chatbot-liability", "caselaw/us/ai-companions-and-safety"],
+    statutes: ["eu/product-liability", "eu/ai-act"],
+    fact_checks: ["FC-10"]
+  },
+  ai_healthcare_employment: {
+    triggers: ["health", "medicare", "lokken", "unitedhealth", "nh predict", "insur", "denial", "hiring", "employ", "workday", "mobley", "discriminat", "welfare", "syri"],
+    cases: ["caselaw/us/lokken-v-unitedhealth-ai-2025", "caselaw/us/ai-copyright-and-liability", "caselaw/cjeu/schufa-c-634-21", "caselaw/nl/njcm-v-netherlands-syri"],
+    statutes: ["eu/ai-act", "national/us/state-ai-laws", "national/us/ny-utah-illinois-ai"],
+    fact_checks: ["FC-16", "FC-01"]
+  },
+  ai_weapons_ihl: {
+    triggers: ["weapon", "autonomous", "laws", "ihl", "geneva", "tpnw", "nuclear", "ccw", "rome statute", "martens", "military", "targeting", "article 36", "war crime"],
+    cases: ["caselaw/icj/nuclear-weapons-1996", "caselaw/icj/ihl-and-genocide-obligations"],
+    statutes: ["ihl/geneva-conventions", "ihl/ccw-convention", "un/ccw-laws", "ihl/tpnw", "ihl/rome-statute", "national/us/dod-3000-09"],
+    fact_checks: ["FC-18"]
+  }
 };
 
 function resolveCountryCode(raw: string): string {
@@ -805,6 +939,10 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
       [/EU\s+AI\s+Act|Regulation\s*\(EU\)\s*2024\/1689/gi, "eu/ai-act"],
       [/\bGDPR\b|Regulation\s*\(EU\)\s*2016\/679/gi, "eu/gdpr"],
       [/Digital\s+Services\s+Act|\bDSA\b|Regulation\s*\(EU\)\s*2022\/2065/gi, "eu/dsa"],
+      [/Digital\s+Markets\s+Act|\bDMA\b|Regulation\s*\(EU\)\s*2022\/1925/gi, "eu/dma"],
+      [/Data\s+Governance\s+Act|\bDGA\b|Regulation\s*\(EU\)\s*2022\/868/gi, "eu/dga"],
+      [/Energy\s+Efficiency\s+Directive|\bEED\b|Directive\s*\(EU\)\s*2023\/1791/gi, "eu/datacenter/eed-2023"],
+      [/Critical\s+Entities\s+Resilience|\bCER\b|Directive\s*\(EU\)\s*2022\/2557/gi, "eu/cyber/cer"],
       [/EU\s+Data\s+Act|Regulation\s*\(EU\)\s*2023\/2854/gi, "eu/data-act"],
       [/Product\s+Liability\s+Directive|Directive\s*\(EU\)\s*2024\/2853/gi, "eu/product-liability"],
       [/Cyber\s+Resilience\s+Act|\bCRA\b|Regulation\s*\(EU\)\s*2024\/2847/gi, "eu/cyber/cra"],
@@ -956,7 +1094,169 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
           corpus_url: `https://github.com/a-vip/lex-machina/blob/corpus/${doc.instrument_path}/${doc.provision}`
         };
       });
-    return { query: args.query, engine: "Edge-BM25+Planetary_v4", match_count: Object.keys(scores).length, results: top };
+    return { query: args.query, engine: "Edge-BM25+Planetary_v5", match_count: Object.keys(scores).length, results: top };
+  }
+
+  if (name === "fact_check_legal_claim") {
+    const claim = String(args.claim || "").trim();
+    const asOf = args.as_of_date || new Date().toISOString().slice(0, 10);
+    const citationAudit = await executeTool(env, "verify_citations", { draft_text: claim, as_of_date: asOf });
+    const fcJson = (await fetchCorpusJson(env, "fact-checks.json")) || { fact_checks: [] };
+    const claimLow = claim.toLowerCase();
+    const rawToks = (claimLow.match(/[a-z0-9]{2,}/g) || []).map(normalizeToken);
+    const expanded = new Set<string>(rawToks);
+    for (const t of rawToks) {
+      if (LEGAL_SYNONYMS[t]) for (const s of LEGAL_SYNONYMS[t]) expanded.add(s);
+    }
+
+    const scored: Array<{ score: number; entry: any }> = [];
+    for (const entry of fcJson.fact_checks || []) {
+      let sc = 0;
+      const kws: string[] = entry.keywords || [];
+      for (const kw of kws) {
+        const kwLow = kw.toLowerCase();
+        if (claimLow.includes(kwLow)) sc += kwLow.includes(" ") ? 4 : 2.5;
+        else if (expanded.has(normalizeToken(kwLow))) sc += 1.2;
+      }
+      const topicToks = String(entry.topic || "").split("_");
+      for (const tt of topicToks) {
+        if (tt.length > 2 && claimLow.includes(tt)) sc += 1;
+      }
+      if (sc >= 2.5) scored.push({ score: Number(sc.toFixed(2)), entry });
+    }
+    scored.sort((a, b) => b.score - a.score);
+    const matched = scored.slice(0, 5).map((s) => ({
+      relevance_score: s.score,
+      id: s.entry.id,
+      topic: s.entry.topic,
+      verdict: s.entry.verdict,
+      claim_myth: s.entry.claim_myth,
+      verified_fact: s.entry.verified_fact,
+      primary_sources: s.entry.primary_sources || [],
+      as_of_date: s.entry.as_of_date
+    }));
+
+    let verdict = "NO_MATCHING_LEDGER_ENTRY_USE_SEARCH";
+    if (
+      citationAudit?.aba_formal_opinion_512_audit === "REQUIRES_ATTORNEY_CORRECTION" ||
+      matched.some((m) => m.verdict === "FALSE" || m.verdict === "MISLEADING_OUTDATED")
+    ) {
+      verdict = "CLAIM_CONTRADICTED_OR_OUTDATED";
+    } else if (matched.some((m) => m.verdict === "PARTIALLY_TRUE_NUANCED")) {
+      verdict = "NUANCED_REQUIRES_CONTEXT";
+    } else if (matched.some((m) => m.verdict === "TRUE")) {
+      verdict = "CONSISTENT_WITH_PRIMARY_LAW";
+    }
+
+    return {
+      claim,
+      as_of_date: asOf,
+      verdict,
+      matched_count: matched.length,
+      matched_fact_checks: matched,
+      citation_audit: citationAudit
+    };
+  }
+
+  if (name === "analyze_ai_case") {
+    const scenario = String(args.issue_or_scenario || "").trim();
+    const explicitTopic = args.topic ? String(args.topic).trim().toLowerCase() : null;
+    const jurFilter = args.jurisdiction ? resolveCountryCode(String(args.jurisdiction)) : null;
+    const scenLow = scenario.toLowerCase();
+
+    const detectedTopics: string[] = [];
+    if (explicitTopic && CASE_PLAYBOOKS[explicitTopic]) {
+      detectedTopics.push(explicitTopic);
+    }
+    const topicScores: Array<[string, number]> = [];
+    for (const [tKey, pb] of Object.entries(CASE_PLAYBOOKS)) {
+      if (detectedTopics.includes(tKey)) continue;
+      let sc = 0;
+      for (const trig of pb.triggers) {
+        if (scenLow.includes(trig)) sc += trig.includes(" ") ? 3 : 1.5;
+      }
+      if (sc > 0) topicScores.push([tKey, sc]);
+    }
+    topicScores.sort((a, b) => b[1] - a[1]);
+    for (const [tKey] of topicScores.slice(0, 2)) detectedTopics.push(tKey);
+
+    const casePaths = new Set<string>();
+    const statutePaths = new Set<string>();
+    const fcIds = new Set<string>();
+    for (const tKey of detectedTopics) {
+      const pb = CASE_PLAYBOOKS[tKey];
+      if (!pb) continue;
+      for (const c of pb.cases) casePaths.add(c);
+      for (const s of pb.statutes) statutePaths.add(s);
+      for (const f of pb.fact_checks) fcIds.add(f);
+    }
+
+    const [app, fcJson, bm25Res] = await Promise.all([
+      fetchCorpusJson(env, "applicability.json"),
+      fetchCorpusJson(env, "fact-checks.json"),
+      executeTool(env, "search_corpus", { query: scenario, limit: 8 })
+    ]);
+    const rules: any[] = app?.rules || [];
+
+    for (const h of bm25Res?.results || []) {
+      if (h.jurisdiction === "caselaw" && casePaths.size < 6) casePaths.add(h.instrument_path);
+      else if (h.jurisdiction !== "caselaw" && statutePaths.size < 5) statutePaths.add(h.instrument_path);
+    }
+
+    const enrichPath = (p: string) => {
+      const inst = findInst(p);
+      if (!inst) return null;
+      const rule = rules.find((r: any) => r.instrument_path.toLowerCase() === inst.path.toLowerCase());
+      const latestVer = resolveStage(inst, undefined);
+      return {
+        path: inst.path,
+        short_title: inst.short_title,
+        title: inst.title,
+        jurisdiction: inst.jurisdiction,
+        domain: inst.domain,
+        procedural_or_legal_status: inst.status,
+        country_codes: inst.country_codes || [],
+        effective_date: rule?.entry_into_application || inst.in_force_date || null,
+        penalty_ceiling: rule?.penalty_ceiling || null,
+        bitemporal_note: rule?.scope_note || latestVer?.summary || "",
+        source_url: latestVer?.source_url || ""
+      };
+    };
+
+    const precedents = Array.from(casePaths).map(enrichPath).filter(Boolean) as any[];
+    const statutes = Array.from(statutePaths).map(enrichPath).filter(Boolean) as any[];
+    const matchedFactChecks = (fcJson?.fact_checks || []).filter((f: any) => fcIds.has(f.id));
+
+    const excerpts: any[] = [];
+    const excerptTargets = [...precedents.slice(0, 3), ...statutes.slice(0, 2)];
+    for (const item of excerptTargets) {
+      const inst = findInst(item.path);
+      if (!inst) continue;
+      const ver = resolveStage(inst, undefined);
+      const res = await fetchProvisionAtStage(env, inst, ver, "articles/article-001.md");
+      if (res.text) {
+        excerpts.push({
+          instrument_path: inst.path,
+          short_title: inst.short_title,
+          status: inst.status,
+          provision: res.resolved,
+          excerpt: extractBodyLines(res.text).join(" ").slice(0, 950)
+        });
+      }
+    }
+
+    return {
+      query: scenario,
+      jurisdiction_filter: jurFilter,
+      detected_topics: detectedTopics,
+      precedents_count: precedents.length,
+      precedents,
+      governing_statutes: statutes,
+      fact_checks: matchedFactChecks,
+      primary_excerpts: excerpts,
+      bm25_hits: (bm25Res?.results || []).slice(0, 5),
+      procedural_caution: "Distinguish binding appellate/CJEU/ICJ precedent ('binding_precedent') from trial-level rulings/settled disputes ('trial_ruling_or_settled') and active pre-merits cases ('pending_litigation')."
+    };
   }
 
   if (name === "get_citation_graph") {
@@ -997,12 +1297,21 @@ export default {
       return new Response(
         JSON.stringify({
           service: "lex-machina-edge-mcp",
-          version: "4.0.0",
+          version: "5.0.0",
           transport: "streamable-http",
           tools_count: TOOLS_SPEC.length,
           prompts_count: PROMPTS_SPEC.length,
-          resources_count: 7,
-          rest_endpoints: ["/api/instruments", "/api/search", "/api/jurisdiction/:slug", "/api/provision", "/api/radar"],
+          resources_count: 8,
+          rest_endpoints: [
+            "/api/instruments",
+            "/api/search",
+            "/api/jurisdiction/:slug",
+            "/api/provision",
+            "/api/radar",
+            "/api/fact-check",
+            "/api/case-analysis",
+            "/api/caselaw"
+          ],
           zero_data_retention: true,
           corpus: `${env.LEX_MACHINA_REPO || DEFAULT_REPO}@${env.LEX_MACHINA_BRANCH || DEFAULT_BRANCH}`
         }),
@@ -1014,7 +1323,7 @@ export default {
       return new Response(
         JSON.stringify({
           name: "lex-machina",
-          version: "4.0.0",
+          version: "5.0.0",
           protocolVersion: "2025-03-26",
           transport: "streamable-http",
           tools: TOOLS_SPEC.map((t) => t.name),
@@ -1065,6 +1374,28 @@ export default {
         const txt = (await fetchCorpusText(env, "monitor/radar-feed.json")) || "{}";
         return new Response(txt, { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
       }
+      if (url.pathname === "/api/fact-check") {
+        const data = await executeTool(env, "fact_check_legal_claim", {
+          claim: url.searchParams.get("claim") || url.searchParams.get("q") || "",
+          as_of_date: url.searchParams.get("as_of_date") || undefined
+        });
+        return new Response(JSON.stringify(data), { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      }
+      if (url.pathname === "/api/case-analysis") {
+        const data = await executeTool(env, "analyze_ai_case", {
+          issue_or_scenario: url.searchParams.get("q") || url.searchParams.get("scenario") || "",
+          topic: url.searchParams.get("topic") || undefined,
+          jurisdiction: url.searchParams.get("jurisdiction") || undefined
+        });
+        return new Response(JSON.stringify(data), { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      }
+      if (url.pathname === "/api/caselaw") {
+        const data = await executeTool(env, "list_instruments", {
+          jurisdiction: "caselaw",
+          country: url.searchParams.get("country") || undefined
+        });
+        return new Response(JSON.stringify(data), { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      }
     }
 
     if (url.pathname === "/mcp" && request.method === "POST") {
@@ -1079,7 +1410,7 @@ export default {
         result = {
           protocolVersion: "2025-03-26",
           capabilities: { tools: {}, resources: {}, prompts: {} },
-          serverInfo: { name: "lex-machina", version: "4.0.0" }
+          serverInfo: { name: "lex-machina", version: "5.0.0" }
         };
       } else if (body.method === "notifications/initialized" || body.method === "ping") {
         result = { ok: true };
@@ -1097,7 +1428,8 @@ export default {
             { uri: "lex://eval-scorecard", name: "LexMachina-Eval Empirical Scorecard", mimeType: "application/json" },
             { uri: "lex://regulatory-radar", name: "Official Regulatory Discovery Radar Feed", mimeType: "application/json" },
             { uri: "lex://drift-audit", name: "Upstream Primary-Source SHA-256 Drift Audit", mimeType: "application/json" },
-            { uri: "lex://flywheel-status", name: "Self-Learning Hallucination Flywheel Status", mimeType: "application/json" }
+            { uri: "lex://flywheel-status", name: "Self-Learning Hallucination Flywheel Status", mimeType: "application/json" },
+            { uri: "lex://fact-checks", name: "Primary-Source Legal Fact-Check Ledger (20 Entries)", mimeType: "application/json" }
           ]
         };
       } else if (body.method === "resources/read") {
@@ -1109,7 +1441,8 @@ export default {
           "lex://eval-scorecard": "eval-scorecard.json",
           "lex://regulatory-radar": "monitor/radar-feed.json",
           "lex://drift-audit": "monitor/drift-audit.json",
-          "lex://flywheel-status": "monitor/flywheel-status.json"
+          "lex://flywheel-status": "monitor/flywheel-status.json",
+          "lex://fact-checks": "fact-checks.json"
         };
         const file = map[uri];
         const text = file ? await fetchCorpusText(env, file) : null;

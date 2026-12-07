@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lex Machina v3.0 — Global AI, Cyber, IHL &amp; Case Law Git Corpus Explorer</title>
+  <title>Lex Machina v5.0 — Global AI, Data Center, IHL &amp; Case Law Git Corpus Explorer</title>
   <style>
     :root {
       --bg: #0b0f17;
@@ -96,11 +96,11 @@
 <body>
   <header>
     <div class="wrap">
-      <h1>Lex Machina v4.0 — Planetary Bitemporal Legal Corpus &amp; Case Law Explorer</h1>
+      <h1>Lex Machina v5.0 — Planetary Bitemporal Legal Corpus, Case Law &amp; Fact-Check Explorer</h1>
       <div class="sub">
-        Zero-Backend, Zero-Data-Retention workbench streaming 80 SHA-256-provenanced statutes, privacy laws, disarmament treaties (CCW &amp; TPNW), full IHL, all 60 SovDash jurisdictions &amp; 15 landmark court judgments directly from
+        Zero-Backend, Zero-Data-Retention workbench streaming 110 SHA-256-provenanced statutes, data-center/energy mandates, privacy laws across 90+ jurisdictions, disarmament treaties (CCW &amp; TPNW), full IHL, 30 landmark court cases &amp; 20 verified legal fact checks directly from
         <a href="https://github.com/a-vip/lex-machina/tree/corpus" target="_blank"><code>a-vip/lex-machina@corpus</code></a>.
-        EU AI Act (2026 Implementing Acts + Omnibus) · DSA · Data Act · PLD · GDPR · CRA/NIS2/DORA · TPNW · CCW · Rome Statute · Geneva I–IV &amp; AP I–II · 60 Global Jurisdictions · CJEU / ECHR / ICJ / US Case Law.
+        EU AI Act (2026 Implementing Acts + Omnibus) · EED/Data-Centre Reg 2024/1364 · DSA/DMA/DGA/Data Act · PLD · GDPR · CRA/NIS2/DORA/CER · TPNW · CCW · Rome Statute · Geneva I–IV &amp; AP I–II · CJEU / ECHR / ICJ / UK / DE / US Case Law.
       </div>
       <div class="badges" id="header-badges">
         <span class="badge ok">Zero Data Retention (100% Client-Side)</span>
@@ -140,9 +140,13 @@
           <div style="margin-top:12px">
             <div style="font-size:0.75rem;color:var(--muted);margin-bottom:4px">QUICK JUMPS:</div>
             <button class="ghost" onclick="quickLoad('eu/ai-act','official_journal_final','5')">EU AI Act Art. 5</button>
+            <button class="ghost" onclick="quickLoad('eu/datacenter/eed-2023','directive_enacted_2023','12')">EU Data Centre Art. 12</button>
+            <button class="ghost" onclick="quickLoad('caselaw/us/ai-companions-and-safety','garcia_character_ai_2025_2026','1')">Garcia v. Character.AI</button>
+            <button class="ghost" onclick="quickLoad('caselaw/cjeu/schrems-v-meta-c-446-21','judgment_2024','1')">CJEU Schrems v. Meta</button>
+            <button class="ghost" onclick="quickLoad('caselaw/uk/getty-v-stability-ai-2025','ewhc_2863_ch_2025','1')">Getty v. Stability AI</button>
             <button class="ghost" onclick="quickLoad('caselaw/cjeu/schufa-c-634-21','judgment_final','1')">CJEU SCHUFA</button>
             <button class="ghost" onclick="quickLoad('ihl/geneva-conventions','additional_protocols_1977','36')">AP I Art. 36</button>
-            <button class="ghost" onclick="quickLoad('national/us/state-ai-laws','texas_traiga_effective_2026','1')">Texas TRAIGA</button>
+            <button class="ghost" onclick="quickLoad('national/us/take-it-down-and-companions','take_it_down_sb243_2025_2026','1')">US TAKE IT DOWN / SB 243</button>
             <button class="ghost" onclick="quickLoad('national/sg/agentic-ai-governance','imda_mgf_agentic_ai_2026','1')">SG Agentic AI</button>
             <button class="ghost" onclick="quickLoad('caselaw/icj/nuclear-weapons-1996','advisory_opinion_1996','78')">ICJ Martens Clause</button>
           </div>
@@ -162,7 +166,7 @@
         <div style="display:flex;gap:10px;flex-wrap:wrap">
           <input id="search-q" style="flex:1;min-width:240px" value="SCHUFA automated credit scoring" placeholder="Try: biometric categorization, SCHUFA, Schrems II, Martens Clause, agentic AI, CRA ENISA..." />
           <select id="search-jur" style="width:200px">
-            <option value="">All Jurisdictions (27)</option>
+            <option value="">All Jurisdictions (110 Instruments)</option>
             <option value="eu">EU Statutes</option>
             <option value="caselaw">Case Law (CJEU / ICJ)</option>
             <option value="coe">Council of Europe</option>
@@ -307,6 +311,10 @@
         <h3>Planetary Expansion Watchlist (Pending Statutes &amp; Ratification Gates)</h3>
         <div style="overflow-x:auto" id="radar-watchlist-table">Loading watchlist...</div>
       </div>
+      <div class="card" style="margin-bottom:20px">
+        <h3>Primary-Source Legal Fact-Check Ledger (20 Verified Entries · <code>fact-checks.json</code>)</h3>
+        <div style="overflow-x:auto" id="factchecks-table">Loading <code>fact-checks.json</code>...</div>
+      </div>
       <div class="card">
         <h3>Upstream Primary-Source SHA-256 Drift &amp; Freshness Watchdog</h3>
         <div style="overflow-x:auto" id="drift-table">Loading <code>monitor/drift-audit.json</code>...</div>
@@ -375,7 +383,7 @@
     });
 
     async function init() {
-      const [cat, conc, app, prov, ev, drift, radar, fw] = await Promise.all([
+      const [cat, conc, app, prov, ev, drift, radar, fw, fc] = await Promise.all([
         getJson("catalog.json"),
         getJson("concordance.json"),
         getJson("applicability.json"),
@@ -383,7 +391,8 @@
         getJson("eval-scorecard.json"),
         getJson("monitor/drift-audit.json"),
         getJson("monitor/radar-feed.json"),
-        getJson("monitor/flywheel-status.json")
+        getJson("monitor/flywheel-status.json"),
+        getJson("fact-checks.json")
       ]);
       state.catalog = cat; state.concordance = conc; state.applicability = app; state.provenance = prov; state.evalScore = ev;
 
@@ -400,7 +409,7 @@
       }
 
       renderNoCodePrompt(app, prov);
-      renderRadarAndDrift(drift, radar, fw);
+      renderRadarAndDrift(drift, radar, fw, fc);
 
       const instOpts = (cat?.instruments || []).map(i => `<option value="${i.path}">[${i.jurisdiction.toUpperCase()}] ${i.short_title} (${i.path})</option>`).join("");
       ["exp-inst", "diff-inst", "bt-inst"].forEach(id => document.getElementById(id).innerHTML = instOpts);
@@ -635,7 +644,7 @@
       const today = new Date().toISOString().slice(0, 10);
       const count = prov?.total_indexed_provisions || 1831;
       el.textContent =
-`You are operating under the LEX MACHINA v3.1 LEGAL GROUNDING & ABA FORMAL OPINION 512 PROTOCOL (synced ${today}, ${count} verified primary provisions across 27 planetary instruments).
+`You are operating under the LEX MACHINA v5.0 LEGAL GROUNDING & ABA FORMAL OPINION 512 PROTOCOL (synced ${today}, ${count} verified primary provisions across 110 planetary instruments & 30 landmark court cases).
 
 MANDATORY ANTI-HALLUCINATION RULES:
 1. NEVER invent article numbers, penalties, or verbatim quotes from memory. If a citation is not verified against the official text (or via Lex Machina MCP tools get_provision / check_applicability / verify_citations), explicitly state "UNVERIFIED — REQUIRES PRIMARY SOURCE CHECK".
@@ -651,7 +660,7 @@ MANDATORY ANTI-HALLUCINATION RULES:
 5. VERIFY LIVE AT: https://a-vip.github.io/lex-machina/ (Tab 5 Live Verifier) or MCP endpoint https://lex-machina.aviperera0.workers.dev/mcp`;
     }
 
-    function renderRadarAndDrift(drift, radar, fw) {
+    function renderRadarAndDrift(drift, radar, fw, fc) {
       const dSum = drift?.summary || {};
       const feeds = radar?.feeds || [];
       const okFeeds = feeds.filter(f => f.status === "OK" || f.status === "PARTIAL").length;
@@ -682,6 +691,13 @@ MANDATORY ANTI-HALLUCINATION RULES:
       if (watch.length) {
         document.getElementById("radar-watchlist-table").innerHTML = `<table><thead><tr><th>Jurisdiction</th><th>Domain</th><th>Monitored Statute / Milestone</th><th>Trigger Condition</th></tr></thead><tbody>${
           watch.map(w => `<tr><td><code>${w.jurisdiction.toUpperCase()}</code></td><td><code>${w.domain}</code></td><td><a href="${w.official_url}" target="_blank">${w.title} ↗</a></td><td style="color:var(--muted)">${w.trigger_condition}</td></tr>`).join("")
+        }</tbody></table>`;
+      }
+
+      const fcList = fc?.fact_checks || [];
+      if (fcList.length) {
+        document.getElementById("factchecks-table").innerHTML = `<table><thead><tr><th>ID</th><th>Verdict</th><th>Myth / Claim Tested</th><th>Primary-Source Verified Fact</th></tr></thead><tbody>${
+          fcList.map(f => `<tr><td><code>${f.id}</code></td><td><span class="pill ${f.verdict === "TRUE" ? "PASS" : (f.verdict === "PARTIALLY_TRUE_NUANCED" ? "WARN" : "FAIL")}">${f.verdict}</span></td><td>${(f.claim_myth||"").replace(/</g,"&lt;")}</td><td style="color:var(--muted)">${(f.verified_fact||"").replace(/</g,"&lt;")}</td></tr>`).join("")
         }</tbody></table>`;
       }
 
