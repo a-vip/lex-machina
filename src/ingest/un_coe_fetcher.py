@@ -56,6 +56,9 @@ IHL_STATIC_MIRRORS: dict[str, list[str]] = {
     "additional_protocol_ii_1977": [
         "https://hrlibrary.umn.edu/instree/y6pagc.htm",  # Additional Protocol II (28 articles)
     ],
+    "iccpr_1966_full": [
+        "https://hrlibrary.umn.edu/instree/b3ccpr.htm",  # ICCPR 1966 (53 articles)
+    ],
 }
 
 
@@ -303,7 +306,14 @@ def fetch_un_coe_stage(
             http_status = f"error:{type(exc).__name__}"
 
     if not parsed["articles"]:
-        parsed = _un_coe_structured_brief(instrument_id, stage, version)
+        ext_dossiers_path = Path(__file__).resolve().parent / "global_dossiers_v4.json"
+        ext_arts = None
+        if ext_dossiers_path.exists():
+            try:
+                ext_arts = json.loads(ext_dossiers_path.read_text(encoding="utf-8")).get(f"{instrument_id}::{stage}")
+            except Exception:
+                ext_arts = None
+        parsed = {"recitals": [], "articles": ext_arts, "annexes": []} if ext_arts else _un_coe_structured_brief(instrument_id, stage, version)
         provenance_mode = "structured_regulatory_brief"
         if sha256_digest is None:
             sha256_digest = hashlib.sha256(

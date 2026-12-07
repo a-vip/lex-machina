@@ -836,11 +836,25 @@ def fetch_eurlex_stage(
                             parsed = candidate_parsed
                             provenance_mode = "full_primary_xhtml_akn"
                             break
+                        # Handle OJ C Communications / Guidelines XHTML (e.g., 52026XC06005, 52026XC06013)
+                        if BeautifulSoup is not None:
+                            comm_parsed = _parse_cjeu_judgment_xhtml(raw_bytes, version)
+                            if len(comm_parsed["articles"]) >= 1:
+                                parsed = comm_parsed
+                                provenance_mode = "full_primary_xhtml_akn"
+                                break
                 except Exception as exc:
                     http_status = f"error:{type(exc).__name__}"
 
     if not parsed["articles"]:
-        parsed = _regulatory_supplement_articles(instrument_id, stage, version)
+        ext_dossiers_path = Path(__file__).resolve().parent / "global_dossiers_v4.json"
+        ext_arts = None
+        if ext_dossiers_path.exists():
+            try:
+                ext_arts = json.loads(ext_dossiers_path.read_text(encoding="utf-8")).get(f"{instrument_id}::{stage}")
+            except Exception:
+                ext_arts = None
+        parsed = {"recitals": [], "articles": ext_arts, "annexes": []} if ext_arts else _regulatory_supplement_articles(instrument_id, stage, version)
         provenance_mode = "structured_regulatory_brief"
         if sha256_digest is None:
             sha256_digest = hashlib.sha256(

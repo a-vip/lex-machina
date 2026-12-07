@@ -35,26 +35,42 @@ const READ_ONLY = {
 const TOOLS_SPEC = [
   {
     name: "list_instruments",
-    description: "List all 27 tracked AI, privacy, cyber, full IHL, global national, ISO/IEC 42001, and CJEU/ICJ case law instruments with SHA-256 provenance.",
+    description: "List all 80 tracked planetary AI, privacy/data-protection, cyber, full IHL (Geneva I-IV, AP I-II, CCW, TPNW, Rome Statute), global national (all 60 SovDash jurisdictions), ISO/IEC 42001, and 15 CJEU/ECHR/ICJ/US case law instruments with SHA-256 provenance.",
     annotations: READ_ONLY,
     inputSchema: {
       type: "object",
       properties: {
         jurisdiction: { type: "string", description: "Optional filter: eu, coe, un, ihl, national, standards, caselaw" },
-        domain: { type: "string", description: "Optional filter: ai, cyber, privacy, ihl" }
+        domain: { type: "string", description: "Optional filter: ai, cyber, privacy, ihl, caselaw" },
+        country: { type: "string", description: "Optional country name or ISO/SovDash slug (e.g., in, india, vn, us-ca, za, br, ae, eu, gb, un)" }
+      }
+    }
+  },
+  {
+    name: "get_jurisdiction_brief",
+    description: "Retrieve a complete sovereign legal intelligence dossier for ANY country, region, or SovDash jurisdiction slug (e.g. 'in', 'India', 'vn', 'us-ca', 'eu', 'za', 'ae', 'un', 'ihl') in one call: national AI/privacy/cyber laws, live 2026 bitemporal enforceability & penalties, applicable multilateral/IHL/disarmament treaties (CCW, TPNW, Geneva, Rome Statute), binding case law, and top primary text excerpts.",
+    annotations: READ_ONLY,
+    inputSchema: {
+      type: "object",
+      required: ["country_or_slug"],
+      properties: {
+        country_or_slug: { type: "string", description: "Country name or ISO/SovDash slug (e.g., 'in', 'India', 'vn', 'us-ca', 'za', 'br', 'ae', 'eu', 'gb', 'un', 'ihl')" },
+        include_multilateral: { type: "boolean", description: "Include applicable global/regional treaties (default true)" },
+        include_caselaw: { type: "boolean", description: "Include relevant judicial precedents (default true)" },
+        as_of_date: { type: "string", description: "Optional YYYY-MM-DD bitemporal date (defaults to today UTC)" }
       }
     }
   },
   {
     name: "get_provision",
-    description: "Fetch exact normalized Markdown text of an article, recital, annex, or judicial ruling section at a specific date or legislative stage with concordance resolution and SHA-256 provenance.",
+    description: "Fetch exact normalized Markdown text of an article, recital, annex, or judicial ruling section at a specific date or legislative stage with concordance resolution, SHA-256 provenance, and smart fallback across section formats.",
     annotations: READ_ONLY,
     inputSchema: {
       type: "object",
       required: ["instrument_path", "provision"],
       properties: {
         instrument_path: { type: "string" },
-        provision: { type: "string" },
+        provision: { type: "string", description: "Article/section/recital/annex (e.g., '50', 'articles/article-050.md', 'overview')" },
         as_of: { type: "string" }
       }
     }
@@ -89,14 +105,17 @@ const TOOLS_SPEC = [
   },
   {
     name: "search_corpus",
-    description: "BM25 legal search with UK<->US spelling normalization and legal acronym synonym expansion across statutes, treaties, national frameworks, and CJEU/ICJ case law.",
+    description: "BM25 legal search with UK<->US spelling normalization and planetary legal acronym expansion across all 80 statutes, privacy laws, disarmament treaties (CCW, TPNW, Rome Statute, Geneva), and 15 landmark court cases.",
     annotations: READ_ONLY,
     inputSchema: {
       type: "object",
       required: ["query"],
       properties: {
         query: { type: "string" },
-        jurisdiction: { type: "string" }
+        jurisdiction: { type: "string", description: "Optional bucket: eu, coe, un, ihl, national, standards, caselaw" },
+        country: { type: "string", description: "Optional country name or ISO slug (e.g., in, vn, us-ca, za, ae, br, eu)" },
+        domain: { type: "string", description: "Optional domain: ai, privacy, cyber, ihl, caselaw" },
+        limit: { type: "number", description: "Max results (1-40, default 20)" }
       }
     }
   },
@@ -191,20 +210,81 @@ const LEGAL_SYNONYMS: Record<string, string[]> = {
   dpia: ["data", "protection", "impact", "assessment"],
   rbi: ["remote", "biometric", "identification"],
   gpai: ["general", "purpose", "model"],
-  laws: ["lethal", "autonomous", "weapons"],
+  laws: ["lethal", "autonomous", "weapons", "ccw"],
+  ccw: ["certain", "conventional", "weapons", "protocol", "blinding", "laws"],
+  tpnw: ["prohibition", "nuclear", "weapons", "treaty", "2017", "disarmament"],
+  nuclear: ["tpnw", "prohibition", "weapons", "icj", "martens", "nc3"],
+  rome: ["icc", "war", "crimes", "command", "responsibility", "statute"],
+  iccpr: ["civil", "political", "rights", "privacy", "article", "17"],
+  ungp: ["guiding", "principles", "business", "human", "rights", "due", "diligence"],
+  ungps: ["guiding", "principles", "business", "human", "rights", "hrdd"],
   cra: ["cyber", "resilience"],
   nis2: ["network", "information", "security"],
   dora: ["digital", "operational", "resilience"],
+  dsa: ["digital", "services", "act", "vlop", "recommender", "2022"],
+  pld: ["product", "liability", "directive", "software", "defect", "2024"],
   traiga: ["texas", "responsible", "governance"],
   omnibus: ["2026", "1744", "postponed"],
   schufa: ["automated", "decision", "scoring", "article", "22", "634"],
   schrems: ["transfer", "adequacy", "surveillance", "standard", "contractual"],
+  bradstreet: ["explainability", "logic", "trade", "secret", "15", "203"],
+  planet49: ["consent", "cookie", "tracking", "673"],
+  mobilguru: ["829", "preliminary", "reference", "2024", "1689"],
+  glukhin: ["facial", "recognition", "echr", "protest", "biometric"],
+  bridges: ["facial", "recognition", "police", "equality", "dpia"],
+  syri: ["welfare", "fraud", "profiling", "netherlands", "echr"],
+  ross: ["thomson", "reuters", "fair", "use", "headnotes", "copyright"],
+  anthropic: ["bartz", "fair", "use", "transformative", "books", "copyright"],
+  thaler: ["perlmutter", "human", "authorship", "copyright"],
+  workday: ["mobley", "hiring", "employment", "discrimination", "vendor"],
+  clearview: ["bipa", "biometric", "facial", "scraping", "illinois"],
   cjeu: ["court", "justice", "preliminary", "ruling", "operative"],
-  icj: ["international", "court", "justice", "martens", "intransgressible"],
+  icj: ["international", "court", "justice", "martens", "intransgressible", "genocide"],
+  echr: ["european", "court", "human", "rights", "article", "8"],
   duaa: ["data", "use", "access", "2025", "automated"],
+  osa: ["online", "safety", "act", "ofcom", "deepfake"],
   imda: ["singapore", "agentic", "governance", "framework"],
-  iso42001: ["42001", "management", "system", "aims"]
+  iso42001: ["42001", "management", "system", "aims"],
+  dpdp: ["india", "digital", "personal", "data", "protection", "meity"],
+  popia: ["south", "africa", "section", "71", "automated"],
+  ndpa: ["nigeria", "data", "protection", "section", "37", "gaid"],
+  lgpd: ["brazil", "anpd", "article", "20", "automated"],
+  pipl: ["china", "personal", "information", "article", "24", "cac"],
+  pipa: ["korea", "personal", "information", "article", "37"],
+  appi: ["japan", "personal", "information", "ppc"],
+  fadp: ["switzerland", "swiss", "article", "21", "fdpic"],
+  pdpa: ["personal", "data", "protection", "act", "singapore", "malaysia", "thailand"],
+  pdpl: ["personal", "data", "protection", "law", "uae", "saudi", "sdaia", "difc"],
+  ccpa: ["california", "cpra", "cppa", "admt", "privacy"],
+  cpra: ["california", "ccpa", "cppa", "admt", "privacy"],
+  bipa: ["illinois", "biometric", "740", "ilcs", "clearview"],
+  pipeda: ["canada", "quebec", "law", "25", "aida", "c27"],
+  aida: ["canada", "c27", "prorogued", "died", "quebec"],
+  malabo: ["african", "union", "cyber", "data", "protection", "continental"],
+  oecd: ["principles", "2024", "unesco", "hiroshima", "asean"],
+  asean: ["southeast", "asia", "generative", "guide", "governance"]
 };
+
+const COUNTRY_NAME_TO_CODE: Record<string, string> = {
+  "european union": "eu", "europe": "eu", "united kingdom": "gb", "uk": "gb", "britain": "gb", "england": "gb",
+  "united states": "us", "usa": "us", "america": "us", "california": "us-ca", "texas": "us-tx", "colorado": "us-co", "new york": "us-ny",
+  "south korea": "kr", "korea": "kr", "china": "cn", "prc": "cn", "japan": "jp", "singapore": "sg", "taiwan": "tw",
+  "india": "in", "canada": "ca", "quebec": "ca", "brazil": "br", "brasil": "br", "switzerland": "ch", "swiss": "ch",
+  "united nations": "un", "global": "global", "international": "un", "african union": "au-continent", "africa": "au-continent",
+  "estonia": "ee", "austria": "at", "costa rica": "cr", "sweden": "se", "france": "fr", "germany": "de", "australia": "au",
+  "israel": "il", "uae": "ae", "united arab emirates": "ae", "dubai": "ae", "difc": "ae", "south africa": "za",
+  "kenya": "ke", "nigeria": "ng", "egypt": "eg", "rwanda": "rw", "saudi arabia": "sa", "ksa": "sa",
+  "indonesia": "id", "malaysia": "my", "vietnam": "vn", "viet nam": "vn", "philippines": "ph", "chile": "cl",
+  "colombia": "co", "mexico": "mx", "ukraine": "ua", "argentina": "ar", "peru": "pe", "netherlands": "nl",
+  "spain": "es", "italy": "it", "poland": "pl", "ireland": "ie", "norway": "no", "finland": "fi", "thailand": "th",
+  "pakistan": "pk", "kazakhstan": "kz", "uzbekistan": "uz", "new zealand": "nz", "bangladesh": "bd",
+  "oman": "om", "qatar": "qa", "morocco": "ma", "ghana": "gh", "council of europe": "coe", "ihl": "ihl", "caselaw": "caselaw"
+};
+
+function resolveCountryCode(raw: string): string {
+  const s = String(raw || "").trim().toLowerCase();
+  return COUNTRY_NAME_TO_CODE[s] || s;
+}
 
 async function fetchCorpusText(env: Env, relPath: string): Promise<string | null> {
   const repo = env.LEX_MACHINA_REPO || DEFAULT_REPO;
@@ -362,14 +442,27 @@ async function resolveConcordance(env: Env, instPath: string, normProv: string, 
 }
 
 async function fetchProvisionAtStage(env: Env, inst: any, ver: any, normProv: string): Promise<{ text: string | null; resolved: string; recitals: string[] }> {
+  if (["overview", "summary", "full", "*", "instrument"].includes(normProv.toLowerCase().replace(/^articles\/|\.md$/g, ""))) {
+    const instMd = (await fetchCorpusText(env, `${inst.path}/instrument.md`)) || (await fetchCorpusText(env, `${inst.path}/articles/article-001.md`));
+    if (instMd) return { text: instMd.slice(0, 14000), resolved: "instrument.md", recitals: [] };
+  }
   const { mapped, recitals } = await resolveConcordance(env, inst.path, normProv, ver.stage);
-  for (const cand of Array.from(new Set([mapped, normProv]))) {
+  const numMatch = normProv.match(/(\d{3}[a-z]?)\.md$/i);
+  const altCands = numMatch
+    ? [
+        `sections/section-${numMatch[1]}.md`,
+        `principles/principle-${numMatch[1]}.md`,
+        `paragraphs/paragraph-${numMatch[1]}.md`
+      ]
+    : [];
+  const allCands = Array.from(new Set([mapped, normProv, ...altCands]));
+  for (const cand of allCands) {
     const t = await fetchCorpusText(env, `versions/${inst.path}/${ver.stage}/${cand}`);
     if (t) return { text: t, resolved: cand, recitals };
   }
   const latestNonPatch = resolveStage(inst, undefined);
-  if (ver === latestNonPatch || ver === inst.versions[inst.versions.length - 1] || ver.source_type === "regulatory_supplement") {
-    for (const cand of Array.from(new Set([mapped, normProv]))) {
+  if (ver === latestNonPatch || ver === inst.versions[inst.versions.length - 1] || ver.source_type === "regulatory_supplement" || ver.patch_mode) {
+    for (const cand of allCands) {
       const t = await fetchCorpusText(env, `${inst.path}/${cand}`);
       if (t) return { text: t, resolved: cand, recitals };
     }
@@ -460,9 +553,99 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
 
   if (name === "list_instruments") {
     let list = catalog.instruments || [];
-    if (args.jurisdiction) list = list.filter((i: any) => i.jurisdiction.toLowerCase() === String(args.jurisdiction).toLowerCase());
-    if (args.domain) list = list.filter((i: any) => (i.domain || "").toLowerCase() === String(args.domain).toLowerCase());
+    if (args.jurisdiction) {
+      const jf = String(args.jurisdiction).toLowerCase();
+      list = list.filter((i: any) => i.jurisdiction.toLowerCase() === jf || i.path.toLowerCase().startsWith(`${jf}/`));
+    }
+    if (args.domain) {
+      const df = String(args.domain).toLowerCase();
+      list = list.filter((i: any) => (i.domain || "").toLowerCase() === df);
+    }
+    if (args.country) {
+      const cc = resolveCountryCode(String(args.country));
+      list = list.filter((i: any) => {
+        const codes: string[] = (i.country_codes || []).map((c: string) => c.toLowerCase());
+        return codes.includes(cc) || i.path.toLowerCase().includes(`/${cc}/`) || i.title.toLowerCase().includes(String(args.country).toLowerCase());
+      });
+    }
     return { count: list.length, instruments: list };
+  }
+
+  if (name === "get_jurisdiction_brief") {
+    const rawQ = String(args.country_or_slug || "").trim();
+    const cc = resolveCountryCode(rawQ);
+    const asOf = args.as_of_date || new Date().toISOString().slice(0, 10);
+    const incMulti = args.include_multilateral !== false;
+    const incCase = args.include_caselaw !== false;
+
+    const allInsts: any[] = catalog.instruments || [];
+    const directMatches = allInsts.filter((i: any) => {
+      const codes: string[] = (i.country_codes || []).map((c: string) => c.toLowerCase());
+      return codes.includes(cc) && !["global"].includes(cc);
+    });
+    const primaryStatutes = directMatches.filter((i: any) => i.jurisdiction !== "caselaw" && i.jurisdiction !== "ihl" && i.jurisdiction !== "un" && i.jurisdiction !== "coe" && i.jurisdiction !== "standards");
+    const multilateral = incMulti
+      ? allInsts.filter((i: any) => {
+          const codes: string[] = (i.country_codes || []).map((c: string) => c.toLowerCase());
+          const isTreatyBucket = ["un", "ihl", "coe", "standards"].includes(i.jurisdiction);
+          return isTreatyBucket && (codes.includes(cc) || codes.includes("global") || cc === "un" || cc === "ihl");
+        })
+      : [];
+    const caselaw = incCase
+      ? allInsts.filter((i: any) => {
+          const codes: string[] = (i.country_codes || []).map((c: string) => c.toLowerCase());
+          return i.jurisdiction === "caselaw" && (codes.includes(cc) || codes.includes("global") || cc === "caselaw");
+        })
+      : [];
+
+    const app = (await fetchCorpusJson(env, "applicability.json")) || { rules: [] };
+    const enrich = (inst: any) => {
+      const rule = (app.rules || []).find((r: any) => r.instrument_path.toLowerCase() === inst.path.toLowerCase());
+      const latestVer = resolveStage(inst, undefined);
+      return {
+        path: inst.path,
+        title: inst.title,
+        short_title: inst.short_title,
+        domain: inst.domain,
+        status: inst.status,
+        in_force_date: inst.in_force_date,
+        latest_stage: latestVer?.stage,
+        source_url: latestVer?.source_url || "",
+        bitemporal_note: rule?.scope_note || inst.versions?.[inst.versions.length - 1]?.summary || "",
+        penalty_ceiling: rule?.penalty_ceiling || null,
+        effective_date: rule?.entry_into_application || inst.in_force_date || null
+      };
+    };
+
+    // Fetch up to 6 live primary excerpts for direct statutes + key precedents
+    const excerptTargets = [...primaryStatutes.slice(0, 4), ...caselaw.slice(0, 2), ...(primaryStatutes.length ? [] : multilateral.slice(0, 4))];
+    const excerpts: any[] = [];
+    for (const inst of excerptTargets) {
+      const ver = resolveStage(inst, undefined);
+      const res = await fetchProvisionAtStage(env, inst, ver, "articles/article-001.md");
+      if (res.text) {
+        excerpts.push({
+          instrument_path: inst.path,
+          short_title: inst.short_title,
+          provision: res.resolved,
+          stage: ver.stage,
+          excerpt: extractBodyLines(res.text).join(" ").slice(0, 900)
+        });
+      }
+    }
+
+    return {
+      query: rawQ,
+      resolved_country_code: cc,
+      as_of_date: asOf,
+      primary_statutes_count: primaryStatutes.length,
+      multilateral_treaties_count: multilateral.length,
+      caselaw_count: caselaw.length,
+      primary_statutes: primaryStatutes.map(enrich),
+      caselaw: caselaw.map(enrich),
+      multilateral_and_ihl: multilateral.map(enrich),
+      primary_excerpts: excerpts
+    };
   }
 
   if (name === "get_provision") {
@@ -472,15 +655,22 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
     const normProv = normalizeProvision(String(args.provision || ""));
     const { text, resolved, recitals } = await fetchProvisionAtStage(env, inst, ver, normProv);
     if (!text) return { error: `PROVISION NOT IN CORPUS: ${inst.path}/${normProv}@${ver.stage}` };
+    const provManifest = await fetchCorpusJson(env, "provenance.json");
+    const pStage = (provManifest?.stages || []).find((s: any) => s.instrument_path === inst.path && s.stage === ver.stage);
     return {
       instrument_path: inst.path,
+      title: inst.title,
       requested_provision: normProv,
       resolved_provision: resolved,
       renumbered_via_concordance: resolved !== normProv,
       linked_recitals: recitals,
       stage: ver.stage,
+      stage_label: ver.stage_label,
       date: ver.date,
       institutional_author: `${ver.author_name} <${ver.author_email}>`,
+      sha256: pStage?.sha256_raw || null,
+      provenance_mode: pStage?.provenance_mode || "unknown",
+      source_url: pStage?.final_url || ver.source_url || null,
       markdown: text
     };
   }
@@ -489,10 +679,22 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
     const inst = findInst(String(args.instrument_path || ""));
     if (!inst) return { error: `Unknown instrument_path: ${args.instrument_path}` };
     const verA = resolveStage(inst, args.stage_a);
-    const verB = resolveStage(inst, args.stage_b);
+    let verB = resolveStage(inst, args.stage_b);
     const normProv = normalizeProvision(String(args.provision || ""));
     const resA = await fetchProvisionAtStage(env, inst, verA, normProv);
-    const resB = await fetchProvisionAtStage(env, inst, verB, normProv);
+    let resB = await fetchProvisionAtStage(env, inst, verB, normProv);
+    let stageBNote: string | null = null;
+    if (verB?.patch_mode && (!resB.text || resB.text === resA.text)) {
+      const nonPatch = resolveStage(inst, undefined);
+      if (nonPatch && nonPatch.stage !== verA.stage) {
+        const altB = await fetchProvisionAtStage(env, inst, nonPatch, normProv);
+        if (altB.text) {
+          verB = nonPatch;
+          resB = altB;
+          stageBNote = `Resolved patch_mode stage '${args.stage_b}' to latest substantive stage '${nonPatch.stage}'.`;
+        }
+      }
+    }
     const diff = simpleLineDiff(extractBodyLines(resA.text || ""), extractBodyLines(resB.text || ""));
     return {
       instrument_path: inst.path,
@@ -500,6 +702,7 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
       concordance_resolved: { stage_a_provision: resA.resolved, stage_b_provision: resB.resolved },
       stage_a: { stage: verA.stage, date: verA.date, author: `${verA.author_name} <${verA.author_email}>` },
       stage_b: { stage: verB.stage, date: verB.date, author: `${verB.author_name} <${verB.author_email}>` },
+      note: stageBNote,
       stats: { lines_added: diff.added, lines_removed: diff.removed },
       unified_diff: diff.unified
     };
@@ -601,12 +804,18 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
     const detectors: Array<[RegExp, string]> = [
       [/EU\s+AI\s+Act|Regulation\s*\(EU\)\s*2024\/1689/gi, "eu/ai-act"],
       [/\bGDPR\b|Regulation\s*\(EU\)\s*2016\/679/gi, "eu/gdpr"],
+      [/Digital\s+Services\s+Act|\bDSA\b|Regulation\s*\(EU\)\s*2022\/2065/gi, "eu/dsa"],
+      [/EU\s+Data\s+Act|Regulation\s*\(EU\)\s*2023\/2854/gi, "eu/data-act"],
+      [/Product\s+Liability\s+Directive|Directive\s*\(EU\)\s*2024\/2853/gi, "eu/product-liability"],
       [/Cyber\s+Resilience\s+Act|\bCRA\b|Regulation\s*\(EU\)\s*2024\/2847/gi, "eu/cyber/cra"],
       [/NIS\s*2|Directive\s*\(EU\)\s*2022\/2555/gi, "eu/cyber/nis2"],
       [/\bDORA\b|Regulation\s*\(EU\)\s*2022\/2554/gi, "eu/cyber/dora"],
       [/CETS\s*(?:No\.?\s*)?225|CoE\s+AI\s+Convention/gi, "coe/ai-convention"],
       [/Additional\s+Protocol\s+II|\bAP\s*II\b/gi, "ihl/additional-protocol-ii"],
       [/Additional\s+Protocol\s+I\b|\bAP\s*I\b|Geneva\s+Conventions?/gi, "ihl/geneva-conventions"],
+      [/\bTPNW\b|Treaty\s+on\s+the\s+Prohibition\s+of\s+Nuclear\s+Weapons/gi, "ihl/tpnw"],
+      [/Rome\s+Statute/gi, "ihl/rome-statute"],
+      [/\bICCPR\b|International\s+Covenant\s+on\s+Civil\s+and\s+Political\s+Rights/gi, "un/iccpr-and-ungps"],
       [/UN\s+Cybercrime\s+Convention|Hanoi\s+Convention|A\/RES\/79\/243/gi, "un/cybercrime-convention"],
       [/Budapest\s+Convention|ETS\s*(?:No\.?\s*)?185/gi, "coe/budapest-convention"]
     ];
@@ -660,6 +869,14 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
       warnings.push("BITEMPORAL STATUS WARNING: Brazil PL 2338/2023 remains pending in the Chamber of Deputies Special Committee — it is NOT YET ENACTED.");
     }
 
+    if (/\b(?:Bill\s+C-27|\bAIDA\b)\b/i.test(draft) && /\b(?:enacted|in\s+force|passed|binding\s+canadian)\b/i.test(draft) && !/died|prorog|not\s+enacted|lapsed|terminated/i.test(draft)) {
+      warnings.push("BITEMPORAL STATUS WARNING: Canada Bill C-27 (AIDA/CPPA) died on parliamentary prorogation on 2025-01-06 — it is NOT enacted Canadian law (cite PIPEDA and Quebec Law 25 instead).");
+    }
+
+    if (/Mobilguru|C-829\/26|C-245\/25|C-159\/25/i.test(draft) && /\b(?:ruled|held|final\s+judgment|decided)\b/i.test(draft) && !/pending|preliminary\s+reference|request\s+for/i.test(draft)) {
+      warnings.push("JUDICIAL STATUS WARNING: CJEU EU AI Act cases C-829/26 (Mobilguru), C-245/25 (DZI), and C-159/25 (Rowicz) are PENDING preliminary references, not yet final judgments.");
+    }
+
     const quoteChecks: any[] = [];
     for (const qm of draft.matchAll(/"([^"]{30,400})"/g)) {
       const q = qm[1].replace(/\s+/g, " ").trim();
@@ -701,6 +918,11 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
     }
     const terms = Array.from(new Set(expanded));
     const jf = args.jurisdiction ? String(args.jurisdiction).toLowerCase() : null;
+    const cf = args.country ? resolveCountryCode(String(args.country)) : null;
+    const df = args.domain ? String(args.domain).toLowerCase() : null;
+    const limit = Math.min(40, Math.max(1, Number(args.limit) || 20));
+    const instByPath = new Map<string, any>((catalog.instruments || []).map((i: any) => [i.path.toLowerCase(), i]));
+
     const scores: Record<number, number> = {};
     const avgdl = bm25.avgdl || 100;
     for (const t of terms) {
@@ -709,13 +931,32 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
       const idf = bm25.idf[t] || 1.0;
       for (const [docId, tf] of plist) {
         const doc = bm25.docs[docId];
+        const inst = instByPath.get(String(doc.instrument_path || "").toLowerCase());
         if (jf && doc.jurisdiction.toLowerCase() !== jf) continue;
+        if (df && String(inst?.domain || "").toLowerCase() !== df) continue;
+        if (cf) {
+          const codes: string[] = (inst?.country_codes || []).map((c: string) => c.toLowerCase());
+          if (!codes.includes(cf) && doc.jurisdiction.toLowerCase() !== cf) continue;
+        }
         const dl = doc.dl || 100;
         scores[docId] = (scores[docId] || 0) + idf * ((tf * 2.5) / (tf + 1.5 * (0.25 + 0.75 * (dl / avgdl))));
       }
     }
-    const top = Object.entries(scores).sort((a, b) => b[1] - a[1]).slice(0, 20).map(([id, sc]) => ({ bm25_score: Number(sc.toFixed(3)), ...bm25.docs[Number(id)] }));
-    return { query: args.query, engine: "Edge-BM25+UK_US_Norm_v3", match_count: Object.keys(scores).length, results: top };
+    const top = Object.entries(scores)
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, limit)
+      .map(([id, sc]) => {
+        const doc = bm25.docs[Number(id)];
+        const inst = instByPath.get(String(doc.instrument_path || "").toLowerCase());
+        return {
+          bm25_score: Number(sc.toFixed(3)),
+          ...doc,
+          domain: inst?.domain || null,
+          country_codes: inst?.country_codes || [],
+          corpus_url: `https://github.com/a-vip/lex-machina/blob/corpus/${doc.instrument_path}/${doc.provision}`
+        };
+      });
+    return { query: args.query, engine: "Edge-BM25+Planetary_v4", match_count: Object.keys(scores).length, results: top };
   }
 
   if (name === "get_citation_graph") {
@@ -756,16 +997,74 @@ export default {
       return new Response(
         JSON.stringify({
           service: "lex-machina-edge-mcp",
-          version: "3.1.0",
+          version: "4.0.0",
           transport: "streamable-http",
           tools_count: TOOLS_SPEC.length,
           prompts_count: PROMPTS_SPEC.length,
           resources_count: 7,
+          rest_endpoints: ["/api/instruments", "/api/search", "/api/jurisdiction/:slug", "/api/provision", "/api/radar"],
           zero_data_retention: true,
           corpus: `${env.LEX_MACHINA_REPO || DEFAULT_REPO}@${env.LEX_MACHINA_BRANCH || DEFAULT_BRANCH}`
         }),
         { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } }
       );
+    }
+
+    if (url.pathname === "/mcp" && request.method === "GET") {
+      return new Response(
+        JSON.stringify({
+          name: "lex-machina",
+          version: "4.0.0",
+          protocolVersion: "2025-03-26",
+          transport: "streamable-http",
+          tools: TOOLS_SPEC.map((t) => t.name),
+          prompts: PROMPTS_SPEC.map((p) => p.name),
+          zero_data_retention: true
+        }),
+        { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } }
+      );
+    }
+
+    // Zero-friction public read-only REST JSON mirrors for browsers, SovDash & HTTP clients
+    if (request.method === "GET" && url.pathname.startsWith("/api/")) {
+      if (url.pathname === "/api/instruments") {
+        const data = await executeTool(env, "list_instruments", {
+          jurisdiction: url.searchParams.get("jurisdiction") || undefined,
+          domain: url.searchParams.get("domain") || undefined,
+          country: url.searchParams.get("country") || undefined
+        });
+        return new Response(JSON.stringify(data), { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      }
+      if (url.pathname === "/api/search") {
+        const data = await executeTool(env, "search_corpus", {
+          query: url.searchParams.get("q") || url.searchParams.get("query") || "",
+          jurisdiction: url.searchParams.get("jurisdiction") || undefined,
+          country: url.searchParams.get("country") || undefined,
+          domain: url.searchParams.get("domain") || undefined,
+          limit: url.searchParams.get("limit") ? Number(url.searchParams.get("limit")) : 20
+        });
+        return new Response(JSON.stringify(data), { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      }
+      if (url.pathname.startsWith("/api/jurisdiction/")) {
+        const slug = decodeURIComponent(url.pathname.slice("/api/jurisdiction/".length));
+        const data = await executeTool(env, "get_jurisdiction_brief", {
+          country_or_slug: slug,
+          as_of_date: url.searchParams.get("as_of_date") || undefined
+        });
+        return new Response(JSON.stringify(data), { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      }
+      if (url.pathname === "/api/provision") {
+        const data = await executeTool(env, "get_provision", {
+          instrument_path: url.searchParams.get("instrument") || url.searchParams.get("instrument_path") || "",
+          provision: url.searchParams.get("provision") || "1",
+          as_of: url.searchParams.get("as_of") || undefined
+        });
+        return new Response(JSON.stringify(data), { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      }
+      if (url.pathname === "/api/radar") {
+        const txt = (await fetchCorpusText(env, "monitor/radar-feed.json")) || "{}";
+        return new Response(txt, { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      }
     }
 
     if (url.pathname === "/mcp" && request.method === "POST") {
@@ -780,8 +1079,10 @@ export default {
         result = {
           protocolVersion: "2025-03-26",
           capabilities: { tools: {}, resources: {}, prompts: {} },
-          serverInfo: { name: "lex-machina", version: "3.1.0" }
+          serverInfo: { name: "lex-machina", version: "4.0.0" }
         };
+      } else if (body.method === "notifications/initialized" || body.method === "ping") {
+        result = { ok: true };
       } else if (body.method === "tools/list") {
         result = { tools: TOOLS_SPEC };
       } else if (body.method === "tools/call") {

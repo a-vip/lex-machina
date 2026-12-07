@@ -1,4 +1,4 @@
-# `lex-machina` v3.0 — The Planetary AI, Cyber, IHL & Case Law Bitemporal Git Corpus + Verification MCP Engine
+# `lex-machina` v4.0 — The Planetary 80-Instrument AI, Privacy, Cyber, Disarmament (CCW & TPNW), IHL & Case Law Bitemporal Git Corpus + MCP Engine
 
 [![01 - Ingest & Build Corpus](https://github.com/a-vip/lex-machina/actions/workflows/01-ingest-and-build-corpus.yml/badge.svg)](https://github.com/a-vip/lex-machina/actions/workflows/01-ingest-and-build-corpus.yml)
 [![02 - Verify Search & Provenance](https://github.com/a-vip/lex-machina/actions/workflows/02-build-search-index.yml/badge.svg)](https://github.com/a-vip/lex-machina/actions/workflows/02-build-search-index.yml)
@@ -11,7 +11,7 @@
 
 **Live 8-Tab Zero-Data-Retention Web Explorer**: **[https://a-vip.github.io/lex-machina/](https://a-vip.github.io/lex-machina/)** *(includes 1-click **Connect & Teach Your AI** + **Live Regulatory Radar & Fact-Check Watchdog**)*  
 **Live Remote Edge MCP Endpoint**: **`https://lex-machina.aviperera0.workers.dev/mcp`** (`GET /health`) · **[How to Teach Any AI Guide](https://github.com/a-vip/lex-machina-skills/blob/main/TEACH_YOUR_AI.md)**  
-**`lex-machina` v3.1** is the world's first **continuously self-monitoring, bitemporal, cryptographically verified, full-text Git corpus, judicial precedent index, and deterministic citation-verification Model Context Protocol (MCP) engine** engineered to own **100% of Global AI Law, Cyber Law, Data Protection, Autonomous Systems/IHL, and Binding Tech/AI Case Law**.
+**`lex-machina` v4.0** is the world's first **continuously self-monitoring, bitemporal, cryptographically verified, full-text Git corpus, judicial precedent index, REST/MCP edge engine, and deterministic citation-verifier** spanning **80 authoritative global instruments** across **all 60 SovDash jurisdictions** — uniting **AI Regulation**, **Data Protection & Privacy Laws**, **Cybersecurity & Cybercrime Treaties**, **Disarmament & Full IHL (Geneva I–IV, AP I–II, CCW 1980 & Protocols I–V, TPNW 2017, Rome Statute)**, **ISO/IEC 42001 / OECD / UNESCO / ASEAN / AU Malabo**, and **15 Landmark Global Court Cases (CJEU, ECHR, ICJ, UK, NL, US)**, verified by **180 automated `LexMachina-Eval` CI cases**.
 
 ---
 

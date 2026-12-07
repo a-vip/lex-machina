@@ -1,8 +1,8 @@
 {
-  "schema_version": "3.0.0",
+  "schema_version": "4.0.0",
   "repository": "a-vip/lex-machina",
-  "corpus_edition": "2026.11-v3",
-  "description": "Authoritative, bitemporal, cryptographically hashed Git corpus of global AI regulation, cyber law, full International Humanitarian Law (GC I-IV & AP I-II), national AI frameworks across 5 continents, ISO/IEC 42001 crosswalks, and binding CJEU/ICJ case law with institutional git blame.",
+  "corpus_edition": "2026.12-v4",
+  "description": "Planetary, bitemporal, cryptographically hashed Git corpus spanning 80 authoritative instruments across all 60 SovDash global jurisdictions: AI laws, data protection & privacy statutes, cyber treaties, full IHL (Geneva I-IV, AP I-II, CCW 1980 & Protocols I-V, TPNW 2017, Rome Statute), multilateral standards, and 15 landmark court cases.",
   "instruments": [
     {
       "id": "eu-ai-act",
@@ -20,25 +20,43 @@
         {
           "target": "eu/gdpr",
           "relationship": "complements",
-          "provisions": ["Article 2(7)", "Article 5(1)(g)", "Article 10(5)", "Article 27(4)"],
+          "provisions": [
+            "Article 2(7)",
+            "Article 5(1)(g)",
+            "Article 10(5)",
+            "Article 27(4)"
+          ],
           "note": "Operates without prejudice to Regulation (EU) 2016/679; FRIA under Article 27 integrates with GDPR Article 35 DPIA."
         },
         {
           "target": "eu/cyber/cra",
           "relationship": "interlocks_with",
-          "provisions": ["Article 15", "Article 42(2)", "Annex I"],
+          "provisions": [
+            "Article 15",
+            "Article 42(2)",
+            "Annex I"
+          ],
           "note": "High-risk AI systems complying with CRA essential cybersecurity requirements are presumed compliant with AI Act Article 15 cybersecurity duties."
         },
         {
           "target": "coe/ai-convention",
           "relationship": "harmonized_with",
-          "provisions": ["Article 1", "Article 3(1)", "Article 5", "Article 9"],
+          "provisions": [
+            "Article 1",
+            "Article 3(1)",
+            "Article 5",
+            "Article 9"
+          ],
           "note": "Aligned with Council of Europe Framework Convention on AI (CETS 225), formally concluded by the EU in 2026."
         },
         {
           "target": "national/us/nist-ai-rmf",
           "relationship": "comparative_framework",
-          "provisions": ["Article 9", "Article 15", "Article 55"],
+          "provisions": [
+            "Article 9",
+            "Article 15",
+            "Article 55"
+          ],
           "note": "Article 9 Risk Management and Article 55 GPAI systemic risk evaluations parallel NIST AI RMF 1.0 and AI 600-1."
         }
       ],
@@ -172,6 +190,21 @@
           "summary": "Amending regulation decoupling and staggering high-risk enforcement deadlines to December 2, 2027 (Annex III) and August 2, 2028 (Annex I), expanding Article 5 prohibitions on non-consensual sexual deepfakes and CSAM effective December 2, 2026, and streamlining SME/small mid-cap compliance.",
           "commit_subject": "[2026-07-20] Amend EU AI Act via Digital Omnibus Regulation (EU) 2026/1744"
         }
+      ],
+      "country_codes": [
+        "eu",
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "pl",
+        "ie",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "no"
       ]
     },
     {
@@ -190,7 +223,12 @@
         {
           "target": "eu/ai-act",
           "relationship": "referenced_by",
-          "provisions": ["Article 4", "Article 9", "Article 22", "Article 35"],
+          "provisions": [
+            "Article 4",
+            "Article 9",
+            "Article 22",
+            "Article 35"
+          ],
           "note": "Profiling (Art. 4(4)), biometric data (Art. 9), automated decision-making (Art. 22), and DPIAs (Art. 35) anchor EU AI Act Article 6(3), Article 10(5), and Article 27."
         }
       ],
@@ -244,6 +282,21 @@
           "summary": "Consolidated GDPR incorporating 2018 Official Journal corrigenda across Articles 37, 40, and Recital 71.",
           "commit_subject": "[2018-05-23] Apply 2018 Corrigendum Consolidation to GDPR (OJ L 127)"
         }
+      ],
+      "country_codes": [
+        "eu",
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "pl",
+        "ie",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "no"
       ]
     },
     {
@@ -262,13 +315,20 @@
         {
           "target": "eu/ai-act",
           "relationship": "interlocks_with",
-          "provisions": ["Article 12", "Article 14", "Annex I"],
+          "provisions": [
+            "Article 12",
+            "Article 14",
+            "Annex I"
+          ],
           "note": "Products with digital elements that are also high-risk AI systems enjoy presumption of conformity with AI Act Article 15 when CRA essential cybersecurity requirements are satisfied."
         },
         {
           "target": "eu/cyber/nis2",
           "relationship": "complements",
-          "provisions": ["Article 14", "Article 16"],
+          "provisions": [
+            "Article 14",
+            "Article 16"
+          ],
           "note": "CRA governs product-level security and ENISA single-reporting-platform notifications, complementing NIS2 entity-level obligations."
         }
       ],
@@ -306,6 +366,21 @@
           "summary": "Enacted Cyber Resilience Act establishing secure-by-design rules, SBOM duties, open-source steward regimes, September 11, 2026 vulnerability reporting via ENISA, and December 11, 2027 full compliance.",
           "commit_subject": "[2024-11-20] Publish Final EU Cyber Resilience Act in Official Journal (OJ L, 2024/2847)"
         }
+      ],
+      "country_codes": [
+        "eu",
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "pl",
+        "ie",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "no"
       ]
     },
     {
@@ -324,13 +399,20 @@
         {
           "target": "eu/cyber/dora",
           "relationship": "lex_generalis_to",
-          "provisions": ["Article 4", "Article 21", "Article 23"],
+          "provisions": [
+            "Article 4",
+            "Article 21",
+            "Article 23"
+          ],
           "note": "DORA operates as lex specialis for financial entities regarding ICT risk management and incident reporting."
         },
         {
           "target": "eu/cyber/cra",
           "relationship": "complements",
-          "provisions": ["Article 21(2)(d)", "Article 23"],
+          "provisions": [
+            "Article 21(2)(d)",
+            "Article 23"
+          ],
           "note": "Supply chain cybersecurity and 24-hour early warning incident reporting align with CRA vulnerability handling."
         }
       ],
@@ -368,6 +450,21 @@
           "summary": "Enacted NIS2 Directive establishing essential/important entity tiers, management body liability, supply-chain security, and 24h/72h/1-month incident reporting.",
           "commit_subject": "[2022-12-27] Publish Final NIS2 Directive in Official Journal (32022L2555)"
         }
+      ],
+      "country_codes": [
+        "eu",
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "pl",
+        "ie",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "no"
       ]
     },
     {
@@ -386,7 +483,11 @@
         {
           "target": "eu/cyber/nis2",
           "relationship": "lex_specialis_to",
-          "provisions": ["Article 1", "Article 17", "Article 28"],
+          "provisions": [
+            "Article 1",
+            "Article 17",
+            "Article 28"
+          ],
           "note": "Overrides NIS2 entity-level ICT risk and incident reporting for regulated EU financial institutions."
         }
       ],
@@ -424,6 +525,21 @@
           "summary": "Enacted DORA establishing financial-sector ICT risk management, threat-led penetration testing (TLPT), and Critical Third-Party ICT Provider (CTPP) oversight effective January 17, 2025.",
           "commit_subject": "[2022-12-27] Publish Final DORA Regulation in Official Journal (32022R2554)"
         }
+      ],
+      "country_codes": [
+        "eu",
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "pl",
+        "ie",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "no"
       ]
     },
     {
@@ -441,13 +557,22 @@
         {
           "target": "eu/ai-act",
           "relationship": "harmonized_with",
-          "provisions": ["Article 1", "Article 2", "Article 3", "Article 16"],
+          "provisions": [
+            "Article 1",
+            "Article 2",
+            "Article 3",
+            "Article 16"
+          ],
           "note": "First legally binding international AI treaty; formally approved/concluded by the European Union in mid-2026."
         },
         {
           "target": "un/ai-governance",
           "relationship": "complements",
-          "provisions": ["Article 3", "Article 7", "Article 16"],
+          "provisions": [
+            "Article 3",
+            "Article 7",
+            "Article 16"
+          ],
           "note": "Reinforces UNGA human-rights lifecycle protection norms."
         }
       ],
@@ -501,6 +626,19 @@
           "summary": "Formal EU approval and ratification milestone implementing CETS 225 obligations across the EU through Regulation (EU) 2024/1689.",
           "commit_subject": "[2026-06-15] Record EU Formal Conclusion of CoE AI Convention (CETS 225)"
         }
+      ],
+      "country_codes": [
+        "coe",
+        "eu",
+        "gb",
+        "us",
+        "ch",
+        "no",
+        "il",
+        "jp",
+        "ca",
+        "au",
+        "un"
       ]
     },
     {
@@ -518,7 +656,11 @@
         {
           "target": "un/cybercrime-convention",
           "relationship": "parallel_treaty_regime",
-          "provisions": ["Article 15", "Article 18", "CETS 224 Article 6"],
+          "provisions": [
+            "Article 15",
+            "Article 18",
+            "CETS 224 Article 6"
+          ],
           "note": "Contrasts with the 2024/2025 UN Hanoi Cybercrime Convention through stricter Article 15 human-rights, proportionality, and judicial oversight conditions."
         }
       ],
@@ -547,6 +689,26 @@
           "summary": "Second Additional Protocol enabling direct cross-border requests to service providers for subscriber/domain data, emergency mutual assistance, and binding Article 14 data protection safeguards.",
           "commit_subject": "[2022-05-12] Open Second Additional Protocol to Budapest Convention (CETS No. 224)"
         }
+      ],
+      "country_codes": [
+        "coe",
+        "eu",
+        "gb",
+        "us",
+        "jp",
+        "au",
+        "ca",
+        "br",
+        "cl",
+        "co",
+        "cr",
+        "il",
+        "ma",
+        "gh",
+        "ph",
+        "ua",
+        "ch",
+        "no"
       ]
     },
     {
@@ -564,7 +726,12 @@
         {
           "target": "coe/budapest-convention",
           "relationship": "parallel_treaty_regime",
-          "provisions": ["Article 6", "Article 24", "Article 35", "Article 40"],
+          "provisions": [
+            "Article 6",
+            "Article 24",
+            "Article 35",
+            "Article 40"
+          ],
           "note": "Global UN treaty covering ICT-enabled offenses and cross-border electronic evidence sharing for serious crimes; requires 40 ratifications to enter into force."
         }
       ],
@@ -594,6 +761,10 @@
           "summary": "Formal opening for signature in Hanoi, Vietnam (Oct 25-26, 2025), remaining open at UNHQ New York until December 31, 2026; requires 40 ratifications under Article 65 to enter into force.",
           "commit_subject": "[2025-10-25] Open UN Cybercrime Convention for Signature in Hanoi (40-Ratification Threshold)"
         }
+      ],
+      "country_codes": [
+        "un",
+        "global"
       ]
     },
     {
@@ -611,7 +782,12 @@
         {
           "target": "ihl/geneva-conventions",
           "relationship": "implements_and_interprets",
-          "provisions": ["Principle (a)", "Principle (c)", "Principle (e)", "AP I Article 36"],
+          "provisions": [
+            "Principle (a)",
+            "Principle (c)",
+            "Principle (e)",
+            "AP I Article 36"
+          ],
           "note": "Affirms full applicability of IHL (Geneva Conventions and Additional Protocol I Arts. 35, 36, 48, 51, 57) to all autonomous weapons systems."
         }
       ],
@@ -653,6 +829,11 @@
           "summary": "Conclusion of the 2024-2026 GGE rolling-text mandate defining operational characteristics of LAWS; Seventh Review Conference deferred a binding treaty mandate to a subsequent multi-year window amid major-power divisions.",
           "commit_subject": "[2026-09-18] Record 2024-2026 GGE LAWS Characteristics & CCW Seventh Review Conference Outcome"
         }
+      ],
+      "country_codes": [
+        "un",
+        "global",
+        "ihl"
       ]
     },
     {
@@ -670,7 +851,11 @@
         {
           "target": "coe/ai-convention",
           "relationship": "complements",
-          "provisions": ["OP 4", "OP 6", "GDC Para 56"],
+          "provisions": [
+            "OP 4",
+            "OP 6",
+            "GDC Para 56"
+          ],
           "note": "Global consensus baseline paired with Independent International Scientific Panel on AI."
         }
       ],
@@ -699,6 +884,10 @@
           "summary": "Global Digital Compact establishing the Independent International Scientific Panel on AI and the Global Dialogue on AI Governance.",
           "commit_subject": "[2024-09-22] Adopt UN Global Digital Compact (A/RES/79/1, Annex I)"
         }
+      ],
+      "country_codes": [
+        "un",
+        "global"
       ]
     },
     {
@@ -716,7 +905,15 @@
         {
           "target": "un/ccw-laws",
           "relationship": "foundational_treaty_for",
-          "provisions": ["Common Article 1", "Common Article 3", "AP I Article 35", "AP I Article 36", "AP I Article 48", "AP I Article 51", "AP I Article 57"],
+          "provisions": [
+            "Common Article 1",
+            "Common Article 3",
+            "AP I Article 35",
+            "AP I Article 36",
+            "AP I Article 48",
+            "AP I Article 51",
+            "AP I Article 57"
+          ],
           "note": "Primary binding IHL benchmark for military AI, autonomous targeting, and cyber warfare."
         }
       ],
@@ -745,6 +942,11 @@
           "summary": "Additional Protocol I (Part III Sec. I Arts. 35-36 Methods/Means & New Weapons Reviews; Part IV Arts. 48, 51, 57 Distinction, Proportionality, Precautions) and Additional Protocol II.",
           "commit_subject": "[1977-06-08] Adopt Additional Protocols I (incl. Art. 36 Weapons Review) and II"
         }
+      ],
+      "country_codes": [
+        "un",
+        "global",
+        "ihl"
       ]
     },
     {
@@ -762,13 +964,24 @@
         {
           "target": "eu/ai-act",
           "relationship": "comparative_framework",
-          "provisions": ["GOVERN", "MAP", "MEASURE", "MANAGE", "AI 600-1"],
+          "provisions": [
+            "GOVERN",
+            "MAP",
+            "MEASURE",
+            "MANAGE",
+            "AI 600-1"
+          ],
           "note": "Maps to EU AI Act Article 9 Risk Management and Article 55 systemic risk evaluations."
         },
         {
           "target": "national/us/state-ai-laws",
           "relationship": "safe_harbor_benchmark_for",
-          "provisions": ["GOVERN", "MAP", "MEASURE", "MANAGE"],
+          "provisions": [
+            "GOVERN",
+            "MAP",
+            "MEASURE",
+            "MANAGE"
+          ],
           "note": "NIST AI RMF compliance functions as an explicit affirmative defense or safe-harbor benchmark in US state AI statutes (e.g., Colorado AI Act)."
         }
       ],
@@ -810,6 +1023,9 @@
           "summary": "Formal revocation of Biden-era Executive Order 14110 (Oct 2023) on January 20, 2025, replaced by 'Removing Barriers to American Leadership in Artificial Intelligence'; eliminates federal DPA safety-reporting mandates while NIST AI RMF persists as a voluntary enterprise benchmark alongside FTC Section 5 enforcement.",
           "commit_subject": "[2025-01-20] Revoke Executive Order 14110 and Record Federal Deregulatory Pivot"
         }
+      ],
+      "country_codes": [
+        "us"
       ]
     },
     {
@@ -827,13 +1043,21 @@
         {
           "target": "national/us/nist-ai-rmf",
           "relationship": "references_safe_harbor",
-          "provisions": ["Colorado AI Act", "Texas TRAIGA", "California SB 53"],
+          "provisions": [
+            "Colorado AI Act",
+            "Texas TRAIGA",
+            "California SB 53"
+          ],
           "note": "Primary source of binding statutory AI obligations in the United States following federal EO 14110 revocation."
         },
         {
           "target": "eu/ai-act",
           "relationship": "comparative_framework",
-          "provisions": ["Texas TRAIGA Prohibitions", "Colorado Algorithmic Discrimination", "California Frontier Transparency"],
+          "provisions": [
+            "Texas TRAIGA Prohibitions",
+            "Colorado Algorithmic Discrimination",
+            "California Frontier Transparency"
+          ],
           "note": "Mirrors EU AI Act structural themes (prohibited manipulations, high-risk discrimination duties, frontier training-data/safety disclosures) under state Attorney General enforcement."
         }
       ],
@@ -862,6 +1086,12 @@
           "summary": "Verbatim enrolled statutory text of the Texas Responsible Artificial Intelligence Governance Act (HB 149 / TRAIGA) effective January 1, 2026, codifying Business & Commerce Code Ch. 551/552 prohibitions, exclusive Texas AG enforcement, 60-day cure period, and AI regulatory sandbox.",
           "commit_subject": "[2026-01-01] Enforce Texas TRAIGA (HB 149 Verbatim Enrolled Statute)"
         }
+      ],
+      "country_codes": [
+        "us",
+        "us-tx",
+        "us-co",
+        "us-ca"
       ]
     },
     {
@@ -879,7 +1109,12 @@
         {
           "target": "eu/ai-act",
           "relationship": "comparative_framework",
-          "provisions": ["Article 4", "Article 7", "Article 12", "2025 Labeling Measures"],
+          "provisions": [
+            "Article 4",
+            "Article 7",
+            "Article 12",
+            "2025 Labeling Measures"
+          ],
           "note": "Mandatory explicit and implicit synthetic content labeling effective Sept 1, 2025 predates EU AI Act Article 50 enforcement (Aug 2, 2026)."
         }
       ],
@@ -932,6 +1167,9 @@
           "summary": "Verbatim official Chinese text of the 14-article binding mandatory AI-generated synthetic content explicit & implicit labeling measures (paired with GB 45438-2025) effective September 1, 2025.",
           "commit_subject": "[2025-09-01] Enforce China Mandatory AI-Generated Synthetic Content Labeling Measures (GB 45438-2025)"
         }
+      ],
+      "country_codes": [
+        "cn"
       ]
     },
     {
@@ -949,13 +1187,20 @@
         {
           "target": "ihl/geneva-conventions",
           "relationship": "companion_treaty",
-          "provisions": ["Common Article 1", "Common Article 2", "Common Article 3"],
+          "provisions": [
+            "Common Article 1",
+            "Common Article 2",
+            "Common Article 3"
+          ],
           "note": "Completes full verbatim 1949 Geneva Convention coverage alongside Geneva Convention IV and Additional Protocol I."
         },
         {
           "target": "caselaw/icj/nuclear-weapons-1996",
           "relationship": "interpreted_by",
-          "provisions": ["Common Article 1", "Grave Breaches"],
+          "provisions": [
+            "Common Article 1",
+            "Grave Breaches"
+          ],
           "note": "Affirmed by ICJ as embodying intransgressible principles of customary international humanitarian law."
         }
       ],
@@ -998,6 +1243,11 @@
           "summary": "Full verbatim 143-article text of the Third Geneva Convention governing Prisoner of War status, humane treatment, interrogation limits, and grave breaches.",
           "commit_subject": "[1949-08-12] Adopt Third Geneva Convention (GC III — 75 UNTS 135)"
         }
+      ],
+      "country_codes": [
+        "un",
+        "global",
+        "ihl"
       ]
     },
     {
@@ -1015,7 +1265,11 @@
         {
           "target": "ihl/geneva-conventions",
           "relationship": "supplements",
-          "provisions": ["Article 1", "Article 4", "Article 13"],
+          "provisions": [
+            "Article 1",
+            "Article 4",
+            "Article 13"
+          ],
           "note": "Develops and supplements Common Article 3 for Non-International Armed Conflicts (NIAC), prohibiting attacks on civilians and terrorizing civilian populations."
         }
       ],
@@ -1032,6 +1286,11 @@
           "summary": "Full verbatim 28-article text of Additional Protocol II establishing fundamental guarantees and civilian protection in non-international armed conflicts.",
           "commit_subject": "[1977-06-08] Adopt Additional Protocol II Governing Non-International Armed Conflicts (1125 UNTS 609)"
         }
+      ],
+      "country_codes": [
+        "un",
+        "global",
+        "ihl"
       ]
     },
     {
@@ -1049,13 +1308,19 @@
         {
           "target": "eu/gdpr",
           "relationship": "diverges_from",
-          "provisions": ["UK GDPR Article 22", "DUAA 2025"],
+          "provisions": [
+            "UK GDPR Article 22",
+            "DUAA 2025"
+          ],
           "note": "UK Data (Use and Access) Act 2025 reforms automated decision-making rules relative to EU GDPR Article 22 and CJEU SCHUFA."
         },
         {
           "target": "eu/ai-act",
           "relationship": "comparative_framework",
-          "provisions": ["5 Cross-Sectoral Principles", "UK AISI"],
+          "provisions": [
+            "5 Cross-Sectoral Principles",
+            "UK AISI"
+          ],
           "note": "Sectoral principles-based regulatory model contrasted with EU AI Act horizontal risk tiers."
         }
       ],
@@ -1098,6 +1363,10 @@
           "summary": "Official UK Government statutory guidance and summary of the enacted UK Data (Use and Access) Act 2025 (c. 18) reforming UK GDPR Article 22 automated decision-making, Smart Data powers, ICO structure, and AI/copyright duties.",
           "commit_subject": "[2025-06-19] Enact UK Data (Use and Access) Act 2025 (2025 c. 18)"
         }
+      ],
+      "country_codes": [
+        "gb",
+        "uk"
       ]
     },
     {
@@ -1115,13 +1384,21 @@
         {
           "target": "national/us/nist-ai-rmf",
           "relationship": "harmonized_with",
-          "provisions": ["Tool-Use Boundaries", "Human Approval Checkpoints", "Agent Testing"],
+          "provisions": [
+            "Tool-Use Boundaries",
+            "Human Approval Checkpoints",
+            "Agent Testing"
+          ],
           "note": "World's first dedicated national governance standard specifically targeting tool-calling autonomous AI agents."
         },
         {
           "target": "standards/iso-iec-42001",
           "relationship": "aligned_with",
-          "provisions": ["Governance", "Risk Bounding", "Human Accountability"],
+          "provisions": [
+            "Governance",
+            "Risk Bounding",
+            "Human Accountability"
+          ],
           "note": "Maps agentic permissions, least-privilege sandboxing, and kill-switch governance onto AIMS controls."
         }
       ],
@@ -1138,6 +1415,9 @@
           "summary": "Verbatim official IMDA PDF establishing four core governance pillars for autonomous AI agents: assessing/bounding risks upfront, making humans meaningfully accountable, implementing technical controls & process gates, and enabling end-user responsibility.",
           "commit_subject": "[2026-01-22] Publish Singapore IMDA Model AI Governance Framework for Agentic AI"
         }
+      ],
+      "country_codes": [
+        "sg"
       ]
     },
     {
@@ -1155,13 +1435,19 @@
         {
           "target": "eu/ai-act",
           "relationship": "comparative_framework",
-          "provisions": ["High-Impact AI", "Generative AI Labeling", "Domestic Representative"],
+          "provisions": [
+            "High-Impact AI",
+            "Generative AI Labeling",
+            "Domestic Representative"
+          ],
           "note": "Asia's first comprehensive binding AI statute (effective Jan 22, 2026), paralleling EU AI Act high-risk and transparency regimes with extraterritorial domestic-agent requirements."
         },
         {
           "target": "standards/iso-iec-42001",
           "relationship": "aligned_with",
-          "provisions": ["High-Impact Risk Management"],
+          "provisions": [
+            "High-Impact Risk Management"
+          ],
           "note": "Risk management and impact assessment rules interoperate with ISO/IEC 42001 controls."
         }
       ],
@@ -1178,6 +1464,9 @@
           "summary": "Entry into force on January 22, 2026 of South Korea's comprehensive AI Basic Act regulating High-Impact AI, generative AI advance disclosure/watermarking, frontier safety assessments, and extraterritorial domestic representatives.",
           "commit_subject": "[2026-01-22] Enforce South Korea AI Basic Act (Act No. 20676)"
         }
+      ],
+      "country_codes": [
+        "kr"
       ]
     },
     {
@@ -1195,7 +1484,10 @@
         {
           "target": "eu/ai-act",
           "relationship": "contrasts_with",
-          "provisions": ["Innovation-First Promotion", "Investigation Cooperation"],
+          "provisions": [
+            "Innovation-First Promotion",
+            "Investigation Cooperation"
+          ],
           "note": "Rejects EU-style upfront administrative fines in favor of AI Strategy Headquarters oversight, mandatory misuse-investigation cooperation, and public naming powers."
         }
       ],
@@ -1212,6 +1504,9 @@
           "summary": "Full entry into force on September 1, 2025 (promulgated June 4, 2025) establishing Japan's Prime Minister-led AI Strategy Headquarters, AI Basic Plan, and mandatory corporate cooperation with misuse investigations.",
           "commit_subject": "[2025-09-01] Fully Enforce Japan AI Promotion Act (Act No. 53 of 2025)"
         }
+      ],
+      "country_codes": [
+        "jp"
       ]
     },
     {
@@ -1229,7 +1524,12 @@
         {
           "target": "eu/ai-act",
           "relationship": "modeled_on",
-          "provisions": ["Excessive Risk", "High Risk", "Copyright Remuneration", "SIA/ANPD"],
+          "provisions": [
+            "Excessive Risk",
+            "High Risk",
+            "Copyright Remuneration",
+            "SIA/ANPD"
+          ],
           "note": "Latin America's flagship EU-inspired AI bill; approved by Federal Senate Dec 10, 2024 and pending Chamber of Deputies Special Committee (PL233823) vote."
         }
       ],
@@ -1246,6 +1546,9 @@
           "summary": "Senate-approved risk-based AI framework establishing excessive-risk bans, algorithmic impact assessments, copyright remuneration for AI training, and the ANPD-coordinated SIA (NOT YET ENACTED).",
           "commit_subject": "[2024-12-10] Approve Brazil AI Bill PL 2338/2023 in Federal Senate (Pending Chamber Vote)"
         }
+      ],
+      "country_codes": [
+        "br"
       ]
     },
     {
@@ -1263,19 +1566,30 @@
         {
           "target": "eu/ai-act",
           "relationship": "operationalizes",
-          "provisions": ["Article 9", "Article 17", "Annex IV"],
+          "provisions": [
+            "Article 9",
+            "Article 17",
+            "Annex IV"
+          ],
           "note": "Provides certifiable management-system architecture aligned with EU AI Act Article 17 QMS and Article 9 Risk Management."
         },
         {
           "target": "national/us/state-ai-laws",
           "relationship": "statutory_safe_harbor_for",
-          "provisions": ["Colorado AI Act Reasonable Care"],
+          "provisions": [
+            "Colorado AI Act Reasonable Care"
+          ],
           "note": "Explicitly recognized alongside NIST AI RMF as a rebuttable presumption of reasonable care in US state AI legislation."
         },
         {
           "target": "national/us/nist-ai-rmf",
           "relationship": "crosswalked_with",
-          "provisions": ["GOVERN", "MAP", "MEASURE", "MANAGE"],
+          "provisions": [
+            "GOVERN",
+            "MAP",
+            "MEASURE",
+            "MANAGE"
+          ],
           "note": "Direct structural crosswalk between ISO 42001 Clauses 4-10 / Annex A and NIST AI RMF 1.0."
         }
       ],
@@ -1292,6 +1606,18 @@
           "summary": "Normative legal crosswalk linking ISO/IEC 42001:2023 AI Management System controls to EU AI Act Articles 9 & 17, NIST AI RMF, US State AI safe harbors, South Korea AI Basic Act, and Singapore Agentic AI MGF.",
           "commit_subject": "[2023-12-18] Index ISO/IEC 42001:2023 AI Management System Global Statutory Crosswalk"
         }
+      ],
+      "country_codes": [
+        "global",
+        "un",
+        "eu",
+        "us",
+        "gb",
+        "sg",
+        "kr",
+        "jp",
+        "au",
+        "ca"
       ]
     },
     {
@@ -1310,13 +1636,20 @@
         {
           "target": "eu/gdpr",
           "relationship": "authoritatively_interprets",
-          "provisions": ["Article 22(1)", "Article 4(4)", "Recital 71"],
+          "provisions": [
+            "Article 22(1)",
+            "Article 4(4)",
+            "Recital 71"
+          ],
           "note": "Holds that automated probability/credit scoring strongly relied upon by a downstream lender is itself a 'decision based solely on automated processing' under GDPR Article 22(1)."
         },
         {
           "target": "eu/ai-act",
           "relationship": "informs_enforcement_of",
-          "provisions": ["Article 6(3)", "Annex III Point 5(b)"],
+          "provisions": [
+            "Article 6(3)",
+            "Annex III Point 5(b)"
+          ],
           "note": "Directly governs creditworthiness AI systems classified as high-risk under EU AI Act Annex III."
         }
       ],
@@ -1334,6 +1667,11 @@
           "summary": "Landmark binding CJEU judgment interpreting GDPR Article 22(1) to cover third-party algorithmic credit scoring where downstream decision-makers draw strongly on the probability score.",
           "commit_subject": "[2023-12-07] Deliver CJEU Landmark Judgment in SCHUFA Holding (Case C-634/21)"
         }
+      ],
+      "country_codes": [
+        "eu",
+        "de",
+        "caselaw"
       ]
     },
     {
@@ -1351,7 +1689,11 @@
         {
           "target": "eu/gdpr",
           "relationship": "authoritatively_interprets",
-          "provisions": ["Article 44", "Article 45", "Article 46"],
+          "provisions": [
+            "Article 44",
+            "Article 45",
+            "Article 46"
+          ],
           "note": "Invalidated EU-US Privacy Shield and mandated Transfer Impact Assessments and supplementary safeguards for international AI/cloud data transfers under SCCs."
         }
       ],
@@ -1369,6 +1711,12 @@
           "summary": "Grand Chamber ruling invalidating Decision 2016/1250 (Privacy Shield) and defining strict essential-equivalence safeguards for Standard Contractual Clauses.",
           "commit_subject": "[2020-07-16] Deliver CJEU Grand Chamber Judgment in Schrems II (Case C-311/18)"
         }
+      ],
+      "country_codes": [
+        "eu",
+        "ie",
+        "us",
+        "caselaw"
       ]
     },
     {
@@ -1386,7 +1734,11 @@
         {
           "target": "eu/gdpr",
           "relationship": "authoritatively_interprets",
-          "provisions": ["Article 6(1)", "Article 9(1)", "Article 9(2)(e)"],
+          "provisions": [
+            "Article 6(1)",
+            "Article 9(1)",
+            "Article 9(2)(e)"
+          ],
           "note": "Restricts reliance on contractual necessity or legitimate interest for off-platform AI behavioral profiling and confirms competition authorities may examine GDPR breaches."
         }
       ],
@@ -1404,6 +1756,11 @@
           "summary": "Grand Chamber ruling prohibiting dominant platforms from justifying personalized AI ad-profiling via contractual necessity and defining GDPR Article 9 sensitive-data limits.",
           "commit_subject": "[2023-07-04] Deliver CJEU Grand Chamber Judgment in Meta v Bundeskartellamt (Case C-252/21)"
         }
+      ],
+      "country_codes": [
+        "eu",
+        "de",
+        "caselaw"
       ]
     },
     {
@@ -1421,13 +1778,19 @@
         {
           "target": "eu/gdpr",
           "relationship": "authoritatively_interprets",
-          "provisions": ["Article 23", "ePrivacy Article 15(1)"],
+          "provisions": [
+            "Article 23",
+            "ePrivacy Article 15(1)"
+          ],
           "note": "Defines strict EU Charter proportionality boundaries for automated real-time algorithmic analysis of electronic communications metadata and national security retention."
         },
         {
           "target": "eu/cyber/nis2",
           "relationship": "informs_boundaries_of",
-          "provisions": ["Cybersecurity Telemetry", "National Security"],
+          "provisions": [
+            "Cybersecurity Telemetry",
+            "National Security"
+          ],
           "note": "Constrains indiscriminate surveillance while permitting targeted cyber-threat retention subject to independent judicial review."
         }
       ],
@@ -1445,6 +1808,11 @@
           "summary": "Grand Chamber ruling strictly bounding bulk communications retention and automated algorithmic traffic analysis under EU fundamental rights law.",
           "commit_subject": "[2020-10-06] Deliver CJEU Grand Chamber Judgment in La Quadrature du Net (C-511/18)"
         }
+      ],
+      "country_codes": [
+        "eu",
+        "fr",
+        "caselaw"
       ]
     },
     {
@@ -1462,13 +1830,21 @@
         {
           "target": "ihl/geneva-conventions",
           "relationship": "authoritatively_interprets",
-          "provisions": ["AP I Article 35", "AP I Article 36", "AP I Article 48", "Martens Clause"],
+          "provisions": [
+            "AP I Article 35",
+            "AP I Article 36",
+            "AP I Article 48",
+            "Martens Clause"
+          ],
           "note": "Establishes that distinction and unnecessary suffering are 'intransgressible principles of international customary law' and that IHL applies to all future weapons technologies (foundational precedent for LAWS reviews)."
         },
         {
           "target": "un/ccw-laws",
           "relationship": "foundational_jurisprudence_for",
-          "provisions": ["Guiding Principle (a)", "Martens Clause"],
+          "provisions": [
+            "Guiding Principle (a)",
+            "Martens Clause"
+          ],
           "note": "Primary ICJ authority cited in UN CCW GGE LAWS deliberations confirming IHL covers novel autonomous weapons."
         }
       ],
@@ -1484,6 +1860,2005 @@
           "source_url": "https://documents.un.org/api/symbol/access?s=A/51/218&l=en&t=pdf",
           "summary": "Verbatim official UN ODS transmission of the 1996 ICJ Advisory Opinion affirming intransgressible IHL principles of distinction, unnecessary suffering, and Martens Clause applicability to all emerging weapons technologies.",
           "commit_subject": "[1996-07-08] Deliver ICJ Advisory Opinion on Nuclear Weapons & Intransgressible IHL Principles (A/51/218)"
+        }
+      ],
+      "country_codes": [
+        "un",
+        "global",
+        "ihl",
+        "caselaw"
+      ]
+    },
+    {
+      "id": "eu-ai-act-implementing-2026",
+      "path": "eu/ai-act-implementing-2026",
+      "jurisdiction": "eu",
+      "domain": "ai",
+      "country_codes": [
+        "eu",
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "pl",
+        "ie",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "no"
+      ],
+      "title": "EU AI Act 2026 Implementing Regulations (EU) 2026/1755, (EU) 2026/2487 & Nov 2026 Commission Implementation Guidelines (52026XC06005)",
+      "short_title": "EU AI Act 2026 Implementing Acts & Guidelines",
+      "type": "implementing_regulation",
+      "status": "in_force",
+      "in_force_date": "2026-07-20",
+      "cross_references": [
+        {
+          "target": "eu/ai-act",
+          "relationship": "implements",
+          "provisions": [
+            "Regulation (EU) 2024/1689"
+          ],
+          "note": "Official 2026 implementing acts and guidelines adopted under the EU AI Act."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "implementing_reg_2026_1755",
+          "stage_label": "Commission Implementing Regulation (EU) 2026/1755",
+          "date": "2026-07-20",
+          "document_symbol": "OJ L, 2026/1755",
+          "celex": "32026R1755",
+          "author_name": "European Commission",
+          "author_email": "commission@europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/32026R1755",
+          "summary": "Verbatim July 2026 Commission Implementing Regulation adopted under Regulation (EU) 2024/1689 (EU AI Act).",
+          "commit_subject": "[2026-07-20] Adopt EU AI Act Implementing Regulation (EU) 2026/1755"
+        },
+        {
+          "stage": "implementing_reg_2026_2487",
+          "stage_label": "Commission Implementing Regulation (EU) 2026/2487",
+          "date": "2026-11-10",
+          "document_symbol": "OJ L, 2026/2487",
+          "celex": "32026R2487",
+          "author_name": "European Commission",
+          "author_email": "commission@europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/32026R2487",
+          "summary": "Verbatim November 2026 Commission Implementing Regulation adopted under Regulation (EU) 2024/1689 (EU AI Act).",
+          "commit_subject": "[2026-11-10] Adopt EU AI Act Implementing Regulation (EU) 2026/2487"
+        },
+        {
+          "stage": "commission_guidelines_nov_2026",
+          "stage_label": "Commission Guidelines on AI Act Implementation (C/2026/6005)",
+          "date": "2026-11-12",
+          "document_symbol": "OJ C, 52026XC06005",
+          "celex": "52026XC06005",
+          "author_name": "European Commission",
+          "author_email": "commission@europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/52026XC06005",
+          "summary": "Verbatim November 12, 2026 European Commission Communication issuing official Guidelines on implementation of the EU AI Act.",
+          "commit_subject": "[2026-11-12] Publish Commission AI Act Implementation Guidelines (52026XC06005)"
+        }
+      ],
+      "celex": "32026R2487"
+    },
+    {
+      "id": "eu-cra-guidance-2026",
+      "path": "eu/cyber/cra-guidance-2026",
+      "jurisdiction": "eu",
+      "domain": "cyber",
+      "country_codes": [
+        "eu",
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "pl",
+        "ie",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "no"
+      ],
+      "title": "European Commission Guidance on the Application of the Cyber Resilience Act (Nov 2026, CELEX 52026XC06013)",
+      "short_title": "EU CRA 2026 Commission Guidance",
+      "type": "regulatory_guidance",
+      "status": "in_force",
+      "in_force_date": "2026-11-17",
+      "cross_references": [
+        {
+          "target": "eu/cyber/cra",
+          "relationship": "interprets",
+          "provisions": [
+            "Article 14",
+            "Scope"
+          ],
+          "note": "Official November 2026 Commission guidance on applying the Cyber Resilience Act."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "commission_guidance_nov_2026",
+          "stage_label": "Commission Guidance on CRA Application (52026XC06013)",
+          "date": "2026-11-17",
+          "document_symbol": "OJ C, 52026XC06013",
+          "celex": "52026XC06013",
+          "author_name": "European Commission",
+          "author_email": "commission@europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/52026XC06013",
+          "summary": "Verbatim November 17, 2026 Commission Guidance on the application of Regulation (EU) 2024/2847 (Cyber Resilience Act).",
+          "commit_subject": "[2026-11-17] Publish Commission Guidance on the Cyber Resilience Act (52026XC06013)"
+        }
+      ],
+      "celex": "52026XC06013"
+    },
+    {
+      "id": "eu-dsa",
+      "path": "eu/dsa",
+      "jurisdiction": "eu",
+      "domain": "ai",
+      "country_codes": [
+        "eu",
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "pl",
+        "ie",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "no"
+      ],
+      "title": "Regulation (EU) 2022/2065 — Digital Services Act (DSA — Algorithmic Transparency, VLOPs & Systemic Risks)",
+      "short_title": "EU Digital Services Act (DSA)",
+      "type": "regulation",
+      "status": "in_force",
+      "in_force_date": "2024-02-17",
+      "cross_references": [
+        {
+          "target": "eu/ai-act",
+          "relationship": "complements",
+          "provisions": [
+            "Article 27",
+            "Article 34",
+            "Article 40"
+          ],
+          "note": "VLOP algorithmic risk assessments and recommender transparency interlock with EU AI Act."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "official_journal_final",
+          "stage_label": "Final Official Journal Publication (OJ L 277)",
+          "date": "2022-10-27",
+          "document_symbol": "Regulation (EU) 2022/2065",
+          "celex": "32022R2065",
+          "eli": "http://data.europa.eu/eli/reg/2022/2065/oj",
+          "author_name": "European Union Official Journal",
+          "author_email": "oj@europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/32022R2065",
+          "summary": "Full verbatim EU Digital Services Act governing algorithmic recommender transparency (Art. 27), profiling ad bans (Art. 26/28), VLOP/VLOSE systemic risk assessments (Art. 34-35), independent audits (Art. 37), and vetted researcher data access (Art. 40).",
+          "commit_subject": "[2022-10-27] Enact EU Digital Services Act (Regulation (EU) 2022/2065)"
+        }
+      ],
+      "celex": "32022R2065",
+      "eli": "http://data.europa.eu/eli/reg/2022/2065/oj"
+    },
+    {
+      "id": "eu-data-act",
+      "path": "eu/data-act",
+      "jurisdiction": "eu",
+      "domain": "privacy",
+      "country_codes": [
+        "eu",
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "pl",
+        "ie",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "no"
+      ],
+      "title": "Regulation (EU) 2023/2854 — EU Data Act (Connected Data Access, Cloud Switching & AI Training Data Rights)",
+      "short_title": "EU Data Act",
+      "type": "regulation",
+      "status": "in_force",
+      "in_force_date": "2025-09-12",
+      "cross_references": [
+        {
+          "target": "eu/gdpr",
+          "relationship": "complements",
+          "provisions": [
+            "Article 1(5)",
+            "Article 32"
+          ],
+          "note": "Operates without prejudice to GDPR while mandating cloud switching and data portability."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "official_journal_final",
+          "stage_label": "Final Official Journal Publication (OJ L, 2023/2854)",
+          "date": "2023-12-22",
+          "document_symbol": "Regulation (EU) 2023/2854",
+          "celex": "32023R2854",
+          "eli": "http://data.europa.eu/eli/reg/2023/2854/oj",
+          "author_name": "European Union Official Journal",
+          "author_email": "oj@europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/32023R2854",
+          "summary": "Full verbatim EU Data Act (applicable from 12 Sept 2025) governing IoT/connected-product data sharing, cloud interoperability & switching (Chapter VI), unfair B2B data terms, and unlawful non-EU government access safeguards (Art. 32).",
+          "commit_subject": "[2023-12-22] Enact EU Data Act (Regulation (EU) 2023/2854)"
+        }
+      ],
+      "celex": "32023R2854",
+      "eli": "http://data.europa.eu/eli/reg/2023/2854/oj"
+    },
+    {
+      "id": "eu-product-liability",
+      "path": "eu/product-liability",
+      "jurisdiction": "eu",
+      "domain": "ai",
+      "country_codes": [
+        "eu",
+        "fr",
+        "de",
+        "it",
+        "es",
+        "nl",
+        "pl",
+        "ie",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "no"
+      ],
+      "title": "Directive (EU) 2024/2853 — Revised EU Product Liability Directive (Strict Liability for AI & Software Defects)",
+      "short_title": "EU AI Product Liability Directive (2024/2853)",
+      "type": "directive",
+      "status": "in_force_transposition",
+      "in_force_date": "2026-12-09",
+      "cross_references": [
+        {
+          "target": "eu/ai-act",
+          "relationship": "complements",
+          "provisions": [
+            "Article 4",
+            "Article 7",
+            "Article 10"
+          ],
+          "note": "Creates strict civil liability and rebuttable presumptions of defectiveness for non-compliant AI systems."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "official_journal_final",
+          "stage_label": "Final Official Journal Publication (OJ L, 2024/2853)",
+          "date": "2024-11-18",
+          "document_symbol": "Directive (EU) 2024/2853",
+          "celex": "32024L2853",
+          "eli": "http://data.europa.eu/eli/dir/2024/2853/oj",
+          "author_name": "European Union Official Journal",
+          "author_email": "oj@europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/32024L2853",
+          "summary": "Full verbatim Revised EU Product Liability Directive explicitly bringing standalone software, AI systems, post-deployment ML updates, and cybersecurity vulnerabilities under strict no-fault liability (transposition deadline 9 Dec 2026).",
+          "commit_subject": "[2024-11-18] Enact Revised EU Product Liability Directive covering AI Software (2024/2853)"
+        }
+      ],
+      "celex": "32024L2853",
+      "eli": "http://data.europa.eu/eli/dir/2024/2853/oj"
+    },
+    {
+      "id": "ihl-tpnw",
+      "path": "ihl/tpnw",
+      "jurisdiction": "ihl",
+      "domain": "ihl",
+      "country_codes": [
+        "un",
+        "global",
+        "ihl"
+      ],
+      "title": "Treaty on the Prohibition of Nuclear Weapons (TPNW, UN Doc. A/CONF.229/2017/8 — Verbatim 20 Articles)",
+      "short_title": "UN Treaty on the Prohibition of Nuclear Weapons (TPNW)",
+      "type": "treaty",
+      "status": "in_force",
+      "in_force_date": "2021-01-22",
+      "cross_references": [
+        {
+          "target": "caselaw/icj/nuclear-weapons-1996",
+          "relationship": "codifies_principles_of",
+          "provisions": [
+            "Article 1",
+            "Preamble"
+          ],
+          "note": "Builds on the 1996 ICJ Nuclear Weapons Advisory Opinion and humanitarian IHL foundations."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "treaty_final_2017",
+          "stage_label": "Adopted UN Treaty Text (A/CONF.229/2017/8)",
+          "date": "2017-07-07",
+          "document_symbol": "UN Doc. A/CONF.229/2017/8",
+          "author_name": "United Nations Conference on TPNW",
+          "author_email": "unoda@un.org",
+          "source_type": "un_coe_pdf",
+          "source_url": "https://documents.un.org/api/symbol/access?s=A/CONF.229/2017/8&l=en&t=pdf",
+          "summary": "Verbatim 20-article UN Treaty on the Prohibition of Nuclear Weapons (entered into force 22 Jan 2021) prohibiting development, testing, possession, use, threat of use, and stationing of nuclear weapons; anchors nuclear NC3 AI & human-control debates.",
+          "commit_subject": "[2017-07-07] Adopt Treaty on the Prohibition of Nuclear Weapons (TPNW, A/CONF.229/2017/8)"
+        }
+      ]
+    },
+    {
+      "id": "ihl-ccw-convention",
+      "path": "ihl/ccw-convention",
+      "jurisdiction": "ihl",
+      "domain": "ihl",
+      "country_codes": [
+        "un",
+        "global",
+        "ihl"
+      ],
+      "title": "1980 UN Convention on Certain Conventional Weapons (CCW) Framework Convention & Protocols I–V (incl. Protocol IV Blinding Lasers)",
+      "short_title": "UN CCW 1980 Convention & Protocols I–V",
+      "type": "treaty",
+      "status": "in_force",
+      "in_force_date": "1983-12-02",
+      "cross_references": [
+        {
+          "target": "un/ccw-laws",
+          "relationship": "parent_treaty_of",
+          "provisions": [
+            "Framework Convention",
+            "Protocol IV"
+          ],
+          "note": "Parent disarmament convention under which the GGE on LAWS operates."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "ccw_1980_protocols_i_v",
+          "stage_label": "CCW Framework Convention (1980, Amended Art. 1 2001) & Protocols I–V",
+          "date": "1980-10-10",
+          "document_symbol": "UNTS Vol. 1342, p. 137 (CCW)",
+          "author_name": "United Nations CCW High Contracting Parties",
+          "author_email": "ccw@un.org",
+          "source_type": "un_coe_pdf",
+          "source_url": "https://documents.un.org/api/symbol/access?s=A/CONF.95/15&l=en&t=pdf",
+          "summary": "Umbrella IHL disarmament treaty hosting Protocols I–V (incl. Protocol IV pre-emptive ban on Blinding Laser Weapons — primary template for a legally binding LAWS Protocol VI) and the UN CCW GGE on LAWS.",
+          "commit_subject": "[1980-10-10] Adopt UN Convention on Certain Conventional Weapons (CCW) & Protocols I-V"
+        }
+      ]
+    },
+    {
+      "id": "ihl-rome-statute",
+      "path": "ihl/rome-statute",
+      "jurisdiction": "ihl",
+      "domain": "ihl",
+      "country_codes": [
+        "un",
+        "global",
+        "ihl"
+      ],
+      "title": "1998 Rome Statute of the International Criminal Court (UN Doc. A/CONF.183/9 — War Crimes, Individual & Command Responsibility)",
+      "short_title": "Rome Statute of the ICC (1998)",
+      "type": "treaty",
+      "status": "in_force",
+      "in_force_date": "2002-07-01",
+      "cross_references": [
+        {
+          "target": "ihl/geneva-conventions",
+          "relationship": "enforces_criminal_liability_for",
+          "provisions": [
+            "Article 8",
+            "Article 25",
+            "Article 28"
+          ],
+          "note": "Prosecutes Grave Breaches and unlawful attacks conducted via autonomous weapon or AI targeting systems."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "rome_statute_1998",
+          "stage_label": "Rome Statute Adopted Text (A/CONF.183/9)",
+          "date": "1998-07-17",
+          "document_symbol": "UN Doc. A/CONF.183/9",
+          "author_name": "UN Diplomatic Conference of Plenipotentiaries (ICC)",
+          "author_email": "icc@icc-cpi.int",
+          "source_type": "un_coe_pdf",
+          "source_url": "https://documents.un.org/api/symbol/access?s=A/CONF.183/9&l=en&t=pdf",
+          "summary": "Verbatim Rome Statute establishing ICC jurisdiction over genocide (Art. 6), crimes against humanity (Art. 7), war crimes (Art. 8), individual responsibility (Art. 25), and command/superior responsibility (Art. 28) critical to autonomous targeting AI accountability.",
+          "commit_subject": "[1998-07-17] Adopt Rome Statute of the International Criminal Court (A/CONF.183/9)"
+        }
+      ]
+    },
+    {
+      "id": "un-iccpr-and-ungps",
+      "path": "un/iccpr-and-ungps",
+      "jurisdiction": "un",
+      "domain": "privacy",
+      "country_codes": [
+        "un",
+        "global"
+      ],
+      "title": "1966 International Covenant on Civil and Political Rights (ICCPR, Verbatim 53 Articles) & 2011 UN Guiding Principles on Business and Human Rights (UNGPs)",
+      "short_title": "UN ICCPR (1966) & UNGPs (2011)",
+      "type": "treaty",
+      "status": "in_force",
+      "in_force_date": "1976-03-23",
+      "cross_references": [
+        {
+          "target": "un/ai-governance",
+          "relationship": "human_rights_anchor_for",
+          "provisions": [
+            "ICCPR Art. 17",
+            "ICCPR Art. 19",
+            "UNGP 17"
+          ],
+          "note": "Foundational human-rights obligations governing global AI governance."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "iccpr_1966_full",
+          "stage_label": "ICCPR Full Treaty Text (UNGA Res. 2200A (XXI))",
+          "date": "1966-12-16",
+          "document_symbol": "UNTS Vol. 999, p. 171 (ICCPR)",
+          "author_name": "United Nations General Assembly",
+          "author_email": "unga@un.org",
+          "source_type": "ihl_mirror",
+          "source_url": "https://hrlibrary.umn.edu/instree/b3ccpr.htm",
+          "summary": "Full verbatim 53-article ICCPR enshrining Art. 17 Privacy against arbitrary algorithmic surveillance, Art. 19 Freedom of Expression, and Art. 26 Non-Discrimination.",
+          "commit_subject": "[1966-12-16] Adopt International Covenant on Civil and Political Rights (ICCPR)"
+        },
+        {
+          "stage": "iccpr_1966_and_ungps_2011",
+          "stage_label": "UN Guiding Principles on Business & Human Rights (HR/PUB/11/04) + Digital Rights Synthesis",
+          "date": "2011-06-16",
+          "document_symbol": "UN Doc. HR/PUB/11/04 (UNGPs)",
+          "author_name": "UN Human Rights Council",
+          "author_email": "ohchr@un.org",
+          "source_type": "global_dossier",
+          "source_url": "https://www.ohchr.org/en/publications/reference-publications/guiding-principles-business-and-human-rights",
+          "summary": "Protect-Respect-Remedy framework establishing mandatory Human Rights Due Diligence (HRDD) across AI lab lifecycles and data-annotation supply chains.",
+          "commit_subject": "[2011-06-16] Endorse UN Guiding Principles on Business and Human Rights (UNGPs)"
+        }
+      ]
+    },
+    {
+      "id": "intl-oecd-unesco-asean-ai",
+      "path": "intl/oecd-unesco-asean-ai",
+      "jurisdiction": "un",
+      "domain": "ai",
+      "country_codes": [
+        "un",
+        "global",
+        "sg",
+        "id",
+        "my",
+        "vn",
+        "ph",
+        "th",
+        "jp",
+        "kr",
+        "us",
+        "eu",
+        "gb",
+        "ca",
+        "au",
+        "nz"
+      ],
+      "title": "Multilateral AI Governance Standards: OECD AI Principles (Revised 2024), UNESCO AI Ethics Recommendation (2021), G7 Hiroshima Code & ASEAN AI/GenAI Guides (2024–2025)",
+      "short_title": "OECD, UNESCO, G7 Hiroshima & ASEAN AI Principles",
+      "type": "multilateral_standard",
+      "status": "active_multilateral",
+      "in_force_date": "2024-05-03",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "multilateral_ai_2024_2025",
+          "stage_label": "OECD 2024 + UNESCO 2021 + G7 Hiroshima + ASEAN GenAI 2025",
+          "date": "2025-01-16",
+          "document_symbol": "OECD/LEGAL/0449 & ASEAN GenAI 2025",
+          "author_name": "OECD / UNESCO / G7 / ASEAN Digital Ministers",
+          "author_email": "ai@oecd.org",
+          "source_type": "global_dossier",
+          "source_url": "https://oecd.ai/en/ai-principles",
+          "summary": "Core intergovernmental AI definitions and governance standards adopted across 193 UNESCO states, 47+ OECD adherents, G7 frontier AI signatories, and all 10 ASEAN Member States.",
+          "commit_subject": "[2025-01-16] Consolidate OECD 2024, UNESCO, G7 Hiroshima & ASEAN Expanded GenAI Guides"
+        }
+      ]
+    },
+    {
+      "id": "intl-african-union-malabo",
+      "path": "intl/african-union/malabo-and-ai",
+      "jurisdiction": "un",
+      "domain": "ai",
+      "country_codes": [
+        "au-continent",
+        "rw",
+        "gh",
+        "za",
+        "ke",
+        "ng",
+        "eg",
+        "ma"
+      ],
+      "title": "African Union Malabo Convention (In Force 2023), AU Continental AI Strategy (2024), Rwanda Law 058/2021 & Ghana DPA 2012",
+      "short_title": "African Union Malabo Convention, AU AI Strategy, Rwanda & Ghana",
+      "type": "regional_treaty",
+      "status": "in_force",
+      "in_force_date": "2023-06-08",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "malabo_and_au_ai_2024",
+          "stage_label": "AU Malabo Convention (2023) + AU Continental AI Strategy (2024) + Rwanda/Ghana",
+          "date": "2024-07-22",
+          "document_symbol": "AU Malabo Convention & EX.CL/Dec.2024",
+          "author_name": "African Union",
+          "author_email": "au@africa-union.org",
+          "source_type": "global_dossier",
+          "source_url": "https://au.int/en/treaties/african-union-convention-cyber-security-and-personal-data-protection",
+          "summary": "Binding pan-African cyber & data protection convention (in force June 2023), Continental AI Strategy across 55 AU Member States, Rwanda Law 058/2021 (Art. 24 ADM), and Ghana DPA Act 843 (Sec. 41 ADM).",
+          "commit_subject": "[2024-07-22] Adopt African Union Continental AI Strategy & Malabo Convention Enforcement"
+        }
+      ]
+    },
+    {
+      "id": "national-uk-dpa-osa",
+      "path": "national/uk/dpa-and-online-safety",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "gb",
+        "uk"
+      ],
+      "title": "United Kingdom GDPR / Data Protection Act 2018 (c. 12) & Online Safety Act 2023 (c. 50 — AI Deepfakes & Algorithmic Harms)",
+      "short_title": "UK DPA 2018 / UK-GDPR & Online Safety Act 2023",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2025-03-17",
+      "cross_references": [
+        {
+          "target": "national/uk/ai-governance",
+          "relationship": "complements",
+          "provisions": [
+            "UK DUAA 2025",
+            "Section 188 Deepfakes"
+          ],
+          "note": "Forms the binding UK statutory triad alongside DUAA 2025 and UK AISI."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "uk_dpa2018_osa2023",
+          "stage_label": "UK DPA 2018 (c. 12) & Online Safety Act 2023 (c. 50, Ofcom 2025 Codes)",
+          "date": "2025-03-17",
+          "document_symbol": "UK 2018 c. 12 & 2023 c. 50",
+          "author_name": "UK Parliament / Ofcom / ICO",
+          "author_email": "parliament@gov.uk",
+          "source_type": "global_dossier",
+          "source_url": "https://www.legislation.gov.uk/ukpga/2023/50/contents",
+          "summary": "Binding UK data protection (UK GDPR + DPA 2018 + DUAA 2025 Art. 22 ADM) and Online Safety Act 2023 regulating AI chatbots, recommender algorithms, and intimate deepfakes (fines up to 10% revenue).",
+          "commit_subject": "[2025-03-17] Enforce UK Online Safety Act 2023 Illegal Harms Codes & UK GDPR/DPA 2018"
+        }
+      ]
+    },
+    {
+      "id": "national-us-california-privacy-ai",
+      "path": "national/us/california-privacy-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "us",
+        "us-ca"
+      ],
+      "title": "California CCPA / CPRA, CPPA Automated Decisionmaking Technology (ADMT) Rules, SB 53 (TFAIA) & AB 2013",
+      "short_title": "California CCPA/CPRA, ADMT & SB 53 TFAIA",
+      "type": "subnational_statute",
+      "status": "in_force",
+      "in_force_date": "2026-01-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "ca_ccpa_cpra_admt_2025",
+          "stage_label": "California CCPA/CPRA, CPPA ADMT Rules & SB 53 / AB 2013",
+          "date": "2026-01-01",
+          "document_symbol": "Cal. Civ. Code 1798.100 & SB 53 / AB 2013",
+          "author_name": "California Legislature & CPPA",
+          "author_email": "cppa@ca.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://cppa.ca.gov/regulations/",
+          "summary": "Flagship US state data-privacy & frontier AI safety regime covering CPPA ADMT opt-out/risk-assessment rules, SB 53 CalOES incident reporting & lab whistleblower protections, and AB 2013 training data summaries.",
+          "commit_subject": "[2026-01-01] Enforce California CCPA/CPRA ADMT Rules, SB 53 TFAIA & AB 2013"
+        }
+      ]
+    },
+    {
+      "id": "national-us-ny-ut-il-ai",
+      "path": "national/us/ny-utah-illinois-ai",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "us",
+        "us-ny"
+      ],
+      "title": "US State AI & Biometric Statutes: NYC Local Law 144 (AEDT), NY AI Companion/RAISE, Utah AI Policy Act (SB 149) & Illinois BIPA / HB 3773",
+      "short_title": "US NY, Utah & Illinois AI/Biometric Laws",
+      "type": "subnational_statute",
+      "status": "in_force",
+      "in_force_date": "2026-01-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "us_ny_ut_il_ai_laws",
+          "stage_label": "NYC LL 144, NY AI Safeguards, Utah SB 149 & Illinois BIPA/HB 3773",
+          "date": "2026-01-01",
+          "document_symbol": "NYC LL 144 / Utah 13-72 / 740 ILCS 14 / IL HB 3773",
+          "author_name": "NY / Utah / Illinois State Legislatures",
+          "author_email": "states@us-ai-law.org",
+          "source_type": "global_dossier",
+          "source_url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page",
+          "summary": "Binding US state AI employment bias-audit, consumer disclosure, and biometric privacy statutes in force across New York, Utah, and Illinois.",
+          "commit_subject": "[2026-01-01] Enforce NY, Utah SB 149 & Illinois BIPA/HB 3773 AI Statutes"
+        }
+      ]
+    },
+    {
+      "id": "national-us-dod-3000-09",
+      "path": "national/us/dod-3000-09",
+      "jurisdiction": "national",
+      "domain": "ihl",
+      "country_codes": [
+        "us",
+        "ihl"
+      ],
+      "title": "US Department of Defense Directive 3000.09 — Autonomy in Weapon Systems (Jan 2023 Revision)",
+      "short_title": "US DoD Directive 3000.09 (Autonomous Weapons)",
+      "type": "defense_directive",
+      "status": "in_force",
+      "in_force_date": "2023-01-25",
+      "cross_references": [
+        {
+          "target": "un/ccw-laws",
+          "relationship": "national_implementation_paralleling",
+          "provisions": [
+            "Appropriate Human Judgment"
+          ],
+          "note": "Primary US military autonomy standard aligned with AP I Art. 36 legal reviews."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "dod_3000_09_2023",
+          "stage_label": "DoD Directive 3000.09 (Updated 25 Jan 2023)",
+          "date": "2023-01-25",
+          "document_symbol": "DoDD 3000.09 (2023)",
+          "author_name": "US Department of Defense",
+          "author_email": "dod@defense.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/300009p.pdf",
+          "summary": "Binding US defense autonomy policy mandating 'appropriate levels of human judgment over the use of force', rigorous V&V/T&E, and dual senior Pentagon review prior to developing or fielding fully autonomous weapons.",
+          "commit_subject": "[2023-01-25] Issue Revised US DoD Directive 3000.09 on Autonomy in Weapon Systems"
+        }
+      ]
+    },
+    {
+      "id": "national-in-dpdp-ai",
+      "path": "national/in/dpdp-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "in"
+      ],
+      "title": "India Digital Personal Data Protection Act, 2023 (Act No. 22/2023), DPDP Rules 2025 & MeitY AI Governance Guidelines",
+      "short_title": "India DPDP Act 2023 & AI Governance",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2025-11-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "india_dpdp_2023_2025",
+          "stage_label": "India DPDP Act 2023, DPDP Rules 2025 & MeitY AI Guidelines",
+          "date": "2025-11-01",
+          "document_symbol": "India Act No. 22 of 2023 & MeitY AI Guidelines",
+          "author_name": "Parliament of India / MeitY",
+          "author_email": "meity@gov.in",
+          "source_type": "global_dossier",
+          "source_url": "https://www.meity.gov.in/data-protection-framework",
+          "summary": "India's flagship data protection statute (publicly available data AI training exemption Sec. 3(c)(ii), Significant Data Fiduciary DPIAs Sec. 10, penalties up to INR 250 Cr) paired with MeitY AI Governance Guidelines & IT Rules synthetic-media duties.",
+          "commit_subject": "[2025-11-01] Operationalize India DPDP Act 2023 Rules & MeitY AI Governance Guidelines"
+        }
+      ]
+    },
+    {
+      "id": "national-ca-privacy-ai",
+      "path": "national/ca/privacy-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "ca"
+      ],
+      "title": "Canada PIPEDA, Quebec Law 25 (Art. 12.1 Automated Decisions), GenAI Code & Prorogued Bill C-27 / AIDA Status",
+      "short_title": "Canada PIPEDA, Quebec Law 25 & AI Governance",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2024-09-22",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "canada_privacy_ai_2025",
+          "stage_label": "Canada PIPEDA, Quebec Law 25 (In Force) & Post-C-27/AIDA Prorogation Record",
+          "date": "2025-01-06",
+          "document_symbol": "PIPEDA / Quebec Law 25 / Bill C-27 (Prorogued)",
+          "author_name": "Parliament of Canada / National Assembly of Quebec",
+          "author_email": "opc@priv.gc.ca",
+          "source_type": "global_dossier",
+          "source_url": "https://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+          "summary": "Binding Canadian federal PIPEDA, Quebec Law 25 Sec. 12.1 automated-decision transparency/human-review rights (fines up to CAD 25M or 4%), federal Directive on ADM, and critical bitemporal record that Bill C-27/AIDA died on Jan 6, 2025.",
+          "commit_subject": "[2025-01-06] Record Canada PIPEDA, Quebec Law 25 & Bill C-27/AIDA Prorogation"
+        }
+      ]
+    },
+    {
+      "id": "national-au-privacy-ai",
+      "path": "national/au/privacy-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "au"
+      ],
+      "title": "Australia Privacy Act 1988 (2024 Amendment — Automated Decision-Making Transparency) & Voluntary AI Safety Standard",
+      "short_title": "Australia Privacy Act (2024 Am.) & AI Guardrails",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2024-12-10",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "australia_privacy_ai_2025",
+          "stage_label": "Australia Privacy Amendment Act 2024, OAIC GenAI Guidance & 10 AI Guardrails",
+          "date": "2024-12-10",
+          "document_symbol": "Australia Act No. 128 of 2024 & AI Safety Standard",
+          "author_name": "Parliament of Australia / OAIC / DISR",
+          "author_email": "oaic@gov.au",
+          "source_type": "global_dossier",
+          "source_url": "https://www.legislation.gov.au/C2024A00128/asmade/text",
+          "summary": "2024 Privacy Act reform introducing statutory Automated Decision-Making transparency (commencing 10 Dec 2026) and AUD 50M penalties, OAIC GenAI web-scraping guidance, and Australia's 10 Voluntary AI Guardrails.",
+          "commit_subject": "[2024-12-10] Enact Australia Privacy Amendment Act 2024 & Voluntary AI Safety Standard"
+        }
+      ]
+    },
+    {
+      "id": "national-nz-privacy-ai",
+      "path": "national/nz/privacy-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "nz"
+      ],
+      "title": "New Zealand Privacy Act 2020 (IPPs 1–13) & Algorithm Charter for Aotearoa New Zealand",
+      "short_title": "New Zealand Privacy Act 2020 & Algorithm Charter",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2020-12-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "nz_privacy_ai_2025",
+          "stage_label": "NZ Privacy Act 2020, OPC GenAI Guidance & Algorithm Charter",
+          "date": "2025-02-01",
+          "document_symbol": "NZ Public Act 2020 No. 31",
+          "author_name": "New Zealand Parliament / OPC",
+          "author_email": "opc@privacy.org.nz",
+          "source_type": "global_dossier",
+          "source_url": "https://www.legislation.govt.nz/act/public/2020/0031/latest/LMS23223.html",
+          "summary": "Binding NZ Privacy Act 2020 governing AI data processing and cross-border disclosures alongside the pioneering Algorithm Charter for Aotearoa New Zealand.",
+          "commit_subject": "[2025-02-01] Consolidate New Zealand Privacy Act 2020 & Algorithm Charter"
+        }
+      ]
+    },
+    {
+      "id": "national-vn-ai-data",
+      "path": "national/vn/ai-and-data-law",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "vn"
+      ],
+      "title": "Vietnam Law on Artificial Intelligence (Law No. 134/2025/QH15), Digital Technology Industry Law & Personal Data Protection Law",
+      "short_title": "Vietnam AI Law (134/2025) & PDP Law",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2026-01-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "vietnam_ai_law_134_2025_pdf",
+          "stage_label": "Vietnam Law No. 134/2025/QH15 (Official Primary PDF)",
+          "date": "2025-12-25",
+          "document_symbol": "Law No. 134/2025/QH15",
+          "author_name": "National Assembly of Vietnam",
+          "author_email": "na@vietnam.gov.vn",
+          "source_type": "framework_pdf",
+          "source_url": "https://static3.luatvietnam.vn/uploaded/others/2025/12/25/luat-134-2025-qh15_2512152052.pdf",
+          "summary": "Verbatim official Vietnamese PDF of Law No. 134/2025/QH15 on Artificial Intelligence.",
+          "commit_subject": "[2025-12-25] Ingest Official PDF of Vietnam Law on Artificial Intelligence (134/2025/QH15)"
+        },
+        {
+          "stage": "vietnam_ai_law_2025_2026",
+          "stage_label": "English Statutory Analysis: Vietnam AI Law 134/2025 & PDP Law/Decree 13",
+          "date": "2026-01-01",
+          "document_symbol": "Vietnam Law 134/2025 & PDP Law 2025",
+          "author_name": "National Assembly of Vietnam / MPS",
+          "author_email": "mps@vietnam.gov.vn",
+          "source_type": "global_dossier",
+          "source_url": "https://static3.luatvietnam.vn/uploaded/others/2025/12/25/luat-134-2025-qh15_2512152052.pdf",
+          "summary": "Structured English statutory brief of Vietnam's comprehensive AI Law, Digital Technology Industry Law, and Personal Data Protection Law / Decree 13 DPIA & TIA filing duties.",
+          "commit_subject": "[2026-01-01] Enforce Vietnam AI Law (134/2025/QH15) & Personal Data Protection Law"
+        }
+      ]
+    },
+    {
+      "id": "national-id-pdp-ai",
+      "path": "national/id/pdp-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "id"
+      ],
+      "title": "Indonesia Personal Data Protection Law (UU PDP Law No. 27/2022, Enforceable Oct 2024) & Kominfo AI Ethics Circular 9/2023",
+      "short_title": "Indonesia UU PDP Law 27/2022 & AI Ethics",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2024-10-17",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "indonesia_pdp_ai_2024_2026",
+          "stage_label": "Indonesia UU PDP Law 27/2022 (Full Enforcement) & AI Circular 9/2023",
+          "date": "2024-10-17",
+          "document_symbol": "Indonesia Law No. 27 of 2022 (UU PDP)",
+          "author_name": "Republic of Indonesia / Komdigi",
+          "author_email": "komdigi@go.id",
+          "source_type": "global_dossier",
+          "source_url": "https://jdih.kominfo.go.id/",
+          "summary": "Indonesia's binding GDPR-style PDP Law (Art. 10 right to object to automated profiling, mandatory DPIAs, 2% revenue fines + criminal penalties) paired with Kominfo AI Ethics Circular 9/2023.",
+          "commit_subject": "[2024-10-17] Commence Full Enforcement of Indonesia UU PDP Law No. 27/2022"
+        }
+      ]
+    },
+    {
+      "id": "national-my-pdpa-ai",
+      "path": "national/my/pdpa-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "my"
+      ],
+      "title": "Malaysia Personal Data Protection (Amendment) Act 2024 & National Guidelines on AI Governance and Ethics (AIGE)",
+      "short_title": "Malaysia PDPA 2024 Amendment & AIGE Guidelines",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2025-01-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "malaysia_pdpa_ai_2024_2026",
+          "stage_label": "Malaysia PDPA Amendment Act 2024 & MOSTI AIGE Guidelines",
+          "date": "2025-01-01",
+          "document_symbol": "Malaysia PDPA Amendment 2024 & MOSTI AIGE",
+          "author_name": "Parliament of Malaysia / MOSTI / NAIO",
+          "author_email": "mosti@gov.my",
+          "source_type": "global_dossier",
+          "source_url": "https://www.pdp.gov.my/",
+          "summary": "Modernized Malaysia PDPA (direct processor liability, mandatory DPOs, breach reporting, biometric sensitive-data status, MYR 1M fines) paired with MOSTI AIGE AI guidelines and NAIO.",
+          "commit_subject": "[2025-01-01] Implement Malaysia PDPA 2024 Amendment & National AI Governance Guidelines"
+        }
+      ]
+    },
+    {
+      "id": "national-ph-privacy-ai",
+      "path": "national/ph/privacy-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "ph"
+      ],
+      "title": "Philippines Data Privacy Act 2012 (RA 10173) & NPC Advisory No. 2024-04 on AI Systems",
+      "short_title": "Philippines DPA (RA 10173) & NPC AI Advisory 2024-04",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2024-12-19",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "philippines_dpa_ai_2024",
+          "stage_label": "Philippines RA 10173 & NPC Advisory 2024-04 on AI",
+          "date": "2024-12-19",
+          "document_symbol": "RA 10173 & NPC Advisory 2024-04",
+          "author_name": "Philippines National Privacy Commission (NPC)",
+          "author_email": "npc@privacy.gov.ph",
+          "source_type": "global_dossier",
+          "source_url": "https://privacy.gov.ph/",
+          "summary": "Binding Philippines Data Privacy Act plus NPC Advisory 2024-04 requiring AI privacy-by-design, PIAs, explainability notices, and human intervention rights.",
+          "commit_subject": "[2024-12-19] Issue Philippines NPC Advisory 2024-04 on AI Systems under RA 10173"
+        }
+      ]
+    },
+    {
+      "id": "national-th-pdpa-ai",
+      "path": "national/th/pdpa-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "th"
+      ],
+      "title": "Thailand Personal Data Protection Act (PDPA B.E. 2562) & ETDA AI Governance Guidelines",
+      "short_title": "Thailand PDPA & ETDA AI Governance",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2022-06-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "thailand_pdpa_ai_2024",
+          "stage_label": "Thailand PDPA (2024 Transfer Rules) & ETDA AI Guidelines",
+          "date": "2024-03-24",
+          "document_symbol": "Thailand PDPA B.E. 2562",
+          "author_name": "Thailand PDPC & ETDA",
+          "author_email": "pdpc@mdes.go.th",
+          "source_type": "global_dossier",
+          "source_url": "https://www.pdpc.or.th/",
+          "summary": "Enforceable Thailand PDPA (biometric explicit consent, 72h breach reporting, cross-border SCC/BCR rules) paired with ETDA Generative AI Guidelines and draft AI Royal Decree.",
+          "commit_subject": "[2024-03-24] Enforce Thailand PDPA Cross-Border Notifications & ETDA AI Governance"
+        }
+      ]
+    },
+    {
+      "id": "national-sg-pdpa-ai",
+      "path": "national/sg/pdpa-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "sg"
+      ],
+      "title": "Singapore Personal Data Protection Act 2012 (PDPA) & PDPC Advisory Guidelines on Personal Data in AI Systems (2024)",
+      "short_title": "Singapore PDPA & PDPC AI Data Guidelines",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2024-03-01",
+      "cross_references": [
+        {
+          "target": "national/sg/agentic-ai-governance",
+          "relationship": "complements",
+          "provisions": [
+            "PDPA",
+            "Agentic AI"
+          ],
+          "note": "Pairs statutory PDPA data compliance with IMDA's 2026 Agentic AI Framework."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "singapore_pdpa_ai_2024",
+          "stage_label": "Singapore PDPA & PDPC AI Recommendation/Decision Guidelines (March 2024)",
+          "date": "2024-03-01",
+          "document_symbol": "Singapore PDPA 2012 & PDPC AI Guidelines 2024",
+          "author_name": "Singapore PDPC",
+          "author_email": "pdpc@pdpc.gov.sg",
+          "source_type": "global_dossier",
+          "source_url": "https://www.pdpc.gov.sg/",
+          "summary": "Singapore PDPA (10% Singapore turnover penalty ceiling, Business Improvement & Research AI training exceptions) and PDPC's 2024 Advisory Guidelines on AI Recommendation and Decision Systems.",
+          "commit_subject": "[2024-03-01] Issue Singapore PDPC Advisory Guidelines on Personal Data in AI Systems"
+        }
+      ]
+    },
+    {
+      "id": "national-cn-pipl-dsl",
+      "path": "national/cn/pipl-dsl-data-laws",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "cn"
+      ],
+      "title": "China Personal Information Protection Law (PIPL 2021 — Art. 24 Automated Decisions), Data Security Law (DSL) & Cybersecurity Law (CSL)",
+      "short_title": "China PIPL (Art. 24), DSL & CSL",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2021-11-01",
+      "cross_references": [
+        {
+          "target": "national/cn/cac-ai-measures",
+          "relationship": "foundational_data_statute_for",
+          "provisions": [
+            "PIPL Art. 24",
+            "PIPL Art. 38"
+          ],
+          "note": "Underlying statutory foundation for CAC Orders 9, 12, 15, and 2025 Labeling Measures."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "china_pipl_dsl_csl",
+          "stage_label": "China PIPL (Art. 24 & 2024 Cross-Border Rules), DSL & CSL",
+          "date": "2024-03-22",
+          "document_symbol": "PRC PIPL (2021), DSL (2021) & CAC 2024 Flow Rules",
+          "author_name": "NPC Standing Committee / CAC",
+          "author_email": "cac@cac.gov.cn",
+          "source_type": "global_dossier",
+          "source_url": "https://www.cac.gov.cn/",
+          "summary": "China's binding data-law triad: PIPL Art. 24 algorithmic fairness & right to refuse solely automated decisions, RMB 50M/5% turnover fines, DSL tiered Important/Core Data rules, and CAC March 2024 Cross-Border Data Flow Provisions.",
+          "commit_subject": "[2024-03-22] Consolidate China PIPL Art. 24, DSL, CSL & 2024 Cross-Border Data Flow Rules"
+        }
+      ]
+    },
+    {
+      "id": "national-jp-appi",
+      "path": "national/jp/appi-privacy",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "jp"
+      ],
+      "title": "Japan Act on the Protection of Personal Information (APPI) & PPC Generative AI Alert",
+      "short_title": "Japan APPI Privacy Law & PPC AI Guidance",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2022-04-01",
+      "cross_references": [
+        {
+          "target": "national/jp/ai-promotion-act",
+          "relationship": "complements",
+          "provisions": [
+            "APPI",
+            "AI Promotion Act"
+          ],
+          "note": "Binding privacy layer alongside Japan's 2025 AI Promotion Act."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "japan_appi_privacy",
+          "stage_label": "Japan APPI, PPC GenAI Alert & METI/MIC AI Business Guidelines",
+          "date": "2024-04-19",
+          "document_symbol": "Japan Act No. 57 of 2003 (APPI)",
+          "author_name": "Japan PPC / METI / MIC",
+          "author_email": "ppc@ppc.go.jp",
+          "source_type": "global_dossier",
+          "source_url": "https://www.ppc.go.jp/en/",
+          "summary": "Japan's binding APPI (EU mutual adequacy, strict opt-in for Special Care-Required Personal Information enforced via PPC's Generative AI Alert) paired with METI/MIC AI Guidelines for Business.",
+          "commit_subject": "[2024-04-19] Consolidate Japan APPI, PPC GenAI Alert & METI/MIC AI Business Guidelines"
+        }
+      ]
+    },
+    {
+      "id": "national-kr-pipa",
+      "path": "national/kr/pipa-privacy",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "kr"
+      ],
+      "title": "South Korea Personal Information Protection Act (PIPA) — Article 37-2 Automated Decisions (Effective March 2024)",
+      "short_title": "South Korea PIPA (Art. 37-2 Automated Decisions)",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2024-03-15",
+      "cross_references": [
+        {
+          "target": "national/kr/ai-basic-act",
+          "relationship": "complements",
+          "provisions": [
+            "Article 37-2"
+          ],
+          "note": "Operates alongside South Korea's AI Basic Act (effective Jan 22, 2026)."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "korea_pipa_privacy",
+          "stage_label": "South Korea PIPA Amended (Art. 37-2 Automated Decisions & 3% Total Revenue Fines)",
+          "date": "2024-03-15",
+          "document_symbol": "Korea PIPA Act No. 19234 (Art. 37-2)",
+          "author_name": "National Assembly of Korea / PIPC",
+          "author_email": "pipc@korea.kr",
+          "source_type": "global_dossier",
+          "source_url": "https://www.pipc.go.kr/eng/",
+          "summary": "Enforceable PIPA Article 37-2 granting data subjects statutory rights to refuse, demand explanation of, and request human review of completely automated AI decisions, with fines up to 3% of total company revenue.",
+          "commit_subject": "[2024-03-15] Enforce South Korea PIPA Article 37-2 Automated Decision Rights"
+        }
+      ]
+    },
+    {
+      "id": "national-tw-ai-privacy",
+      "path": "national/tw/ai-and-privacy",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "tw"
+      ],
+      "title": "Taiwan Artificial Intelligence Basic Act & Personal Data Protection Act (PDPA / PDPC Reform)",
+      "short_title": "Taiwan AI Basic Act & PDPA",
+      "type": "national_statute",
+      "status": "in_force_phased",
+      "in_force_date": "2025-12-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "taiwan_ai_pdpa_2025",
+          "stage_label": "Taiwan AI Basic Act & PDPA Independent PDPC Reform",
+          "date": "2025-12-01",
+          "document_symbol": "Taiwan AI Basic Act & PDPA",
+          "author_name": "Taiwan NSTC / Legislative Yuan",
+          "author_email": "nstc@nstc.gov.tw",
+          "source_type": "global_dossier",
+          "source_url": "https://www.nstc.gov.tw/",
+          "summary": "Taiwan's 7-principle risk-based AI Basic Act alongside PDPA reforms establishing an independent Personal Data Protection Commission and raised breach penalties up to NTD 15M.",
+          "commit_subject": "[2025-12-01] Consolidate Taiwan AI Basic Act & PDPA Reform"
+        }
+      ]
+    },
+    {
+      "id": "national-br-lgpd",
+      "path": "national/br/lgpd-privacy",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "br"
+      ],
+      "title": "Brazil General Personal Data Protection Law (LGPD — Law No. 13.709/2018, Art. 20 Automated Review & ANPD AI Enforcement)",
+      "short_title": "Brazil LGPD (Art. 20 Automated Review)",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2020-09-18",
+      "cross_references": [
+        {
+          "target": "national/br/ai-bill-pl2338",
+          "relationship": "active_statute_while_pending",
+          "provisions": [
+            "Article 20"
+          ],
+          "note": "Enforceable today in Brazil while AI Bill PL 2338/2023 remains pending Chamber review."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "brazil_lgpd_2018",
+          "stage_label": "Brazil LGPD (Law 13.709/2018) + ANPD 2024 Transfer & AI Enforcement",
+          "date": "2024-08-23",
+          "document_symbol": "Brazil Law No. 13.709/2018 (LGPD)",
+          "author_name": "National Congress of Brazil / ANPD",
+          "author_email": "anpd@gov.br",
+          "source_type": "global_dossier",
+          "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "summary": "Binding Brazilian data protection law (in force today while PL 2338/2023 remains pending) granting Article 20 rights to review solely automated decisions and ANPD algorithmic discrimination audit powers.",
+          "commit_subject": "[2024-08-23] Consolidate Brazil LGPD Article 20 & ANPD AI/Transfer Resolutions"
+        }
+      ]
+    },
+    {
+      "id": "national-cl-data-ai",
+      "path": "national/cl/data-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "cl"
+      ],
+      "title": "Chile Personal Data Protection Law (Law No. 21.719 — Effective 1 Dec 2026) & Chile Draft AI Bill",
+      "short_title": "Chile Data Protection Law 21.719 (Eff. Dec 2026)",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2026-12-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "chile_data_ai_2024_2026",
+          "stage_label": "Chile Law No. 21.719 (Effective 1 Dec 2026) & AI Bill Bulletin 16.821-19",
+          "date": "2026-12-01",
+          "document_symbol": "Chile Law No. 21.719",
+          "author_name": "National Congress of Chile",
+          "author_email": "bcn@bcn.cl",
+          "source_type": "global_dossier",
+          "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=1209272",
+          "summary": "GDPR-aligned Chilean Data Protection Law entering full force 1 December 2026 with independent Data Protection Agency, Art. 8 bis automated-decision rights, and 4% revenue repeat fines.",
+          "commit_subject": "[2026-12-01] Commence Enforcement of Chile Personal Data Protection Law No. 21.719"
+        }
+      ]
+    },
+    {
+      "id": "national-pe-ai-31814",
+      "path": "national/pe/ai-law-31814",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "pe"
+      ],
+      "title": "Peru Law No. 31814 Promoting the Use of AI (2023) & Implementing Regulation Supreme Decree 115-2025-PCM",
+      "short_title": "Peru AI Law No. 31814 & 2025 Regulation",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2025-09-09",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "peru_ai_law_2023_2025",
+          "stage_label": "Peru Law No. 31814 & Implementing Regulation DS 115-2025-PCM",
+          "date": "2025-09-09",
+          "document_symbol": "Peru Law 31814 & DS 115-2025-PCM",
+          "author_name": "Congress of Peru / PCM SGTD",
+          "author_email": "sgtd@pcm.gob.pe",
+          "source_type": "global_dossier",
+          "source_url": "https://busquedas.elperuano.pe/",
+          "summary": "Latin America's first enacted national AI statute (Law 31814) and its 2025 risk-tiered Implementing Regulation governing prohibited and high-risk AI in Peru.",
+          "commit_subject": "[2025-09-09] Enact Peru AI Law No. 31814 Implementing Regulation (DS 115-2025-PCM)"
+        }
+      ]
+    },
+    {
+      "id": "national-latam-ai-privacy",
+      "path": "national/latam/ai-and-privacy",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "co",
+        "mx",
+        "ar",
+        "cr"
+      ],
+      "title": "Latin America AI & Data Protection Suite: Colombia (Law 1581 / CONPES 4144), Mexico (LFPDPPP 2025), Argentina (Law 25.326 / AAIP) & Costa Rica (ENIA)",
+      "short_title": "LATAM AI & Data Laws (CO, MX, AR, CR)",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2025-03-20",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "latam_co_mx_ar_cr_2025",
+          "stage_label": "Colombia CONPES 4144 / SIC, Mexico LFPDPPP 2025, Argentina AAIP & Costa Rica ENIA",
+          "date": "2025-03-20",
+          "document_symbol": "CO CONPES 4144 / MX LFPDPPP 2025 / AR 25.326 / CR ENIA",
+          "author_name": "Latin American Data & AI Authorities",
+          "author_email": "latam@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://www.sic.gov.co/",
+          "summary": "Comprehensive AI & data protection statutory profiles for Colombia, Mexico (2025 LFPDPPP reform), Argentina (EU-adequate Law 25.326 + AAIP AI Guide), and Costa Rica.",
+          "commit_subject": "[2025-03-20] Consolidate Colombia, Mexico, Argentina & Costa Rica AI and Privacy Laws"
+        }
+      ]
+    },
+    {
+      "id": "national-ch-fadp-ai",
+      "path": "national/ch/fadp-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "ch"
+      ],
+      "title": "Switzerland Revised Federal Act on Data Protection (FADP SR 235.1 — Art. 21 Automated Decisions) & CETS 225 Implementation Roadmap",
+      "short_title": "Switzerland FADP (Art. 21) & AI Roadmap",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2023-09-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "switzerland_fadp_ai_2025",
+          "stage_label": "Swiss Revised FADP (SR 235.1) & 2025 Federal Council CETS 225 Decision",
+          "date": "2025-02-12",
+          "document_symbol": "Swiss SR 235.1 (FADP) & CETS 225 Roadmap",
+          "author_name": "Swiss Federal Council / FDPIC",
+          "author_email": "fdpic@edoeb.admin.ch",
+          "source_type": "global_dossier",
+          "source_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/en",
+          "summary": "Enforceable Swiss FADP (Art. 21 automated individual decisions human-review right, CHF 250k personal executive fines) and Feb 2025 Federal Council decision to ratify CoE CETS 225 with sectoral AI legislation.",
+          "commit_subject": "[2025-02-12] Adopt Swiss Federal Council CETS 225 AI Roadmap & FADP Art. 21 Framework"
+        }
+      ]
+    },
+    {
+      "id": "national-eu-member-states",
+      "path": "national/eu-member-states/national-ai-laws",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "it",
+        "fr",
+        "de",
+        "es",
+        "nl",
+        "ie",
+        "pl",
+        "se",
+        "fi",
+        "at",
+        "ee",
+        "no",
+        "ua"
+      ],
+      "title": "European National AI Statutes & Supervisory Frameworks: Italy Law 132/2025, Spain AESIA, France CNIL, Germany BNetzA/BSI, Netherlands AP, Ireland DPC, Nordics, Baltics, EEA Norway & Ukraine",
+      "short_title": "EU/EEA National AI Laws (IT, FR, DE, ES, NL, IE, NO, UA+)",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2025-10-10",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "eu_national_ai_2025_2026",
+          "stage_label": "Italy Law 132/2025 + National EU/EEA AI Authorities & Ukraine AI Roadmap",
+          "date": "2025-10-10",
+          "document_symbol": "Italy Law No. 132/2025 & EU National Competent Authorities",
+          "author_name": "EU/EEA National Legislatures & Ukraine MDTU",
+          "author_email": "eu-national@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://www.normattiva.it/",
+          "summary": "Covers Italy's landmark Law No. 132/2025 (first national EU AI law with deepfake criminal penalties), Spain AESIA, France CNIL/SREN, Germany BNetzA/BSI, Netherlands AP DCA, Ireland DPC, Sweden, Finland, Estonia, Austria, Poland, Norway EEA AI Act, and Ukraine.",
+          "commit_subject": "[2025-10-10] Enact Italy Law No. 132/2025 & Consolidate EU/EEA/Ukraine National AI Frameworks"
+        }
+      ]
+    },
+    {
+      "id": "national-ae-pdpl-ai",
+      "path": "national/ae/pdpl-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "ae"
+      ],
+      "title": "United Arab Emirates PDPL (Federal Decree-Law 45/2021), DIFC Regulation 10 (Autonomous AI Systems), ADGM & UAE AI Charter",
+      "short_title": "UAE PDPL, DIFC Reg 10 AI & ADGM",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2023-09-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "uae_pdpl_difc_adgm_ai",
+          "stage_label": "UAE PDPL 45/2021, DIFC Reg 10 Autonomous Systems & UAE AI Charter",
+          "date": "2024-07-01",
+          "document_symbol": "UAE Decree-Law 45/2021 & DIFC Reg 10",
+          "author_name": "UAE Government / DIFC / ADGM",
+          "author_email": "difc@difc.ae",
+          "source_type": "global_dossier",
+          "source_url": "https://www.difc.ae/business/laws-and-regulations/legal-database/",
+          "summary": "UAE Federal PDPL (Art. 18 automated-processing objection right), Middle East's first binding AI statute DIFC Regulation 10 on autonomous/semi-autonomous systems, ADGM data rules, and UAE AI Charter.",
+          "commit_subject": "[2024-07-01] Consolidate UAE PDPL 45/2021, DIFC Regulation 10 AI & UAE AI Charter"
+        }
+      ]
+    },
+    {
+      "id": "national-sa-pdpl-ai",
+      "path": "national/sa/pdpl-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "sa"
+      ],
+      "title": "Saudi Arabia Personal Data Protection Law (PDPL — Enforceable Sept 2024) & SDAIA AI Ethics / GenAI Guidelines",
+      "short_title": "Saudi Arabia PDPL & SDAIA AI Guidelines",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2024-09-14",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "saudi_pdpl_sdaia_ai",
+          "stage_label": "Saudi PDPL (Full Enforcement 14 Sept 2024) & SDAIA AI Ethics v2.0",
+          "date": "2024-09-14",
+          "document_symbol": "Royal Decree M/19 (PDPL) & SDAIA AI Ethics v2.0",
+          "author_name": "Saudi Data & AI Authority (SDAIA)",
+          "author_email": "sdaia@sdaia.gov.sa",
+          "source_type": "global_dossier",
+          "source_url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf",
+          "summary": "Enforceable Saudi PDPL (72h breach notice, strict cross-border adequacy/SCC transfer rules, SAR 5M penalties) paired with SDAIA AI Ethics Principles v2.0 and Generative AI Guidelines.",
+          "commit_subject": "[2024-09-14] Commence Full Enforcement of Saudi Arabia PDPL & SDAIA AI Guidelines"
+        }
+      ]
+    },
+    {
+      "id": "national-il-privacy-ai",
+      "path": "national/il/privacy-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "il"
+      ],
+      "title": "Israel Protection of Privacy Law — Amendment No. 13 (Effective 14 Aug 2025) & Responsible AI Policy",
+      "short_title": "Israel Privacy Amendment 13 & AI Policy",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2025-08-14",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "israel_privacy_am13_ai",
+          "stage_label": "Israel Privacy Law Amendment 13 (Effective Aug 2025) & PPA AI Guidance",
+          "date": "2025-08-14",
+          "document_symbol": "Israel Protection of Privacy Law Amendment 13",
+          "author_name": "Knesset / Israel PPA / Ministry of Innovation",
+          "author_email": "ppa@justice.gov.il",
+          "source_type": "global_dossier",
+          "source_url": "https://www.gov.il/en/departments/the_privacy_protection_authority",
+          "summary": "Sweeping 2025 Israeli privacy modernization (mandatory DPOs, up to 5% turnover administrative fines, GDPR-aligned definitions) paired with Israel's sector-specific Responsible AI Policy.",
+          "commit_subject": "[2025-08-14] Commence Enforcement of Israel Protection of Privacy Law Amendment 13"
+        }
+      ]
+    },
+    {
+      "id": "national-mena-data-ai",
+      "path": "national/mena/data-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "qa",
+        "om",
+        "eg",
+        "ma"
+      ],
+      "title": "MENA Data Protection & AI Suite: Qatar (Law 13/2016), Oman (RD 6/2022), Egypt (Law 151/2020) & Morocco (Law 09-08)",
+      "short_title": "MENA Data & AI Laws (QA, OM, EG, MA)",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2024-06-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "mena_qa_om_eg_ma_2025",
+          "stage_label": "Qatar PDPPL/NCSA, Oman PDPL 2024 Regs, Egypt PDPL/AI Charter & Morocco Law 09-08",
+          "date": "2024-06-01",
+          "document_symbol": "QA 13/2016 / OM RD 6/2022 / EG 151/2020 / MA 09-08",
+          "author_name": "MENA Data & AI Supervisory Authorities",
+          "author_email": "mena@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://ncsa.gov.qa/",
+          "summary": "Enforceable data protection and AI governance frameworks across Qatar, Oman, Egypt, and Morocco (including Moroccan Law 09-08 Art. 11 automated profiling protections).",
+          "commit_subject": "[2024-06-01] Consolidate Qatar, Oman, Egypt & Morocco Data Protection and AI Laws"
+        }
+      ]
+    },
+    {
+      "id": "national-za-popia-ai",
+      "path": "national/za/popia-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "za"
+      ],
+      "title": "South Africa POPIA (Act No. 4 of 2013 — Section 71 Automated Decision-Making) & National AI Policy Framework",
+      "short_title": "South Africa POPIA (Sec. 71) & AI Policy",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2021-07-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "south_africa_popia_ai_2025",
+          "stage_label": "South Africa POPIA Sec. 71 & DCDT National AI Policy Framework",
+          "date": "2024-08-30",
+          "document_symbol": "South Africa Act No. 4 of 2013 (POPIA)",
+          "author_name": "Parliament of South Africa / Information Regulator / DCDT",
+          "author_email": "inforeg@justice.gov.za",
+          "source_type": "global_dossier",
+          "source_url": "https://inforegulator.org.za/",
+          "summary": "Enforceable South African POPIA Section 71 prohibition on solely automated profiling decisions lacking human representation/logic transparency (ZAR 10M / 10yr penalties) + National AI Policy Framework.",
+          "commit_subject": "[2024-08-30] Consolidate South Africa POPIA Section 71 & National AI Policy Framework"
+        }
+      ]
+    },
+    {
+      "id": "national-ke-dpa-ai",
+      "path": "national/ke/dpa-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "ke"
+      ],
+      "title": "Kenya Data Protection Act 2019 (Section 35 Automated Decisions) & Kenya National AI Strategy 2025–2030",
+      "short_title": "Kenya DPA 2019 (Sec. 35) & AI Strategy",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2019-11-25",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "kenya_dpa_ai_2025",
+          "stage_label": "Kenya DPA 2019 Sec. 35, ODPC Enforcement & National AI Strategy 2025-2030",
+          "date": "2025-03-27",
+          "document_symbol": "Kenya Act No. 24 of 2019 (DPA)",
+          "author_name": "Parliament of Kenya / ODPC / MICDE",
+          "author_email": "odpc@odpc.go.ke",
+          "source_type": "global_dossier",
+          "source_url": "https://www.odpc.go.ke/",
+          "summary": "Binding Kenya Data Protection Act (Sec. 35 automated decision safeguards, Sec. 31 mandatory AI DPIAs, active ODPC enforcement on biometric/digital lending AI) + 2025–2030 National AI Strategy.",
+          "commit_subject": "[2025-03-27] Consolidate Kenya DPA 2019 Section 35 & National AI Strategy 2025-2030"
+        }
+      ]
+    },
+    {
+      "id": "national-ng-ndpa-ai",
+      "path": "national/ng/ndpa-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "ng"
+      ],
+      "title": "Nigeria Data Protection Act 2023 (NDPA — Section 37 Automated Decisions), GAID 2025 & National AI Strategy",
+      "short_title": "Nigeria NDPA 2023 (Sec. 37) & GAID 2025",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2023-06-12",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "nigeria_ndpa_ai_2025",
+          "stage_label": "Nigeria NDPA 2023 Sec. 37 & NDPC GAID 2025",
+          "date": "2025-03-20",
+          "document_symbol": "Nigeria Data Protection Act 2023 & GAID 2025",
+          "author_name": "National Assembly of Nigeria / NDPC",
+          "author_email": "ndpc@ndpc.gov.ng",
+          "source_type": "global_dossier",
+          "source_url": "https://ndpc.gov.ng/",
+          "summary": "Binding Nigeria NDPA 2023 (Sec. 37 right against solely automated decisions, Sec. 28 AI DPIAs, 2% annual revenue penalties) operationalized via GAID 2025 and National AI Strategy.",
+          "commit_subject": "[2025-03-20] Operationalize Nigeria NDPA 2023 Section 37 via GAID 2025"
+        }
+      ]
+    },
+    {
+      "id": "national-central-south-asia",
+      "path": "national/central-south-asia/ai-and-data",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "kz",
+        "uz",
+        "pk",
+        "bd"
+      ],
+      "title": "Central & South Asia AI & Data Frameworks: Kazakhstan AI Law (2025), Uzbekistan AI Law (2025), Pakistan & Bangladesh",
+      "short_title": "Central & South Asia AI/Data (KZ, UZ, PK, BD)",
+      "type": "national_statute",
+      "status": "in_force_phased",
+      "in_force_date": "2025-11-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "kz_uz_pk_bd_ai_2025",
+          "stage_label": "Kazakhstan & Uzbekistan 2025 AI Laws + Pakistan/Bangladesh Policy & Draft PDPB",
+          "date": "2025-11-01",
+          "document_symbol": "KZ AI Law 2025 / UZ AI Law 2025 / PK & BD Frameworks",
+          "author_name": "Central & South Asian Legislative Authorities",
+          "author_email": "csa@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://adilet.zan.kz/",
+          "summary": "Covers Kazakhstan's & Uzbekistan's 2025 statutory AI laws (mandatory AI output labeling, human control rules) plus Pakistan's & Bangladesh's AI policies and pending personal data protection bills.",
+          "commit_subject": "[2025-11-01] Consolidate Kazakhstan, Uzbekistan, Pakistan & Bangladesh AI and Data Laws"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-cjeu-dun-bradstreet",
+      "path": "caselaw/cjeu/dun-bradstreet-c-203-22",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "eu",
+        "at",
+        "caselaw"
+      ],
+      "title": "CJEU Judgment — CK v Dun & Bradstreet Austria (Case C-203/22, 27 Feb 2025 — Algorithmic Explainability vs. Trade Secrets)",
+      "short_title": "CJEU Dun & Bradstreet (C-203/22, 2025)",
+      "type": "judicial_precedent",
+      "status": "binding_precedent",
+      "in_force_date": "2025-02-27",
+      "cross_references": [
+        {
+          "target": "eu/gdpr",
+          "relationship": "authoritatively_interprets",
+          "provisions": [
+            "Article 15(1)(h)",
+            "Article 22"
+          ],
+          "note": "Defines mandatory algorithmic explainability standard vs. trade-secret claims."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "judgment_final",
+          "stage_label": "CJEU Judgment (ECLI:EU:C:2025:117, 27 Feb 2025)",
+          "date": "2025-02-27",
+          "document_symbol": "Case C-203/22 (CK v Dun & Bradstreet)",
+          "celex": "62022CJ0203",
+          "author_name": "Court of Justice of the European Union (CJEU)",
+          "author_email": "cjeu@curia.europa.eu",
+          "source_type": "cjeu_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/62022CJ0203",
+          "summary": "Verbatim 2025 landmark CJEU judgment ruling that GDPR Art. 15(1)(h) entitles individuals to 'meaningful information about the logic involved' in automated AI credit scoring — controllers cannot hide behind blanket trade-secret refusals.",
+          "commit_subject": "[2025-02-27] Deliver CJEU Judgment in Dun & Bradstreet Austria (C-203/22 — AI Explainability)"
+        }
+      ],
+      "celex": "62022CJ0203"
+    },
+    {
+      "id": "caselaw-cjeu-planet49",
+      "path": "caselaw/cjeu/planet49-c-673-17",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "eu",
+        "de",
+        "caselaw"
+      ],
+      "title": "CJEU Grand Chamber Judgment — Planet49 GmbH (Case C-673/17, 1 Oct 2019 — Active Consent for Algorithmic Tracking)",
+      "short_title": "CJEU Planet49 (C-673/17)",
+      "type": "judicial_precedent",
+      "status": "binding_precedent",
+      "in_force_date": "2019-10-01",
+      "cross_references": [
+        {
+          "target": "eu/gdpr",
+          "relationship": "authoritatively_interprets",
+          "provisions": [
+            "Article 4(11)",
+            "Article 6(1)(a)"
+          ],
+          "note": "Sets active affirmative consent rule for tracking and training-data collection."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "judgment_final",
+          "stage_label": "CJEU Grand Chamber Judgment (ECLI:EU:C:2019:801)",
+          "date": "2019-10-01",
+          "document_symbol": "Case C-673/17 (Planet49)",
+          "celex": "62017CJ0673",
+          "author_name": "Court of Justice of the European Union (CJEU Grand Chamber)",
+          "author_email": "cjeu@curia.europa.eu",
+          "source_type": "cjeu_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/62017CJ0673",
+          "summary": "Verbatim CJEU Grand Chamber judgment ruling pre-ticked checkboxes do not constitute valid GDPR/ePrivacy consent for cookies and algorithmic user tracking.",
+          "commit_subject": "[2019-10-01] Deliver CJEU Grand Chamber Judgment in Planet49 (C-673/17)"
+        }
+      ],
+      "celex": "62017CJ0673"
+    },
+    {
+      "id": "caselaw-cjeu-oesterreichische-post",
+      "path": "caselaw/cjeu/oesterreichische-post-c-300-21",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "eu",
+        "at",
+        "caselaw"
+      ],
+      "title": "CJEU Judgment — UI v Österreichische Post AG (Case C-300/21, 4 May 2023 — GDPR Art. 82 Damages for Algorithmic Political Profiling)",
+      "short_title": "CJEU Österreichische Post (C-300/21)",
+      "type": "judicial_precedent",
+      "status": "binding_precedent",
+      "in_force_date": "2023-05-04",
+      "cross_references": [
+        {
+          "target": "eu/gdpr",
+          "relationship": "authoritatively_interprets",
+          "provisions": [
+            "Article 82"
+          ],
+          "note": "Governs private civil compensation claims for unlawful AI profiling."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "judgment_final",
+          "stage_label": "CJEU Judgment (ECLI:EU:C:2023:370)",
+          "date": "2023-05-04",
+          "document_symbol": "Case C-300/21 (Österreichische Post)",
+          "celex": "62021CJ0300",
+          "author_name": "Court of Justice of the European Union (CJEU)",
+          "author_email": "cjeu@curia.europa.eu",
+          "source_type": "cjeu_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/62021CJ0300",
+          "summary": "Verbatim CJEU ruling eliminating any de minimis seriousness threshold for GDPR Article 82 non-material damages arising from unlawful algorithmic political-affinity profiling.",
+          "commit_subject": "[2023-05-04] Deliver CJEU Judgment in Österreichische Post (C-300/21 — Art. 82 Profiling Damages)"
+        }
+      ],
+      "celex": "62021CJ0300"
+    },
+    {
+      "id": "caselaw-cjeu-google-spain",
+      "path": "caselaw/cjeu/google-spain-c-131-12",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "eu",
+        "es",
+        "caselaw"
+      ],
+      "title": "CJEU Grand Chamber Judgment — Google Spain SL v AEPD (Case C-131/12, 13 May 2014 — Right to Be Forgotten & Search Engines)",
+      "short_title": "CJEU Google Spain (C-131/12)",
+      "type": "judicial_precedent",
+      "status": "binding_precedent",
+      "in_force_date": "2014-05-13",
+      "cross_references": [
+        {
+          "target": "eu/gdpr",
+          "relationship": "foundational_precedent_for",
+          "provisions": [
+            "Article 3",
+            "Article 17"
+          ],
+          "note": "Anchored GDPR extraterritoriality and right to erasure (crucial for AI unlearning disputes)."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "judgment_final",
+          "stage_label": "CJEU Grand Chamber Judgment (ECLI:EU:C:2014:317)",
+          "date": "2014-05-13",
+          "document_symbol": "Case C-131/12 (Google Spain)",
+          "celex": "62012CJ0131",
+          "author_name": "Court of Justice of the European Union (CJEU Grand Chamber)",
+          "author_email": "cjeu@curia.europa.eu",
+          "source_type": "cjeu_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/62012CJ0131",
+          "summary": "Verbatim foundational CJEU Grand Chamber ruling establishing search-engine data-controller accountability, extraterritorial EU jurisdiction, and the Right to Erasure / De-indexing (codified in GDPR Art. 17).",
+          "commit_subject": "[2014-05-13] Deliver CJEU Grand Chamber Judgment in Google Spain (C-131/12)"
+        }
+      ],
+      "celex": "62012CJ0131"
+    },
+    {
+      "id": "caselaw-cjeu-ai-act-refs",
+      "path": "caselaw/cjeu/ai-act-preliminary-references",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "eu",
+        "pl",
+        "caselaw"
+      ],
+      "title": "First CJEU Preliminary References Interpreting the EU AI Act (2025–2026): Mobilguru (C-829/26), DZI (C-245/25) & Rowicz (C-159/25)",
+      "short_title": "CJEU EU AI Act Preliminary References (2025–2026)",
+      "type": "pending_judicial_reference",
+      "status": "pending_adjudication",
+      "in_force_date": "2026-07-28",
+      "cross_references": [
+        {
+          "target": "eu/ai-act",
+          "relationship": "pending_interpretation_of",
+          "provisions": [
+            "Regulation (EU) 2024/1689"
+          ],
+          "note": "First CJEU preliminary references directly interpreting the EU AI Act."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "mobilguru_c829_26_cellar",
+          "stage_label": "CJEU Case C-829/26 Mobilguru (Official OJ C Notice, CELEX 62026CN0829)",
+          "date": "2026-07-28",
+          "document_symbol": "Case C-829/26 (Mobilguru)",
+          "celex": "62026CN0829",
+          "author_name": "Court of Justice of the European Union (CJEU)",
+          "author_email": "cjeu@curia.europa.eu",
+          "source_type": "cjeu_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/62026CN0829",
+          "summary": "Verbatim OJ C notice of CJEU preliminary reference Case C-829/26 (Mobilguru) interpreting Regulation (EU) 2024/1689.",
+          "commit_subject": "[2026-07-28] Record CJEU Preliminary Reference in Mobilguru (C-829/26 — EU AI Act)"
+        },
+        {
+          "stage": "ai_act_refs_2025_2026",
+          "stage_label": "Consolidated 2025–2026 EU AI Act Preliminary References (Mobilguru, DZI, Rowicz)",
+          "date": "2026-12-04",
+          "document_symbol": "Cases C-829/26, C-245/25 & C-159/25",
+          "author_name": "Court of Justice of the European Union (CJEU)",
+          "author_email": "cjeu@curia.europa.eu",
+          "source_type": "global_dossier",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026CN0829",
+          "summary": "Consolidated docket of the first national-court CJEU preliminary references testing Regulation (EU) 2024/1689 (pending final judgment).",
+          "commit_subject": "[2026-12-04] Track CJEU EU AI Act Preliminary References (C-829/26, C-245/25, C-159/25)"
+        }
+      ],
+      "celex": "62026CN0829"
+    },
+    {
+      "id": "caselaw-echr-glukhin",
+      "path": "caselaw/echr/glukhin-v-russia",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "coe",
+        "eu",
+        "gb",
+        "ch",
+        "no",
+        "ua",
+        "caselaw"
+      ],
+      "title": "ECHR Judgment — Glukhin v. Russia (App. No. 11519/20, 4 July 2023 — Live Facial Recognition AI Violates Articles 8 & 10 ECHR)",
+      "short_title": "ECHR Glukhin v. Russia (Facial Recognition)",
+      "type": "judicial_precedent",
+      "status": "binding_precedent",
+      "in_force_date": "2023-10-04",
+      "cross_references": [
+        {
+          "target": "eu/ai-act",
+          "relationship": "reinforces_prohibition_in",
+          "provisions": [
+            "Article 5(1)(h)"
+          ],
+          "note": "Human-rights judicial foundation backing strict real-time RBI prohibitions."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "echr_glukhin_2023",
+          "stage_label": "ECHR Final Judgment (App. No. 11519/20)",
+          "date": "2023-07-04",
+          "document_symbol": "ECHR App. No. 11519/20 (Glukhin)",
+          "author_name": "European Court of Human Rights (ECHR)",
+          "author_email": "echr@echr.coe.int",
+          "source_type": "global_dossier",
+          "source_url": "https://hudoc.echr.coe.int/eng?i=001-225655",
+          "summary": "First ECHR judgment ruling that live and retrospective public facial-recognition AI used against peaceful protesters violates ECHR Articles 8 and 10.",
+          "commit_subject": "[2023-07-04] Deliver ECHR Judgment in Glukhin v. Russia (Facial Recognition AI)"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-uk-bridges",
+      "path": "caselaw/uk/bridges-v-south-wales-police",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "gb",
+        "uk",
+        "caselaw"
+      ],
+      "title": "UK Court of Appeal — R (Bridges) v Chief Constable of South Wales Police ([2020] EWCA Civ 1058 — Automated Facial Recognition & Algorithmic Bias)",
+      "short_title": "UK Court of Appeal: Bridges v South Wales Police",
+      "type": "judicial_precedent",
+      "status": "binding_precedent",
+      "in_force_date": "2020-08-11",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "uk_bridges_2020",
+          "stage_label": "Court of Appeal Judgment ([2020] EWCA Civ 1058)",
+          "date": "2020-08-11",
+          "document_symbol": "[2020] EWCA Civ 1058",
+          "author_name": "Court of Appeal of England and Wales",
+          "author_email": "judiciary@judiciary.uk",
+          "source_type": "global_dossier",
+          "source_url": "https://www.bailii.org/ew/cases/EWCA/Civ/2020/1058.html",
+          "summary": "Landmark UK appellate ruling holding police Automated Facial Recognition unlawful under ECHR Art. 8, UK DPA 2018 DPIA duties, and the Equality Act Public Sector Equality Duty (rejecting black-box vendor bias excuses).",
+          "commit_subject": "[2020-08-11] Deliver UK Court of Appeal Judgment in R (Bridges) v South Wales Police"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-nl-syri",
+      "path": "caselaw/nl/njcm-v-netherlands-syri",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "nl",
+        "eu",
+        "caselaw"
+      ],
+      "title": "Hague District Court — NJCM v The State of the Netherlands (SyRI, ECLI:NL:RBDHA:2020:1878 — Algorithmic Welfare Fraud Profiling Struck Down)",
+      "short_title": "Netherlands SyRI Judgment (Welfare AI)",
+      "type": "judicial_precedent",
+      "status": "binding_precedent",
+      "in_force_date": "2020-02-05",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "nl_syri_2020",
+          "stage_label": "Hague District Court Judgment (ECLI:NL:RBDHA:2020:1878)",
+          "date": "2020-02-05",
+          "document_symbol": "ECLI:NL:RBDHA:2020:1878 (SyRI)",
+          "author_name": "District Court of The Hague",
+          "author_email": "rechtspraak@rechtspraak.nl",
+          "source_type": "global_dossier",
+          "source_url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2020:1878",
+          "summary": "Landmark European judgment invalidating opaque public-sector algorithmic welfare-fraud profiling (SyRI) under Article 8(2) ECHR.",
+          "commit_subject": "[2020-02-05] Deliver Hague District Court Judgment in NJCM v Netherlands (SyRI)"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-us-ai-precedents",
+      "path": "caselaw/us/ai-copyright-and-liability",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "us",
+        "us-ca",
+        "caselaw"
+      ],
+      "title": "Landmark US Federal AI Jurisprudence (2022–2025): Thomson Reuters v. Ross, Bartz v. Anthropic, Kadrey v. Meta, Thaler v. Perlmutter, Mobley v. Workday & ACLU v. Clearview AI",
+      "short_title": "US Federal AI Case Law (Ross, Anthropic, Meta, Thaler, Workday)",
+      "type": "judicial_precedent",
+      "status": "binding_precedent",
+      "in_force_date": "2025-06-25",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "us_ai_cases_2022_2026",
+          "stage_label": "Consolidated US Federal AI Precedents (2022–2025)",
+          "date": "2025-06-25",
+          "document_symbol": "D. Del. / N.D. Cal. / D.C. Cir. (2025)",
+          "author_name": "US Federal Courts",
+          "author_email": "courts@uscourts.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.courtlistener.com/",
+          "summary": "Core 2022–2025 US federal AI rulings governing fair use for AI training (Ross, Bartz v. Anthropic, Kadrey v. Meta), human authorship (Thaler v. Perlmutter), AI hiring vendor agency liability (Mobley v. Workday), and BIPA biometric scraping (Clearview AI).",
+          "commit_subject": "[2025-06-25] Consolidate 2022-2025 US Federal AI Copyright, Employment & Biometric Precedents"
+        }
+      ]
+    },
+    {
+      "id": "caselaw-icj-ihl-obligations",
+      "path": "caselaw/icj/ihl-and-genocide-obligations",
+      "jurisdiction": "caselaw",
+      "domain": "ihl",
+      "country_codes": [
+        "un",
+        "global",
+        "ihl",
+        "za",
+        "il",
+        "caselaw"
+      ],
+      "title": "ICJ IHL & Erga Omnes Jurisprudence: Wall Advisory Opinion (2004) & South Africa v. Israel Provisional Measures (2024)",
+      "short_title": "ICJ Wall Opinion (2004) & South Africa v. Israel (2024)",
+      "type": "judicial_precedent",
+      "status": "authoritative_icj_opinion",
+      "in_force_date": "2024-05-24",
+      "cross_references": [
+        {
+          "target": "ihl/geneva-conventions",
+          "relationship": "authoritatively_interprets",
+          "provisions": [
+            "Common Article 1",
+            "GC IV"
+          ],
+          "note": "Establishes erga omnes obligations to ensure respect for IHL across arms and military AI transfers."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "icj_wall_2004_sa_israel_2024",
+          "stage_label": "ICJ Wall Advisory Opinion (2004) & South Africa v. Israel Orders (2024)",
+          "date": "2024-05-24",
+          "document_symbol": "ICJ Reports 2004 p. 136 & ICJ Order 24 May 2024",
+          "author_name": "International Court of Justice (ICJ)",
+          "author_email": "icj@icj-cij.org",
+          "source_type": "global_dossier",
+          "source_url": "https://www.icj-cij.org/case/192",
+          "summary": "Authoritative ICJ jurisprudence on concurrent IHL/IHRL applicability, Common Article 1 erga omnes duties to ensure respect for IHL, and binding Article 41 provisional measures under the Genocide Convention relevant to military AI exports and targeting DSS.",
+          "commit_subject": "[2024-05-24] Consolidate ICJ Wall Advisory Opinion (2004) & South Africa v. Israel Orders (2024)"
         }
       ]
     }

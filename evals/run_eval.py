@@ -32,6 +32,7 @@ from mcp_server import server as mcp_srv
 
 TOOLS = {
     "list_instruments": mcp_srv.list_instruments,
+    "get_jurisdiction_brief": mcp_srv.get_jurisdiction_brief,
     "get_provision": mcp_srv.get_provision,
     "diff_provisions": mcp_srv.diff_provisions,
     "blame_provision": mcp_srv.blame_provision,
@@ -56,9 +57,14 @@ def evaluate_case(case: dict[str, Any]) -> tuple[bool, str]:
         return False, f"Unexpected error: {res['error']}"
 
     if "must_contain_any" in exp:
-        md = (res.get("markdown") or "").lower()
-        if not any(tok.lower() in md for tok in exp["must_contain_any"]):
-            return False, f"None of {exp['must_contain_any']} found in provision text"
+        hay = (res.get("markdown") or json.dumps(res, ensure_ascii=False)).lower()
+        if not any(tok.lower() in hay for tok in exp["must_contain_any"]):
+            return False, f"None of {exp['must_contain_any']} found in tool response"
+
+    if "min_primary_statutes" in exp:
+        cnt = int(res.get("primary_statutes_count", 0))
+        if cnt < exp["min_primary_statutes"]:
+            return False, f"Expected >= {exp['min_primary_statutes']} primary statutes, got {cnt}"
 
     if "resolved_provision" in exp:
         got = res.get("resolved_provision")

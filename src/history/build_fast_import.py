@@ -76,12 +76,12 @@ def fetch_stage_for_event(
     source_type = version.get("source_type", "un_coe_pdf")
     if source_type in ("eurlex", "eurlex_cellar", "consilium_pdf", "europarl_html", "ec_guideline_pdf", "cjeu_cellar"):
         return fetch_eurlex_stage(instrument, version, cache_dir=cache_dir)
-    if source_type in ("national", "national_pdf", "national_web", "cn_cac_html", "us_tx_html", "framework_pdf", "govuk_html"):
+    if source_type in ("national", "national_pdf", "national_web", "cn_cac_html", "us_tx_html", "framework_pdf", "govuk_html", "global_dossier"):
         return fetch_national_stage(instrument, version, cache_dir=cache_dir)
     if source_type == "regulatory_supplement":
         if instrument["jurisdiction"] == "eu":
             return fetch_eurlex_stage(instrument, version, cache_dir=cache_dir)
-        if instrument["jurisdiction"] in ("national", "standards"):
+        if instrument["jurisdiction"] in ("national", "standards", "intl", "caselaw"):
             return fetch_national_stage(instrument, version, cache_dir=cache_dir)
         return fetch_un_coe_stage(instrument, version, cache_dir=cache_dir)
     return fetch_un_coe_stage(instrument, version, cache_dir=cache_dir)

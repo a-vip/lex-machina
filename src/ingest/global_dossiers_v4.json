@@ -1,0 +1,605 @@
+{
+  "ihl-tpnw::treaty_final_2017": [
+    {
+      "number": "1",
+      "title": "Article 1 — Prohibitions (Treaty on the Prohibition of Nuclear Weapons, 2017)",
+      "text": "Each State Party undertakes never under any circumstances to: (a) develop, test, produce, manufacture, otherwise acquire, possess or stockpile nuclear weapons or other nuclear explosive devices; (b) transfer to any recipient whatsoever nuclear weapons or other nuclear explosive devices or control over such weapons or explosive devices directly or indirectly; (c) receive the transfer of or control over nuclear weapons or other nuclear explosive devices directly or indirectly; (d) use or threaten to use nuclear weapons or other nuclear explosive devices; (e) assist, encourage or induce, in any way, anyone to engage in any activity prohibited to a State Party under this Treaty; (f) seek or receive any assistance, in any way, from anyone to engage in any activity prohibited to a State Party under this Treaty; (g) allow any stationing, installation or deployment of any nuclear weapons or other nuclear explosive devices in its territory or at any place under its jurisdiction or control. Adopted 7 July 2017 (UN Doc. A/CONF.229/2017/8); entered into force 22 January 2021 upon deposit of the 50th ratification."
+    },
+    {
+      "number": "2",
+      "title": "Articles 2–4 — Declarations, Safeguards & Elimination of Nuclear Weapons Programmes",
+      "text": "Article 2 requires each State Party to submit to the UN Secretary-General within 30 days of entry into force a declaration confirming whether it owned, possessed or controlled nuclear weapons or hosted foreign nuclear weapons on its territory. Article 3 mandates maintenance of IAEA comprehensive safeguards agreements (INFCIRC/153) at minimum. Article 4 establishes irreversible, time-bound, verifiable elimination pathways for any nuclear-armed State joining the Treaty ('destroy-and-join' or 'join-and-destroy' under a competent international authority). Critically intersects with AI governance regarding nuclear command, control, and communications (NC3) automation, early-warning AI systems, and human-in-the-loop launch authority."
+    },
+    {
+      "number": "3",
+      "title": "Articles 6–7 — Victim Assistance, Environmental Remediation & International Cooperation",
+      "text": "Article 6 obligates each State Party with individuals affected by the use or testing of nuclear weapons under its jurisdiction to provide age- and gender-sensitive medical care, rehabilitation, and psychological support, and to take necessary and appropriate measures towards environmental remediation of contaminated areas. Article 7 establishes cooperative obligations among States Parties to assist affected States without prejudice to the responsibilities of nuclear-testing or using States under international law."
+    },
+    {
+      "number": "4",
+      "title": "Articles 8–20 — Meetings of States Parties, Entry into Force, Reservations & Withdrawal",
+      "text": "Article 8 mandates biennial Meetings of States Parties and Review Conferences. Article 15 set entry into force 90 days after deposit of the 50th instrument of ratification (achieved 22 January 2021). Article 16 prohibits reservations. Article 17 sets unlimited duration with a 12-month notice requirement for withdrawal (which cannot take effect while the withdrawing State is party to an armed conflict). Directly builds upon the 1996 ICJ Nuclear Weapons Advisory Opinion (UN Doc. A/51/218) and complements Geneva Conventions I–IV, Additional Protocol I, and UN CCW disarmament instruments."
+    }
+  ],
+  "ihl-ccw-convention::ccw_1980_protocols_i_v": [
+    {
+      "number": "1",
+      "title": "1980 CCW Framework Convention — Scope, Review & Customary IHL Anchor",
+      "text": "Convention on Prohibitions or Restrictions on the Use of Certain Conventional Weapons Which May Be Deemed to Be Excessively Injurious or to Have Indiscriminate Effects (adopted Geneva, 10 October 1980; entered into force 2 December 1983; amended Article 1 in 2001 to extend to Non-International Armed Conflicts / NIAC). Serves as the umbrella multilateral disarmament treaty hosting Protocols I–V and the UN Group of Governmental Experts (GGE) on Emerging Technologies in the Area of Lethal Autonomous Weapons Systems (LAWS)."
+    },
+    {
+      "number": "2",
+      "title": "Protocol I (Non-Detectable Fragments) & Amended Protocol II (Mines, Booby-Traps & Other Devices)",
+      "text": "Protocol I (1980, in force 1983) prohibits the use of any weapon the primary effect of which is to injure by fragments which in the human body escape detection by X-rays. Amended Protocol II (amended 3 May 1996, in force 3 December 1998) prohibits or strictly restricts anti-personnel mines, booby-traps, and remotely delivered mines, requiring detectability, self-destruction/self-deactivation mechanisms, recording of minefields, and feasible precautions to protect civilians."
+    },
+    {
+      "number": "3",
+      "title": "Protocol III (Incendiary Weapons) & Protocol IV (Blinding Laser Weapons — Precedent for LAWS)",
+      "text": "Protocol III (1980, in force 1983) prohibits making civilians or civilian objects the object of attack by incendiary weapons and bans air-delivered incendiary attacks on military objectives located within a concentration of civilians. Protocol IV (adopted 13 October 1995; entered into force 30 July 1998) is the landmark pre-emptive arms-control ban prohibiting the employment and transfer of laser weapons specifically designed to cause permanent blindness to unenhanced vision — widely cited by States and legal scholars as the primary diplomatic template for a legally binding Protocol VI on Lethal Autonomous Weapons Systems (LAWS)."
+    },
+    {
+      "number": "4",
+      "title": "Protocol V (Explosive Remnants of War, 2003) & CCW GGE LAWS Interlock",
+      "text": "Protocol V (adopted 28 November 2003; entered into force 12 November 2006) requires parties to an armed conflict to clear, remove, or destroy explosive remnants of war (ERW) after cessation of active hostilities, record munition use, and provide warnings and assistance. Together with the 1980 Framework Convention, Protocols I–V anchor the legal architecture under which the CCW GGE LAWS (2019–2026) negotiates a potential two-tier legally binding instrument prohibiting fully autonomous anti-personnel/unpredictable weapons and regulating other autonomous weapon systems."
+    }
+  ],
+  "ihl-rome-statute::rome_statute_1998": [
+    {
+      "number": "1",
+      "title": "Articles 5–8 — Core International Crimes (Genocide, Crimes Against Humanity & War Crimes)",
+      "text": "Rome Statute of the International Criminal Court (adopted 17 July 1998, UN Doc. A/CONF.183/9; entered into force 1 July 2002). Article 5 vests ICC jurisdiction over genocide (Art. 6), crimes against humanity (Art. 7), war crimes (Art. 8, incorporating grave breaches of the 1949 Geneva Conventions, intentional attacks on civilians or disproportionate attacks under Art. 8(2)(b)(i)-(iv), and NIAC violations under Art. 8(2)(c)-(e)), and the crime of aggression (Art. 8 bis). Crucial for autonomous targeting AI, decision-support systems (DSS), and algorithmic warfare accountability."
+    },
+    {
+      "number": "2",
+      "title": "Article 25 — Individual Criminal Responsibility & Corporate/Developer Assistance",
+      "text": "Article 25(3) establishes individual criminal responsibility for any natural person who commits, orders, solicits, induces, or aids, abets, or otherwise assists in the commission of a crime within ICC jurisdiction, including providing the means for its commission (Art. 25(3)(c)) or intentionally contributing to a group crime (Art. 25(3)(d)). Directly relevant to military programmers, AI targeting vendors, and states deploying autonomous weapon systems without adequate verification or meaningful human control."
+    },
+    {
+      "number": "3",
+      "title": "Article 28 — Responsibility of Commanders and Other Superiors (AI Accountability Gap Test)",
+      "text": "Article 28(a) holds a military commander criminally responsible for crimes committed by forces under their effective command and control where the commander either knew or, owing to the circumstances at the time, should have known that forces were committing or about to commit such crimes, and failed to take all necessary and reasonable measures to prevent or repress their commission. Article 28(b) establishes parallel superior responsibility for civilian superiors. Forms the core legal test against 'accountability gaps' in unpredictable machine-learning weapons."
+    },
+    {
+      "number": "4",
+      "title": "Article 30 — Mental Element (Mens Rea) & Autonomous Systems Foreseeability",
+      "text": "Article 30 requires material elements of crimes to be committed with 'intent and knowledge', where 'knowledge' means awareness that a circumstance exists or a consequence will occur in the ordinary course of events. Deploying an unverified or stochastic AI targeting system knowing it cannot reliably distinguish civilians from combatants raises acute Article 8(2)(b)(iv) and Article 30 liability questions."
+    }
+  ],
+  "un-iccpr-and-ungps::iccpr_1966_and_ungps_2011": [
+    {
+      "number": "1",
+      "title": "ICCPR Article 17 — Right to Privacy & Protection Against Arbitrary Algorithmic Surveillance",
+      "text": "International Covenant on Civil and Political Rights (adopted 16 December 1966, UNGA Res. 2200A (XXI); entered into force 23 March 1976; 174 States Parties). Article 17(1): 'No one shall be subjected to arbitrary or unlawful interference with his privacy, family, home or correspondence, nor to unlawful attacks on his honour and reputation.' Article 17(2) guarantees legal protection against such interference. UN Human Rights Committee General Comment No. 16 and UNGA Privacy in the Digital Age resolutions apply Article 17 directly to bulk biometric surveillance, automated profiling, and AI data scraping."
+    },
+    {
+      "number": "2",
+      "title": "ICCPR Articles 19, 21 & 26 — Freedom of Expression, Assembly & Non-Discrimination",
+      "text": "Article 19 protects the right to hold opinions without interference and freedom of expression (including digital information access), permitting restrictions only if provided by law, pursuing a legitimate aim, and strictly necessary and proportionate — governing automated content moderation and internet shutdowns. Article 26 guarantees equal protection of the law and prohibits discrimination on any ground, anchoring international human-rights challenges to biased AI credit, welfare, hiring, and policing algorithms."
+    },
+    {
+      "number": "3",
+      "title": "UN Guiding Principles on Business and Human Rights (UNGPs, 2011) — Protect, Respect & Remedy",
+      "text": "Endorsed unanimously by UN Human Rights Council Resolution 17/4 (16 June 2011, UN Doc. HR/PUB/11/04). Pillar I (Principles 1–10): State duty to protect against human rights abuses by third parties, including technology enterprises. Pillar II (Principles 11–24): Corporate responsibility to respect human rights independently of State enforcement, requiring ongoing Human Rights Due Diligence (HRDD — Principles 17–21) across the entire AI model lifecycle, training-data labor supply chains, and downstream deployment. Pillar III (Principles 25–31): Access to effective judicial and non-judicial remedy."
+    }
+  ],
+  "intl-oecd-unesco-asean-ai::multilateral_ai_2024_2025": [
+    {
+      "number": "1",
+      "title": "OECD AI Principles (Adopted 2019; Revised May 2024)",
+      "text": "First intergovernmental standard on AI (OECD/LEGAL/0449, revised 3 May 2024 across 47+ adhering countries). Five values-based principles: (1) Inclusive growth, sustainable development and well-being; (2) Human rights and democratic values, including fairness and privacy; (3) Transparency and explainability; (4) Robustness, security and safety (updated in 2024 to address generative/frontier AI, misinformation, and intellectual property); (5) Accountability. Its definition of an 'AI system' directly shaped the EU AI Act (Art. 3(1)), Council of Europe CETS 225, US NIST AI RMF, and South Korea AI Basic Act."
+    },
+    {
+      "number": "2",
+      "title": "UNESCO Recommendation on the Ethics of Artificial Intelligence (2021)",
+      "text": "Adopted unanimously by all 193 UNESCO Member States on 23 November 2021. First global normative instrument explicitly banning AI systems used for social scoring and mass surveillance (Policy Area 3, para. 26), establishing proportionality, safety, fairness, sustainability, privacy, human oversight, transparency, and accountability, alongside the UNESCO Readiness Assessment Methodology (RAM) and Ethical Impact Assessment (EIA) deployed in 60+ Global South and OECD countries."
+    },
+    {
+      "number": "3",
+      "title": "G7 Hiroshima AI Process — International Guiding Principles & Code of Conduct (2023–2025)",
+      "text": "Adopted October 2023 and operationalized via the OECD Hiroshima AI Process Reporting Framework (2025). Sets 11 voluntary commitments for organizations developing advanced foundation/frontier AI models: pre-deployment red-teaming (CBRN, cyber, autonomous replication), vulnerability disclosure, content authentication/watermarking, public transparency reports on model capabilities/limitations, and risk-management governance."
+    },
+    {
+      "number": "4",
+      "title": "ASEAN Guide on AI Governance and Ethics (2024) & Expanded Guide for Generative AI (Jan 2025)",
+      "text": "Endorsed by the ASEAN Digital Ministers' Meeting (ADGMIN) covering all 10 ASEAN Member States (Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Vietnam). Establishes a harmonized, pro-innovation regional risk-assessment matrix, human-over-the-loop/human-in-the-loop governance tiers, and the January 2025 Expanded Generative AI Guide addressing hallucinations, copyright, deepfake watermarking, and cross-border interoperability with NIST AI RMF and ISO/IEC 42001."
+    }
+  ],
+  "intl-african-union-malabo::malabo_and_au_ai_2024": [
+    {
+      "number": "1",
+      "title": "African Union Malabo Convention on Cyber Security and Personal Data Protection (In Force 2023)",
+      "text": "Adopted 27 June 2014; entered into force 8 June 2023 upon deposit of the 15th ratification (Mauritania). Chapter II requires African Union Member States to establish comprehensive personal data protection frameworks with independent data protection authorities, lawful processing bases, sensitive-data protections, and cross-border transfer safeguards. Chapter III mandates national cybersecurity policies, CERTs/CSIRTs, and harmonization of cybercrime offences."
+    },
+    {
+      "number": "2",
+      "title": "African Union Continental Artificial Intelligence Strategy (Adopted July 2024)",
+      "text": "Endorsed by the AU Executive Council (45th Ordinary Session, July 2024). Sets an Africa-centric, development-first AI governance roadmap across 55 Member States focused on: (1) local African-language datasets and compute infrastructure; (2) risk-based national AI regulation harmonized with the Malabo Convention; (3) ethical safeguards for AI labor/data annotation workers, biometric welfare systems, and public-sector automation; and (4) unified African representation in UN/G20 AI governance."
+    },
+    {
+      "number": "3",
+      "title": "Rwanda Data Protection Law No. 058/2021 & National AI Policy (2023)",
+      "text": "Rwanda Law No. 058/2021 of 13 October 2021 relating to the Protection of Personal Data and Privacy (enforced by the National Cyber Security Authority / NCSA) grants data subjects the right not to be subject to automated individual decision-making producing legal or significant effects (Art. 24), requires controller/processor registration, and sets 48-hour breach notification. Paired with Rwanda's April 2023 National AI Policy establishing an ethical AI adoption sandbox."
+    },
+    {
+      "number": "4",
+      "title": "Ghana Data Protection Act 2012 (Act 843) & National AI Strategy 2023–2033",
+      "text": "Ghana Data Protection Act, 2012 (Act 843, enforced by the Data Protection Commission) governs automated decision-making (Section 41 — right to require human reconsideration of decisions taken solely by automated means), mandatory data-controller registration, and lawful processing principles. Complemented by Ghana's 10-year National Artificial Intelligence Strategy (2023–2033)."
+    }
+  ],
+  "national-in-dpdp-ai::india_dpdp_2023_2025": [
+    {
+      "number": "1",
+      "title": "India Digital Personal Data Protection Act, 2023 (Act No. 22 of 2023) — Scope & Extraterritoriality",
+      "text": "Enacted 11 August 2023 (Gazette of India Extraordinary); operationalized via the Digital Personal Data Protection Rules notified by MeitY (2025). Applies to processing of digital personal data within India and extraterritorially to foreign Data Fiduciaries offering goods or services to Data Principals in India (Section 3). Explicitly exempts publicly available personal data made public by the individual or under legal obligation (Section 3(c)(ii) — a pivotal rule for AI web-scraping and training corpora)."
+    },
+    {
+      "number": "2",
+      "title": "Consent, Legitimate Uses, Children's Data & Significant Data Fiduciaries (Sections 4–10)",
+      "text": "Section 6 requires free, specific, informed, unconditional, and unambiguous consent with plain-language itemized notices (available in English and all 22 Eighth Schedule Indian languages) and Consent Managers. Section 9 prohibits tracking, behavioral monitoring, and targeted advertising directed at children (under 18) and requires verifiable parental consent. Section 10 empowers the Central Government to designate Significant Data Fiduciaries (SDFs) based on volume, sensitivity, and algorithmic risk — mandating an India-based Data Protection Officer (DPO), independent data audits, and Data Protection Impact Assessments (DPIAs) for high-risk AI models."
+    },
+    {
+      "number": "3",
+      "title": "Cross-Border Transfers, Data Protection Board & Penalties (Sections 16–33)",
+      "text": "Section 16 adopts a blacklist transfer regime permitting cross-border transfers to any jurisdiction except countries specifically restricted by Central Government notification. Section 18 establishes the Data Protection Board of India (DPBI) as an independent digital-by-design adjudicatory body. The Schedule imposes administrative penalties up to INR 250 Crore (~USD 30 million) for failure to maintain reasonable security safeguards preventing personal data breaches and INR 200 Crore for children's data or breach-notification violations."
+    },
+    {
+      "number": "4",
+      "title": "MeitY AI Governance Guidelines (2025–2026) & IT Rules 2021 (Deepfake & Synthetic Content)",
+      "text": "India regulates AI primarily through existing statutory pillars (DPDP Act 2023, Information Technology Act 2000 & IT (Intermediary Guidelines and Digital Media Ethics Code) Rules 2021, Bharatiya Nyaya Sanhita 2023) alongside the MeitY AI Governance Guidelines (2025) promoting techno-legal safeguards, IndiaAI Mission sovereign compute, mandatory labeling/takedown of unlawful synthetic media and deepfakes under IT Rules Rule 3(1)(b), and sectoral rules from RBI (finance), SEBI (capital markets), and ICMR (healthcare AI)."
+    }
+  ],
+  "national-ca-privacy-ai::canada_privacy_ai_2025": [
+    {
+      "number": "1",
+      "title": "Canada Federal PIPEDA & Status of Bill C-27 / AIDA Successor",
+      "text": "Personal Information Protection and Electronic Documents Act (PIPEDA, S.C. 2000, c. 5) remains Canada's binding federal private-sector privacy statute enforced by the Office of the Privacy Commissioner (OPC), requiring meaningful consent, purpose limitation, and safeguards applied via OPC's Principles for Responsible, Trustworthy and Privacy-Protective Generative AI Technologies (Dec 2023). Note Bitemporal Trap: Federal Bill C-27 (CPPA and Artificial Intelligence and Data Act / AIDA) DIED ON THE ORDER PAPER upon parliamentary prorogation on 6 January 2025 — never cite AIDA as enacted Canadian law!"
+    },
+    {
+      "number": "2",
+      "title": "Quebec Law 25 (Act 25 / Bill 64) — Binding Automated Decision-Making Rights (In Force)",
+      "text": "Quebec's Act to modernize legislative provisions as regards the protection of personal information (Law 25, fully in force Sept 2024) is Canada's strictest binding AI-adjacent law. Section 12.1 mandates that any enterprise rendering a decision based exclusively on automated processing of personal information MUST inform the individual at or before the decision, disclose upon request the personal information used, the principal factors and parameters leading to the decision, and grant a right to submit observations to a human staff member capable of reviewing the decision. Enforced by the Commission d'accès à l'information (CAI) with fines up to CAD 25 million or 4% of worldwide turnover."
+    },
+    {
+      "number": "3",
+      "title": "Canada Voluntary Code of Conduct on Generative AI & Directive on Automated Decision-Making",
+      "text": "ISED's Voluntary Code of Conduct on the Responsible Development and Management of Advanced Generative AI Systems (Sept 2023, 40+ major signatories) commits developers and managers to accountability, safety red-teaming, fairness, transparency/watermarking, human oversight, and robustness. For the federal public sector, the Treasury Board Directive on Automated Decision-Making (binding since 2020, updated 2023–2025) mandates Algorithmic Impact Assessments (AIAs), peer review, public source-code/notice disclosure, and human-in-the-loop gates for Level III/IV impact systems."
+    }
+  ],
+  "national-au-privacy-ai::australia_privacy_ai_2025": [
+    {
+      "number": "1",
+      "title": "Australia Privacy Act 1988 & Privacy and Other Legislation Amendment Act 2024",
+      "text": "Australia's Privacy Act 1988 (Cth) and Australian Privacy Principles (APPs), significantly amended by the Privacy and Other Legislation Amendment Act 2024 (Royal Assent 10 December 2024). Introduces a binding statutory transparency requirement for Automated Decision-Making (ADM) in privacy policies (APP 1.7–1.9, commencing 10 December 2026) whenever computer programs make or substantially assist decisions reasonably expected to significantly affect an individual's rights or interests, plus a statutory tort for serious invasions of privacy and tiered OAIC civil penalties up to AUD 50 million or 30% of adjusted turnover."
+    },
+    {
+      "number": "2",
+      "title": "Australia Voluntary AI Safety Standard (10 Guardrails) & Mandatory Guardrails Roadmap",
+      "text": "Published by DISR and the National AI Centre (Sept 2024), establishing 10 Guardrails across accountability, risk management, data provenance, pre-deployment testing, human control, end-user disclosure/watermarking, contestability, supply-chain transparency, record-keeping, and conformity engagement — aligned with ISO/IEC 42001 and NIST AI RMF. Simultaneously, the Australian Government consulted on Mandatory Guardrails for AI in High-Risk Settings (whole-of-economy AI Act vs. domain-specific amendments)."
+    },
+    {
+      "number": "3",
+      "title": "OAIC Guidance on Privacy and Developing/Training Generative AI Models (Oct 2024)",
+      "text": "Office of the Australian Information Commissioner (OAIC) binding interpretive guidance clarifying that scraping publicly available web data to train AI models must still satisfy APP 3 (reasonably necessary, lawful and fair collection) and APP 6 (secondary use restrictions), warning that commercially available AI models cannot bypass consent requirements for sensitive personal information."
+    }
+  ],
+  "national-nz-privacy-ai::nz_privacy_ai_2025": [
+    {
+      "number": "1",
+      "title": "New Zealand Privacy Act 2020 & Information Privacy Principles (IPPs 1–13)",
+      "text": "Privacy Act 2020 (entered into force 1 December 2020; enforced by the Office of the Privacy Commissioner / OPC). Governs AI collection, training, accuracy, retention, and cross-border disclosure (IPP 12 requiring comparable safeguards or consent). Mandatory notifiable privacy breach reporting. OPC Guidance on Generative AI (2023–2025) mandates Privacy Impact Assessments (PIAs) prior to deploying AI tools processing personal data and confirms individuals' IPP 6/7 rights to access and correct AI-inferred profiles."
+    },
+    {
+      "number": "2",
+      "title": "Algorithm Charter for Aotearoa New Zealand & Public Sector AI Framework",
+      "text": "World-first cross-government commitment (2020, signed by 28+ NZ government agencies) requiring transparency in public-sector algorithms, embedding Te Ao Māori / Treaty of Waitangi perspectives, human oversight, bias audits, and privacy safeguards. Complemented by MBIE's 2025 Public Service AI Framework and NZ National AI Strategy."
+    }
+  ],
+  "national-vn-ai-data::vietnam_ai_law_2025_2026": [
+    {
+      "number": "1",
+      "title": "Vietnam Law on Artificial Intelligence (Law No. 134/2025/QH15) & Digital Technology Industry Law",
+      "text": "Vietnam National Assembly enacted landmark comprehensive digital and AI legislation in 2025 (Law on the Digital Technology Industry and Law on Artificial Intelligence No. 134/2025/QH15, effective 2026), making Vietnam one of the first Southeast Asian states with binding risk-based statutory AI rules alongside sovereign AI compute incentives, controlled regulatory sandboxes, mandatory AI-generated content labeling, and human-oversight obligations for high-risk systems."
+    },
+    {
+      "number": "2",
+      "title": "Vietnam Personal Data Protection Decree No. 13/2023/ND-CP & Personal Data Protection Law",
+      "text": "Decree No. 13/2023/ND-CP (effective 1 July 2023; elevated into the statutory Personal Data Protection Law enacted 2025, effective 1 January 2026), enforced by the Ministry of Public Security (MPS / Department of Cybersecurity and Hi-Tech Crime Prevention A05). Requires explicit, non-silence consent, mandatory Data Protection Impact Assessment (DPIA) dossiers filed within 60 days of processing, Cross-Border Transfer Impact Assessments (TIA) submitted to MPS, 72-hour breach reporting, and strict rules on sensitive/biometric personal data used in AI systems."
+    }
+  ],
+  "national-id-pdp-ai::indonesia_pdp_ai_2024_2026": [
+    {
+      "number": "1",
+      "title": "Indonesia Personal Data Protection Law (Law No. 27 of 2022 — UU PDP)",
+      "text": "Enacted 17 October 2022; full two-year transition period expired and statutory enforcement commenced on 17 October 2024. Article 10 grants Data Subjects the explicit right to object to decision-making based solely on automated processing, including profiling, that gives rise to legal consequences or significant impact. Requires mandatory DPIAs for automated decision-making and new technologies (Art. 34), DPO appointment (Art. 53), 72-hour breach reporting (Art. 46), and adequacy/contractual safeguards for cross-border transfers (Art. 56). Penalties reach up to 2% of annual revenue plus criminal sanctions (up to 6 years imprisonment / IDR 6 billion)."
+    },
+    {
+      "number": "2",
+      "title": "Kominfo Circular Letter No. 9 of 2023 on AI Ethics & 2026 Ministerial AI Guidelines",
+      "text": "Ministry of Communication and Digital Affairs (Komdigi / formerly Kominfo) Circular Letter No. 9/2023 establishes Indonesia's national AI ethical principles (inclusivity, humanity, security, accessibility, transparency, credibility/accountability, personal data protection, sustainable development, intellectual property) and complements the 2026 Joint Decree of Seven Ministers on AI governance in education and Indonesia's National AI Roadmap."
+    }
+  ],
+  "national-my-pdpa-ai::malaysia_pdpa_ai_2024_2026": [
+    {
+      "number": "1",
+      "title": "Malaysia Personal Data Protection Act 2010 & 2024 Amendment Act",
+      "text": "PDPA 2010 (Act 709) substantially modernized by the Personal Data Protection (Amendment) Act 2024 (passed July 2024; phased implementation 2025). Introduces direct statutory liability for Data Processors, mandatory appointment of Data Protection Officers (DPOs), mandatory data breach notification, biometric data explicitly classified as Sensitive Personal Data, a right to data portability, modernized cross-border transfer criteria, and increased penalties up to MYR 1,000,000 and/or 3 years imprisonment."
+    },
+    {
+      "number": "2",
+      "title": "Malaysia National Guidelines on AI Governance and Ethics (AIGE, Sept 2024) & National AI Office",
+      "text": "Issued by the Ministry of Science, Technology and Innovation (MOSTI, September 2024) alongside launch of the National AI Office (NAIO, December 2024). Defines 7 core principles (fairness, reliability/safety/control, privacy & security, inclusiveness, transparency, accountability, pursuit of human benefit) and tiered responsibilities for end-users, policymakers, and AI developers/deployers."
+    }
+  ],
+  "national-ph-privacy-ai::philippines_dpa_ai_2024": [
+    {
+      "number": "1",
+      "title": "Philippines Data Privacy Act of 2012 (Republic Act No. 10173)",
+      "text": "Enacted 15 August 2012; enforced by the National Privacy Commission (NPC). Requires transparency, legitimate purpose, and proportionality, explicit consent for sensitive personal information (including biometrics/health), mandatory DPO registration, and 72-hour data breach notification."
+    },
+    {
+      "number": "2",
+      "title": "NPC Advisory No. 2024-04 — Guidelines on Application of the Data Privacy Act to AI Systems",
+      "text": "Issued December 2024 by the National Privacy Commission. Establishes specific AI compliance requirements: privacy-by-design across dataset curation and model training, Privacy Impact Assessments (PIAs) for automated decision-making, transparency notices explaining AI logic and consequences, meaningful human intervention mechanisms to contest solely automated decisions, and safeguards against model inversion/data leakage."
+    }
+  ],
+  "national-th-pdpa-ai::thailand_pdpa_ai_2024": [
+    {
+      "number": "1",
+      "title": "Thailand Personal Data Protection Act (PDPA, B.E. 2562 / 2019)",
+      "text": "Fully enforceable since 1 June 2022; supervised by the Personal Data Protection Committee (PDPC). Closely mirrors GDPR principles including extraterritorial reach (Section 5), explicit consent for biometric/sensitive data (Section 26), DPO obligations, 72-hour breach reporting, cross-border transfer rules (PDPC Notifications on Adequacy & BCRs/SCCs effective March 2024), and administrative fines up to THB 5 million plus punitive civil damages."
+    },
+    {
+      "number": "2",
+      "title": "Thailand ETDA AI Governance Guidelines & Draft Royal Decree on AI Business Operations",
+      "text": "Electronic Transactions Development Agency (ETDA) published Thailand's AI Governance Guidelines for Executives and Generative AI Guidelines for Organizations alongside the Draft Royal Decree on Business Operations that Use Artificial Intelligence Systems (modeling EU AI Act risk tiers for prohibited and high-risk AI applications in Thailand)."
+    }
+  ],
+  "national-sg-pdpa-ai::singapore_pdpa_ai_2024": [
+    {
+      "number": "1",
+      "title": "Singapore Personal Data Protection Act 2012 (PDPA, as amended 2020)",
+      "text": "Enforced by the Personal Data Protection Commission (PDPC). Features a pragmatic consent framework including the Business Improvement Exception and Research Exception facilitating lawful AI model training/testing, mandatory 3-day data breach notification (for significant harm or >=500 affected individuals), DPO requirement, and financial penalties up to 10% of annual Singapore turnover (where turnover exceeds SGD 10 million) or SGD 1 million."
+    },
+    {
+      "number": "2",
+      "title": "PDPC Advisory Guidelines on Use of Personal Data in AI Recommendation & Decision Systems (March 2024)",
+      "text": "Detailed statutory guidance clarifying how organizations rely on the Business Improvement and Research exceptions during AI development/testing, what plain-language AI transparency notifications are required at deployment, and procurement/governance duties for third-party AI vendors — complementing IMDA's 2024 Model AI Governance Framework for Generative AI and 2026 Model AI Governance Framework for Agentic AI."
+    }
+  ],
+  "national-cn-pipl-dsl::china_pipl_dsl_csl": [
+    {
+      "number": "1",
+      "title": "China Personal Information Protection Law (PIPL, Effective 1 Nov 2021) — Article 24 Automated Decision-Making",
+      "text": "Enacted by the NPC Standing Committee on 20 August 2021; entered into force 1 November 2021. Article 24 directly regulates AI and algorithmic decision-making: processors must guarantee transparency and fairness/impartiality of results, prohibit unreasonable differential treatment in transaction prices or conditions ('big data price discrimination'), provide an opt-out or non-personalized option for automated marketing, and grant individuals the right to demand an explanation AND refuse decisions made solely through automated decision-making that have a major impact on their rights and interests."
+    },
+    {
+      "number": "2",
+      "title": "PIPL Articles 38–43 & CAC 2024 Cross-Border Data Flow Relaxation Rules",
+      "text": "PIPL Article 38 restricts outbound transfers of personal information via CAC Security Assessment, Personal Information Protection Certification, or China Standard Contract (SCC). In March 2024, CAC issued the Provisions on Promoting and Regulating Cross-Border Data Flows raising thresholds (exempting <100,000 non-sensitive individuals/year) while maintaining strict security assessments for Critical Information Infrastructure Operators (CIIOs) and Important Data. Penalties under PIPL Article 66 reach RMB 50 million or 5% of prior year's revenue."
+    },
+    {
+      "number": "3",
+      "title": "China Data Security Law (DSL, Effective 1 Sept 2021) & Cybersecurity Law (CSL)",
+      "text": "DSL establishes a classified/tiered data protection system ('Core Data', 'Important Data', general data), national security review for data processing affecting PRC security, and strict prohibitions against providing PRC-stored data to foreign judicial/law-enforcement agencies without competent Chinese authority approval (Art. 36). Forms the foundational legal triad alongside CSL (2017) and the four CAC AI Regulations (Orders 9, 12, 15, and 2025 Labeling Measures)."
+    }
+  ],
+  "national-jp-appi::japan_appi_privacy": [
+    {
+      "number": "1",
+      "title": "Japan Act on the Protection of Personal Information (APPI) & PPC Generative AI Alert",
+      "text": "Act No. 57 of 2003 (extensively amended 2020/2022; triennial review 2025–2026), enforced by the Personal Information Protection Commission (PPC). Governs lawful purpose specification, opt-in consent for Sensitive Personal Information (Special Care-Required Personal Information — strictly enforced by PPC's June 2023 Generative AI Alert prohibiting unauthorized scraping/input of sensitive data into LLM training), cross-border transfer disclosures (Art. 28), and EU-Japan mutual adequacy. Complemented by METI/MIC AI Guidelines for Business v1.1 (2024/2025) and Japan's AI Promotion Act (Act No. 53 of 2025)."
+    }
+  ],
+  "national-kr-pipa::korea_pipa_privacy": [
+    {
+      "number": "1",
+      "title": "South Korea Personal Information Protection Act (PIPA) — Article 37-2 Automated Decisions (Effective March 2024)",
+      "text": "Substantially amended in 2023 with Article 37-2 taking effect 15 March 2024, enforced by the Personal Information Protection Commission (PIPC). Grants data subjects an explicit statutory right to refuse, request an explanation of, or request human review of decisions made solely by completely automated systems (including AI) that have a substantial impact on their rights or obligations. Requires controllers to publicly disclose standards, procedures, and data processing criteria of automated decision systems. Penalties reach up to 3% of total company revenue (2023 amendment). Operates directly alongside South Korea's AI Basic Act (effective 22 Jan 2026)."
+    }
+  ],
+  "national-tw-ai-privacy::taiwan_ai_pdpa_2025": [
+    {
+      "number": "1",
+      "title": "Taiwan Artificial Intelligence Basic Act (2025–2026) & Personal Data Protection Act (PDPA)",
+      "text": "Taiwan's National Science and Technology Council (NSTC) and Legislative Yuan advanced the Artificial Intelligence Basic Act establishing 7 core principles (sustainability, human autonomy, privacy/data governance, security/safety, transparency/explainability, fairness/non-discrimination, accountability) and risk-based classification aligned with international standards, alongside Taiwan's PDPA amendments establishing an independent Personal Data Protection Commission (PDPC) and raising breach fines up to NTD 15 million."
+    }
+  ],
+  "national-br-lgpd::brazil_lgpd_2018": [
+    {
+      "number": "1",
+      "title": "Brazil LGPD (Law No. 13.709/2018) — Article 20 Automated Decisions & ANPD AI Enforcement",
+      "text": "Lei Geral de Proteção de Dados Pessoais (in force Sept 2020; sanctions enforceable Aug 2021), enforced by the Autoridade Nacional de Proteção de Dados (ANPD). Article 20 grants data subjects the binding right to request review of decisions taken solely on the basis of automated processing of personal data affecting their interests (including personal, professional, consumer, and credit profiling) and empowers ANPD to conduct algorithmic discrimination audits where controllers invoke commercial/industrial secrets. ANPD actively enforces LGPD against generative AI training on Brazilian user data (including its 2024 preventive measure on Meta AI training) and issued Resolution CD/ANPD 19/2024 on international data transfers. Operates in force today while AI Bill PL 2338/2023 remains pending Chamber review."
+    }
+  ],
+  "national-cl-data-ai::chile_data_ai_2024_2026": [
+    {
+      "number": "1",
+      "title": "Chile Personal Data Protection Law (Law No. 21.719, Enacted Dec 2024; Effective 1 Dec 2026)",
+      "text": "Promulgated 13 December 2024 (amending Law No. 19.628); enters into full force 1 December 2026. Establishes Latin America's most modern GDPR-aligned framework, creates an independent Personal Data Protection Agency (Agencia de Protección de Datos Personales), introduces an explicit right not to be subject to solely automated individual decisions including profiling (Art. 8 bis), mandates privacy-by-design, DPIAs, 72-hour breach reporting, and imposes fines up to 20,000 UTM (or 4% of annual revenue for repeat very serious violations). Paired with Chile's Draft AI Regulation Bill (Bulletin 16.821-19) modeled on EU AI Act risk tiers."
+    }
+  ],
+  "national-pe-ai-31814::peru_ai_law_2023_2025": [
+    {
+      "number": "1",
+      "title": "Peru Law No. 31814 Promoting the Use of AI (2023) & Supreme Decree No. 115-2025-PCM",
+      "text": "Law No. 31814 (promulgated 5 July 2023) was the first enacted national AI law in Latin America, establishing human-rights, transparency, safety, and risk-based principles overseen by the Secretariat of Government and Digital Transformation (SGTD). Operationalized by Implementing Regulation Supreme Decree No. 115-2025-PCM (2025) defining prohibited AI uses, high-risk AI obligations (impact assessments, human oversight, transparency notices), and regulatory sandboxes, alongside Peru's Personal Data Protection Law (Law No. 29733 & 2024 updated Regulation)."
+    }
+  ],
+  "national-latam-ai-privacy::latam_co_mx_ar_cr_2025": [
+    {
+      "number": "1",
+      "title": "Colombia — Statutory Law 1581 of 2012, SIC AI Circular & CONPES 4144 National AI Policy (2025)",
+      "text": "Colombia regulates AI processing under Law 1581/2012 enforced by the Superintendence of Industry and Commerce (SIC), which issued External Circular No. 002 of 2024 mandating privacy-by-design, accountability, and algorithmic impact assessments for AI systems processing personal data. In February 2025, Colombia adopted CONPES 4144 (National Artificial Intelligence Policy 2025–2030) establishing ethical governance, data infrastructure, and sector-specific AI rules."
+    },
+    {
+      "number": "2",
+      "title": "Mexico — Federal Data Protection Law (LFPDPPP 2025 Reform) & AI Legislative Proposals",
+      "text": "Mexico governs private-sector personal data processing (including biometric and automated profiling) under the Federal Law on Protection of Personal Data Held by Private Parties (LFPDPPP), reformed in March 2025 following the constitutional dissolution of INAI and transfer of federal data-protection enforcement to the Secretariat of Anti-Corruption and Good Governance (SABG), with ARCO rights (Access, Rectification, Cancellation, Opposition) applying to algorithmic profiles."
+    },
+    {
+      "number": "3",
+      "title": "Argentina — Personal Data Protection Law 25.326, AAIP Disposition 2/2023 & National AI Plan",
+      "text": "Argentina holds EU GDPR adequacy status under Law No. 25.326 (and ratified CoE Convention 108+). The Agency for Access to Public Information (AAIP) issued Disposition 2/2023 ('Guide for Public and Private Entities on Transparency and Personal Data Protection for Responsible AI') requiring algorithmic transparency, DPIAs, and human review for automated profiling."
+    },
+    {
+      "number": "4",
+      "title": "Costa Rica — Law No. 8968 & National Artificial Intelligence Strategy 2024–2027 (ENIA)",
+      "text": "Costa Rica enforces personal data protection via Law No. 8968 (PRODHAB) and launched its UNESCO-backed National Artificial Intelligence Strategy 2024–2027 (ENIA) in October 2024 emphasizing human-rights compliance, public-sector algorithmic transparency, and ethical AI procurement."
+    }
+  ],
+  "national-ch-fadp-ai::switzerland_fadp_ai_2025": [
+    {
+      "number": "1",
+      "title": "Switzerland Revised Federal Act on Data Protection (FADP, SR 235.1 — In Force 1 Sept 2023)",
+      "text": "Completely revised FADP entered into force 1 September 2023 (maintaining EU adequacy status), supervised by the Federal Data Protection and Information Commissioner (FDPIC). Article 21 specifically regulates Automated Individual Decisions: controllers must inform data subjects of any decision based exclusively on automated processing producing legal effects or significant impact, and upon request allow the data subject to express their view and demand human review. Article 22 requires DPIAs for high-risk profiling and new AI technologies. Article 60–63 impose personal criminal fines up to CHF 250,000 on responsible executives."
+    },
+    {
+      "number": "2",
+      "title": "Swiss Federal Council AI Regulation Approach & CETS 225 Implementation (2025–2026)",
+      "text": "In February 2025, the Swiss Federal Council resolved to ratify the Council of Europe Framework Convention on AI (CETS 225) and pursue sector-specific statutory amendments (rather than a horizontal EU AI Act copy) focusing on fundamental rights, transparency, non-discrimination, and legal remedies, supplemented by non-binding technical measures and FDPIC's November 2023 guidance confirming FADP applies directly to AI systems."
+    }
+  ],
+  "national-eu-member-states::eu_national_ai_2025_2026": [
+    {
+      "number": "1",
+      "title": "Italy — Law No. 132/2025 (First Comprehensive National AI Statute in the European Union)",
+      "text": "Enacted September 2025 (entering into force October 2025), Italy became the first EU Member State to adopt a comprehensive national AI statute complementing the EU AI Act. Designates AgID (Agency for Digital Italy) and ACN (National Cybersecurity Agency) as national AI authorities, introduces criminal penalties (1–5 years imprisonment) for unlawful dissemination of harmful AI deepfakes, mandates transparency for AI use in professions/healthcare/judiciary, restricts AI training copyright exceptions, and requires parental consent for children under 14 accessing AI systems."
+    },
+    {
+      "number": "2",
+      "title": "Spain (AESIA), France (CNIL / SREN), Germany (BSI / BfDI), Netherlands (AP) & Ireland (DPC)",
+      "text": "Spain established AESIA (Agencia Española de Supervisión de la Inteligencia Artificial, Royal Decree 729/2023) — the EU's first dedicated national AI supervisory authority — alongside Spain's 2025 Draft AI Good-Use Law. France's CNIL issued comprehensive AI-GDPR How-To Sheets (2024–2025 on scraping, legitimate interest, and open-source models) alongside the SREN Law. Germany's Federal Network Agency (BNetzA), BSI, and BfDI oversee AI market surveillance and cybersecurity. The Netherlands' AP operates a dedicated Directorate for Coordination of Algorithms (DCA) publishing biannual Algorithmic Risks Reports. Ireland's DPC acts as Lead Supervisory Authority for major US frontier AI labs in the EU alongside Ireland's National AI Office."
+    },
+    {
+      "number": "3",
+      "title": "Nordics, Baltics, Central Europe & EEA (Sweden, Finland, Estonia, Austria, Poland, Norway) + Ukraine",
+      "text": "Austria designated RTR (Rundfunk und Telekom Regulierungs-GmbH) as AI Service Desk and market surveillance coordinator; Finland, Sweden, Estonia, and Poland designated national AI Act competent authorities and regulatory sandboxes for 2025–2026. Norway (EEA Member) transposes the EU AI Act via its national AI Act implementation bill coordinated by Nkom and Datatilsynet. Ukraine's Ministry of Digital Transformation adopted its Roadmap for AI Regulation (bottom-up voluntary guidelines transitioning toward EU AI Act alignment for EU accession) alongside wartime cyber-defense legislation."
+    }
+  ],
+  "national-ae-pdpl-ai::uae_pdpl_difc_adgm_ai": [
+    {
+      "number": "1",
+      "title": "UAE Federal Decree-Law No. 45 of 2021 (PDPL) & UAE AI Charter",
+      "text": "UAE Federal Personal Data Protection Law (effective 2 January 2022; supervised by the UAE Data Office) grants data subjects the right to object to decisions based solely on automated processing, including profiling, that produce legal or serious impacts (Article 18), mandates DPIAs for new technologies/automated profiling (Article 21), and applies extraterritorially. Paired with the UAE Charter for the Development and Use of Artificial Intelligence (2024) and Federal Decree-Law No. 25/2018 on Projects of a Future Nature."
+    },
+    {
+      "number": "2",
+      "title": "DIFC Data Protection Regulations — Regulation 10 (Processing Personal Data via Autonomous & Semi-Autonomous Systems)",
+      "text": "Enacted September 2023 by the Dubai International Financial Centre (DIFC) — the Middle East's first binding AI-specific statutory regulation. Regulation 10 mandates explicit user notice when interacting with autonomous/AI systems, human-intervention and appeal rights, ethical/fairness/transparency system principles, mandatory AI system certification/audit readiness for high-risk autonomous uses, and DPO accountability. Complemented by ADGM Data Protection Regulations 2021 (Abu Dhabi Global Market) and Abu Dhabi's AI & Advanced Technology Council (AIATC)."
+    }
+  ],
+  "national-sa-pdpl-ai::saudi_pdpl_sdaia_ai": [
+    {
+      "number": "1",
+      "title": "Saudi Arabia Personal Data Protection Law (PDPL — Fully Enforceable 14 Sept 2024)",
+      "text": "Royal Decree No. M/19 (amended March 2023; entered into force 14 September 2023; grace period ended and full enforcement commenced 14 September 2024), regulated by the Saudi Data and Artificial Intelligence Authority (SDAIA). Requires lawful basis/consent, mandatory Privacy Impact Assessments, 72-hour breach reporting, strict cross-border transfer rules (Adequacy / SCCs / BCRs under SDAIA 2024 Transfer Regulations), and penalties up to SAR 5 million (doubled for repeat offences) plus criminal sanctions for unlawful sensitive-data disclosure."
+    },
+    {
+      "number": "2",
+      "title": "SDAIA AI Ethics Principles v2.0 & Generative AI Guidelines (2023–2025)",
+      "text": "SDAIA published mandatory-aligned AI Ethics Principles v2.0 (7 principles: fairness, privacy & security, humanity, social/environmental benefits, reliability & safety, transparency & explainability, accountability & responsibility), Dedicated Generative AI Guidelines for Government and Public Entities (2024), and SDAIA AI Adoption Framework requiring compliance assessments before deploying high-impact AI in the Kingdom."
+    }
+  ],
+  "national-il-privacy-ai::israel_privacy_am13_ai": [
+    {
+      "number": "1",
+      "title": "Israel Protection of Privacy Law (5741-1981) — Amendment No. 13 (Effective 14 August 2025)",
+      "text": "Enacted by the Knesset on 5 August 2024; entered into force 14 August 2025. Represents the most sweeping modernization of Israeli data protection in four decades: aligns core definitions with GDPR, mandates appointment of Data Protection Officers (DPOs) for public bodies, data brokers, and high-scale/sensitive processors, replaces database registration with notification for large databases (>100,000 individuals), expands statutory damages without proof of injury, and grants the Privacy Protection Authority (PPA) powerful administrative fining powers (up to 5% of annual turnover for severe breaches)."
+    },
+    {
+      "number": "2",
+      "title": "Israel Policy on AI Regulation and Ethics (Dec 2023) & PPA Privacy-in-AI Guidance (2025)",
+      "text": "Published by the Ministry of Innovation, Science and Technology and the Ministry of Justice adopting a sector-specific, risk-based, pro-innovation framework aligned with OECD AI Principles rather than a single horizontal AI law, paired with the Privacy Protection Authority's 2025 guidance applying the Protection of Privacy Law (including web scraping, lawful basis, and algorithmic explainability) directly to AI training and deployment."
+    }
+  ],
+  "national-mena-data-ai::mena_qa_om_eg_ma_2025": [
+    {
+      "number": "1",
+      "title": "Qatar — Personal Data Privacy Protection Law (Law No. 13 of 2016) & NCSA AI Guidelines",
+      "text": "First GCC comprehensive data privacy law (Law No. 13/2016, enforced by the National Cyber Security Agency / NCSA), requiring consent, DPIAs, special protections for sensitive/children's data, and fines up to QAR 5 million. Paired with Qatar NCSA's 2024 Artificial Intelligence Guidelines & MCIT National AI Strategy."
+    },
+    {
+      "number": "2",
+      "title": "Oman — Personal Data Protection Law (Royal Decree No. 6/2022, Effective Feb 2023)",
+      "text": "Enforced by the Ministry of Transport, Communications and Information Technology (MTCIT) with Implementing Regulations (Ministerial Decision 34/2024). Mandates explicit written consent, DPOs, cross-border adequacy/safeguards, and fines up to OMR 500,000, complemented by Oman's National AI Policy."
+    },
+    {
+      "number": "3",
+      "title": "Egypt — Personal Data Protection Law (Law No. 151/2020) & Egyptian Charter for Responsible AI",
+      "text": "Law No. 151 of 2020 governs electronic personal data processing, DPOs, cross-border licensing, and establishes the Personal Data Protection Center, paired with Egypt's National Council for AI (NCAI) Charter for Responsible AI (2023) and National AI Strategy 2.0 (2025–2030)."
+    },
+    {
+      "number": "4",
+      "title": "Morocco — Law No. 09-08 on Protection of Personal Data & CNDP AI Governance",
+      "text": "Law No. 09-08 enforced by CNDP (Commission Nationale de contrôle de la protection des Données à caractère Personnel) grants data subjects protection against solely automated profiling decisions producing legal effects (Article 11), complemented by Morocco's AI ethics & Digital 2030 framework."
+    }
+  ],
+  "national-za-popia-ai::south_africa_popia_ai_2025": [
+    {
+      "number": "1",
+      "title": "South Africa POPIA (Act No. 4 of 2013) — Section 71 Automated Decision-Making (In Force)",
+      "text": "Protection of Personal Information Act (fully enforceable since 1 July 2021; supervised by the Information Regulator of South Africa). Section 71 explicitly prohibits subjecting a data subject to a decision resulting in legal consequences or affecting them to a substantial degree that is based solely on automated processing intended to provide a profile (work performance, creditworthiness, reliability, location, health, personal preferences, or conduct), unless strictly necessary for a contract/law AND accompanied by sufficient safeguards including the right to make representations and obtain information about the underlying logic. Penalties reach up to ZAR 10 million and/or 10 years imprisonment."
+    },
+    {
+      "number": "2",
+      "title": "South Africa National AI Policy Framework (DCDT, Aug 2024–2026)",
+      "text": "Published by the Department of Communications and Digital Technologies (DCDT) laying the foundation for South Africa's National AI Policy and future risk-based AI legislation focusing on ethical AI, human rights, algorithmic fairness, local African datasets, digital public infrastructure, and POPIA integration."
+    }
+  ],
+  "national-ke-dpa-ai::kenya_dpa_ai_2025": [
+    {
+      "number": "1",
+      "title": "Kenya Data Protection Act 2019 — Section 35 Automated Individual Decision-Making",
+      "text": "Enacted November 2019; actively enforced by the Office of the Data Protection Commissioner (ODPC, which has issued landmark enforcement fines against digital lenders and biometric projects including Worldcoin). Section 35 grants every data subject the right not to be subject to a decision based solely on automated processing, including profiling, producing legal or significant effects, with rights to request human intervention, express views, and obtain an explanation. Section 31 mandates Data Protection Impact Assessments (DPIAs) for automated profiling and new AI technologies."
+    },
+    {
+      "number": "2",
+      "title": "Kenya National Artificial Intelligence Strategy (2025–2030) & AI Code of Practice",
+      "text": "Launched by the Ministry of Information, Communications and the Digital Economy (MICDE, 2025) establishing Kenya's governance framework for AI infrastructure, ethical deployment, data-labeling labor protections, and alignment with the AU Continental AI Strategy and Kenya Bureau of Standards (KEBS) AI Code of Practice."
+    }
+  ],
+  "national-ng-ndpa-ai::nigeria_ndpa_ai_2025": [
+    {
+      "number": "1",
+      "title": "Nigeria Data Protection Act 2023 (NDPA 2023) — Section 37 Automated Decisions & GAID 2025",
+      "text": "Signed into law 12 June 2023; enforced by the Nigeria Data Protection Commission (NDPC), operationalized via the General Application and Implementation Directive (GAID, March 2025). Section 37 grants data subjects the right not to be subject to a decision based solely on automated processing, including profiling, producing legal or similar significant effects, requiring human intervention and explanation safeguards. Section 28 mandates DPIAs for automated decision-making and new AI technologies. Penalties reach up to 2% of annual gross revenue (or NGN 10 million) for Data Controllers of Major Importance. Paired with Nigeria's National AI Strategy (NAIS)."
+    }
+  ],
+  "national-central-south-asia::kz_uz_pk_bd_ai_2025": [
+    {
+      "number": "1",
+      "title": "Kazakhstan — Law on Artificial Intelligence (2025/2026) & Law on Personal Data",
+      "text": "Kazakhstan advanced Central Asia's first comprehensive statutory Law on Artificial Intelligence (2025–2026) establishing risk-based AI system classification, mandatory labeling of synthetic AI outputs, banning fully autonomous systems capable of making irreversible legal/safety decisions without human control, and regulating the National AI Platform alongside Kazakhstan's Law No. 94-V on Personal Data and its Protection (localization & consent duties)."
+    },
+    {
+      "number": "2",
+      "title": "Uzbekistan — Law on AI Regulation (2025) & Law on Personal Data",
+      "text": "Uzbekistan enacted Presidential Decree PP-358 (National AI Strategy through 2030) and statutory AI amendments (2025) introducing definitions of AI, mandatory labeling of AI-generated information, prohibitions on illegal personal-data processing via AI, and personal data localization under Law ZRU-547."
+    },
+    {
+      "number": "3",
+      "title": "Pakistan & Bangladesh — National AI Policies, Data Protection & Cyber Frameworks",
+      "text": "Pakistan's Ministry of IT and Telecom (MoITT) issued the National Artificial Intelligence Policy alongside the Personal Data Protection Bill (draft; pending parliamentary enactment — do NOT cite as enacted statute!) and PECA cyber framework. Bangladesh operates under its Cyber Security legislation and Draft Personal Data Protection Ordinance / National AI Policy (2024–2026)."
+    }
+  ],
+  "national-us-california-privacy-ai::ca_ccpa_cpra_admt_2025": [
+    {
+      "number": "1",
+      "title": "California CCPA / CPRA (Cal. Civ. Code § 1798.100 et seq.) & CPPA ADMT Regulations (2025–2026)",
+      "text": "The California Consumer Privacy Act (as expanded by the California Privacy Rights Act, Proposition 24) is the flagship comprehensive US state data-privacy statute, enforced by the California Privacy Protection Agency (CPPA) and Attorney General. Under Cal. Civ. Code § 1798.185(a)(16), CPPA adopted Automated Decisionmaking Technology (ADMT), Risk Assessment, and Cybersecurity Audit regulations governing pre-use notices, opt-out rights, and access/explainability for significant ADMT decisions (employment, financial/lending, housing, healthcare, education) and AI behavioral profiling."
+    },
+    {
+      "number": "2",
+      "title": "California SB 53 (Transparency in Frontier AI Act — TFAIA, Enacted 2025) & AB 2013 (Effective 1 Jan 2026)",
+      "text": "California SB 53 (TFAIA, enacted 2025, effective 2026) is the first binding US state frontier-AI safety statute requiring large frontier model developers to publish Frontier AI Safety Frameworks, submit critical safety incident reports to CalOES within 15 days (24 hours for imminent severe danger), and provide strong statutory protections for internal AI lab whistleblowers. California AB 2013 (Generative AI Training Data Transparency, effective 1 January 2026) requires developers of public generative AI systems to post structured summaries of training datasets, copyright/licensing status, and synthetic data use."
+    }
+  ],
+  "national-us-ny-ut-il-ai::us_ny_ut_il_ai_laws": [
+    {
+      "number": "1",
+      "title": "New York — NYC Local Law 144 (AEDT, In Force July 2023) & NY AI Companion / Frontier Safety Acts",
+      "text": "NYC Local Law 144 (enforced since 5 July 2023 by NYC DCWP) prohibits employers and employment agencies in New York City from using an Automated Employment Decision Tool (AEDT) unless the tool underwent an independent annual bias audit within the past year, a public summary of race/sex impact ratios is published, and 10 business days' advance notice is given to candidates. At the state level, New York enacted AI Companion Safeguards (2025, requiring suicide/self-harm detection protocols and AI disclosure notices) and advanced the NY RAISE Act for frontier AI safety reporting."
+    },
+    {
+      "number": "2",
+      "title": "Utah Artificial Intelligence Policy Act (SB 149 — Effective 1 May 2024)",
+      "text": "First standalone general-purpose AI consumer-protection statute in the United States (Utah Code § 13-72, effective 1 May 2024; refined 2025). Clarifies that companies cannot blame generative AI hallucinations to evade Utah consumer-protection liability, mandates clear disclosure when consumers interact with generative AI in regulated occupations (or upon request in general commercial contexts), creates the Office of Artificial Intelligence Policy and AI Learning Laboratory sandbox, and imposes administrative fines up to USD 2,500 per violation."
+    },
+    {
+      "number": "3",
+      "title": "Illinois BIPA (740 ILCS 14) & Illinois Human Rights Act AI Employment Amendment (HB 3773 — Effective 1 Jan 2026)",
+      "text": "Illinois Biometric Information Privacy Act (BIPA, 740 ILCS 14, amended Aug 2024 by SB 2979 clarifying per-person damages) remains the strongest US private-right-of-action biometric AI statute (requiring written informed release before collecting faceprints/voiceprints and prohibiting profiting from biometric identifiers — anchoring ACLU v. Clearview AI). Illinois HB 3773 (effective 1 January 2026) explicitly amends the Illinois Human Rights Act to prohibit employers from using AI in recruitment, hiring, promotion, or discharge that results in discriminatory effects or uses zip codes as a proxy for protected classes, and mandates employee notice whenever AI is used in employment decisions."
+    }
+  ],
+  "national-us-dod-3000-09::dod_3000_09_2023": [
+    {
+      "number": "1",
+      "title": "US DoD Directive 3000.09 (25 Jan 2023) — Autonomy in Weapon Systems Policy & Appropriate Levels of Human Judgment",
+      "text": "DoD Directive 3000.09 (updated 25 January 2023, replacing 2012 Directive) establishes binding US Department of Defense policy governing autonomous and semi-autonomous weapon systems. Section 1.2(a) mandates that autonomous and semi-autonomous weapon systems SHALL be designed to allow commanders and operators to exercise 'appropriate levels of human judgment over the use of force'. Requires rigorous Verification, Validation, Testing, and Evaluation (V&V / T&E) under realistic operational conditions, compliance with the Law of War (IHL), DoD AI Ethical Principles, and formal legal weapons reviews under DoDD 5000.01 (paralleling AP I Article 36)."
+    },
+    {
+      "number": "2",
+      "title": "Senior Review Gate & Permissible Autonomous Functions (Section 2 & Enclosure 3)",
+      "text": "Permits semi-autonomous weapon systems and human-supervised autonomous systems used strictly for local defense of manned installations/platforms against saturating unmanned/missile attacks (not selecting humans as targets). Any fully autonomous weapon system intended to select and engage targets without further human intervention — or any lethal autonomous weapon falling outside narrow baseline criteria — requires dual formal senior approval by the Under Secretary of Defense for Policy, the Under Secretary of Defense for Research and Engineering, and the Vice Chairman of the Joint Chiefs of Staff BEFORE formal development AND again before fielding."
+    }
+  ],
+  "caselaw-cjeu-ai-act-refs::ai_act_refs_2025_2026": [
+    {
+      "number": "1",
+      "title": "CJEU Case C-829/26 (Mobilguru, CELEX 62026CN0829, July 2026) — Preliminary Reference on EU AI Act (2024/1689)",
+      "text": "Request for a preliminary ruling lodged before the Court of Justice of the European Union (2026) interpreting Regulation (EU) 2024/1689 (EU AI Act). Discovered live via EUR-Lex CELLAR RDF graph monitoring (`communication_case_new_submits_preliminary_question_resource_legal` -> 32024R1689). Status: Pending CJEU adjudication — do NOT cite as a final judgment yet; cite as pending preliminary reference testing the scope and application of the EU AI Act."
+    },
+    {
+      "number": "2",
+      "title": "CJEU Case C-245/25 (DZI – Obshto Zastrahovane, CELEX 62025CN0245) & Case C-159/25 (Rowicz, CELEX 62025CN0159)",
+      "text": "Early wave of national-court preliminary references to the CJEU citing Regulation (EU) 2024/1689 (EU AI Act) alongside EU insurance/consumer/procedural law (Bulgaria & Poland referrals, 2025). Status: Pending CJEU preliminary rulings — tracked continuously via Lex Machina's CELLAR CJEU Case-Law Graph radar so final Operative Parts are ingested immediately upon publication."
+    }
+  ],
+  "caselaw-echr-glukhin::echr_glukhin_2023": [
+    {
+      "number": "1",
+      "title": "Glukhin v. Russia (ECHR App. No. 11519/20, Judgment of 4 July 2023) — Live Facial Recognition AI Violates Articles 8 & 10 ECHR",
+      "text": "Landmark European Court of Human Rights judgment (final October 2023) holding unanimously that the use of highly intrusive real-time and retrospective Facial Recognition Technology (FRT) AI in the Moscow metro to identify and arrest a peaceful solo protester violated Article 8 (Right to Respect for Private Life) and Article 10 (Freedom of Expression) of the European Convention on Human Rights. The Court stressed that biometric processing of facial images in public spaces without strict legal safeguards, clear necessity, and proportionality is incompatible with the ideals and values of a democratic society — directly reinforcing EU AI Act Article 5(1)(h) bans on real-time RBI."
+    }
+  ],
+  "caselaw-uk-bridges::uk_bridges_2020": [
+    {
+      "number": "1",
+      "title": "R (Bridges) v Chief Constable of South Wales Police ([2020] EWCA Civ 1058, 11 Aug 2020) — Automated Facial Recognition Unlawful",
+      "text": "Landmark judgment of the Court of Appeal of England and Wales ruling that South Wales Police's deployment of Automated Facial Recognition (AFR Locate) AI in public spaces was unlawful on three independent grounds: (1) it was not 'in accordance with the law' under Article 8(2) ECHR because police officers had impermissibly wide discretion over who was placed on watchlists and where AFR was deployed; (2) the Data Protection Impact Assessment (DPIA) under UK DPA 2018 Section 64 was legally deficient; and (3) the force breached the Public Sector Equality Duty (Equality Act 2010 Section 149) by failing to take reasonable steps to verify that the third-party AI vendor's algorithm did not exhibit racial or gender bias — rejecting the 'commercial confidentiality / black-box vendor' excuse."
+    }
+  ],
+  "caselaw-nl-syri::nl_syri_2020": [
+    {
+      "number": "1",
+      "title": "NJCM et al. v The State of the Netherlands (SyRI, ECLI:NL:RBDHA:2020:1878, 5 Feb 2020) — Algorithmic Welfare Fraud Profiling Struck Down",
+      "text": "Watershed judgment by the Hague District Court invalidating the Dutch government's System Risk Indication (SyRI) algorithmic welfare-fraud profiling legislation under Article 8(2) ECHR. The Court held that because SyRI linked vast government datasets using opaque risk models disproportionately targeting lower-income neighborhoods without verifiable transparency into its risk indicators or data-minimization limits, it failed to strike a 'fair balance' between fraud prevention and private life — setting the global judicial benchmark against opaque public-sector risk-scoring AI (now reflected in EU AI Act Annex III point 5(a) & Article 5(1)(c))."
+    }
+  ],
+  "caselaw-us-ai-precedents::us_ai_cases_2022_2026": [
+    {
+      "number": "1",
+      "title": "Thomson Reuters Enterprise Centre GmbH v. Ross Intelligence Inc. (D. Del., 11 Feb 2025) — Non-Generative AI Legal Training NOT Fair Use",
+      "text": "First major US federal court summary-judgment decision rejecting a Fair Use defense (17 U.S.C. § 107) for AI training. Judge Stephanos Bibas (Third Circuit sitting by designation) held that Ross Intelligence infringed Westlaw's copyrighted headnotes when training a competing legal-search AI model, finding the use commercial, non-transformative, and directly harmful to the potential market for licensing legal training data (Factor 1 & Factor 4 weighed decisively against Ross)."
+    },
+    {
+      "number": "2",
+      "title": "Bartz v. Anthropic & Kadrey v. Meta (N.D. Cal., June 2025) — Transformative LLM Training vs. Pirated Book Corpora",
+      "text": "Two landmark June 2025 Northern District of California fair-use rulings on foundation LLM training. In Bartz v. Anthropic (Judge Alsup, 23 June 2025), the Court held that training Claude on lawfully purchased/scanned books was 'exceedingly transformative' Fair Use, BUT separately held that downloading and retaining millions of pirated books from shadow libraries (Books3/LibGen) to build a permanent central library was NOT fair use (leading to a major class-action copyright settlement). In Kadrey v. Meta (Judge Chhabria, 25 June 2025), the Court granted summary judgment for Meta on the specific evidentiary record while emphasizing that market dilution by generative AI could defeat fair use in better-pleaded cases."
+    },
+    {
+      "number": "3",
+      "title": "Thaler v. Perlmutter (D.C. Cir., 18 March 2025) — Human Authorship Required for US Copyright",
+      "text": "The US Court of Appeals for the D.C. Circuit unanimously affirmed the US Copyright Office's refusal to register artwork generated autonomously by an AI system ('Creativity Machine'), holding that the Copyright Act of 1976 requires human authorship as a bedrock statutory prerequisite for copyright protection — though leaving open registration of human-authored selection, arrangement, or substantial modification of AI-assisted outputs."
+    },
+    {
+      "number": "4",
+      "title": "Mobley v. Workday, Inc. (N.D. Cal., 2024–2025) & ACLU v. Clearview AI (Ill. Cir. Ct., 2022)",
+      "text": "In Mobley v. Workday (N.D. Cal.), the Court allowed disparate-impact discrimination claims (Title VII, ADEA, ADA) to proceed directly against an AI hiring-software vendor under an 'agent' liability theory — signaling that B2B AI vendors providing automated screening algorithms face direct federal anti-discrimination liability alongside employers. In ACLU v. Clearview AI (2022 settlement under Illinois BIPA 740 ILCS 14), Clearview AI was permanently barred across the United States from selling access to its scraped multi-billion-image facial recognition database to private companies or individuals."
+    }
+  ],
+  "caselaw-icj-ihl-obligations::icj_wall_2004_sa_israel_2024": [
+    {
+      "number": "1",
+      "title": "ICJ Legal Consequences of the Construction of a Wall (Advisory Opinion, 9 July 2004) — Erga Omnes IHL & Human Rights Applicability",
+      "text": "The International Court of Justice confirmed that: (1) International Humanitarian Law (Geneva Convention IV) and International Human Rights Law (ICCPR, ICESCR, CRC) apply concurrently during armed conflict and occupation (with IHL as lex specialis for conduct of hostilities); and (2) fundamental IHL rules embody obligations erga omnes, requiring ALL States Parties under Common Article 1 of the Geneva Conventions to ensure respect for IHL — directly relevant to exports of military AI, targeting software, and dual-use surveillance technologies."
+    },
+    {
+      "number": "2",
+      "title": "ICJ South Africa v. Israel — Application of the Genocide Convention (Provisional Measures Orders, Jan / Mar / May 2024)",
+      "text": "The ICJ indicated binding provisional measures under Article 41 of the ICJ Statute requiring strict compliance with the 1948 Genocide Convention to prevent acts within Article II, ensure military forces do not commit prohibited acts, enable humanitarian assistance, and preserve evidence — reinforcing heightened state and corporate legal-review duties (under Common Article 1, AP I Art. 36, and the UNGPs) when deploying or exporting automated targeting and decision-support systems in active armed conflicts."
+    }
+  ],
+  "national-uk-dpa-osa::uk_dpa2018_osa2023": [
+    {
+      "number": "1",
+      "title": "UK GDPR & Data Protection Act 2018 (c. 12) — Article 22 Automated Decision-Making & ICO AI Enforcement",
+      "text": "Retained EU Regulation (EU) 2016/679 (UK GDPR) read together with the Data Protection Act 2018 (c. 12) and modernized by the Data (Use and Access) Act 2025 (c. 18), enforced by the Information Commissioner's Office (ICO). Governs lawful bases for AI training (legitimate interests / research / consent), DPIAs for high-risk algorithmic processing (Art. 35), solely automated decision-making safeguards (Art. 22, as reformed by DUAA 2025 for non-special-category data while retaining notice, contestation, and human-intervention rights), and administrative fines up to GBP 17.5 million or 4% of global annual turnover."
+    },
+    {
+      "number": "2",
+      "title": "UK Online Safety Act 2023 (c. 50) — Illegal Content, AI Deepfakes, Recommender Algorithms & Ofcom Codes",
+      "text": "Enacted 26 October 2023; phased enforcement by Ofcom across 2024–2026 (Illegal Harms Codes enforceable March 2025; Protection of Children Codes July 2025). Imposes binding statutory duties on user-to-user platforms and search services (explicitly covering AI chatbots and generative-AI search/recommender algorithms) to perform illegal-content and children's risk assessments, mitigate algorithmic amplification of CSAM/terrorist/self-harm harms, criminalizes sharing non-consensual intimate deepfake images (Section 188, amending Sexual Offences Act 2003), and empowers Ofcom to impose fines up to GBP 18 million or 10% of qualifying worldwide revenue."
+    }
+  ]
+}

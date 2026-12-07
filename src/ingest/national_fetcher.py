@@ -357,7 +357,15 @@ def _national_structured_brief(instrument_id: str, stage: str, version: dict[str
     }
 
     key = f"{instrument_id}::{stage}"
-    arts = briefs.get(key) or [
+    ext_dossiers_path = Path(__file__).resolve().parent / "global_dossiers_v4.json"
+    ext_dossiers: dict[str, list[dict[str, str]]] = {}
+    if ext_dossiers_path.exists():
+        try:
+            ext_dossiers = json.loads(ext_dossiers_path.read_text(encoding="utf-8"))
+        except Exception:
+            ext_dossiers = {}
+
+    arts = briefs.get(key) or ext_dossiers.get(key) or [
         {
             "number": "1",
             "title": f"{version['stage_label']} ({version['document_symbol']})",

@@ -521,10 +521,11 @@ def cjeu_precedent_brief(legal_issue: str) -> str:
 def list_instruments(
     jurisdiction: str | None = None,
     domain: str | None = None,
+    country: str | None = None,
 ) -> dict[str, Any]:
     """
-    List all tracked AI, privacy, cyber, and international humanitarian law instruments
-    with chronological stages, institutional authors, and SHA-256 provenance coverage.
+    List all 80 tracked global AI, privacy/data-protection, cyber, disarmament (CCW, TPNW, Rome Statute),
+    full IHL, national (all 60 SovDash jurisdictions), ISO/IEC 42001, and 15 judicial case-law instruments.
     """
     catalog = _load_catalog()
     prov_index = {
@@ -542,6 +543,14 @@ def list_instruments(
     if domain:
         df = domain.strip().lower()
         instruments = [i for i in instruments if i.get("domain", "").lower() == df]
+    if country:
+        cf = country.strip().lower()
+        instruments = [
+            i for i in instruments
+            if cf in [c.lower() for c in i.get("country_codes", [])]
+            or f"/{cf}/" in i["path"].lower()
+            or cf in i["title"].lower()
+        ]
 
     results = []
     for inst in instruments:
@@ -577,6 +586,103 @@ def list_instruments(
         "edition": catalog.get("corpus_edition", "2026.11"),
         "count": len(results),
         "instruments": results,
+    }
+
+
+@_tool_decorator()
+def get_jurisdiction_brief(
+    country_or_slug: str,
+    include_multilateral: bool = True,
+    include_caselaw: bool = True,
+    as_of_date: str | None = None,
+) -> dict[str, Any]:
+    """
+    Retrieve a complete sovereign legal dossier for ANY country name or SovDash ISO slug
+    (e.g., 'in', 'India', 'vn', 'us-ca', 'eu', 'za', 'ae', 'un', 'ihl') in one call:
+    primary AI/privacy/cyber laws, bitemporal enforceability, multilateral/IHL/TPNW/CCW treaties,
+    binding judicial precedent, and live primary excerpts.
+    """
+    aliases = {
+        "european union": "eu", "united kingdom": "gb", "uk": "gb", "united states": "us", "usa": "us",
+        "california": "us-ca", "texas": "us-tx", "colorado": "us-co", "new york": "us-ny",
+        "south korea": "kr", "korea": "kr", "china": "cn", "japan": "jp", "singapore": "sg",
+        "taiwan": "tw", "india": "in", "canada": "ca", "brazil": "br", "switzerland": "ch",
+        "united nations": "un", "african union": "au-continent", "australia": "au", "israel": "il",
+        "uae": "ae", "united arab emirates": "ae", "south africa": "za", "kenya": "ke",
+        "nigeria": "ng", "egypt": "eg", "rwanda": "rw", "saudi arabia": "sa", "indonesia": "id",
+        "malaysia": "my", "vietnam": "vn", "philippines": "ph", "chile": "cl", "colombia": "co",
+        "mexico": "mx", "ukraine": "ua", "argentina": "ar", "peru": "pe", "netherlands": "nl",
+        "spain": "es", "italy": "it", "poland": "pl", "ireland": "ie", "norway": "no", "finland": "fi",
+        "thailand": "th", "pakistan": "pk", "kazakhstan": "kz", "uzbekistan": "uz", "new zealand": "nz",
+        "bangladesh": "bd", "oman": "om", "qatar": "qa", "morocco": "ma", "ghana": "gh",
+    }
+    cc = aliases.get(country_or_slug.strip().lower(), country_or_slug.strip().lower())
+    query_date = as_of_date or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    catalog = _load_catalog()
+    app_rules = _load_applicability().get("rules", [])
+    all_insts = catalog.get("instruments", [])
+
+    def has_code(i: dict[str, Any], code: str) -> bool:
+        return code in [c.lower() for c in i.get("country_codes", [])]
+
+    direct = [i for i in all_insts if has_code(i, cc)]
+    primary = [i for i in direct if i["jurisdiction"] not in ("caselaw", "ihl", "un", "coe", "standards")]
+    multilateral = [
+        i for i in all_insts
+        if include_multilateral
+        and i["jurisdiction"] in ("un", "ihl", "coe", "standards")
+        and (has_code(i, cc) or has_code(i, "global") or cc in ("un", "ihl"))
+    ]
+    caselaw = [
+        i for i in all_insts
+        if include_caselaw
+        and i["jurisdiction"] == "caselaw"
+        and (has_code(i, cc) or has_code(i, "global") or cc == "caselaw")
+    ]
+
+    def enrich(inst: dict[str, Any]) -> dict[str, Any]:
+        rule = next((r for r in app_rules if r["instrument_path"].lower() == inst["path"].lower()), None)
+        ver = _resolve_stage(inst, None)
+        return {
+            "path": inst["path"],
+            "title": inst["title"],
+            "short_title": inst.get("short_title", inst["title"]),
+            "domain": inst.get("domain"),
+            "status": inst.get("status"),
+            "in_force_date": inst.get("in_force_date"),
+            "latest_stage": ver["stage"],
+            "source_url": ver.get("source_url", ""),
+            "bitemporal_note": (rule or {}).get("scope_note") or ver.get("summary", ""),
+            "penalty_ceiling": (rule or {}).get("penalty_ceiling"),
+            "effective_date": (rule or {}).get("entry_into_application") or inst.get("in_force_date"),
+        }
+
+    excerpts = []
+    targets = primary[:4] + caselaw[:2] + ([] if primary else multilateral[:4])
+    for inst in targets:
+        ver = _resolve_stage(inst, None)
+        md, res_prov = _fetch_provision_at_stage(inst, ver, "articles/article-001.md")
+        if md:
+            body = " ".join(l.strip() for l in md.splitlines() if l.strip() and not l.startswith("- **") and not l.startswith("# "))
+            excerpts.append({
+                "instrument_path": inst["path"],
+                "short_title": inst.get("short_title", inst["title"]),
+                "provision": res_prov,
+                "stage": ver["stage"],
+                "excerpt": body[:900],
+            })
+
+    return {
+        "query": country_or_slug,
+        "resolved_country_code": cc,
+        "as_of_date": query_date,
+        "primary_statutes_count": len(primary),
+        "multilateral_treaties_count": len(multilateral),
+        "caselaw_count": len(caselaw),
+        "primary_statutes": [enrich(i) for i in primary],
+        "caselaw": [enrich(i) for i in caselaw],
+        "multilateral_and_ihl": [enrich(i) for i in multilateral],
+        "primary_excerpts": excerpts,
     }
 
 
@@ -1077,6 +1183,13 @@ def verify_citations(
         if re.search(r"\b(?:enacted|in\s+force|currently\s+enforceable)\b", draft_text, re.I) and not re.search(r"pending|bill|not\s+yet\s+enacted|chamber\s+of\s+deputies|review", draft_text, re.I):
             warnings.append(
                 "BITEMPORAL STATUS WARNING: Brazil PL 2338/2023 was approved by the Senate (Dec 2024) but remains PENDING in the Chamber of Deputies Special Committee — it is NOT YET ENACTED."
+            )
+
+    # Explicitly flag prorogued Canada Bill C-27 / AIDA cited as enacted law
+    if re.search(r"\b(?:Bill\s+C-27|AIDA)\b", draft_text, re.I):
+        if re.search(r"\b(?:enacted|in\s+force|passed|binding\s+canadian)\b", draft_text, re.I) and not re.search(r"died|prorog|not\s+enacted|lapsed|terminated", draft_text, re.I):
+            warnings.append(
+                "BITEMPORAL STATUS WARNING: Canada Bill C-27 (AIDA/CPPA) died on parliamentary prorogation on 2025-01-06 — it is NOT enacted Canadian law."
             )
 
     # Verify any long verbatim quotes ("...") against retrieved corpus provisions
