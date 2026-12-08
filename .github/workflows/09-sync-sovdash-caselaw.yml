@@ -1,0 +1,41 @@
+name: "09 - Sync Verified SovDash AI Case Law into Lex Machina"
+
+on:
+  schedule:
+    # Runs daily shortly after a-vip/sovdash-caselaw-engine finishes its 04:17 UTC sync
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-caselaw:
+    name: Pull Verified Case Law Pack into Catalog & Dossiers
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout main branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync verified SovDash AI case law pack
+        run: python src/ingest/sovdash_caselaw_sync.py
+
+      - name: Commit & push updated catalog and judicial dossiers
+        run: |
+          git config user.name "lex-machina-caselaw-bot"
+          git config user.email "bot@sovdash.com"
+          git add src/catalog.json src/ingest/global_dossiers_v4.json
+          if git diff --cached --quiet; then
+            echo "Lex Machina catalog is already in sync with sovdash-caselaw-engine."
+          else
+            git commit -m "chore(caselaw): sync verified AI judicial precedents from sovdash-caselaw-engine"
+            git push
+          fi

@@ -456,6 +456,28 @@ async function fetchCorpusJson(env: Env, relPath: string): Promise<any | null> {
   }
 }
 
+async function fetchSovDashCaseLawFeed(): Promise<any[]> {
+  const url = "https://raw.githubusercontent.com/a-vip/sovdash-caselaw-engine/main/dist/ai-cases.json";
+  try {
+    const cache = (caches as any).default;
+    const cacheReq = new Request(url, { method: "GET" });
+    let resp: Response | undefined = cache ? await cache.match(cacheReq) : undefined;
+    if (!resp) {
+      const upstream = await fetch(url, { headers: { "User-Agent": "lex-machina-edge-mcp/3.0" } });
+      if (!upstream.ok) return [];
+      resp = new Response(upstream.body, {
+        status: 200,
+        headers: { "Content-Type": "application/json", "Cache-Control": "public, max-age=600" }
+      });
+      if (cache) await cache.put(cacheReq, resp.clone());
+    }
+    const parsed: any = await resp.json();
+    return Array.isArray(parsed?.cases) ? parsed.cases : [];
+  } catch {
+    return [];
+  }
+}
+
 function normalizeProvision(prov: string): string {
   const p = prov.trim().replace(/^\/+|\/+$/g, "");
   if (p.endsWith(".md") && p.includes("/")) return p;
@@ -1013,6 +1035,60 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
 
     if (/Mobilguru|C-829\/26|C-245\/25|C-159\/25/i.test(draft) && /\b(?:ruled|held|final\s+judgment|decided)\b/i.test(draft) && !/pending|preliminary\s+reference|request\s+for/i.test(draft)) {
       warnings.push("JUDICIAL STATUS WARNING: CJEU EU AI Act cases C-829/26 (Mobilguru), C-245/25 (DZI), and C-159/25 (Rowicz) are PENDING preliminary references, not yet final judgments.");
+    }
+
+    // Judicial precedent audit: match catalog caselaw + verified SovDash Case Law Engine rulings
+    const draftLow = draft.toLowerCase();
+    const draftNorm = draftLow.replace(/[^a-z0-9]+/g, " ");
+    const seenCases = new Set<string>();
+    const sovCases = await fetchSovDashCaseLawFeed();
+
+    for (const c of sovCases) {
+      const id = String(c.id || "");
+      if (!id || seenCases.has(id)) continue;
+      const citation = String(c.citation || "");
+      const citCore = citation.replace(/\(.*?\)/g, "").trim();
+      const caseTitle = String(c.caseName || "");
+      const baseTitle = caseTitle.replace(/\(.*?\)/g, "").trim();
+      const partyTokens = baseTitle.split(/\s+(?:v\.|vs\.?|con|against)\s+/i).map((t: string) => t.trim().toLowerCase()).filter((t: string) => t.length >= 5);
+
+      const matchedCit = citCore.length >= 6 && draftLow.includes(citCore.toLowerCase());
+      const matchedTitle = baseTitle.length >= 8 && draftNorm.includes(baseTitle.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim());
+      const matchedParties = partyTokens.length >= 2 && partyTokens.every((pt: string) => draftLow.includes(pt.split(/\s+/)[0]));
+
+      if (matchedCit || matchedTitle || matchedParties) {
+        seenCases.add(id);
+        checks.push({
+          citation_match: `${baseTitle}${citCore ? ` (${citCore})` : ""}`,
+          instrument_path: `caselaw/${id}`,
+          provision: citCore || "judgment_final",
+          verdict: "VERIFIED_CASE_LAW",
+          bitemporal_status: String(c.status || "BINDING_PRECEDENT").toUpperCase().replace(/\s+/g, "_"),
+          court: c.court || "",
+          court_tier: c.courtTier || "",
+          authority_score: Number(c.authorityScore || 90),
+          source_url: c.sourceUrl || c.url || ""
+        });
+      }
+    }
+
+    for (const inst of (catalog.instruments || []).filter((i: any) => i.jurisdiction === "caselaw")) {
+      const slugKey = String(inst.id || "").replace(/^caselaw-/, "");
+      if (seenCases.has(slugKey) || seenCases.has(inst.id)) continue;
+      const shortT = String(inst.short_title || "").trim();
+      const citSym = String(inst.citation || inst.versions?.[0]?.document_symbol || "").trim();
+      if ((citSym.length >= 6 && draftLow.includes(citSym.toLowerCase())) || (shortT.length >= 8 && draftLow.includes(shortT.toLowerCase()))) {
+        seenCases.add(inst.id);
+        checks.push({
+          citation_match: shortT || inst.title,
+          instrument_path: inst.path,
+          provision: citSym || "judgment_final",
+          verdict: "VERIFIED_CASE_LAW",
+          bitemporal_status: String(inst.status || "BINDING_PRECEDENT").toUpperCase(),
+          authority_score: Number(inst.authority_score || 92),
+          source_url: inst.versions?.[0]?.source_url || ""
+        });
+      }
     }
 
     const quoteChecks: any[] = [];
