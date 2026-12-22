@@ -1,8 +1,8 @@
 {
-  "schema_version": "5.0.0",
+  "schema_version": "6.0.0",
   "repository": "a-vip/lex-machina",
-  "corpus_edition": "2026.12-v5",
-  "description": "Planetary, bitemporal, cryptographically hashed Git corpus spanning 110 authoritative instruments (AI laws, data-center & energy mandates, privacy statutes, cyber treaties, full IHL including TPNW/CCW/Rome Statute, 90+ global jurisdictions, 30 landmark court judgments/dossiers, and 20 verified legal fact checks).",
+  "corpus_edition": "2026.12-v6",
+  "description": "Self-updating planetary bitemporal Git corpus spanning 222 authoritative instruments (132 landmark court judgments/dossiers, 673 continuously synced Global AI Policy Tracker regulations across 106 countries, and 20 primary-source verified legal fact checks).",
   "instruments": [
     {
       "id": "eu-ai-act",
@@ -9867,6 +9867,529 @@
       "country_codes": [
         "caselaw",
         "eu"
+      ]
+    },
+    {
+      "id": "caselaw-getty-v-stability-ukhc-2025",
+      "path": "caselaw/gb/getty-v-stability-ukhc-2025",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "title": "Getty Images (US) Inc & Others v. Stability AI Ltd — High Court of Justice of England & Wales (Chancery Division)",
+      "short_title": "Getty Images (US) Inc & Others v. Stability AI Ltd",
+      "type": "judicial_precedent",
+      "status": "binding_precedent",
+      "in_force_date": "2025-11-04",
+      "authority_score": 93,
+      "court_tier": "High Court / Appellate",
+      "global_south": false,
+      "citation": "[2025] EWHC 2863 (Ch)",
+      "bluebook_citation": "Getty Images (US) Inc. v. Stability AI Ltd. [2025] EWHC 2863 (Ch) (Eng.).",
+      "cross_references": [
+        {
+          "target": "intl/un-human-rights",
+          "relationship": "interprets_or_applies",
+          "provisions": [
+            "UK Copyright, Designs and Patents Act 1988 ss. 22–23"
+          ],
+          "note": "Held that UK-distributed Stable Diffusion model weights did not themselves contain or store copies of training works for secondary copyright infringement under CDPA ss. 22–23, while sustaining narrower watermark-linked trademark infringement findings."
+        },
+        {
+          "target": "intl/un-human-rights",
+          "relationship": "interprets_or_applies",
+          "provisions": [
+            "Trade Marks Act 1994 s. 10"
+          ],
+          "note": "Held that UK-distributed Stable Diffusion model weights did not themselves contain or store copies of training works for secondary copyright infringement under CDPA ss. 22–23, while sustaining narrower watermark-linked trademark infringement findings."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "judgment_final",
+          "stage_label": "High Court of Justice of England & Wales (Chancery Division) ([2025] EWHC 2863 (Ch))",
+          "date": "2025-11-04",
+          "document_symbol": "[2025] EWHC 2863 (Ch)",
+          "author_name": "High Court of Justice of England & Wales (Chancery Division)",
+          "author_email": "caselaw@sovdash.com",
+          "source_type": "global_dossier",
+          "source_url": "https://www.bailii.org/ew/cases/EWHC/Ch/2025/2863.html",
+          "summary": "Held that UK-distributed Stable Diffusion model weights did not themselves contain or store copies of training works for secondary copyright infringement under CDPA ss. 22–23, while sustaining narrower watermark-linked trademark infringement findings. Defines the post-trial Commonwealth test distinguishing weight memorization from stored copies—critical for cross-border AI deployment when training happened offshore.",
+          "commit_subject": "[2025-11-04] Sync verified AI precedent: Getty Images (US) Inc & Others v. Stability AI Ltd"
+        }
+      ],
+      "country_codes": [
+        "caselaw",
+        "gb",
+        "eu"
+      ]
+    },
+    {
+      "id": "caselaw-bridges-v-south-wales-police-ewca-2020",
+      "path": "caselaw/gb/bridges-v-south-wales-police-ewca-2020",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "title": "R (Bridges) v. Chief Constable of South Wales Police — Court of Appeal of England & Wales (Civil Division)",
+      "short_title": "R (Bridges) v. Chief Constable of South Wales Police",
+      "type": "judicial_precedent",
+      "status": "constitutional_ruling",
+      "in_force_date": "2020-08-11",
+      "authority_score": 96,
+      "court_tier": "High Court / Appellate",
+      "global_south": false,
+      "citation": "[2020] EWCA Civ 1058",
+      "bluebook_citation": "R (Bridges) v. Chief Constable of S. Wales Police [2020] EWCA Civ 1058 (Eng.).",
+      "cross_references": [
+        {
+          "target": "intl/un-human-rights",
+          "relationship": "interprets_or_applies",
+          "provisions": [
+            "Equality Act 2010 s. 149"
+          ],
+          "note": "Automated Facial Recognition ('AFR Locate') violated ECHR Art. 8 ('in accordance with the law'), failed Data Protection Act 2018 DPIA requirements, and breached the Public Sector Equality Duty by failing to verify demographic bias rates."
+        },
+        {
+          "target": "intl/un-human-rights",
+          "relationship": "interprets_or_applies",
+          "provisions": [
+            "Data Protection Act 2018 s. 64"
+          ],
+          "note": "Automated Facial Recognition ('AFR Locate') violated ECHR Art. 8 ('in accordance with the law'), failed Data Protection Act 2018 DPIA requirements, and breached the Public Sector Equality Duty by failing to verify demographic bias rates."
+        },
+        {
+          "target": "intl/un-human-rights",
+          "relationship": "interprets_or_applies",
+          "provisions": [
+            "ECHR Art. 8"
+          ],
+          "note": "Automated Facial Recognition ('AFR Locate') violated ECHR Art. 8 ('in accordance with the law'), failed Data Protection Act 2018 DPIA requirements, and breached the Public Sector Equality Duty by failing to verify demographic bias rates."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "judgment_final",
+          "stage_label": "Court of Appeal of England & Wales (Civil Division) ([2020] EWCA Civ 1058)",
+          "date": "2020-08-11",
+          "document_symbol": "[2020] EWCA Civ 1058",
+          "author_name": "Court of Appeal of England & Wales (Civil Division)",
+          "author_email": "caselaw@sovdash.com",
+          "source_type": "global_dossier",
+          "source_url": "https://www.bailii.org/ew/cases/EWCA/Civ/2020/1058.html",
+          "summary": "Automated Facial Recognition ('AFR Locate') violated ECHR Art. 8 ('in accordance with the law'), failed Data Protection Act 2018 DPIA requirements, and breached the Public Sector Equality Duty by failing to verify demographic bias rates. Cornerstone public-sector AI procurement rule: vendors and agencies cannot shield proprietary bias metrics under commercial confidentiality.",
+          "commit_subject": "[2020-08-11] Sync verified AI precedent: R (Bridges) v. Chief Constable of South Wales Police"
+        }
+      ],
+      "country_codes": [
+        "caselaw",
+        "gb",
+        "eu"
+      ]
+    },
+    {
+      "id": "tracker-us-states-enacted-ai",
+      "path": "national/tracker/us-states-enacted-ai",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "us"
+      ],
+      "title": "Global AI Policy Tracker Compendium — US Federal & State Enacted, Passed & Policy AI Rules",
+      "short_title": "US Federal & State AI Tracker Compendium",
+      "type": "policy_compendium",
+      "status": "in_force_phased_application",
+      "in_force_date": "2026-12-22",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "tracker_auto_sync_v6",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 150 verified items)",
+          "date": "2026-12-22",
+          "document_symbol": "LM-TRACKER-US_ENACTED-V6",
+          "author_name": "Lex Machina Autonomous Engine",
+          "author_email": "radar@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+          "summary": "Continuously synced compendium containing 150 schema-validated and bitemporally reconciled entries across 1 jurisdictions from a-vip/global-ai-policy-tracker.",
+          "commit_subject": "[2026-12-22] Auto-sync US Federal & State AI Tracker Compendium (150 items)"
+        }
+      ]
+    },
+    {
+      "id": "tracker-eu-member-national-ai-policies",
+      "path": "national/tracker/eu-member-national-ai-policies",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "at",
+        "be",
+        "bulgaria",
+        "cyprus",
+        "cz",
+        "de",
+        "dk",
+        "ee",
+        "es",
+        "eu",
+        "fi",
+        "fr",
+        "hungary",
+        "ie",
+        "it",
+        "lithuania",
+        "lu",
+        "nl",
+        "pl",
+        "pt",
+        "se",
+        "slovakia"
+      ],
+      "title": "Global AI Policy Tracker Compendium — EU & Member State National AI Laws and Strategies",
+      "short_title": "EU & Member States AI Policy Compendium",
+      "type": "policy_compendium",
+      "status": "in_force_phased_application",
+      "in_force_date": "2026-12-22",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "tracker_auto_sync_v6",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 51 verified items)",
+          "date": "2026-12-22",
+          "document_symbol": "LM-TRACKER-EU_NATIONAL-V6",
+          "author_name": "Lex Machina Autonomous Engine",
+          "author_email": "radar@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+          "summary": "Continuously synced compendium containing 51 schema-validated and bitemporally reconciled entries across 22 jurisdictions from a-vip/global-ai-policy-tracker.",
+          "commit_subject": "[2026-12-22] Auto-sync EU & Member States AI Policy Compendium (51 items)"
+        }
+      ]
+    },
+    {
+      "id": "tracker-apac-enacted-ai-policies",
+      "path": "national/tracker/apac-enacted-ai-policies",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "au",
+        "bd",
+        "cn",
+        "hk",
+        "id",
+        "in",
+        "jp",
+        "kr",
+        "lk",
+        "my",
+        "nz",
+        "ph",
+        "pk",
+        "sg",
+        "th",
+        "tw",
+        "vn"
+      ],
+      "title": "Global AI Policy Tracker Compendium — Asia-Pacific AI Statutes, Passed Laws & Guidelines",
+      "short_title": "Asia-Pacific AI Policy Compendium",
+      "type": "policy_compendium",
+      "status": "in_force_phased_application",
+      "in_force_date": "2026-12-22",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "tracker_auto_sync_v6",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 73 verified items)",
+          "date": "2026-12-22",
+          "document_symbol": "LM-TRACKER-APAC-V6",
+          "author_name": "Lex Machina Autonomous Engine",
+          "author_email": "radar@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+          "summary": "Continuously synced compendium containing 73 schema-validated and bitemporally reconciled entries across 17 jurisdictions from a-vip/global-ai-policy-tracker.",
+          "commit_subject": "[2026-12-22] Auto-sync Asia-Pacific AI Policy Compendium (73 items)"
+        }
+      ]
+    },
+    {
+      "id": "tracker-latam-caribbean-ai-policies",
+      "path": "national/tracker/latam-caribbean-ai-policies",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "ar",
+        "br",
+        "cl",
+        "co",
+        "jamaica",
+        "mx",
+        "pe",
+        "uy"
+      ],
+      "title": "Global AI Policy Tracker Compendium — Latin America & Caribbean AI Laws & Strategies",
+      "short_title": "LATAM & Caribbean AI Policy Compendium",
+      "type": "policy_compendium",
+      "status": "in_force_phased_application",
+      "in_force_date": "2026-12-22",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "tracker_auto_sync_v6",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 23 verified items)",
+          "date": "2026-12-22",
+          "document_symbol": "LM-TRACKER-LATAM-V6",
+          "author_name": "Lex Machina Autonomous Engine",
+          "author_email": "radar@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+          "summary": "Continuously synced compendium containing 23 schema-validated and bitemporally reconciled entries across 8 jurisdictions from a-vip/global-ai-policy-tracker.",
+          "commit_subject": "[2026-12-22] Auto-sync LATAM & Caribbean AI Policy Compendium (23 items)"
+        }
+      ]
+    },
+    {
+      "id": "tracker-mena-ai-policies",
+      "path": "national/tracker/mena-ai-policies",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "ae",
+        "algeria",
+        "eg",
+        "il",
+        "jo",
+        "lebanon",
+        "ma",
+        "om",
+        "qa",
+        "sa",
+        "tn",
+        "tr"
+      ],
+      "title": "Global AI Policy Tracker Compendium — Middle East & North Africa AI Regulations & Policies",
+      "short_title": "MENA AI Policy Compendium",
+      "type": "policy_compendium",
+      "status": "in_force_phased_application",
+      "in_force_date": "2026-12-22",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "tracker_auto_sync_v6",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 31 verified items)",
+          "date": "2026-12-22",
+          "document_symbol": "LM-TRACKER-MENA-V6",
+          "author_name": "Lex Machina Autonomous Engine",
+          "author_email": "radar@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+          "summary": "Continuously synced compendium containing 31 schema-validated and bitemporally reconciled entries across 12 jurisdictions from a-vip/global-ai-policy-tracker.",
+          "commit_subject": "[2026-12-22] Auto-sync MENA AI Policy Compendium (31 items)"
+        }
+      ]
+    },
+    {
+      "id": "tracker-africa-ai-policies",
+      "path": "national/tracker/africa-ai-policies",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "angola",
+        "au-continent",
+        "benin",
+        "bw",
+        "gabon",
+        "gh",
+        "ivory-coast",
+        "ke",
+        "mauritius",
+        "namibia",
+        "ng",
+        "rw",
+        "sn",
+        "togo",
+        "tz",
+        "ug",
+        "za",
+        "zambia",
+        "zimbabwe"
+      ],
+      "title": "Global AI Policy Tracker Compendium — Africa & African Union AI Laws, Directives & Strategies",
+      "short_title": "Africa AI Policy Compendium",
+      "type": "policy_compendium",
+      "status": "in_force_phased_application",
+      "in_force_date": "2026-12-22",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "tracker_auto_sync_v6",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 43 verified items)",
+          "date": "2026-12-22",
+          "document_symbol": "LM-TRACKER-AFRICA-V6",
+          "author_name": "Lex Machina Autonomous Engine",
+          "author_email": "radar@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+          "summary": "Continuously synced compendium containing 43 schema-validated and bitemporally reconciled entries across 19 jurisdictions from a-vip/global-ai-policy-tracker.",
+          "commit_subject": "[2026-12-22] Auto-sync Africa AI Policy Compendium (43 items)"
+        }
+      ]
+    },
+    {
+      "id": "tracker-eurasia-cis-ai-policies",
+      "path": "national/tracker/eurasia-cis-ai-policies",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "ch",
+        "gb",
+        "no",
+        "rs",
+        "ru",
+        "ua",
+        "uz"
+      ],
+      "title": "Global AI Policy Tracker Compendium — Eurasia, Non-EU Europe & UK AI Policies & Statutes",
+      "short_title": "Eurasia & Non-EU Europe AI Compendium",
+      "type": "policy_compendium",
+      "status": "in_force_phased_application",
+      "in_force_date": "2026-12-22",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "tracker_auto_sync_v6",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 19 verified items)",
+          "date": "2026-12-22",
+          "document_symbol": "LM-TRACKER-EURASIA-V6",
+          "author_name": "Lex Machina Autonomous Engine",
+          "author_email": "radar@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+          "summary": "Continuously synced compendium containing 19 schema-validated and bitemporally reconciled entries across 7 jurisdictions from a-vip/global-ai-policy-tracker.",
+          "commit_subject": "[2026-12-22] Auto-sync Eurasia & Non-EU Europe AI Compendium (19 items)"
+        }
+      ]
+    },
+    {
+      "id": "tracker-americas-non-us-ai-policies",
+      "path": "national/tracker/americas-non-us-ai-policies",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "ca"
+      ],
+      "title": "Global AI Policy Tracker Compendium — Canada Federal & Provincial AI Laws and Policies",
+      "short_title": "Canada AI Policy Compendium",
+      "type": "policy_compendium",
+      "status": "in_force_phased_application",
+      "in_force_date": "2026-12-22",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "tracker_auto_sync_v6",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 7 verified items)",
+          "date": "2026-12-22",
+          "document_symbol": "LM-TRACKER-AMERICAS_NON_US-V6",
+          "author_name": "Lex Machina Autonomous Engine",
+          "author_email": "radar@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+          "summary": "Continuously synced compendium containing 7 schema-validated and bitemporally reconciled entries across 1 jurisdictions from a-vip/global-ai-policy-tracker.",
+          "commit_subject": "[2026-12-22] Auto-sync Canada AI Policy Compendium (7 items)"
+        }
+      ]
+    },
+    {
+      "id": "tracker-global-multilateral-ai-policies",
+      "path": "national/tracker/global-multilateral-ai-policies",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "bermuda",
+        "burkina-faso",
+        "cabo-verde",
+        "chad",
+        "equatorial-g",
+        "eswatini",
+        "global",
+        "guinea",
+        "lesotho",
+        "liechtenstei",
+        "madagascar",
+        "mali",
+        "mauritania",
+        "niger",
+        "republic-of-",
+        "sao-tome-and",
+        "seychelles"
+      ],
+      "title": "Global AI Policy Tracker Compendium — Multilateral, UN, OECD, G7 & Global AI Instruments",
+      "short_title": "Global Multilateral AI Policy Compendium",
+      "type": "policy_compendium",
+      "status": "in_force_phased_application",
+      "in_force_date": "2026-12-22",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "tracker_auto_sync_v6",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 39 verified items)",
+          "date": "2026-12-22",
+          "document_symbol": "LM-TRACKER-GLOBAL_MULTILATERAL-V6",
+          "author_name": "Lex Machina Autonomous Engine",
+          "author_email": "radar@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+          "summary": "Continuously synced compendium containing 39 schema-validated and bitemporally reconciled entries across 17 jurisdictions from a-vip/global-ai-policy-tracker.",
+          "commit_subject": "[2026-12-22] Auto-sync Global Multilateral AI Policy Compendium (39 items)"
+        }
+      ]
+    },
+    {
+      "id": "tracker-global-pending-ai-bills",
+      "path": "national/tracker/global-pending-ai-bills",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "ar",
+        "at",
+        "br",
+        "ca",
+        "cl",
+        "cn",
+        "co",
+        "et",
+        "eu",
+        "gb",
+        "global",
+        "in",
+        "ke",
+        "kz",
+        "lu",
+        "mx",
+        "my",
+        "ph",
+        "ru",
+        "th",
+        "tn",
+        "tr",
+        "us",
+        "vn",
+        "za"
+      ],
+      "title": "Global AI Policy Tracker Compendium — Pending & Proposed AI Legislation Worldwide (Non-Enacted)",
+      "short_title": "Global Proposed & Pending AI Bills",
+      "type": "policy_compendium",
+      "status": "pending_legislation_not_yet_enacted",
+      "in_force_date": "2026-12-22",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "tracker_auto_sync_v6",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 237 verified items)",
+          "date": "2026-12-22",
+          "document_symbol": "LM-TRACKER-GLOBAL_PENDING-V6",
+          "author_name": "Lex Machina Autonomous Engine",
+          "author_email": "radar@lex-machina.org",
+          "source_type": "global_dossier",
+          "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+          "summary": "Continuously synced compendium containing 237 schema-validated and bitemporally reconciled entries across 25 jurisdictions from a-vip/global-ai-policy-tracker.",
+          "commit_subject": "[2026-12-22] Auto-sync Global Proposed & Pending AI Bills (237 items)"
+        }
       ]
     }
   ]

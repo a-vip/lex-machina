@@ -357,13 +357,14 @@ def _national_structured_brief(instrument_id: str, stage: str, version: dict[str
     }
 
     key = f"{instrument_id}::{stage}"
-    ext_dossiers_path = Path(__file__).resolve().parent / "global_dossiers_v4.json"
     ext_dossiers: dict[str, list[dict[str, str]]] = {}
-    if ext_dossiers_path.exists():
-        try:
-            ext_dossiers = json.loads(ext_dossiers_path.read_text(encoding="utf-8"))
-        except Exception:
-            ext_dossiers = {}
+    for dname in ("global_dossiers_v4.json", "auto_ingested_dossiers.json"):
+        dp = Path(__file__).resolve().parent / dname
+        if dp.exists():
+            try:
+                ext_dossiers.update(json.loads(dp.read_text(encoding="utf-8")))
+            except Exception:
+                continue
 
     arts = briefs.get(key) or ext_dossiers.get(key) or [
         {

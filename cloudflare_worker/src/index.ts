@@ -196,6 +196,21 @@ const TOOLS_SPEC = [
         jurisdiction: { type: "string", description: "Optional country or region filter (e.g., us, eu, gb, de, ca, global)" }
       }
     }
+  },
+  {
+    name: "get_policy_tracker_status",
+    description: "Query all 670+ continuously synced Global AI Policy Tracker regulations across 106 countries (in_effect, passed, policy, proposed, revoked_or_lapsed), reconciled bitemporally against verified fact checks (EO 14110, Bill C-27, PL 2338, Digital Omnibus 2026/1744) with official authority scores.",
+    annotations: READ_ONLY,
+    inputSchema: {
+      type: "object",
+      properties: {
+        country: { type: "string", description: "Optional country name or ISO code (e.g., 'United States', 'us', 'Indonesia', 'id', 'Brazil', 'br')" },
+        status: { type: "string", description: "Optional status filter: in_effect, passed, policy, proposed, revoked_or_lapsed" },
+        legal_force: { type: "string", description: "Optional substring filter on legal_force (e.g., 'Law / Statute', 'Executive Order', 'Strategy')" },
+        query: { type: "string", description: "Optional keyword search across title, description, and sub-jurisdiction" },
+        limit: { type: "number", description: "Max entries returned (1-50, default 20)" }
+      }
+    }
   }
 ];
 
@@ -790,6 +805,14 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
       }
     }
 
+    const ptReg = (await fetchCorpusJson(env, "policy-tracker-registry.json")) || { regulations: [] };
+    const ptMatches = (ptReg.regulations || []).filter((r: any) =>
+      String(r.country_code || "").toLowerCase() === cc || String(r.country || "").toLowerCase() === rawQ.toLowerCase()
+    );
+    const ptByStatus: Record<string, number> = {};
+    for (const r of ptMatches) ptByStatus[r.status] = (ptByStatus[r.status] || 0) + 1;
+    const ptSorted = [...ptMatches].sort((a: any, b: any) => (b.authority_score || 0) - (a.authority_score || 0) || String(b.date || "").localeCompare(String(a.date || "")));
+
     return {
       query: rawQ,
       resolved_country_code: cc,
@@ -800,7 +823,22 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
       primary_statutes: primaryStatutes.map(enrich),
       caselaw: caselaw.map(enrich),
       multilateral_and_ihl: multilateral.map(enrich),
-      primary_excerpts: excerpts
+      primary_excerpts: excerpts,
+      policy_tracker_summary: {
+        total: ptMatches.length,
+        by_status: ptByStatus,
+        top_entries: ptSorted.slice(0, 8).map((r: any) => ({
+          id: r.id,
+          title: r.title,
+          status: r.status,
+          legal_force: r.legal_force,
+          sub_jurisdiction: r.sub_jurisdiction,
+          date: r.date,
+          authority_score: r.authority_score,
+          bitemporal_audit_note: r.bitemporal_audit_note || null,
+          source_url: r.source_url
+        }))
+      }
     };
   }
 
@@ -1354,6 +1392,43 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
     return { built_utc: prov.built_utc, stages_returned: stages.length, stages };
   }
 
+  if (name === "get_policy_tracker_status") {
+    const reg = (await fetchCorpusJson(env, "policy-tracker-registry.json")) || { regulations: [], by_status: {} };
+    const rawCountry = args.country ? String(args.country).trim() : "";
+    const cc = rawCountry ? resolveCountryCode(rawCountry) : null;
+    const statusFilter = args.status ? String(args.status).trim().toLowerCase() : null;
+    const lfFilter = args.legal_force ? String(args.legal_force).trim().toLowerCase() : null;
+    const qFilter = args.query ? String(args.query).trim().toLowerCase() : null;
+    const limit = Math.min(50, Math.max(1, Number(args.limit) || 20));
+
+    const filtered = (reg.regulations || []).filter((r: any) => {
+      if (cc && String(r.country_code || "").toLowerCase() !== cc && String(r.country || "").toLowerCase() !== rawCountry.toLowerCase()) {
+        return false;
+      }
+      if (statusFilter && String(r.status || "").toLowerCase() !== statusFilter) return false;
+      if (lfFilter && !String(r.legal_force || "").toLowerCase().includes(lfFilter)) return false;
+      if (qFilter) {
+        const hay = `${r.title || ""} ${r.description || ""} ${r.sub_jurisdiction || ""} ${r.country || ""} ${r.area || ""}`.toLowerCase();
+        if (!hay.includes(qFilter)) return false;
+      }
+      return true;
+    });
+
+    filtered.sort((a: any, b: any) => (b.authority_score || 0) - (a.authority_score || 0) || String(b.date || "").localeCompare(String(a.date || "")));
+    const matchedByStatus: Record<string, number> = {};
+    for (const r of filtered) matchedByStatus[r.status] = (matchedByStatus[r.status] || 0) + 1;
+
+    return {
+      synced_utc: reg.synced_utc || null,
+      total_registry_entries: reg.total_verified ?? (reg.regulations || []).length,
+      unique_countries_tracked: reg.unique_countries || 0,
+      global_by_status: reg.by_status || {},
+      matched_count: filtered.length,
+      matched_by_status: matchedByStatus,
+      regulations: filtered.slice(0, limit)
+    };
+  }
+
   return { error: `Unknown tool: ${name}` };
 }
 
@@ -1373,11 +1448,11 @@ export default {
       return new Response(
         JSON.stringify({
           service: "lex-machina-edge-mcp",
-          version: "5.0.0",
+          version: "6.0.0",
           transport: "streamable-http",
           tools_count: TOOLS_SPEC.length,
           prompts_count: PROMPTS_SPEC.length,
-          resources_count: 8,
+          resources_count: 10,
           rest_endpoints: [
             "/api/instruments",
             "/api/search",
@@ -1386,7 +1461,8 @@ export default {
             "/api/radar",
             "/api/fact-check",
             "/api/case-analysis",
-            "/api/caselaw"
+            "/api/caselaw",
+            "/api/policy-tracker"
           ],
           zero_data_retention: true,
           corpus: `${env.LEX_MACHINA_REPO || DEFAULT_REPO}@${env.LEX_MACHINA_BRANCH || DEFAULT_BRANCH}`
@@ -1399,7 +1475,7 @@ export default {
       return new Response(
         JSON.stringify({
           name: "lex-machina",
-          version: "5.0.0",
+          version: "6.0.0",
           protocolVersion: "2025-03-26",
           transport: "streamable-http",
           tools: TOOLS_SPEC.map((t) => t.name),
@@ -1472,6 +1548,16 @@ export default {
         });
         return new Response(JSON.stringify(data), { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
       }
+      if (url.pathname === "/api/policy-tracker") {
+        const data = await executeTool(env, "get_policy_tracker_status", {
+          country: url.searchParams.get("country") || undefined,
+          status: url.searchParams.get("status") || undefined,
+          legal_force: url.searchParams.get("legal_force") || undefined,
+          query: url.searchParams.get("q") || url.searchParams.get("query") || undefined,
+          limit: url.searchParams.get("limit") ? Number(url.searchParams.get("limit")) : 20
+        });
+        return new Response(JSON.stringify(data), { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      }
     }
 
     if (url.pathname === "/mcp" && request.method === "POST") {
@@ -1486,7 +1572,7 @@ export default {
         result = {
           protocolVersion: "2025-03-26",
           capabilities: { tools: {}, resources: {}, prompts: {} },
-          serverInfo: { name: "lex-machina", version: "5.0.0" }
+          serverInfo: { name: "lex-machina", version: "6.0.0" }
         };
       } else if (body.method === "notifications/initialized" || body.method === "ping") {
         result = { ok: true };
@@ -1505,7 +1591,9 @@ export default {
             { uri: "lex://regulatory-radar", name: "Official Regulatory Discovery Radar Feed", mimeType: "application/json" },
             { uri: "lex://drift-audit", name: "Upstream Primary-Source SHA-256 Drift Audit", mimeType: "application/json" },
             { uri: "lex://flywheel-status", name: "Self-Learning Hallucination Flywheel Status", mimeType: "application/json" },
-            { uri: "lex://fact-checks", name: "Primary-Source Legal Fact-Check Ledger (20 Entries)", mimeType: "application/json" }
+            { uri: "lex://fact-checks", name: "Primary-Source Legal Fact-Check Ledger (20 Entries)", mimeType: "application/json" },
+            { uri: "lex://policy-tracker", name: "Global AI Policy Tracker Verified Registry (106 Countries)", mimeType: "application/json" },
+            { uri: "lex://autonomous-engine", name: "Autonomous Self-Updating Engine Audit Report", mimeType: "application/json" }
           ]
         };
       } else if (body.method === "resources/read") {
@@ -1518,7 +1606,9 @@ export default {
           "lex://regulatory-radar": "monitor/radar-feed.json",
           "lex://drift-audit": "monitor/drift-audit.json",
           "lex://flywheel-status": "monitor/flywheel-status.json",
-          "lex://fact-checks": "fact-checks.json"
+          "lex://fact-checks": "fact-checks.json",
+          "lex://policy-tracker": "policy-tracker-registry.json",
+          "lex://autonomous-engine": "monitor/autonomous-engine-report.json"
         };
         const file = map[uri];
         const text = file ? await fetchCorpusText(env, file) : null;

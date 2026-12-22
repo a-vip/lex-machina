@@ -1,5 +1,5 @@
 {
-  "schema_version": "5.0.0",
+  "schema_version": "6.0.0",
   "description": "Bitemporal legal applicability schedule separating publication time from legal enforceability time across EU (post-Digital Omnibus 2026/1744 + EED/DMA/DGA/CER), US Federal & States (incl. TAKE IT DOWN Act, CA SB 243, BIS), Germany EnEfG, global national data/AI statutes, ISO/IEC 42001, IHL/CCW/TPNW, and 30 judicial/regulatory precedents.",
   "rules": [
     {
@@ -1317,6 +1317,139 @@
       "entry_into_force": "2023-05-26",
       "entry_into_application": "2024-05-26",
       "penalty_ceiling": "Up to 1% of annual business volume (Ecuador LOPDP Art. 68)"
+    },
+    {
+      "instrument_path": "caselaw/gb/getty-v-stability-ukhc-2025",
+      "rule_id": "caselaw-getty-v-stability-ukhc-2025-auto",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "[2025] EWHC 2863 (Ch) (binding_precedent) — Auto-synced from sovdash-caselaw-engine.",
+      "published_date": "2025-11-04",
+      "entry_into_force": "2025-11-04",
+      "entry_into_application": "2025-11-04"
+    },
+    {
+      "instrument_path": "caselaw/gb/bridges-v-south-wales-police-ewca-2020",
+      "rule_id": "caselaw-bridges-v-south-wales-police-ewca-2020-auto",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "[2020] EWCA Civ 1058 (constitutional_ruling) — Auto-synced from sovdash-caselaw-engine.",
+      "published_date": "2020-08-11",
+      "entry_into_force": "2020-08-11",
+      "entry_into_application": "2020-08-11"
+    },
+    {
+      "instrument_path": "national/tracker/us-states-enacted-ai",
+      "rule_id": "tracker-us-states-enacted-ai-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-verified compendium (150 entries across 1 jurisdictions). Check individual entry status tags (`in_effect`, `passed`, `policy`, `proposed`, `revoked_or_lapsed`).",
+      "published_date": "2026-12-22",
+      "entry_into_force": "2026-12-22",
+      "entry_into_application": "2026-12-22"
+    },
+    {
+      "instrument_path": "national/tracker/eu-member-national-ai-policies",
+      "rule_id": "tracker-eu-member-national-ai-policies-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-verified compendium (51 entries across 22 jurisdictions). Check individual entry status tags (`in_effect`, `passed`, `policy`, `proposed`, `revoked_or_lapsed`).",
+      "published_date": "2026-12-22",
+      "entry_into_force": "2026-12-22",
+      "entry_into_application": "2026-12-22"
+    },
+    {
+      "instrument_path": "national/tracker/apac-enacted-ai-policies",
+      "rule_id": "tracker-apac-enacted-ai-policies-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-verified compendium (73 entries across 17 jurisdictions). Check individual entry status tags (`in_effect`, `passed`, `policy`, `proposed`, `revoked_or_lapsed`).",
+      "published_date": "2026-12-22",
+      "entry_into_force": "2026-12-22",
+      "entry_into_application": "2026-12-22"
+    },
+    {
+      "instrument_path": "national/tracker/latam-caribbean-ai-policies",
+      "rule_id": "tracker-latam-caribbean-ai-policies-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-verified compendium (23 entries across 8 jurisdictions). Check individual entry status tags (`in_effect`, `passed`, `policy`, `proposed`, `revoked_or_lapsed`).",
+      "published_date": "2026-12-22",
+      "entry_into_force": "2026-12-22",
+      "entry_into_application": "2026-12-22"
+    },
+    {
+      "instrument_path": "national/tracker/mena-ai-policies",
+      "rule_id": "tracker-mena-ai-policies-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-verified compendium (31 entries across 12 jurisdictions). Check individual entry status tags (`in_effect`, `passed`, `policy`, `proposed`, `revoked_or_lapsed`).",
+      "published_date": "2026-12-22",
+      "entry_into_force": "2026-12-22",
+      "entry_into_application": "2026-12-22"
+    },
+    {
+      "instrument_path": "national/tracker/africa-ai-policies",
+      "rule_id": "tracker-africa-ai-policies-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-verified compendium (43 entries across 19 jurisdictions). Check individual entry status tags (`in_effect`, `passed`, `policy`, `proposed`, `revoked_or_lapsed`).",
+      "published_date": "2026-12-22",
+      "entry_into_force": "2026-12-22",
+      "entry_into_application": "2026-12-22"
+    },
+    {
+      "instrument_path": "national/tracker/eurasia-cis-ai-policies",
+      "rule_id": "tracker-eurasia-cis-ai-policies-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-verified compendium (19 entries across 7 jurisdictions). Check individual entry status tags (`in_effect`, `passed`, `policy`, `proposed`, `revoked_or_lapsed`).",
+      "published_date": "2026-12-22",
+      "entry_into_force": "2026-12-22",
+      "entry_into_application": "2026-12-22"
+    },
+    {
+      "instrument_path": "national/tracker/americas-non-us-ai-policies",
+      "rule_id": "tracker-americas-non-us-ai-policies-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-verified compendium (7 entries across 1 jurisdictions). Check individual entry status tags (`in_effect`, `passed`, `policy`, `proposed`, `revoked_or_lapsed`).",
+      "published_date": "2026-12-22",
+      "entry_into_force": "2026-12-22",
+      "entry_into_application": "2026-12-22"
+    },
+    {
+      "instrument_path": "national/tracker/global-multilateral-ai-policies",
+      "rule_id": "tracker-global-multilateral-ai-policies-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-verified compendium (39 entries across 17 jurisdictions). Check individual entry status tags (`in_effect`, `passed`, `policy`, `proposed`, `revoked_or_lapsed`).",
+      "published_date": "2026-12-22",
+      "entry_into_force": "2026-12-22",
+      "entry_into_application": "2026-12-22"
+    },
+    {
+      "instrument_path": "national/tracker/global-pending-ai-bills",
+      "rule_id": "tracker-global-pending-ai-bills-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-verified compendium (237 entries across 25 jurisdictions). Check individual entry status tags (`in_effect`, `passed`, `policy`, `proposed`, `revoked_or_lapsed`).",
+      "published_date": "2026-12-22",
+      "entry_into_force": null,
+      "entry_into_application": null,
+      "status_override": "PENDING_LEGISLATION_NOT_YET_ENACTED"
     }
   ]
 }

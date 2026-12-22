@@ -43,6 +43,7 @@ TOOLS = {
     "get_provenance_audit": mcp_srv.get_provenance_audit,
     "fact_check_legal_claim": mcp_srv.fact_check_legal_claim,
     "analyze_ai_case": mcp_srv.analyze_ai_case,
+    "get_policy_tracker_status": mcp_srv.get_policy_tracker_status,
 }
 
 
@@ -149,6 +150,16 @@ def evaluate_case(case: dict[str, Any]) -> tuple[bool, str]:
         if got != exp["fact_check_verdict"]:
             return False, f"Expected verdict={exp['fact_check_verdict']}, got {got}"
 
+    if "min_regulations" in exp:
+        mc = int(res.get("matched_count", 0))
+        if mc < exp["min_regulations"]:
+            return False, f"Expected matched_count >= {exp['min_regulations']}, got {mc}"
+
+    if "expected_tracker_status" in exp:
+        regs = res.get("regulations", [])
+        if not regs or regs[0].get("status") != exp["expected_tracker_status"]:
+            return False, f"Expected top status={exp['expected_tracker_status']}, got {regs[0].get('status') if regs else None}"
+
     return True, "PASS"
 
 
@@ -188,7 +199,7 @@ def main() -> None:
 
     pass_rate = passed_total / max(1, len(cases))
     scorecard = {
-        "benchmark": "LexMachina-Eval v5.0",
+        "benchmark": "LexMachina-Eval v6.0",
         "executed_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "total_cases": len(cases),
         "passed": passed_total,
@@ -205,7 +216,7 @@ def main() -> None:
     }
 
     md_lines = [
-        "# LexMachina-Eval v5.0 — Empirical Verification Scorecard",
+        "# LexMachina-Eval v6.0 — Empirical Verification Scorecard",
         "",
         f"- **Executed (UTC)**: `{scorecard['executed_utc']}`",
         f"- **Overall Score**: **{scorecard['passed']} / {scorecard['total_cases']} ({scorecard['pass_rate_pct']}%)**",

@@ -27,9 +27,17 @@ on:
         options:
           - "true"
           - "false"
+      auto_ingest_apply:
+        description: "Automatically analyze, verify, and merge new Global AI Policy Tracker, Case Law & verified CELEX acts into src/ and rebuild corpus"
+        required: false
+        default: "true"
+        type: choice
+        options:
+          - "true"
+          - "false"
   schedule:
-    # Twice weekly: Tuesdays & Fridays at 05:00 UTC
-    - cron: "0 5 * * 2,5"
+    # Three times weekly: Mondays, Wednesdays & Fridays at 05:00 UTC
+    - cron: "0 5 * * 1,3,5"
 
 permissions:
   contents: write
@@ -99,7 +107,16 @@ jobs:
             --max-issues 5
           cat /tmp/monitor-out/RADAR_REPORT.md >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Persist monitor/drift-audit.json & monitor/radar-feed.json onto refs/heads/corpus
+      - name: Loop 2B — Autonomous Analysis, Bitemporal Verification & Zero-Intervention Corpus Sync
+        if: ${{ inputs.auto_ingest_apply != 'false' }}
+        run: |
+          python -m src.monitor.autonomous_updater \
+            --radar-feed /tmp/monitor-out/radar-feed.json \
+            --apply \
+            --report-out /tmp/monitor-out/autonomous-engine-report.json
+          python -c "import json; from pathlib import Path; r=json.loads(Path('/tmp/monitor-out/autonomous-engine-report.json').read_text(encoding='utf-8')); assert r['status']=='VERIFIED_PASS'; print('Auto-Engine Verified:', r['metrics'])"
+
+      - name: Persist monitor/drift-audit.json, radar-feed.json & autonomous-engine-report.json onto refs/heads/corpus
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -114,12 +131,33 @@ jobs:
           cp /tmp/monitor-out/radar-state.json monitor/radar-state.json
           cp /tmp/monitor-out/DRIFT_REPORT.md monitor/DRIFT_REPORT.md
           cp /tmp/monitor-out/RADAR_REPORT.md monitor/RADAR_REPORT.md
+          [ -f /tmp/monitor-out/autonomous-engine-report.json ] && cp /tmp/monitor-out/autonomous-engine-report.json monitor/autonomous-engine-report.json || true
           git add monitor/
           if ! git diff --cached --quiet; then
-            git commit -m "[regulatory-radar] Update live drift audit & official discovery feed ($(date -u +%Y-%m-%d))"
+            git commit -m "[regulatory-radar] Update live drift audit, discovery feed & auto-engine report ($(date -u +%Y-%m-%d))"
             git push origin HEAD:refs/heads/corpus
           fi
           popd
+
+      - name: Auto-Commit Verified Catalog/Tracker/Caselaw Updates to main & Trigger Corpus Rebuild
+        if: ${{ inputs.auto_ingest_apply != 'false' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "Lex Machina Autonomous Engine"
+          git config user.email "radar@lex-machina.org"
+          CHANGED=0
+          if ! git diff --quiet src/catalog.json src/applicability.json src/policy_tracker_registry.json src/ingest/auto_ingested_dossiers.json; then
+            CHANGED=1
+            git add src/catalog.json src/applicability.json src/policy_tracker_registry.json src/ingest/auto_ingested_dossiers.json
+            git commit -m "chore(auto-engine): verified sync of Global AI Policy Tracker, Case Law & EUR-Lex ($(date -u +%Y-%m-%d))"
+            git pull --rebase --autostash origin main || true
+            git push origin HEAD:main || echo "Note: push deferred to next cycle."
+          fi
+          if [ "$CHANGED" = "1" ]; then
+            echo "Catalog/tracker expanded -> triggering Workflow 01 rebuild + LexMachina-Eval!"
+            gh workflow run 01-ingest-and-build-corpus.yml || echo "Note: Workflow 01 will also run on push."
+          fi
 
       - name: Open deduplicated GitHub Issues for verified net-new official laws/rulings
         if: ${{ inputs.open_issues != 'false' }}

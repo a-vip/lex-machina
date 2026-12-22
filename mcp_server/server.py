@@ -64,14 +64,16 @@ READ_ONLY_ANNOTATIONS = (
 mcp = _MCPServer(
     "lex-machina",
     instructions=(
-        "Authoritative bitemporal legal-informatics, case-law analyzer, and deterministic citation-verification "
-        "MCP server (v5.0) with 12 tools covering 110 planetary instruments across 90+ jurisdictions: global AI "
-        "regulation (EU AI Act as amended by Digital Omnibus 2026/1744, US TAKE IT DOWN Act, CA SB 243, TX TRAIGA, "
-        "China CAC, UK DUAA, KR AI Basic Act, JP AI Promotion Act, SG Agentic AI, CoE CETS 225, ISO/IEC 42001), "
-        "Data Center & Energy laws (EU EED 2023/1791 Art. 12, Reg. 2024/1364, DE EnEfG, FERC/xAI), Privacy & Digital "
-        "Markets (GDPR, DSA, DMA, DGA, Data Act, India DPDP, Brazil LGPD, Turkey KVKK, HK PDPO, Sri Lanka PDPA), Cyber "
-        "Law (CRA, NIS2, DORA, CER, US BIS EAR, UN Hanoi, Budapest), Full IHL (Geneva I-IV, AP I-II, CCW, TPNW, Rome "
-        "Statute), 30 Landmark Judicial Precedents & Litigation Dossiers (CJEU, ECHR, ICJ, UK, DE, US, CA), and 20 "
+        "Authoritative bitemporal legal-informatics, autonomous self-updating policy-tracker, case-law analyzer, "
+        "and deterministic citation-verification MCP server (v6.0) with 13 tools and 10 resources covering 222 "
+        "planetary instruments across 106+ jurisdictions: global AI regulation (EU AI Act as amended by Digital "
+        "Omnibus 2026/1744, US TAKE IT DOWN Act, CA SB 243, TX TRAIGA, China CAC, UK DUAA, KR AI Basic Act, "
+        "JP AI Promotion Act, SG Agentic AI, CoE CETS 225, ISO/IEC 42001), 673 continuously verified Global AI "
+        "Policy Tracker entries (In Effect, Passed, Policy, Proposed, Revoked/Lapsed), Data Center & Energy laws "
+        "(EU EED 2023/1791 Art. 12, Reg. 2024/1364, DE EnEfG, FERC/xAI), Privacy & Digital Markets (GDPR, DSA, DMA, "
+        "DGA, Data Act, India DPDP, Brazil LGPD, Turkey KVKK, HK PDPO, Sri Lanka PDPA), Cyber Law (CRA, NIS2, DORA, "
+        "CER, US BIS EAR, UN Hanoi, Budapest), Full IHL (Geneva I-IV, AP I-II, CCW, TPNW, Rome Statute), 132 "
+        "Landmark Judicial Precedents & Litigation Dossiers (CJEU, ECHR, ICJ, UK, DE, US, CA), and 20 "
         "Primary-Source Verified Legal Fact Checks."
     ),
 )
@@ -159,6 +161,10 @@ def _load_provenance() -> dict[str, Any]:
 
 def _load_fact_checks() -> dict[str, Any]:
     return _fetch_raw_json("fact-checks.json", LOCAL_SRC_DIR / "fact_checks.json") or {"fact_checks": []}
+
+
+def _load_policy_tracker() -> dict[str, Any]:
+    return _fetch_raw_json("policy-tracker-registry.json", LOCAL_SRC_DIR / "policy_tracker_registry.json") or {"regulations": [], "by_status": {}}
 
 
 def _find_instrument(catalog: dict[str, Any], instrument_path: str) -> dict[str, Any] | None:
@@ -564,6 +570,18 @@ def resource_fact_checks() -> str:
     return json.dumps(_load_fact_checks(), indent=2)
 
 
+@mcp.resource("lex://policy-tracker")
+def resource_policy_tracker() -> str:
+    """Continuously synced Global AI Policy Tracker verified registry (670+ entries across 106 countries)."""
+    return json.dumps(_load_policy_tracker(), indent=2)
+
+
+@mcp.resource("lex://autonomous-engine")
+def resource_autonomous_engine() -> str:
+    """Latest autonomous updater analysis & self-verification report."""
+    return _fetch_raw_text("monitor/autonomous-engine-report.json") or "{}"
+
+
 @mcp.resource("lex://provision/{jurisdiction}/{slug}/{provision}")
 def resource_provision(jurisdiction: str, slug: str, provision: str) -> str:
     """Direct read-only resource for a normalized legal provision."""
@@ -789,6 +807,22 @@ def get_jurisdiction_brief(
                 "excerpt": body[:900],
             })
 
+    pt_reg = _load_policy_tracker()
+    pt_matches = [
+        r for r in pt_reg.get("regulations", [])
+        if str(r.get("country_code", "")).lower() == cc
+        or str(r.get("country", "")).lower() == country_or_slug.strip().lower()
+    ]
+    pt_by_status: dict[str, int] = {}
+    for r in pt_matches:
+        st_k = str(r.get("status", "policy"))
+        pt_by_status[st_k] = pt_by_status.get(st_k, 0) + 1
+    pt_sorted = sorted(
+        pt_matches,
+        key=lambda r: (int(r.get("authority_score") or 0), str(r.get("date") or "")),
+        reverse=True,
+    )
+
     return {
         "query": country_or_slug,
         "resolved_country_code": cc,
@@ -800,6 +834,24 @@ def get_jurisdiction_brief(
         "caselaw": [enrich(i) for i in caselaw],
         "multilateral_and_ihl": [enrich(i) for i in multilateral],
         "primary_excerpts": excerpts,
+        "policy_tracker_summary": {
+            "total": len(pt_matches),
+            "by_status": pt_by_status,
+            "top_entries": [
+                {
+                    "id": r.get("id"),
+                    "title": r.get("title"),
+                    "status": r.get("status"),
+                    "legal_force": r.get("legal_force"),
+                    "sub_jurisdiction": r.get("sub_jurisdiction"),
+                    "date": r.get("date"),
+                    "authority_score": r.get("authority_score"),
+                    "bitemporal_audit_note": r.get("bitemporal_audit_note") or None,
+                    "source_url": r.get("source_url"),
+                }
+                for r in pt_sorted[:8]
+            ],
+        },
     }
 
 
@@ -1574,6 +1626,65 @@ def analyze_ai_case(
             "Distinguish binding appellate/CJEU/ICJ precedent ('binding_precedent') from trial-level "
             "rulings/settled disputes ('trial_ruling_or_settled') and active pre-merits cases ('pending_litigation')."
         ),
+    }
+
+
+@_tool_decorator()
+def get_policy_tracker_status(
+    country: str | None = None,
+    status: str | None = None,
+    legal_force: str | None = None,
+    query: str | None = None,
+    limit: int = 20,
+) -> dict[str, Any]:
+    """
+    Query all 670+ continuously synced Global AI Policy Tracker regulations across 106 countries
+    (`in_effect`, `passed`, `policy`, `proposed`, `revoked_or_lapsed`), bitemporally reconciled
+    against verified fact checks with official authority scores.
+    """
+    reg = _load_policy_tracker()
+    aliases = {
+        "usa": "us", "united states": "us", "uk": "gb", "united kingdom": "gb",
+        "indonesia": "id", "brazil": "br", "canada": "ca", "india": "in",
+        "china": "cn", "european union": "eu", "eu": "eu", "vietnam": "vn",
+        "malaysia": "my", "singapore": "sg", "australia": "au", "japan": "jp",
+        "south korea": "kr", "turkey": "tr", "hong kong": "hk", "sri lanka": "lk",
+    }
+    raw_c = (country or "").strip()
+    cc = aliases.get(raw_c.lower(), raw_c.lower()) if raw_c else None
+    st_f = (status or "").strip().lower() or None
+    lf_f = (legal_force or "").strip().lower() or None
+    q_f = (query or "").strip().lower() or None
+    lim = min(50, max(1, int(limit or 20)))
+
+    filtered = []
+    for r in reg.get("regulations", []):
+        if cc and str(r.get("country_code", "")).lower() != cc and str(r.get("country", "")).lower() != raw_c.lower():
+            continue
+        if st_f and str(r.get("status", "")).lower() != st_f:
+            continue
+        if lf_f and lf_f not in str(r.get("legal_force", "")).lower():
+            continue
+        if q_f:
+            hay = f"{r.get('title','')} {r.get('description','')} {r.get('sub_jurisdiction','')} {r.get('country','')} {r.get('area','')}".lower()
+            if q_f not in hay:
+                continue
+        filtered.append(r)
+
+    filtered.sort(key=lambda r: (int(r.get("authority_score") or 0), str(r.get("date") or "")), reverse=True)
+    matched_by_status: dict[str, int] = {}
+    for r in filtered:
+        sk = str(r.get("status", "policy"))
+        matched_by_status[sk] = matched_by_status.get(sk, 0) + 1
+
+    return {
+        "synced_utc": reg.get("synced_utc"),
+        "total_registry_entries": reg.get("total_verified", len(reg.get("regulations", []))),
+        "unique_countries_tracked": reg.get("unique_countries", 0),
+        "global_by_status": reg.get("by_status", {}),
+        "matched_count": len(filtered),
+        "matched_by_status": matched_by_status,
+        "regulations": filtered[:lim],
     }
 
 

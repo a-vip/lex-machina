@@ -224,9 +224,11 @@ def generate_fast_import_stream(
     concordance_path = catalog_path.parent / "concordance.json"
     applicability_path = catalog_path.parent / "applicability.json"
     fact_checks_path = catalog_path.parent / "fact_checks.json"
+    policy_registry_path = catalog_path.parent / "policy_tracker_registry.json"
     concordance = json.loads(concordance_path.read_text(encoding="utf-8")) if concordance_path.exists() else {}
     applicability = json.loads(applicability_path.read_text(encoding="utf-8")) if applicability_path.exists() else {}
     fact_checks = json.loads(fact_checks_path.read_text(encoding="utf-8")) if fact_checks_path.exists() else {"fact_checks": []}
+    policy_registry = json.loads(policy_registry_path.read_text(encoding="utf-8")) if policy_registry_path.exists() else {"regulations": []}
 
     raw_events: list[dict[str, Any]] = []
     for inst in catalog.get("instruments", []):
@@ -397,8 +399,8 @@ def generate_fast_import_stream(
 
     index_commit_mark = mark_id
     index_msg = (
-        b"[corpus-index-v5] Build provenance.json, concordance.json, applicability.json, "
-        b"fact-checks.json, bm25-index.json, graph.json, search-index.json & SQLite FTS5\n"
+        b"[corpus-index-v6] Build provenance.json, concordance.json, applicability.json, "
+        b"fact-checks.json, policy-tracker-registry.json, bm25-index.json, graph.json, search-index.json & SQLite FTS5\n"
     )
     stream_parts.append(b"commit refs/heads/corpus\n")
     stream_parts.append(f"mark :{index_commit_mark}\n".encode("utf-8"))
@@ -418,6 +420,7 @@ def generate_fast_import_stream(
         ("concordance.json", concordance),
         ("applicability.json", applicability),
         ("fact-checks.json", fact_checks),
+        ("policy-tracker-registry.json", policy_registry),
         ("provenance.json", provenance_manifest),
         ("graph.json", graph_data),
         ("search-index.json", search_index_data),
@@ -426,7 +429,7 @@ def generate_fast_import_stream(
         write_fast_import_blob_and_modify(
             stream_parts,
             fname,
-            json.dumps(obj, ensure_ascii=False, separators=(",", ":") if fname == "bm25-index.json" else None, indent=None if fname == "bm25-index.json" else 2).encode("utf-8") + b"\n",
+            json.dumps(obj, ensure_ascii=False, separators=(",", ":") if fname in ("bm25-index.json", "policy-tracker-registry.json") else None, indent=None if fname in ("bm25-index.json", "policy-tracker-registry.json") else 2).encode("utf-8") + b"\n",
         )
 
     # Embed authoritative README.md and WHITEPAPER.md directly into the corpus orphan branch
