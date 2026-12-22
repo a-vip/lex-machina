@@ -2,7 +2,7 @@
   "schema_version": "6.0.0",
   "repository": "a-vip/lex-machina",
   "corpus_edition": "2026.12-v6",
-  "description": "Self-updating planetary bitemporal Git corpus spanning 222 authoritative instruments (132 landmark court judgments/dossiers, 673 continuously synced Global AI Policy Tracker regulations across 106 countries, and 20 primary-source verified legal fact checks).",
+  "description": "Self-updating planetary bitemporal Git corpus spanning 227 authoritative instruments (132 landmark court judgments/dossiers, 673 continuously synced Global AI Policy Tracker regulations across 106 countries, and 20 primary-source verified legal fact checks).",
   "instruments": [
     {
       "id": "eu-ai-act",
@@ -9981,6 +9981,161 @@
         "caselaw",
         "gb",
         "eu"
+      ]
+    },
+    {
+      "id": "auto-eu-52026dc0234",
+      "path": "eu/auto/52026dc0234",
+      "jurisdiction": "eu",
+      "domain": "ai",
+      "country_codes": [
+        "eu"
+      ],
+      "title": "[Re: 32024R1689] REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL REPORT ADOPTED PURSUANT TO ARTICLE 112(1) OF REGULATION (EU) 2024/1689 ON THE NEED TO REVIEW THE LIST OF PROHIBITED AI PRACTICES AND ",
+      "short_title": "EU 52026DC0234",
+      "type": "delegated_regulation",
+      "celex": "52026DC0234",
+      "status": "in_force",
+      "in_force_date": "2026-05-20",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "auto_cellar_52026dc0234",
+          "stage_label": "Official EUR-Lex CELLAR (52026DC0234)",
+          "date": "2026-05-20",
+          "document_symbol": "52026DC0234",
+          "celex": "52026DC0234",
+          "author_name": "CJEU / European Union",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/52026DC0234",
+          "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R1689] REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL REPORT ADOPTED PURSUANT TO ARTICLE 112(1) OF REGULATION (EU) 2024/1689 ON THE NEED TO REVIEW ",
+          "commit_subject": "[2026-05-20] Auto-promote verified CELLAR act 52026DC0234"
+        }
+      ]
+    },
+    {
+      "id": "auto-eu-52026ip0183",
+      "path": "eu/auto/52026ip0183",
+      "jurisdiction": "eu",
+      "domain": "ai",
+      "country_codes": [
+        "eu"
+      ],
+      "title": "[Re: 32024R1689] P10_TA(2026)0183 – Opportunities and challenges presented by a comprehensive artificial intelligence strategy for EU trade – European Parliament resolution of 20 May 2026 on opportunities and challenges ",
+      "short_title": "EU 52026IP0183",
+      "type": "delegated_regulation",
+      "celex": "52026IP0183",
+      "status": "in_force",
+      "in_force_date": "2026-05-20",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "auto_cellar_52026ip0183",
+          "stage_label": "Official EUR-Lex CELLAR (52026IP0183)",
+          "date": "2026-05-20",
+          "document_symbol": "52026IP0183",
+          "celex": "52026IP0183",
+          "author_name": "CJEU / European Union",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/52026IP0183",
+          "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R1689] P10_TA(2026)0183 – Opportunities and challenges presented by a comprehensive artificial intelligence strategy for EU trade – European Parliament resolution of 20 M",
+          "commit_subject": "[2026-05-20] Auto-promote verified CELLAR act 52026IP0183"
+        }
+      ]
+    },
+    {
+      "id": "auto-eu-52026ip0163",
+      "path": "eu/auto/52026ip0163",
+      "jurisdiction": "eu",
+      "domain": "ai",
+      "country_codes": [
+        "eu"
+      ],
+      "title": "[Re: 32024R1689] P10_TA(2026)0163 – The need for targeted criminal provisions and platforms’ responsibility to effectively address cyberbullying and online harassment – European Parliament resolution of 30 April 2026 on ",
+      "short_title": "EU 52026IP0163",
+      "type": "delegated_regulation",
+      "celex": "52026IP0163",
+      "status": "in_force",
+      "in_force_date": "2026-04-30",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "auto_cellar_52026ip0163",
+          "stage_label": "Official EUR-Lex CELLAR (52026IP0163)",
+          "date": "2026-04-30",
+          "document_symbol": "52026IP0163",
+          "celex": "52026IP0163",
+          "author_name": "CJEU / European Union",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/52026IP0163",
+          "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R1689] P10_TA(2026)0163 – The need for targeted criminal provisions and platforms’ responsibility to effectively address cyberbullying and online harassment – European Pa",
+          "commit_subject": "[2026-04-30] Auto-promote verified CELLAR act 52026IP0163"
+        }
+      ]
+    },
+    {
+      "id": "auto-eu-52026ip0066",
+      "path": "eu/auto/52026ip0066",
+      "jurisdiction": "eu",
+      "domain": "ai",
+      "country_codes": [
+        "eu"
+      ],
+      "title": "[Re: 32024R1689] P10_TA(2026)0066 – Copyright and generative artificial intelligence – opportunities and challenges – European Parliament resolution of 10 March 2026 on copyright and generative artificial intelligence – ",
+      "short_title": "EU 52026IP0066",
+      "type": "delegated_regulation",
+      "celex": "52026IP0066",
+      "status": "in_force",
+      "in_force_date": "2026-03-10",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "auto_cellar_52026ip0066",
+          "stage_label": "Official EUR-Lex CELLAR (52026IP0066)",
+          "date": "2026-03-10",
+          "document_symbol": "52026IP0066",
+          "celex": "52026IP0066",
+          "author_name": "CJEU / European Union",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/52026IP0066",
+          "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R1689] P10_TA(2026)0066 – Copyright and generative artificial intelligence – opportunities and challenges – European Parliament resolution of 10 March 2026 on copyright a",
+          "commit_subject": "[2026-03-10] Auto-promote verified CELLAR act 52026IP0066"
+        }
+      ]
+    },
+    {
+      "id": "auto-eu-52026ip0022",
+      "path": "eu/auto/52026ip0022",
+      "jurisdiction": "eu",
+      "domain": "cyber",
+      "country_codes": [
+        "eu"
+      ],
+      "title": "[Re: 32022L2555] P10_TA(2026)0022 – European technological sovereignty and digital infrastructure – European Parliament resolution of 22 January 2026 on European technological sovereignty and digital infrastructure (2025",
+      "short_title": "EU 52026IP0022",
+      "type": "delegated_regulation",
+      "celex": "52026IP0022",
+      "status": "in_force",
+      "in_force_date": "2026-01-22",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "auto_cellar_52026ip0022",
+          "stage_label": "Official EUR-Lex CELLAR (52026IP0022)",
+          "date": "2026-01-22",
+          "document_symbol": "52026IP0022",
+          "celex": "52026IP0022",
+          "author_name": "CJEU / European Union",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/52026IP0022",
+          "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32022L2555] P10_TA(2026)0022 – European technological sovereignty and digital infrastructure – European Parliament resolution of 22 January 2026 on European technological sove",
+          "commit_subject": "[2026-01-22] Auto-promote verified CELLAR act 52026IP0022"
+        }
       ]
     },
     {

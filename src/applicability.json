@@ -1341,6 +1341,61 @@
       "entry_into_application": "2020-08-11"
     },
     {
+      "instrument_path": "eu/auto/52026dc0234",
+      "rule_id": "auto-eu-52026dc0234-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-promoted from live EUR-Lex CELLAR discovery radar (52026DC0234).",
+      "published_date": "2026-05-20",
+      "entry_into_force": "2026-05-20",
+      "entry_into_application": "2026-05-20"
+    },
+    {
+      "instrument_path": "eu/auto/52026ip0183",
+      "rule_id": "auto-eu-52026ip0183-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-promoted from live EUR-Lex CELLAR discovery radar (52026IP0183).",
+      "published_date": "2026-05-20",
+      "entry_into_force": "2026-05-20",
+      "entry_into_application": "2026-05-20"
+    },
+    {
+      "instrument_path": "eu/auto/52026ip0163",
+      "rule_id": "auto-eu-52026ip0163-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-promoted from live EUR-Lex CELLAR discovery radar (52026IP0163).",
+      "published_date": "2026-04-30",
+      "entry_into_force": "2026-04-30",
+      "entry_into_application": "2026-04-30"
+    },
+    {
+      "instrument_path": "eu/auto/52026ip0066",
+      "rule_id": "auto-eu-52026ip0066-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-promoted from live EUR-Lex CELLAR discovery radar (52026IP0066).",
+      "published_date": "2026-03-10",
+      "entry_into_force": "2026-03-10",
+      "entry_into_application": "2026-03-10"
+    },
+    {
+      "instrument_path": "eu/auto/52026ip0022",
+      "rule_id": "auto-eu-52026ip0022-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-promoted from live EUR-Lex CELLAR discovery radar (52026IP0022).",
+      "published_date": "2026-01-22",
+      "entry_into_force": "2026-01-22",
+      "entry_into_application": "2026-01-22"
+    },
+    {
       "instrument_path": "national/tracker/us-states-enacted-ai",
       "rule_id": "tracker-us-states-enacted-ai-rule",
       "provisions": [
