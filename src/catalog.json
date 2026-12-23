@@ -2,7 +2,7 @@
   "schema_version": "6.0.0",
   "repository": "a-vip/lex-machina",
   "corpus_edition": "2026.12-v6",
-  "description": "Self-updating planetary bitemporal Git corpus spanning 227 authoritative instruments (132 landmark court judgments/dossiers, 673 continuously synced Global AI Policy Tracker regulations across 106 countries, and 20 primary-source verified legal fact checks).",
+  "description": "Self-updating planetary bitemporal Git corpus spanning 232 authoritative instruments (132 landmark court judgments/dossiers, 673 continuously synced Global AI Policy Tracker regulations across 106 countries, and 20 primary-source verified legal fact checks).",
   "instruments": [
     {
       "id": "eu-ai-act",
@@ -10139,6 +10139,161 @@
       ]
     },
     {
+      "id": "auto-eu-52025ip0337",
+      "path": "eu/auto/52025ip0337",
+      "jurisdiction": "eu",
+      "domain": "ai",
+      "country_codes": [
+        "eu"
+      ],
+      "title": "[Re: 32024R1689] P10_TA(2025)0337 – Digitalisation, artificial intelligence and algorithmic management in the workplace – shaping the future of work – European Parliament resolution of 17 December 2025 with recommendatio",
+      "short_title": "EU 52025IP0337",
+      "type": "delegated_regulation",
+      "celex": "52025IP0337",
+      "status": "in_force",
+      "in_force_date": "2025-12-17",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "auto_cellar_52025ip0337",
+          "stage_label": "Official EUR-Lex CELLAR (52025IP0337)",
+          "date": "2025-12-17",
+          "document_symbol": "52025IP0337",
+          "celex": "52025IP0337",
+          "author_name": "CJEU / European Union",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/52025IP0337",
+          "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R1689] P10_TA(2025)0337 – Digitalisation, artificial intelligence and algorithmic management in the workplace – shaping the future of work – European Parliament resolutio",
+          "commit_subject": "[2025-12-17] Auto-promote verified CELLAR act 52025IP0337"
+        }
+      ]
+    },
+    {
+      "id": "auto-eu-32026r0881",
+      "path": "eu/auto/32026r0881",
+      "jurisdiction": "eu",
+      "domain": "cyber",
+      "country_codes": [
+        "eu"
+      ],
+      "title": "[Re: 32024R2847] Commission Delegated Regulation (EU) 2026/881 of 11 December 2025 supplementing Regulation (EU) 2024/2847 of the European Parliament and of the Council by specifying the terms and conditions for applying",
+      "short_title": "EU 32026R0881",
+      "type": "delegated_regulation",
+      "celex": "32026R0881",
+      "status": "in_force",
+      "in_force_date": "2025-12-11",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "auto_cellar_32026r0881",
+          "stage_label": "Official EUR-Lex CELLAR (32026R0881)",
+          "date": "2025-12-11",
+          "document_symbol": "32026R0881",
+          "celex": "32026R0881",
+          "author_name": "CJEU / European Union",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/32026R0881",
+          "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R2847] Commission Delegated Regulation (EU) 2026/881 of 11 December 2025 supplementing Regulation (EU) 2024/2847 of the European Parliament and of the Council by specifyi",
+          "commit_subject": "[2025-12-11] Auto-promote verified CELLAR act 32026R0881"
+        }
+      ]
+    },
+    {
+      "id": "auto-eu-32025r2392",
+      "path": "eu/auto/32025r2392",
+      "jurisdiction": "eu",
+      "domain": "cyber",
+      "country_codes": [
+        "eu"
+      ],
+      "title": "[Re: 32024R2847] Commission Implementing Regulation (EU) 2025/2392 of 28 November 2025 on the technical description of the categories of important and critical products with digital elements pursuant to Regulation (EU) 2",
+      "short_title": "EU 32025R2392",
+      "type": "delegated_regulation",
+      "celex": "32025R2392",
+      "status": "in_force",
+      "in_force_date": "2025-11-28",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "auto_cellar_32025r2392",
+          "stage_label": "Official EUR-Lex CELLAR (32025R2392)",
+          "date": "2025-11-28",
+          "document_symbol": "32025R2392",
+          "celex": "32025R2392",
+          "author_name": "CJEU / European Union",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/32025R2392",
+          "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R2847] Commission Implementing Regulation (EU) 2025/2392 of 28 November 2025 on the technical description of the categories of important and critical products with digita",
+          "commit_subject": "[2025-11-28] Auto-promote verified CELLAR act 32025R2392"
+        }
+      ]
+    },
+    {
+      "id": "auto-eu-52025ip0299",
+      "path": "eu/auto/52025ip0299",
+      "jurisdiction": "eu",
+      "domain": "ai",
+      "country_codes": [
+        "eu"
+      ],
+      "title": "[Re: 32024R1689] P10_TA(2025)0299 – Protection of minors online – European Parliament resolution of 26 November 2025 on the protection of minors online (2025/2060(INI))",
+      "short_title": "EU 52025IP0299",
+      "type": "delegated_regulation",
+      "celex": "52025IP0299",
+      "status": "in_force",
+      "in_force_date": "2025-11-26",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "auto_cellar_52025ip0299",
+          "stage_label": "Official EUR-Lex CELLAR (52025IP0299)",
+          "date": "2025-11-26",
+          "document_symbol": "52025IP0299",
+          "celex": "52025IP0299",
+          "author_name": "CJEU / European Union",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/52025IP0299",
+          "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32024R1689] P10_TA(2025)0299 – Protection of minors online – European Parliament resolution of 26 November 2025 on the protection of minors online (2025/2060(INI))",
+          "commit_subject": "[2025-11-26] Auto-promote verified CELLAR act 52025IP0299"
+        }
+      ]
+    },
+    {
+      "id": "auto-eu-52025ip0286",
+      "path": "eu/auto/52025ip0286",
+      "jurisdiction": "eu",
+      "domain": "cyber",
+      "country_codes": [
+        "eu"
+      ],
+      "title": "[Re: 32022R2554] P10_TA(2025)0286 – Impact of artificial intelligence on the financial sector – European Parliament resolution of 25 November 2025 on the impact of artificial intelligence on the financial sector (2025/20",
+      "short_title": "EU 52025IP0286",
+      "type": "delegated_regulation",
+      "celex": "52025IP0286",
+      "status": "in_force",
+      "in_force_date": "2025-11-25",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "auto_cellar_52025ip0286",
+          "stage_label": "Official EUR-Lex CELLAR (52025IP0286)",
+          "date": "2025-11-25",
+          "document_symbol": "52025IP0286",
+          "celex": "52025IP0286",
+          "author_name": "CJEU / European Union",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "eurlex_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/52025IP0286",
+          "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32022R2554] P10_TA(2025)0286 – Impact of artificial intelligence on the financial sector – European Parliament resolution of 25 November 2025 on the impact of artificial intel",
+          "commit_subject": "[2025-11-25] Auto-promote verified CELLAR act 52025IP0286"
+        }
+      ]
+    },
+    {
       "id": "tracker-us-states-enacted-ai",
       "path": "national/tracker/us-states-enacted-ai",
       "jurisdiction": "national",
@@ -10150,20 +10305,20 @@
       "short_title": "US Federal & State AI Tracker Compendium",
       "type": "policy_compendium",
       "status": "in_force_phased_application",
-      "in_force_date": "2026-12-22",
+      "in_force_date": "2026-12-23",
       "cross_references": [],
       "versions": [
         {
           "stage": "tracker_auto_sync_v6",
-          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 150 verified items)",
-          "date": "2026-12-22",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-23, 150 verified items)",
+          "date": "2026-12-23",
           "document_symbol": "LM-TRACKER-US_ENACTED-V6",
           "author_name": "Lex Machina Autonomous Engine",
           "author_email": "radar@lex-machina.org",
           "source_type": "global_dossier",
           "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
           "summary": "Continuously synced compendium containing 150 schema-validated and bitemporally reconciled entries across 1 jurisdictions from a-vip/global-ai-policy-tracker.",
-          "commit_subject": "[2026-12-22] Auto-sync US Federal & State AI Tracker Compendium (150 items)"
+          "commit_subject": "[2026-12-23] Auto-sync US Federal & State AI Tracker Compendium (150 items)"
         }
       ]
     },
@@ -10200,20 +10355,20 @@
       "short_title": "EU & Member States AI Policy Compendium",
       "type": "policy_compendium",
       "status": "in_force_phased_application",
-      "in_force_date": "2026-12-22",
+      "in_force_date": "2026-12-23",
       "cross_references": [],
       "versions": [
         {
           "stage": "tracker_auto_sync_v6",
-          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 51 verified items)",
-          "date": "2026-12-22",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-23, 51 verified items)",
+          "date": "2026-12-23",
           "document_symbol": "LM-TRACKER-EU_NATIONAL-V6",
           "author_name": "Lex Machina Autonomous Engine",
           "author_email": "radar@lex-machina.org",
           "source_type": "global_dossier",
           "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
           "summary": "Continuously synced compendium containing 51 schema-validated and bitemporally reconciled entries across 22 jurisdictions from a-vip/global-ai-policy-tracker.",
-          "commit_subject": "[2026-12-22] Auto-sync EU & Member States AI Policy Compendium (51 items)"
+          "commit_subject": "[2026-12-23] Auto-sync EU & Member States AI Policy Compendium (51 items)"
         }
       ]
     },
@@ -10245,20 +10400,20 @@
       "short_title": "Asia-Pacific AI Policy Compendium",
       "type": "policy_compendium",
       "status": "in_force_phased_application",
-      "in_force_date": "2026-12-22",
+      "in_force_date": "2026-12-23",
       "cross_references": [],
       "versions": [
         {
           "stage": "tracker_auto_sync_v6",
-          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 73 verified items)",
-          "date": "2026-12-22",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-23, 73 verified items)",
+          "date": "2026-12-23",
           "document_symbol": "LM-TRACKER-APAC-V6",
           "author_name": "Lex Machina Autonomous Engine",
           "author_email": "radar@lex-machina.org",
           "source_type": "global_dossier",
           "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
           "summary": "Continuously synced compendium containing 73 schema-validated and bitemporally reconciled entries across 17 jurisdictions from a-vip/global-ai-policy-tracker.",
-          "commit_subject": "[2026-12-22] Auto-sync Asia-Pacific AI Policy Compendium (73 items)"
+          "commit_subject": "[2026-12-23] Auto-sync Asia-Pacific AI Policy Compendium (73 items)"
         }
       ]
     },
@@ -10281,20 +10436,20 @@
       "short_title": "LATAM & Caribbean AI Policy Compendium",
       "type": "policy_compendium",
       "status": "in_force_phased_application",
-      "in_force_date": "2026-12-22",
+      "in_force_date": "2026-12-23",
       "cross_references": [],
       "versions": [
         {
           "stage": "tracker_auto_sync_v6",
-          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 23 verified items)",
-          "date": "2026-12-22",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-23, 23 verified items)",
+          "date": "2026-12-23",
           "document_symbol": "LM-TRACKER-LATAM-V6",
           "author_name": "Lex Machina Autonomous Engine",
           "author_email": "radar@lex-machina.org",
           "source_type": "global_dossier",
           "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
           "summary": "Continuously synced compendium containing 23 schema-validated and bitemporally reconciled entries across 8 jurisdictions from a-vip/global-ai-policy-tracker.",
-          "commit_subject": "[2026-12-22] Auto-sync LATAM & Caribbean AI Policy Compendium (23 items)"
+          "commit_subject": "[2026-12-23] Auto-sync LATAM & Caribbean AI Policy Compendium (23 items)"
         }
       ]
     },
@@ -10321,20 +10476,20 @@
       "short_title": "MENA AI Policy Compendium",
       "type": "policy_compendium",
       "status": "in_force_phased_application",
-      "in_force_date": "2026-12-22",
+      "in_force_date": "2026-12-23",
       "cross_references": [],
       "versions": [
         {
           "stage": "tracker_auto_sync_v6",
-          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 31 verified items)",
-          "date": "2026-12-22",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-23, 31 verified items)",
+          "date": "2026-12-23",
           "document_symbol": "LM-TRACKER-MENA-V6",
           "author_name": "Lex Machina Autonomous Engine",
           "author_email": "radar@lex-machina.org",
           "source_type": "global_dossier",
           "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
           "summary": "Continuously synced compendium containing 31 schema-validated and bitemporally reconciled entries across 12 jurisdictions from a-vip/global-ai-policy-tracker.",
-          "commit_subject": "[2026-12-22] Auto-sync MENA AI Policy Compendium (31 items)"
+          "commit_subject": "[2026-12-23] Auto-sync MENA AI Policy Compendium (31 items)"
         }
       ]
     },
@@ -10368,20 +10523,20 @@
       "short_title": "Africa AI Policy Compendium",
       "type": "policy_compendium",
       "status": "in_force_phased_application",
-      "in_force_date": "2026-12-22",
+      "in_force_date": "2026-12-23",
       "cross_references": [],
       "versions": [
         {
           "stage": "tracker_auto_sync_v6",
-          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 43 verified items)",
-          "date": "2026-12-22",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-23, 43 verified items)",
+          "date": "2026-12-23",
           "document_symbol": "LM-TRACKER-AFRICA-V6",
           "author_name": "Lex Machina Autonomous Engine",
           "author_email": "radar@lex-machina.org",
           "source_type": "global_dossier",
           "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
           "summary": "Continuously synced compendium containing 43 schema-validated and bitemporally reconciled entries across 19 jurisdictions from a-vip/global-ai-policy-tracker.",
-          "commit_subject": "[2026-12-22] Auto-sync Africa AI Policy Compendium (43 items)"
+          "commit_subject": "[2026-12-23] Auto-sync Africa AI Policy Compendium (43 items)"
         }
       ]
     },
@@ -10403,20 +10558,20 @@
       "short_title": "Eurasia & Non-EU Europe AI Compendium",
       "type": "policy_compendium",
       "status": "in_force_phased_application",
-      "in_force_date": "2026-12-22",
+      "in_force_date": "2026-12-23",
       "cross_references": [],
       "versions": [
         {
           "stage": "tracker_auto_sync_v6",
-          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 19 verified items)",
-          "date": "2026-12-22",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-23, 19 verified items)",
+          "date": "2026-12-23",
           "document_symbol": "LM-TRACKER-EURASIA-V6",
           "author_name": "Lex Machina Autonomous Engine",
           "author_email": "radar@lex-machina.org",
           "source_type": "global_dossier",
           "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
           "summary": "Continuously synced compendium containing 19 schema-validated and bitemporally reconciled entries across 7 jurisdictions from a-vip/global-ai-policy-tracker.",
-          "commit_subject": "[2026-12-22] Auto-sync Eurasia & Non-EU Europe AI Compendium (19 items)"
+          "commit_subject": "[2026-12-23] Auto-sync Eurasia & Non-EU Europe AI Compendium (19 items)"
         }
       ]
     },
@@ -10432,20 +10587,20 @@
       "short_title": "Canada AI Policy Compendium",
       "type": "policy_compendium",
       "status": "in_force_phased_application",
-      "in_force_date": "2026-12-22",
+      "in_force_date": "2026-12-23",
       "cross_references": [],
       "versions": [
         {
           "stage": "tracker_auto_sync_v6",
-          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 7 verified items)",
-          "date": "2026-12-22",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-23, 7 verified items)",
+          "date": "2026-12-23",
           "document_symbol": "LM-TRACKER-AMERICAS_NON_US-V6",
           "author_name": "Lex Machina Autonomous Engine",
           "author_email": "radar@lex-machina.org",
           "source_type": "global_dossier",
           "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
           "summary": "Continuously synced compendium containing 7 schema-validated and bitemporally reconciled entries across 1 jurisdictions from a-vip/global-ai-policy-tracker.",
-          "commit_subject": "[2026-12-22] Auto-sync Canada AI Policy Compendium (7 items)"
+          "commit_subject": "[2026-12-23] Auto-sync Canada AI Policy Compendium (7 items)"
         }
       ]
     },
@@ -10477,20 +10632,20 @@
       "short_title": "Global Multilateral AI Policy Compendium",
       "type": "policy_compendium",
       "status": "in_force_phased_application",
-      "in_force_date": "2026-12-22",
+      "in_force_date": "2026-12-23",
       "cross_references": [],
       "versions": [
         {
           "stage": "tracker_auto_sync_v6",
-          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 39 verified items)",
-          "date": "2026-12-22",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-23, 39 verified items)",
+          "date": "2026-12-23",
           "document_symbol": "LM-TRACKER-GLOBAL_MULTILATERAL-V6",
           "author_name": "Lex Machina Autonomous Engine",
           "author_email": "radar@lex-machina.org",
           "source_type": "global_dossier",
           "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
           "summary": "Continuously synced compendium containing 39 schema-validated and bitemporally reconciled entries across 17 jurisdictions from a-vip/global-ai-policy-tracker.",
-          "commit_subject": "[2026-12-22] Auto-sync Global Multilateral AI Policy Compendium (39 items)"
+          "commit_subject": "[2026-12-23] Auto-sync Global Multilateral AI Policy Compendium (39 items)"
         }
       ]
     },
@@ -10530,20 +10685,20 @@
       "short_title": "Global Proposed & Pending AI Bills",
       "type": "policy_compendium",
       "status": "pending_legislation_not_yet_enacted",
-      "in_force_date": "2026-12-22",
+      "in_force_date": "2026-12-23",
       "cross_references": [],
       "versions": [
         {
           "stage": "tracker_auto_sync_v6",
-          "stage_label": "Autonomous Policy Tracker Sync (2026-12-22, 237 verified items)",
-          "date": "2026-12-22",
+          "stage_label": "Autonomous Policy Tracker Sync (2026-12-23, 237 verified items)",
+          "date": "2026-12-23",
           "document_symbol": "LM-TRACKER-GLOBAL_PENDING-V6",
           "author_name": "Lex Machina Autonomous Engine",
           "author_email": "radar@lex-machina.org",
           "source_type": "global_dossier",
           "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
           "summary": "Continuously synced compendium containing 237 schema-validated and bitemporally reconciled entries across 25 jurisdictions from a-vip/global-ai-policy-tracker.",
-          "commit_subject": "[2026-12-22] Auto-sync Global Proposed & Pending AI Bills (237 items)"
+          "commit_subject": "[2026-12-23] Auto-sync Global Proposed & Pending AI Bills (237 items)"
         }
       ]
     }
