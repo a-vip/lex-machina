@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "tracker-eurasia-cis-ai-policies",
+  "path": "national/tracker/eurasia-cis-ai-policies",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Global AI Policy Tracker Compendium — Eurasia, Non-EU Europe & UK AI Policies & Statutes",
+  "short_title": "Eurasia & Non-EU Europe AI Compendium",
+  "type": "policy_compendium",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "LM-TRACKER-EURASIA-V6",
+  "stage": "tracker_auto_sync_v6",
+  "stage_label": "Autonomous Policy Tracker Sync (2026-12-25, 19 verified items)",
+  "published_date": "2026-12-25",
+  "in_force_date": "2026-12-25",
+  "status": "in_force_phased_application",
+  "institutional_author": {
+    "name": "Lex Machina Autonomous Engine",
+    "email": "radar@lex-machina.org"
+  },
+  "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+  "summary": "Continuously synced compendium containing 19 schema-validated and bitemporally reconciled entries across 7 jurisdictions from a-vip/global-ai-policy-tracker.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "f5f7b0f1df6b5cef610a338d2c00f74918767e13bc81d61f592d9646bc5710d0",
+    "final_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "11f90f92fc5a29e716b756434fda7c5dc09e4b4c2662ca408fc9eced4b490eab"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 7,
+    "annexes": 0
+  }
+}
