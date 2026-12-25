@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "tracker-global-pending-ai-bills",
+  "path": "national/tracker/global-pending-ai-bills",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Global AI Policy Tracker Compendium — Pending & Proposed AI Legislation Worldwide (Non-Enacted)",
+  "short_title": "Global Proposed & Pending AI Bills",
+  "type": "policy_compendium",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "LM-TRACKER-GLOBAL_PENDING-V6",
+  "stage": "tracker_auto_sync_v6",
+  "stage_label": "Autonomous Policy Tracker Sync (2026-12-25, 237 verified items)",
+  "published_date": "2026-12-25",
+  "in_force_date": "2026-12-25",
+  "status": "pending_legislation_not_yet_enacted",
+  "institutional_author": {
+    "name": "Lex Machina Autonomous Engine",
+    "email": "radar@lex-machina.org"
+  },
+  "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+  "summary": "Continuously synced compendium containing 237 schema-validated and bitemporally reconciled entries across 25 jurisdictions from a-vip/global-ai-policy-tracker.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "50d148e1ed5077234e6ef0b9d4dbd6fc726178c6ee3709667708a971af345bc9",
+    "final_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "3b2647aa17203526397518f45cd2fe3bb6471fd9cfcd76b6f38cf471ff81985b"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 31,
+    "annexes": 0
+  }
+}
