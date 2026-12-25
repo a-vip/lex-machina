@@ -1,0 +1,31 @@
+{
+  "schema_version": "7.0.0",
+  "checked_utc": "2026-12-25T17:30:55Z",
+  "status": "VERIFIED_PASS",
+  "corpus_health_score": 86.3,
+  "metrics": {
+    "total_instruments": 255,
+    "total_caselaw": 141,
+    "total_applicability_rules": 156,
+    "unique_country_codes": 126,
+    "high_authority_coverage_gaps": 0,
+    "degraded_links_detected": 63,
+    "wayback_mirrors_verified": 10,
+    "auto_regressions_synthesized_this_run": 5,
+    "auto_regressions_total": 10,
+    "graph_connectivity_pct": 0.0,
+    "duplicate_paths": 0,
+    "duplicate_ids": 0,
+    "missing_dossier_keys": 0
+  },
+  "retrieval_self_benchmark": {
+    "queries": 15,
+    "bm25_mrr5": 0.9333,
+    "hybrid_rrf_mrr5": 0.9333,
+    "delta_mrr_pct": 0.0,
+    "bm25_recall10_pct": 93.33,
+    "hybrid_rrf_recall10_pct": 93.33
+  },
+  "top_coverage_gaps": [],
+  "digest_sha256": "f9aeb63ee2c5df20f3378352"
+}

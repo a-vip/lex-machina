@@ -1,0 +1,48 @@
+{
+  "schema_version": "6.0.0",
+  "checked_utc": "2026-12-25T17:30:23Z",
+  "status": "VERIFIED_PASS",
+  "sources": {
+    "policy_tracker": "remote:https://raw.githubusercontent.com/a-vip/global-ai-policy-tracker/master/public/data/unified-regulations.json",
+    "caselaw_pack": "remote:https://raw.githubusercontent.com/a-vip/sovdash-caselaw-engine/main/dist/lex-machina-pack.json",
+    "regwatch": "none",
+    "regwatch_recent_changes": 0
+  },
+  "metrics": {
+    "total_catalog_instruments": 255,
+    "total_caselaw_instruments": 141,
+    "total_applicability_rules": 156,
+    "policy_tracker_raw_rows": 675,
+    "policy_tracker_verified": 673,
+    "policy_tracker_rejected_noise": 2,
+    "policy_tracker_reconciled_bitemporal": 15,
+    "policy_tracker_unique_countries": 106,
+    "policy_tracker_by_status": {
+      "in_effect": 196,
+      "policy": 210,
+      "revoked_or_lapsed": 5,
+      "passed": 25,
+      "proposed": 237
+    },
+    "new_caselaw_promoted": 0,
+    "new_celex_auto_promoted": 1
+  },
+  "promoted_caselaw_paths": [],
+  "promoted_celex_ids": [
+    "62025CN0245"
+  ],
+  "rejected_sample": [
+    {
+      "id": "reg-kml-162",
+      "title": "Singapore",
+      "reason": "title_equals_country_name"
+    },
+    {
+      "id": "reg-kml-163",
+      "title": "Canada",
+      "reason": "title_equals_country_name"
+    }
+  ],
+  "missing_dossier_keys": 0,
+  "digest_sha256": "fba33bc26a541b11f8c9e6ac"
+}

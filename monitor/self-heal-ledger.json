@@ -1,0 +1,58 @@
+{
+  "schema_version": "7.0.0",
+  "checked_utc": "2026-12-25T17:30:54Z",
+  "degraded_links_detected": 63,
+  "wayback_mirrors_verified": 10,
+  "healed_entries": [
+    {
+      "stage_key": "national-us-nist-ai-rmf__nist_ai_rmf_1_0",
+      "original_url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "wayback_url": "http://web.archive.org/web/20261223201932/https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+    },
+    {
+      "stage_key": "national-us-nist-ai-rmf__nist_ai_600_1_genai",
+      "original_url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "wayback_url": "http://web.archive.org/web/20261223164647/https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    },
+    {
+      "stage_key": "national-sg-agentic-ai-governance__imda_mgf_agentic_ai_2026",
+      "original_url": "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf",
+      "wayback_url": "http://web.archive.org/web/20261213183332/https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf"
+    },
+    {
+      "stage_key": "un-iccpr-and-ungps__iccpr_1966_and_ungps_2011",
+      "original_url": "https://www.ohchr.org/en/publications/reference-publications/guiding-principles-business-and-human-rights",
+      "wayback_url": "http://web.archive.org/web/20261206044154/https://www.ohchr.org/en/publications/reference-publications/guiding-principles-business-and-human-rights"
+    },
+    {
+      "stage_key": "national-us-dod-3000-09__dod_3000_09_2023",
+      "original_url": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodd/300009p.pdf",
+      "wayback_url": "http://web.archive.org/web/20261222051026/https://www.esd.whs.mil/portals/54/documents/dd/issuances/dodd/300009p.pdf"
+    },
+    {
+      "stage_key": "national-ca-privacy-ai__canada_privacy_ai_2025",
+      "original_url": "https://laws-lois.justice.gc.ca/eng/acts/P-8.6/",
+      "wayback_url": "http://web.archive.org/web/20261206072641/https://laws-lois.justice.gc.ca/eng/acts/p-8.6/"
+    },
+    {
+      "stage_key": "national-nz-privacy-ai__nz_privacy_ai_2025",
+      "original_url": "https://www.legislation.govt.nz/act/public/2020/0031/latest/LMS23223.html",
+      "wayback_url": "http://web.archive.org/web/20261221142950/https://www.legislation.govt.nz/act/public/2020/0031/latest/LMS23223.html"
+    },
+    {
+      "stage_key": "national-id-pdp-ai__indonesia_pdp_ai_2024_2026",
+      "original_url": "https://jdih.kominfo.go.id/",
+      "wayback_url": "http://web.archive.org/web/20250113063040/https://jdih.kominfo.go.id/"
+    },
+    {
+      "stage_key": "national-th-pdpa-ai__thailand_pdpa_ai_2024",
+      "original_url": "https://www.pdpc.or.th/",
+      "wayback_url": "http://web.archive.org/web/20240905154408/https://www.pdpc.or.th/"
+    },
+    {
+      "stage_key": "national-sg-pdpa-ai__singapore_pdpa_ai_2024",
+      "original_url": "https://www.pdpc.gov.sg/",
+      "wayback_url": "http://web.archive.org/web/20261221223116/https://www.pdpc.gov.sg/"
+    }
+  ]
+}
