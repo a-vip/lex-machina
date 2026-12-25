@@ -1515,35 +1515,70 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
     };
     const topicKws = topicNorm ? (kwMap[topicNorm] || [topicNorm]) : [];
 
+    // Fetch shared registries ONCE (3 subrequests total even for 6 jurisdictions — zero Cloudflare subrequest risk!)
+    const [app, ptReg] = await Promise.all([
+      fetchCorpusJson(env, "applicability.json"),
+      fetchCorpusJson(env, "policy-tracker-registry.json")
+    ]);
+    const rules: any[] = app?.rules || [];
+    const ptAll: any[] = ptReg?.regulations || [];
+    const allInsts: any[] = catalog.instruments || [];
+
     const matrix: any[] = [];
     for (const t of targets) {
-      const brief = await executeTool(env, "get_jurisdiction_brief", {
-        country_or_slug: t,
-        include_multilateral: true,
-        include_caselaw: true,
-        as_of_date: asOf
+      const cc = resolveCountryCode(t);
+      const rawLow = t.toLowerCase();
+      const directMatches = allInsts.filter((i: any) => {
+        const codes: string[] = (i.country_codes || []).map((c: string) => c.toLowerCase());
+        return codes.includes(cc) && cc !== "global";
       });
-      const prim: any[] = brief.primary_statutes || [];
-      const cases: any[] = brief.caselaw || [];
-      const multi: any[] = brief.multilateral_and_ihl || [];
-      const pt = brief.policy_tracker_summary || {};
+      const prim = directMatches.filter((i: any) => !["caselaw", "ihl", "un", "coe", "standards"].includes(i.jurisdiction));
+      const multi = allInsts.filter((i: any) => {
+        const codes: string[] = (i.country_codes || []).map((c: string) => c.toLowerCase());
+        return ["un", "ihl", "coe", "standards"].includes(i.jurisdiction) && (codes.includes(cc) || codes.includes("global") || cc === "un" || cc === "ihl");
+      });
+      const cases = allInsts.filter((i: any) => {
+        const codes: string[] = (i.country_codes || []).map((c: string) => c.toLowerCase());
+        return i.jurisdiction === "caselaw" && (codes.includes(cc) || codes.includes("global") || cc === "caselaw");
+      });
+      const enrichLite = (inst: any) => {
+        const rule = rules.find((r: any) => String(r.instrument_path || "").toLowerCase() === String(inst.path || "").toLowerCase());
+        const latestVer = resolveStage(inst, undefined);
+        return {
+          path: inst.path,
+          title: inst.title,
+          short_title: inst.short_title,
+          status: inst.status,
+          effective_date: rule?.entry_into_application || inst.in_force_date || null,
+          penalty_ceiling: rule?.penalty_ceiling || null,
+          bitemporal_note: rule?.scope_note || latestVer?.summary || ""
+        };
+      };
+      const primEnr = prim.map(enrichLite);
+      const casesEnr = cases.map(enrichLite);
+      const ptMatches = ptAll.filter((r: any) =>
+        String(r.country_code || "").toLowerCase() === cc || String(r.country || "").toLowerCase() === rawLow
+      );
+      const ptByStatus: Record<string, number> = {};
+      for (const r of ptMatches) ptByStatus[r.status] = (ptByStatus[r.status] || 0) + 1;
+
       const highlights = topicKws.length
-        ? [...prim, ...cases]
+        ? [...primEnr, ...casesEnr]
             .filter((it: any) => topicKws.some((k) => `${it.title || ""} ${it.short_title || ""} ${it.bitemporal_note || ""}`.toLowerCase().includes(k)))
             .slice(0, 6)
             .map((it: any) => ({ path: it.path, short_title: it.short_title, status: it.status, effective_date: it.effective_date }))
         : [];
       matrix.push({
         query: t,
-        resolved_country_code: brief.resolved_country_code,
-        primary_statutes_count: prim.length,
-        primary_statutes: prim.slice(0, 8).map((s: any) => ({
+        resolved_country_code: cc,
+        primary_statutes_count: primEnr.length,
+        primary_statutes: primEnr.slice(0, 8).map((s: any) => ({
           path: s.path, short_title: s.short_title, status: s.status, effective_date: s.effective_date, penalty_ceiling: s.penalty_ceiling
         })),
-        policy_tracker_counts: pt.by_status || {},
-        policy_tracker_total: pt.total || 0,
-        caselaw_count: cases.length,
-        landmark_cases: cases.slice(0, 6).map((c: any) => c.short_title),
+        policy_tracker_counts: ptByStatus,
+        policy_tracker_total: ptMatches.length,
+        caselaw_count: casesEnr.length,
+        landmark_cases: casesEnr.slice(0, 6).map((c: any) => c.short_title),
         multilateral_count: multi.length,
         topic_highlights: highlights
       });
