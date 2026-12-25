@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "tracker-us-states-enacted-ai",
+  "path": "national/tracker/us-states-enacted-ai",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Global AI Policy Tracker Compendium — US Federal & State Enacted, Passed & Policy AI Rules",
+  "short_title": "US Federal & State AI Tracker Compendium",
+  "type": "policy_compendium",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "LM-TRACKER-US_ENACTED-V6",
+  "stage": "tracker_auto_sync_v6",
+  "stage_label": "Autonomous Policy Tracker Sync (2026-12-25, 150 verified items)",
+  "published_date": "2026-12-25",
+  "in_force_date": "2026-12-25",
+  "status": "in_force_phased_application",
+  "institutional_author": {
+    "name": "Lex Machina Autonomous Engine",
+    "email": "radar@lex-machina.org"
+  },
+  "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+  "summary": "Continuously synced compendium containing 150 schema-validated and bitemporally reconciled entries across 1 jurisdictions from a-vip/global-ai-policy-tracker.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "c53894c10106f47d5f136bd5aa73de4304099ca10eedaec347b784e0e3017337",
+    "final_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "d1a28eaeeca2a9e86da30aa2ad9ed3c81b10060d491b81e7b3072a096b6488dc"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 5,
+    "annexes": 0
+  }
+}
