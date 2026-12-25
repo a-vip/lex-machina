@@ -1249,11 +1249,33 @@ def search_corpus(
         top_bm25 = results[0]["bm25_score"] if results else 0.0
         top_tier = results[0]["ranking_explanation"]["provenance_tier"] if results else "NONE"
         top_status = results[0]["treatment_status"] if results else "none"
-        if not results or top_bm25 < 2.5:
+        top_doc_id = ranked[0][0] if ranked else -1
+        unique_raw = sorted(set(raw_norm))
+
+        def _term_coverage(tok_list: list[str], doc_id: int) -> float:
+            if not tok_list or doc_id < 0:
+                return 0.0
+            hits = sum(
+                1 for t in set(tok_list)
+                if any(d_i == doc_id for d_i, _ in postings.get(t, ()))
+            )
+            return hits / max(1, len(set(tok_list)))
+
+        top_cov = _term_coverage(unique_raw, top_doc_id)
+        for sq in sub_queries:
+            sq_toks = [_normalize_search_token(t) for t in re.findall(r"[a-z0-9]{2,}", sq.lower())]
+            top_cov = max(top_cov, _term_coverage(sq_toks, top_doc_id))
+
+        low_coverage_abstain = len(unique_raw) >= 3 and top_cov < 0.45
+        if not results or top_bm25 < 2.5 or low_coverage_abstain:
             cal_tier = "LOW_ABSTAIN_VERIFY_PRIMARY"
             cal_abstain = True
-            cal_score = round(min(35.0, top_bm25 * 10.0), 1)
-            cal_adv = "Weak or zero lexical/structural match in corpus. Abstain from citing unverified provisions and verify directly against official gazettes."
+            cal_score = round(min(35.0, (top_cov * 50.0) if low_coverage_abstain else (top_bm25 * 10.0)), 1)
+            cal_adv = (
+                f"Low query-term coverage ({round(top_cov * 100)}% of query terms matched top hit). Abstain from citing unverified provisions and verify directly against official gazettes."
+                if low_coverage_abstain and results
+                else "Weak or zero lexical/structural match in corpus. Abstain from citing unverified provisions and verify directly against official gazettes."
+            )
         elif top_tier == "PRIMARY_VERBATIM" and top_bm25 >= 6.0:
             cal_tier = "HIGH_PRIMARY_VERIFIED"
             cal_abstain = False
@@ -1279,6 +1301,7 @@ def search_corpus(
                 "score_0_100": cal_score,
                 "tier": cal_tier,
                 "abstention_recommended": cal_abstain,
+                "top_term_coverage": round(top_cov, 3),
                 "top_provenance_tier": top_tier,
                 "human_advisory": cal_adv,
             },

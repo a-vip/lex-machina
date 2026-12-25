@@ -1382,15 +1382,32 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
     const topBm25 = top[0]?.bm25_score || 0;
     const topTier = top[0]?.ranking_explanation?.provenance_tier || "NONE";
     const topStatus = top[0]?.treatment_status || "none";
+    const topDocId = top[0]?.id ?? -1;
+    const uniqueRaw = Array.from(new Set(raw));
+    const termCoverage = (toks: string[], docId: number) => {
+      const uniq = Array.from(new Set(toks));
+      if (!uniq.length || docId < 0) return 0;
+      const hits = uniq.filter((t) => (bm25.postings[t] || []).some(([d]: [number, number]) => d === docId)).length;
+      return hits / uniq.length;
+    };
+    let topCov = termCoverage(uniqueRaw, topDocId);
+    for (const sq of subQueries) {
+      const sqToks = (sq.toLowerCase().match(/[a-z0-9]{2,}/g) || []).map(normalizeToken);
+      topCov = Math.max(topCov, termCoverage(sqToks, topDocId));
+    }
+    const lowCoverageAbstain = uniqueRaw.length >= 3 && topCov < 0.45;
+
     let calTier = "MODERATE_STRUCTURED_BRIEF";
     let calAbstain = false;
     let calScore = Math.min(79, 45 + Math.min(32, topBm25 * 2));
     let calAdv = "Grounded in structured corpus brief or moderate BM25F score. Cross-check primary official URL before formal legal reliance.";
-    if (!top.length || topBm25 < 2.5) {
+    if (!top.length || topBm25 < 2.5 || lowCoverageAbstain) {
       calTier = "LOW_ABSTAIN_VERIFY_PRIMARY";
       calAbstain = true;
-      calScore = Math.min(35, topBm25 * 10);
-      calAdv = "Weak or zero lexical/structural match in corpus. Abstain from citing unverified provisions and verify directly against official gazettes.";
+      calScore = Math.min(35, lowCoverageAbstain ? topCov * 50 : topBm25 * 10);
+      calAdv = lowCoverageAbstain && top.length
+        ? `Low query-term coverage (${Math.round(topCov * 100)}% of query terms matched top hit). Abstain from citing unverified provisions and verify directly against official gazettes.`
+        : "Weak or zero lexical/structural match in corpus. Abstain from citing unverified provisions and verify directly against official gazettes.";
     } else if (topTier === "PRIMARY_VERBATIM" && topBm25 >= 6.0) {
       calTier = "HIGH_PRIMARY_VERIFIED";
       calScore = Math.min(98, 68 + Math.min(30, topBm25 * 1.4));
@@ -1408,6 +1425,7 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
         score_0_100: Number(calScore.toFixed(1)),
         tier: calTier,
         abstention_recommended: calAbstain,
+        top_term_coverage: Number(topCov.toFixed(3)),
         top_provenance_tier: topTier,
         human_advisory: calAdv
       },
