@@ -1,7 +1,7 @@
 /**
- * Lex Machina v3.0 — Zero-Dependency Stateless Remote Streamable HTTP Edge MCP Server
- * for Cloudflare Workers (100% 9-Tool + Token-Level Institutional Blame + Verbatim Quote
- * Verification + MCP Resources + 4 MCP Prompts Parity).
+ * Lex Machina v8.0 — Zero-Dependency Stateless Remote Streamable HTTP Edge MCP Server
+ * for Cloudflare Workers (14 Tools, 12 Resources, 12 REST Endpoints, BM25F + Query
+ * Decomposition + Explainable RRF + Claim-Level Verification + Trust Calibration).
  *
  * Deployed purely via GitHub Actions (zero local node_modules!).
  * Serves `POST /mcp` (MCP JSON-RPC 2.0 Streamable HTTP) and `GET /health` globally
@@ -35,7 +35,7 @@ const READ_ONLY = {
 const TOOLS_SPEC = [
   {
     name: "list_instruments",
-    description: "List all 110 tracked planetary AI, data-center/energy, privacy/data-protection, cyber, full IHL (Geneva I-IV, AP I-II, CCW, TPNW, Rome Statute), global national (90+ jurisdictions), ISO/IEC 42001, and 30 landmark court judgments/litigation dossiers with SHA-256 provenance.",
+    description: "List all 255+ tracked planetary AI, data-center/energy, privacy/data-protection, cyber, full IHL (Geneva I-IV, AP I-II, CCW, TPNW, Rome Statute), global national (106+ jurisdictions), ISO/IEC 42001, and 141 landmark court judgments/litigation dossiers with SHA-256 provenance.",
     annotations: READ_ONLY,
     inputSchema: {
       type: "object",
@@ -105,7 +105,7 @@ const TOOLS_SPEC = [
   },
   {
     name: "search_corpus",
-    description: "BM25 legal search with UK<->US spelling normalization and planetary legal acronym expansion across all 110 statutes, data-center laws, privacy laws, disarmament treaties (CCW, TPNW, Rome Statute, Geneva), and 30 landmark court cases.",
+    description: "Hybrid BM25F (title/heading 3x, context 2x, body 1x) + Deterministic Multi-Issue Query Decomposition + Graph-Authority RRF legal search with UK<->US spelling normalization, transparent per-result ranking_explanation, and confidence_calibration across all 255+ instruments and 141 landmark court cases.",
     annotations: READ_ONLY,
     inputSchema: {
       type: "object",
@@ -148,7 +148,7 @@ const TOOLS_SPEC = [
   },
   {
     name: "verify_citations",
-    description: "Deterministic Stanford-RegLab-grade ABA Formal Opinion 512 anti-hallucination verifier checking compound statutory references, verbatim quoted strings, and bitemporal validity.",
+    description: "Deterministic Stanford-RegLab-grade ABA Formal Opinion 512 anti-hallucination verifier checking compound statutory references, verbatim quoted strings, 2025-2026 case-law traps (Ross, Bartz, Raw Story), atomic sentence-level claim_level_audit, and calibrated selective abstention.",
     annotations: READ_ONLY,
     inputSchema: {
       type: "object",
@@ -172,7 +172,7 @@ const TOOLS_SPEC = [
   },
   {
     name: "fact_check_legal_claim",
-    description: "Deterministic primary-source legal fact-checker combining ABA Formal Opinion 512 citation/quote auditing with the 20-entry verified legal fact-check ledger (fact-checks.json) to catch outdated bitemporal claims (EO 14110, Digital Omnibus 2026/1744, Canada Bill C-27, Brazil PL 2338) and AI litigation myths.",
+    description: "Deterministic primary-source legal fact-checker combining ABA Formal Opinion 512 citation/quote auditing with the 28-entry verified legal fact-check ledger (fact-checks.json), word-boundary safety, and confidence_calibration.",
     annotations: READ_ONLY,
     inputSchema: {
       type: "object",
@@ -1102,6 +1102,17 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
       warnings.push("JUDICIAL STATUS WARNING: CJEU EU AI Act cases C-829/26 (Mobilguru), C-245/25 (DZI), and C-159/25 (Rowicz) are PENDING preliminary references, not yet final judgments.");
     }
 
+    // 2025-2026 Case-Law Traps (v8.0 parity)
+    if (/Thomson\s+Reuters\s+v\.?\s+Ross|Ross\s+Intelligence/i.test(draft) && /\b(?:fair\s+use\s+(?:was\s+)?(?:upheld|granted|won|protected|established)|won\s+on\s+fair\s+use)\b/i.test(draft) && !/reject|denied|no\s+fair\s+use|against\s+ross|non-?transformative|affirmed|not\s+fair\s+use/i.test(draft)) {
+      warnings.push("CASE-LAW STATUS WARNING: In Thomson Reuters v. Ross Intelligence (3d Cir. Sept 2026), the Third Circuit REJECTED fair use for copying Westlaw headnotes — do not cite it as upholding fair use.");
+    }
+    if (/Bartz\s+v\.?\s+Anthropic/i.test(draft) && /\b(?:blanket\s+fair\s+use|all\s+training\s+data|pirated\s+(?:books|libraries)\s+(?:were\s+)?(?:held|deemed)\s+fair\s+use)\b/i.test(draft) && !/shadow\s+librar|1\.5\s*billion|settlement|not\s+fair\s+use|distinguish|non-?fair/i.test(draft)) {
+      warnings.push("CASE-LAW STATUS WARNING: Bartz v. Anthropic did NOT grant blanket fair use for pirated shadow libraries — Anthropic agreed to a ~$1.5B settlement over pirated books.");
+    }
+    if (/Raw\s+Story(?:\s+v\.?\s+OpenAI)?/i.test(draft) && /\b(?:permanently\s+dismissed|killed\s+dmca|ended\s+dmca|barred\s+dmca)\b/i.test(draft) && !/vacat|remand|reinstat|reviv/i.test(draft)) {
+      warnings.push("CASE-LAW STATUS WARNING: Raw Story v. OpenAI did NOT permanently kill DMCA § 1202 claims — the Second Circuit vacated and remanded the district dismissal in 2026.");
+    }
+
     // Judicial precedent audit: match catalog caselaw + verified SovDash Case Law Engine rulings
     const draftLow = draft.toLowerCase();
     const draftNorm = draftLow.replace(/[^a-z0-9]+/g, " ");
@@ -1175,6 +1186,47 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
     }
 
     const failed = checks.filter((c) => ["NOT_IN_CORPUS_OR_NONEXISTENT", "REVOKED_STATUTE_CITED_AS_ACTIVE"].includes(c.verdict));
+
+    // Atomic Claim-Level Audit (sentence-by-sentence breakdown + selective abstention)
+    const rawSents = draft.split(/(?<=[.!?\n])\s+/).map((s) => s.trim()).filter((s) => s.length >= 12).slice(0, 25);
+    const warnTriggers: Array<[RegExp, string]> = [
+      [/Executive\s+Order\s+14110|\bEO\s*14110\b/i, "EO 14110 warning"],
+      [/PL\s*2338(?:\/2023)?/i, "Brazil PL 2338 warning"],
+      [/\b(?:Bill\s+C-27|AIDA)\b/i, "Canada Bill C-27 warning"],
+      [/Thomson\s+Reuters\s+v\.?\s+Ross|Ross\s+Intelligence/i, "Ross 3d Cir. warning"],
+      [/Bartz\s+v\.?\s+Anthropic/i, "Bartz settlement warning"],
+      [/Raw\s+Story/i, "Raw Story 2d Cir. warning"]
+    ];
+    const claimLevelAudit = rawSents.map((sent, idx) => {
+      const sLow = sent.toLowerCase();
+      const artMatch = (p: string) => {
+        const m = String(p || "").match(/article-(\d+)/);
+        return m ? `article ${Number(m[1])}` : "";
+      };
+      const fRefs = failed
+        .filter((c) => sLow.includes(String(c.citation_match || "").toLowerCase()) || (artMatch(c.provision) && sLow.includes(artMatch(c.provision))))
+        .map((c) => c.citation_match);
+      const wRefs = warnTriggers
+        .filter(([rx, lbl]) => rx.test(sent) && warnings.some((w) => w.toLowerCase().includes(lbl.split(" ")[0].toLowerCase())))
+        .map(([, lbl]) => lbl);
+      const vRefs = checks
+        .filter((c) => ["VERIFIED", "VERIFIED_CASE_LAW", "VERIFIED_TEXT_NOT_YET_APPLICABLE"].includes(c.verdict))
+        .filter((c) => sLow.includes(String(c.citation_match || "").toLowerCase()) || (artMatch(c.provision) && sLow.includes(artMatch(c.provision))))
+        .map((c) => c.citation_match);
+      if (fRefs.length || wRefs.length) {
+        return { sentence_index: idx + 1, claim_text: sent.slice(0, 220), status: "CONTRADICTED_OR_STALE", confidence: "HIGH_ERROR_DETECTED", evidence_refs: [...fRefs, ...wRefs].slice(0, 6) };
+      }
+      if (vRefs.length) {
+        return { sentence_index: idx + 1, claim_text: sent.slice(0, 220), status: "SUPPORTED_BY_PRIMARY", confidence: "HIGH_PRIMARY_VERIFIED", evidence_refs: vRefs.slice(0, 6) };
+      }
+      return { sentence_index: idx + 1, claim_text: sent.slice(0, 220), status: "UNVERIFIED_ABSTAIN", confidence: "LOW_ABSTAIN_VERIFY_PRIMARY", evidence_refs: [] };
+    });
+
+    const abstainRec = failed.length > 0 || warnings.length > 0 || checks.length === 0;
+    const calTier = abstainRec ? "LOW_ABSTAIN_VERIFY_PRIMARY" : "HIGH_PRIMARY_VERIFIED";
+    const calScore = !abstainRec ? 92.0 : (failed.length ? 15.0 : (warnings.length ? 35.0 : 20.0));
+    const plainSummary = `Checked ${checks.length} citation(s) across ${claimLevelAudit.length} sentence(s): ${checks.length - failed.length} verified, ${failed.length} failed, ${warnings.length} warning(s). ${!abstainRec ? "All detected citations grounded in primary corpus." : "Attorney verification / abstention recommended before relying on this text."}`;
+
     return {
       aba_formal_opinion_512_audit: !failed.length && !warnings.length ? "PASS" : "REQUIRES_ATTORNEY_CORRECTION",
       as_of_date: asOf,
@@ -1182,52 +1234,86 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
       citations_failed: failed.length,
       warnings,
       citation_checks: checks,
-      quote_checks: quoteChecks
+      quote_checks: quoteChecks,
+      claim_level_audit: claimLevelAudit,
+      plain_english_summary: plainSummary,
+      confidence_calibration: {
+        score_0_100: calScore,
+        tier: calTier,
+        abstention_recommended: abstainRec,
+        human_advisory: plainSummary
+      }
     };
   }
 
   if (name === "search_corpus") {
     const bm25 = await fetchCorpusJson(env, "bm25-index.json");
     if (!bm25) return { error: "bm25-index.json unavailable" };
-    const qLow = String(args.query || "").toLowerCase();
+    const qRaw = String(args.query || "");
+    const qLow = qRaw.toLowerCase();
     const raw = (qLow.match(/[a-z0-9]{2,}/g) || []).map(normalizeToken);
-    const expanded: string[] = [];
-    for (const t of raw) {
-      expanded.push(t);
-      if (LEGAL_SYNONYMS[t]) expanded.push(...LEGAL_SYNONYMS[t]);
-    }
-    const terms = Array.from(new Set(expanded));
+    const expandTokens = (toks: string[]) => {
+      const out: string[] = [];
+      for (const t of toks) {
+        out.push(t);
+        if (LEGAL_SYNONYMS[t]) out.push(...LEGAL_SYNONYMS[t]);
+      }
+      return Array.from(new Set(out));
+    };
+    const terms = expandTokens(raw);
+    const subParts = qRaw.split(/\s+(?:and|vs\.?|versus)\s+|;\s*|\?\s+/i).map((s) => s.trim()).filter(Boolean);
+    const validSubs = subParts.filter((s) => ((s.toLowerCase().match(/[a-z0-9]{2,}/g) || []).length >= 2));
+    const subQueries = validSubs.length >= 2 ? validSubs.slice(0, 3) : [];
+
     const jf = args.jurisdiction ? String(args.jurisdiction).toLowerCase() : null;
     const cf = args.country ? resolveCountryCode(String(args.country)) : null;
     const df = args.domain ? String(args.domain).toLowerCase() : null;
     const limit = Math.min(40, Math.max(1, Number(args.limit) || 20));
     const instByPath = new Map<string, any>((catalog.instruments || []).map((i: any) => [i.path.toLowerCase(), i]));
     const mentionsRevoked = /revok|14110|c-27|c27|lapsed|prorog/i.test(qLow);
+    const primaryModes = new Set(["full_primary_xhtml_akn", "full_primary_pdf", "full_primary_html"]);
 
-    const scores: Record<number, number> = {};
     const avgdl = bm25.avgdl || 100;
-    for (const t of terms) {
-      const plist = bm25.postings[t];
-      if (!plist) continue;
-      const idf = bm25.idf[t] || 1.0;
-      for (const [docId, tf] of plist) {
-        const doc = bm25.docs[docId];
-        const inst = instByPath.get(String(doc.instrument_path || "").toLowerCase());
-        if (jf && doc.jurisdiction.toLowerCase() !== jf) continue;
-        if (df && String(doc.domain || inst?.domain || "").toLowerCase() !== df) continue;
-        if (cf) {
-          const codes: string[] = (inst?.country_codes || []).map((c: string) => c.toLowerCase());
-          if (!codes.includes(cf) && doc.jurisdiction.toLowerCase() !== cf) continue;
+    const scoreTerms = (tList: string[]): Record<number, number> => {
+      const scMap: Record<number, number> = {};
+      for (const t of tList) {
+        const plist = bm25.postings[t];
+        if (!plist) continue;
+        const idf = bm25.idf[t] || 1.0;
+        for (const [docId, tf] of plist) {
+          const doc = bm25.docs[docId];
+          const inst = instByPath.get(String(doc.instrument_path || "").toLowerCase());
+          if (jf && doc.jurisdiction.toLowerCase() !== jf) continue;
+          if (df && String(doc.domain || inst?.domain || "").toLowerCase() !== df) continue;
+          if (cf) {
+            const codes: string[] = (inst?.country_codes || []).map((c: string) => c.toLowerCase());
+            if (!codes.includes(cf) && doc.jurisdiction.toLowerCase() !== cf) continue;
+          }
+          const dl = doc.dl || 100;
+          scMap[docId] = (scMap[docId] || 0) + idf * ((tf * 2.5) / (tf + 1.5 * (0.25 + 0.75 * (dl / avgdl))));
         }
-        const dl = doc.dl || 100;
-        scores[docId] = (scores[docId] || 0) + idf * ((tf * 2.5) / (tf + 1.5 * (0.25 + 0.75 * (dl / avgdl))));
+      }
+      return scMap;
+    };
+
+    const scores = scoreTerms(terms);
+    const poolSet = new Set<number>(
+      Object.entries(scores).sort((a, b) => b[1] - a[1]).slice(0, 60).map(([id]) => Number(id))
+    );
+    const subRankedLists: number[][] = [];
+    const subHitCounts: Record<number, number> = {};
+    for (const sq of subQueries) {
+      const sqToks = expandTokens((sq.toLowerCase().match(/[a-z0-9]{2,}/g) || []).map(normalizeToken));
+      const sqScores = scoreTerms(sqToks);
+      const sqTop = Object.entries(sqScores).sort((a, b) => b[1] - a[1]).slice(0, 40).map(([id]) => Number(id));
+      subRankedLists.push(sqTop);
+      for (const did of sqTop) {
+        subHitCounts[did] = (subHitCounts[did] || 0) + 1;
+        poolSet.add(did);
       }
     }
 
-    const pool = Object.entries(scores)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 60)
-      .map(([id]) => Number(id));
+    const pool = Array.from(poolSet).sort((a, b) => (scores[b] || 0) - (scores[a] || 0)).slice(0, 60);
 
     const phraseScore = (docId: number) => {
       const d = bm25.docs[docId];
@@ -1250,8 +1336,12 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
       return (scores[b] || 0) * wb - (scores[a] || 0) * wa;
     });
 
+    const bmRankMap = new Map<number, number>(pool.map((d, i) => [d, i + 1]));
+    const phRankMap = new Map<number, number>(phraseRanked.map((d, i) => [d, i + 1]));
+    const auRankMap = new Map<number, number>(authRanked.map((d, i) => [d, i + 1]));
+
     const rrf: Record<number, number> = {};
-    for (const lst of [pool, phraseRanked, authRanked]) {
+    for (const lst of [pool, phraseRanked, authRanked, ...subRankedLists]) {
       lst.forEach((docId, i) => {
         rrf[docId] = (rrf[docId] || 0) + 1.0 / (60.0 + i + 1);
       });
@@ -1264,18 +1354,65 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
         const docId = Number(id);
         const doc = bm25.docs[docId];
         const inst = instByPath.get(String(doc.instrument_path || "").toLowerCase());
+        const provMode = doc.provenance_mode || "unknown";
+        const provTier = primaryModes.has(provMode) ? "PRIMARY_VERBATIM" : "STRUCTURED_BRIEF";
+        const aWeight = Number(doc.authority_weight || 1.0);
+        const tStatus = doc.treatment_status || "in_force";
         return {
           rrf_score: Number(rrfSc.toFixed(5)),
           bm25_score: Number((scores[docId] || 0).toFixed(3)),
-          authority_weight: doc.authority_weight || 1.0,
-          treatment_status: doc.treatment_status || "in_force",
+          authority_weight: aWeight,
+          treatment_status: tStatus,
           ...doc,
           domain: doc.domain || inst?.domain || null,
           country_codes: inst?.country_codes || [],
-          corpus_url: `https://github.com/a-vip/lex-machina/blob/corpus/${doc.instrument_path}/${doc.provision}`
+          corpus_url: `https://github.com/a-vip/lex-machina/blob/corpus/${doc.instrument_path}/${doc.provision}`,
+          ranking_explanation: {
+            bm25f_rank: bmRankMap.get(docId) ?? null,
+            phrase_rank: phRankMap.get(docId) ?? null,
+            authority_rank: auRankMap.get(docId) ?? null,
+            authority_weight: aWeight,
+            treatment_status: tStatus,
+            provenance_tier: provTier,
+            sub_query_hits: subHitCounts[docId] || 0
+          }
         };
       });
-    return { query: args.query, engine: "Hybrid-BM25+Phrase+GraphRRF-v7", match_count: Object.keys(scores).length, results: top };
+
+    const topBm25 = top[0]?.bm25_score || 0;
+    const topTier = top[0]?.ranking_explanation?.provenance_tier || "NONE";
+    const topStatus = top[0]?.treatment_status || "none";
+    let calTier = "MODERATE_STRUCTURED_BRIEF";
+    let calAbstain = false;
+    let calScore = Math.min(79, 45 + Math.min(32, topBm25 * 2));
+    let calAdv = "Grounded in structured corpus brief or moderate BM25F score. Cross-check primary official URL before formal legal reliance.";
+    if (!top.length || topBm25 < 2.5) {
+      calTier = "LOW_ABSTAIN_VERIFY_PRIMARY";
+      calAbstain = true;
+      calScore = Math.min(35, topBm25 * 10);
+      calAdv = "Weak or zero lexical/structural match in corpus. Abstain from citing unverified provisions and verify directly against official gazettes.";
+    } else if (topTier === "PRIMARY_VERBATIM" && topBm25 >= 6.0) {
+      calTier = "HIGH_PRIMARY_VERIFIED";
+      calScore = Math.min(98, 68 + Math.min(30, topBm25 * 1.4));
+      calAdv = topStatus !== "revoked_or_lapsed"
+        ? "Top hit is verbatim primary text. Still verify bitemporal status via check_applicability."
+        : "Caution: Top hit carries revoked_or_lapsed treatment status — do not cite as active law.";
+    }
+
+    return {
+      query: args.query,
+      decomposed_sub_queries: subQueries,
+      engine: "Hybrid-BM25F+Decomp+GraphRRF-v8",
+      match_count: Object.keys(scores).length,
+      confidence_calibration: {
+        score_0_100: Number(calScore.toFixed(1)),
+        tier: calTier,
+        abstention_recommended: calAbstain,
+        top_provenance_tier: topTier,
+        human_advisory: calAdv
+      },
+      results: top
+    };
   }
 
   if (name === "fact_check_legal_claim") {
@@ -1296,12 +1433,16 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
       const kws: string[] = entry.keywords || [];
       for (const kw of kws) {
         const kwLow = kw.toLowerCase();
-        if (claimLow.includes(kwLow)) sc += kwLow.includes(" ") ? 4 : 2.5;
+        const isShortSingle = !kwLow.includes(" ") && kwLow.length <= 4;
+        const hitKw = isShortSingle
+          ? new RegExp(`\\b${kwLow.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(claimLow)
+          : claimLow.includes(kwLow);
+        if (hitKw) sc += kwLow.includes(" ") ? 4 : 2.5;
         else if (expanded.has(normalizeToken(kwLow))) sc += 1.2;
       }
       const topicToks = String(entry.topic || "").split("_");
       for (const tt of topicToks) {
-        if (tt.length > 2 && claimLow.includes(tt)) sc += 1;
+        if (tt.length > 2 && new RegExp(`\\b${tt.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(claimLow)) sc += 1;
       }
       if (sc >= 2.5) scored.push({ score: Number(sc.toFixed(2)), entry });
     }
@@ -1329,13 +1470,22 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
       verdict = "CONSISTENT_WITH_PRIMARY_LAW";
     }
 
+    const fcAbstain = verdict === "NO_MATCHING_LEDGER_ENTRY_USE_SEARCH";
     return {
       claim,
       as_of_date: asOf,
       verdict,
       matched_count: matched.length,
       matched_fact_checks: matched,
-      citation_audit: citationAudit
+      citation_audit: citationAudit,
+      confidence_calibration: {
+        score_0_100: fcAbstain ? 25.0 : (matched.length ? 92.0 : 70.0),
+        tier: fcAbstain ? "LOW_ABSTAIN_VERIFY_PRIMARY" : "HIGH_PRIMARY_VERIFIED",
+        abstention_recommended: fcAbstain,
+        human_advisory: fcAbstain
+          ? "No verified entry matched in the 28-entry fact-check ledger. Run search_corpus and verify against primary official sources before concluding."
+          : `Grounded against ${matched.length} verified fact-check ledger entry/entries and ABA 512 citation audit.`
+      }
     };
   }
 
@@ -1426,6 +1576,7 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
       }
     }
 
+    const caseAbstain = precedents.length === 0;
     return {
       query: scenario,
       jurisdiction_filter: jurFilter,
@@ -1436,6 +1587,14 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
       fact_checks: matchedFactChecks,
       primary_excerpts: excerpts,
       bm25_hits: (bm25Res?.results || []).slice(0, 5),
+      confidence_calibration: {
+        score_0_100: caseAbstain ? 20.0 : Number(Math.min(94.0, 58.0 + precedents.length * 6.0 + statutes.length * 3.0).toFixed(1)),
+        tier: caseAbstain ? "LOW_ABSTAIN_VERIFY_PRIMARY" : (precedents.length >= 2 ? "HIGH_PRIMARY_VERIFIED" : "MODERATE_STRUCTURED_BRIEF"),
+        abstention_recommended: caseAbstain,
+        human_advisory: caseAbstain
+          ? "No controlling or pending precedent matched in corpus. Abstain from inferring judicial outcomes and consult court dockets directly."
+          : `Retrieved ${precedents.length} precedent(s) and ${statutes.length} governing statute(s). Distinguish binding appellate rulings from pending litigation.`
+      },
       procedural_caution: "Distinguish binding appellate/CJEU/ICJ precedent ('binding_precedent') from trial-level rulings/settled disputes ('trial_ruling_or_settled') and active pre-merits cases ('pending_litigation')."
     };
   }
@@ -1605,7 +1764,7 @@ export default {
       return new Response(
         JSON.stringify({
           service: "lex-machina-edge-mcp",
-          version: "7.0.0",
+          version: "8.0.0",
           transport: "streamable-http",
           tools_count: TOOLS_SPEC.length,
           prompts_count: PROMPTS_SPEC.length,
@@ -1620,7 +1779,9 @@ export default {
             "/api/case-analysis",
             "/api/caselaw",
             "/api/policy-tracker",
-            "/api/compare"
+            "/api/compare",
+            "/api/agentic-report",
+            "/api/self-heal"
           ],
           zero_data_retention: true,
           corpus: `${env.LEX_MACHINA_REPO || DEFAULT_REPO}@${env.LEX_MACHINA_BRANCH || DEFAULT_BRANCH}`
@@ -1633,7 +1794,7 @@ export default {
       return new Response(
         JSON.stringify({
           name: "lex-machina",
-          version: "7.0.0",
+          version: "8.0.0",
           protocolVersion: "2025-03-26",
           transport: "streamable-http",
           tools: TOOLS_SPEC.map((t) => t.name),
@@ -1724,6 +1885,14 @@ export default {
         });
         return new Response(JSON.stringify(data), { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
       }
+      if (url.pathname === "/api/agentic-report") {
+        const txt = (await fetchCorpusText(env, "monitor/agentic-improvement-report.json")) || "{}";
+        return new Response(txt, { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      }
+      if (url.pathname === "/api/self-heal") {
+        const txt = (await fetchCorpusText(env, "monitor/self-heal-ledger.json")) || "{}";
+        return new Response(txt, { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      }
     }
 
     if (url.pathname === "/mcp" && request.method === "POST") {
@@ -1738,7 +1907,7 @@ export default {
         result = {
           protocolVersion: "2025-03-26",
           capabilities: { tools: {}, resources: {}, prompts: {} },
-          serverInfo: { name: "lex-machina", version: "7.0.0" }
+          serverInfo: { name: "lex-machina", version: "8.0.0" }
         };
       } else if (body.method === "notifications/initialized" || body.method === "ping") {
         result = { ok: true };

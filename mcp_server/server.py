@@ -64,18 +64,18 @@ READ_ONLY_ANNOTATIONS = (
 mcp = _MCPServer(
     "lex-machina",
     instructions=(
-        "Authoritative bitemporal legal-informatics, Hybrid RRF + GraphRAG case-law analyzer, autonomous "
-        "self-improving policy-tracker, and deterministic citation-verification MCP server (v7.0) with 14 "
-        "tools and 12 resources covering 254+ planetary instruments across 106+ jurisdictions: global AI "
-        "regulation (EU AI Act + Digital Omnibus 2026/1744 + GPAI Code of Practice, EU Product Liability "
-        "2024/2853, Italy Law 132/2025, Vietnam AI Law 134/2025 & DTI 71/2025, Peru DS 115-2025/Law 32314, "
-        "Taiwan AI Basic Act, Denmark Deepfake Copyright, India DPDP Rules 2025, NY RAISE Act, CA SB 53 & "
-        "SB 243, US TAKE IT DOWN Act, TX TRAIGA, China CAC, UK DUAA, KR AI Basic Act, JP AI Promotion Act, "
-        "SG Agentic AI, CoE CETS 225, ISO/IEC 42001), 673 continuously verified Global AI Policy Tracker entries, "
-        "Data Center & Energy laws, Privacy & Cyber laws, Full IHL (Geneva I-IV, AP I-II, CCW, TPNW, Rome "
-        "Statute), 140+ Landmark Judicial Precedents (incl. Thomson Reuters v. Ross 3rd Cir., Bartz v. "
-        "Anthropic $1.5B, Kadrey v. Meta, ANI v. OpenAI Delhi HC, Raw Story 2nd Cir., Suno/Udio, Beijing "
-        "Internet Court, ICO v. Clearview, CJEU, ECHR, ICJ), and 28 Primary-Source Verified Legal Fact Checks."
+        "Authoritative bitemporal legal-informatics, Explainable Hybrid BM25F + Query Decomposition + GraphRAG RRF "
+        "case-law analyzer, trust-calibrated ABA Formal Opinion 512 claim-level verifier, and autonomous "
+        "self-improving policy-tracker MCP server (v8.0) with 14 tools and 12 resources covering 255+ planetary "
+        "instruments across 106+ jurisdictions: global AI regulation (EU AI Act + Digital Omnibus 2026/1744 + GPAI "
+        "Code of Practice, EU Product Liability 2024/2853, Italy Law 132/2025, Vietnam AI Law 134/2025 & DTI 71/2025, "
+        "Peru DS 115-2025/Law 32314, Taiwan AI Basic Act, Denmark Deepfake Copyright, India DPDP Rules 2025, NY "
+        "RAISE Act, CA SB 53 & SB 243, US TAKE IT DOWN Act, TX TRAIGA, China CAC, UK DUAA, KR AI Basic Act, JP AI "
+        "Promotion Act, SG Agentic AI, CoE CETS 225, ISO/IEC 42001), 673 continuously verified Global AI Policy "
+        "Tracker entries, Data Center & Energy laws, Privacy & Cyber laws, Full IHL (Geneva I-IV, AP I-II, CCW, "
+        "TPNW, Rome Statute), 141 Landmark Judicial Precedents (incl. Thomson Reuters v. Ross 3rd Cir., Bartz v. "
+        "Anthropic $1.5B, Kadrey v. Meta, ANI v. OpenAI Delhi HC, Raw Story 2nd Cir., Suno/Udio, Beijing Internet "
+        "Court, ICO v. Clearview, CJEU, ECHR, ICJ), and 28 Primary-Source Verified Legal Fact Checks."
     ),
 )
 
@@ -1091,6 +1091,20 @@ def blame_provision(
     }
 
 
+PRIMARY_PROVENANCE_MODES = frozenset({"full_primary_xhtml_akn", "full_primary_pdf", "full_primary_html"})
+
+
+def _decompose_legal_query(query: str) -> list[str]:
+    """Deterministically split multi-issue or comparative legal queries into atomic sub-queries."""
+    parts = [p.strip() for p in re.split(r"\s+(?:and|vs\.?|versus)\s+|;\s*|\?\s+", query, flags=re.I) if p.strip()]
+    valid: list[str] = []
+    for p in parts:
+        toks = [_normalize_search_token(t) for t in re.findall(r"[a-z0-9]{2,}", p.lower())]
+        if len(toks) >= 2:
+            valid.append(p)
+    return valid[:3] if len(valid) >= 2 else []
+
+
 @_tool_decorator()
 def search_corpus(
     query: str,
@@ -1098,9 +1112,10 @@ def search_corpus(
     domain: str | None = None,
 ) -> dict[str, Any]:
     """
-    Search across the entire corpus using precomputed BM25 ranking with automatic
-    UK<->US legal spelling normalization (`categorisation`/`categorization`, `defence`/`defense`)
-    and legal acronym synonym expansion (`FRIA`, `RBI`, `GPAI`, `LAWS`, `CRA`, `DORA`, `NIS2`).
+    Search across the entire corpus using Hybrid BM25F (title/heading 3x, context 2x, body 1x)
+    + Deterministic Multi-Issue Query Decomposition + Citation-Graph Authority RRF ranking,
+    with UK<->US spelling normalization, legal acronym expansion, transparent per-result
+    `ranking_explanation`, and calibrated `confidence_calibration` / selective abstention.
     """
     bm25 = _fetch_raw_json("bm25-index.json")
     raw_terms = re.findall(r"[a-z0-9]{2,}", query.lower())
@@ -1111,6 +1126,7 @@ def search_corpus(
         if nt in LEGAL_QUERY_SYNONYMS:
             query_terms.extend(LEGAL_QUERY_SYNONYMS[nt])
 
+    sub_queries = _decompose_legal_query(query)
     jf = jurisdiction.strip().lower() if jurisdiction else None
     df = domain.strip().lower() if domain else None
 
@@ -1124,23 +1140,44 @@ def search_corpus(
         raw_norm = [_normalize_search_token(t) for t in raw_terms]
         mentions_revoked = any(w in q_low for w in ("revok", "14110", "c-27", "c27", "lapsed", "prorog"))
 
-        bm_scores: dict[int, float] = {}
-        for term in set(query_terms):
-            plist = postings.get(term)
-            if not plist:
-                continue
-            term_idf = idf.get(term, 1.0)
-            for doc_id, tf in plist:
-                doc = docs[doc_id]
-                if jf and doc["jurisdiction"].lower() != jf:
+        def _score_terms(tset: set[str]) -> dict[int, float]:
+            sc_map: dict[int, float] = {}
+            for term in tset:
+                plist = postings.get(term)
+                if not plist:
                     continue
-                if df and str(doc.get("domain", "")).lower() != df:
-                    continue
-                dl = doc.get("dl", 100) or 100
-                denom = tf + k1 * (1.0 - b + b * (dl / avgdl))
-                bm_scores[doc_id] = bm_scores.get(doc_id, 0.0) + term_idf * ((tf * (k1 + 1.0)) / denom)
+                term_idf = idf.get(term, 1.0)
+                for doc_id, tf in plist:
+                    doc = docs[doc_id]
+                    if jf and doc["jurisdiction"].lower() != jf:
+                        continue
+                    if df and str(doc.get("domain", "")).lower() != df:
+                        continue
+                    dl = doc.get("dl", 100) or 100
+                    denom = tf + k1 * (1.0 - b + b * (dl / avgdl))
+                    sc_map[doc_id] = sc_map.get(doc_id, 0.0) + term_idf * ((tf * (k1 + 1.0)) / denom)
+            return sc_map
 
-        pool = [did for did, _ in sorted(bm_scores.items(), key=lambda kv: -kv[1])[:60]]
+        bm_scores = _score_terms(set(query_terms))
+        sub_ranked_lists: list[list[int]] = []
+        sub_hit_counts: dict[int, int] = {}
+        pool_set: set[int] = set(did for did, _ in sorted(bm_scores.items(), key=lambda kv: -kv[1])[:60])
+
+        for sq in sub_queries:
+            sq_raw = [_normalize_search_token(t) for t in re.findall(r"[a-z0-9]{2,}", sq.lower())]
+            sq_exp: set[str] = set()
+            for t in sq_raw:
+                sq_exp.add(t)
+                if t in LEGAL_QUERY_SYNONYMS:
+                    sq_exp.update(LEGAL_QUERY_SYNONYMS[t])
+            sq_scores = _score_terms(sq_exp)
+            sq_top = [did for did, _ in sorted(sq_scores.items(), key=lambda kv: -kv[1])[:40]]
+            sub_ranked_lists.append(sq_top)
+            for did in sq_top:
+                sub_hit_counts[did] = sub_hit_counts.get(did, 0) + 1
+                pool_set.add(did)
+
+        pool = sorted(pool_set, key=lambda did: -bm_scores.get(did, 0.0))[:60]
 
         # Rank 2: Phrase / title / contextual overlap reranker
         def _phrase_score(did: int) -> float:
@@ -1166,9 +1203,13 @@ def search_corpus(
 
         auth_ranked = sorted(pool, key=lambda did: -_auth_score(did))
 
-        # Reciprocal Rank Fusion (k=60) across BM25, Phrase/Title, and Graph-Authority rankings
+        bm_rank_map = {did: i for i, did in enumerate(pool, start=1)}
+        ph_rank_map = {did: i for i, did in enumerate(phrase_ranked, start=1)}
+        au_rank_map = {did: i for i, did in enumerate(auth_ranked, start=1)}
+
+        # Reciprocal Rank Fusion (k=60) across BM25F, Phrase/Title, Graph-Authority, and Sub-Query rankings
         rrf_scores: dict[int, float] = {}
-        for r_list in (pool, phrase_ranked, auth_ranked):
+        for r_list in [pool, phrase_ranked, auth_ranked, *sub_ranked_lists]:
             for rank_i, did in enumerate(r_list, start=1):
                 rrf_scores[did] = rrf_scores.get(did, 0.0) + 1.0 / (60.0 + rank_i)
 
@@ -1176,11 +1217,15 @@ def search_corpus(
         results = []
         for doc_id, rrf_sc in ranked:
             doc = docs[doc_id]
+            prov_mode = doc.get("provenance_mode", "unknown")
+            prov_tier = "PRIMARY_VERBATIM" if prov_mode in PRIMARY_PROVENANCE_MODES else "STRUCTURED_BRIEF"
+            t_status = doc.get("treatment_status", "in_force")
+            a_weight = float(doc.get("authority_weight", 1.0))
             results.append({
                 "rrf_score": round(rrf_sc, 5),
                 "bm25_score": round(bm_scores.get(doc_id, 0.0), 3),
-                "authority_weight": doc.get("authority_weight", 1.0),
-                "treatment_status": doc.get("treatment_status", "in_force"),
+                "authority_weight": a_weight,
+                "treatment_status": t_status,
                 "instrument_path": doc["instrument_path"],
                 "instrument_title": doc["instrument_title"],
                 "jurisdiction": doc["jurisdiction"],
@@ -1188,14 +1233,55 @@ def search_corpus(
                 "heading": doc["heading"],
                 "latest_stage": doc["latest_stage"],
                 "latest_date": doc["latest_date"],
-                "provenance_mode": doc.get("provenance_mode", "unknown"),
+                "provenance_mode": prov_mode,
                 "snippet": doc.get("snippet", ""),
+                "ranking_explanation": {
+                    "bm25f_rank": bm_rank_map.get(doc_id),
+                    "phrase_rank": ph_rank_map.get(doc_id),
+                    "authority_rank": au_rank_map.get(doc_id),
+                    "authority_weight": a_weight,
+                    "treatment_status": t_status,
+                    "provenance_tier": prov_tier,
+                    "sub_query_hits": sub_hit_counts.get(doc_id, 0),
+                },
             })
+
+        top_bm25 = results[0]["bm25_score"] if results else 0.0
+        top_tier = results[0]["ranking_explanation"]["provenance_tier"] if results else "NONE"
+        top_status = results[0]["treatment_status"] if results else "none"
+        if not results or top_bm25 < 2.5:
+            cal_tier = "LOW_ABSTAIN_VERIFY_PRIMARY"
+            cal_abstain = True
+            cal_score = round(min(35.0, top_bm25 * 10.0), 1)
+            cal_adv = "Weak or zero lexical/structural match in corpus. Abstain from citing unverified provisions and verify directly against official gazettes."
+        elif top_tier == "PRIMARY_VERBATIM" and top_bm25 >= 6.0:
+            cal_tier = "HIGH_PRIMARY_VERIFIED"
+            cal_abstain = False
+            cal_score = round(min(98.0, 68.0 + min(30.0, top_bm25 * 1.4)), 1)
+            cal_adv = (
+                "Top hit is verbatim primary text. Still verify bitemporal status via check_applicability."
+                if top_status != "revoked_or_lapsed"
+                else "Caution: Top hit carries revoked_or_lapsed treatment status — do not cite as active law."
+            )
+        else:
+            cal_tier = "MODERATE_STRUCTURED_BRIEF"
+            cal_abstain = False
+            cal_score = round(min(79.0, 45.0 + min(32.0, top_bm25 * 2.0)), 1)
+            cal_adv = "Grounded in structured corpus brief or moderate BM25F score. Cross-check primary official URL before formal legal reliance."
+
         return {
             "query": query,
             "normalized_terms": sorted(set(query_terms)),
-            "engine": "Hybrid-BM25+Phrase+GraphRRF-v7",
+            "decomposed_sub_queries": sub_queries,
+            "engine": "Hybrid-BM25F+Decomp+GraphRRF-v8",
             "match_count": len(bm_scores),
+            "confidence_calibration": {
+                "score_0_100": cal_score,
+                "tier": cal_tier,
+                "abstention_recommended": cal_abstain,
+                "top_provenance_tier": top_tier,
+                "human_advisory": cal_adv,
+            },
             "results": results,
         }
 
@@ -1210,6 +1296,7 @@ def search_corpus(
         hay = f"{entry['heading']} {entry['text']} {entry['instrument_title']}".lower()
         hits = sum(1 for t in set(query_terms) if t in hay)
         if hits > 0:
+            prov_mode = entry.get("provenance_mode", "unknown")
             matches.append({
                 "bm25_score": float(hits),
                 "instrument_path": entry["instrument_path"],
@@ -1219,11 +1306,32 @@ def search_corpus(
                 "heading": entry["heading"],
                 "latest_stage": entry["latest_stage"],
                 "latest_date": entry["latest_date"],
-                "provenance_mode": entry.get("provenance_mode", "unknown"),
+                "provenance_mode": prov_mode,
                 "snippet": entry["text"][:380],
+                "ranking_explanation": {
+                    "bm25f_rank": None,
+                    "phrase_rank": None,
+                    "authority_rank": None,
+                    "authority_weight": 1.0,
+                    "treatment_status": "in_force",
+                    "provenance_tier": "PRIMARY_VERBATIM" if prov_mode in PRIMARY_PROVENANCE_MODES else "STRUCTURED_BRIEF",
+                    "sub_query_hits": 0,
+                },
             })
     matches.sort(key=lambda m: -m["bm25_score"])
-    return {"query": query, "engine": "fallback_substring", "match_count": len(matches), "results": matches[:25]}
+    return {
+        "query": query,
+        "decomposed_sub_queries": sub_queries,
+        "engine": "fallback_substring",
+        "match_count": len(matches),
+        "confidence_calibration": {
+            "score_0_100": 40.0 if matches else 0.0,
+            "tier": "MODERATE_STRUCTURED_BRIEF" if matches else "LOW_ABSTAIN_VERIFY_PRIMARY",
+            "abstention_recommended": not bool(matches),
+            "human_advisory": "Served via fallback substring index; verify primary official source directly.",
+        },
+        "results": matches[:25],
+    }
 
 
 @_tool_decorator()
@@ -1472,6 +1580,33 @@ def verify_citations(
                 "BITEMPORAL STATUS WARNING: Canada Bill C-27 (AIDA/CPPA) died on parliamentary prorogation on 2025-01-06 — it is NOT enacted Canadian law."
             )
 
+    # 2025-2026 Case-Law Trap 1: Thomson Reuters v. Ross Intelligence (3d Cir. Sept 2026)
+    if re.search(r"Thomson\s+Reuters\s+v\.?\s+Ross|Ross\s+Intelligence", draft_text, re.I):
+        if re.search(r"\b(?:fair\s+use\s+(?:was\s+)?(?:upheld|granted|won|protected|established)|won\s+on\s+fair\s+use)\b", draft_text, re.I) and not re.search(
+            r"reject|denied|no\s+fair\s+use|against\s+ross|non-?transformative|affirmed|not\s+fair\s+use", draft_text, re.I
+        ):
+            warnings.append(
+                "CASE-LAW STATUS WARNING: In Thomson Reuters v. Ross Intelligence (3d Cir. Sept 2026), the Third Circuit REJECTED fair use for copying Westlaw headnotes — do not cite it as upholding fair use."
+            )
+
+    # 2025-2026 Case-Law Trap 2: Bartz v. Anthropic ($1.5B pirated shadow-library settlement)
+    if re.search(r"Bartz\s+v\.?\s+Anthropic", draft_text, re.I):
+        if re.search(r"\b(?:blanket\s+fair\s+use|all\s+training\s+data|pirated\s+(?:books|libraries)\s+(?:were\s+)?(?:held|deemed)\s+fair\s+use)\b", draft_text, re.I) and not re.search(
+            r"shadow\s+librar|1\.5\s*billion|settlement|not\s+fair\s+use|distinguish|non-?fair", draft_text, re.I
+        ):
+            warnings.append(
+                "CASE-LAW STATUS WARNING: Bartz v. Anthropic did NOT grant blanket fair use for pirated shadow libraries — Anthropic agreed to a ~$1.5B settlement over pirated books even as purchased-book scanning was distinguished."
+            )
+
+    # 2025-2026 Case-Law Trap 3: Raw Story v. OpenAI (2d Cir. 2026 vacatur/remand)
+    if re.search(r"Raw\s+Story(?:\s+v\.?\s+OpenAI)?", draft_text, re.I):
+        if re.search(r"\b(?:permanently\s+dismissed|killed\s+dmca|ended\s+dmca|barred\s+dmca)\b", draft_text, re.I) and not re.search(
+            r"vacat|remand|reinstat|reviv", draft_text, re.I
+        ):
+            warnings.append(
+                "CASE-LAW STATUS WARNING: Raw Story v. OpenAI did NOT permanently kill DMCA § 1202 claims — the Second Circuit vacated and remanded the district dismissal in 2026."
+            )
+
     # Verify any long verbatim quotes ("...") against retrieved corpus provisions
     quote_checks: list[dict[str, Any]] = []
     for qm in re.finditer(r'"([^"]{30,400})"', draft_text):
@@ -1503,6 +1638,59 @@ def verify_citations(
     ]
     overall = "PASS" if (not failed and not warnings) else "REQUIRES_ATTORNEY_CORRECTION"
 
+    # Atomic Claim-Level Audit (sentence-by-sentence breakdown + selective abstention)
+    claim_level_audit: list[dict[str, Any]] = []
+    raw_sentences = [s.strip() for s in re.split(r"(?<=[.!?\n])\s+", draft_text) if len(s.strip()) >= 12][:25]
+    warn_triggers: list[tuple[str, str]] = [
+        (r"Executive\s+Order\s+14110|\bEO\s*14110\b", "EO 14110 warning"),
+        (r"PL\s*2338(?:/2023)?", "Brazil PL 2338 warning"),
+        (r"\b(?:Bill\s+C-27|AIDA)\b", "Canada Bill C-27 warning"),
+        (r"Thomson\s+Reuters\s+v\.?\s+Ross|Ross\s+Intelligence", "Ross 3d Cir. warning"),
+        (r"Bartz\s+v\.?\s+Anthropic", "Bartz settlement warning"),
+        (r"Raw\s+Story", "Raw Story 2d Cir. warning"),
+    ]
+    for idx, sent in enumerate(raw_sentences, start=1):
+        sent_low = sent.lower()
+        sent_failed_refs = [
+            c["citation_match"] for c in failed
+            if c["citation_match"].lower() in sent_low or c["provision"].split("/")[-1].replace(".md", "").replace("article-", "article ") in sent_low
+            or any(f"article {int(m.group(1))}" in sent_low for m in [re.search(r"article-(\d+)", c["provision"])] if m)
+        ]
+        sent_warn_refs = [
+            lbl for pat, lbl in warn_triggers
+            if re.search(pat, sent, re.I) and any(lbl.split()[0].lower() in w.lower() for w in warnings)
+        ]
+        sent_ver_refs = [
+            c["citation_match"] for c in citation_checks
+            if c["verdict"] in ("VERIFIED", "VERIFIED_TEXT_NOT_YET_APPLICABLE")
+            and (
+                c["citation_match"].lower() in sent_low
+                or any(f"article {int(m.group(1))}" in sent_low for m in [re.search(r"article-(\d+)", c["provision"])] if m)
+            )
+        ]
+        if sent_failed_refs or sent_warn_refs:
+            c_status, c_conf, refs = "CONTRADICTED_OR_STALE", "HIGH_ERROR_DETECTED", sent_failed_refs + sent_warn_refs
+        elif sent_ver_refs:
+            c_status, c_conf, refs = "SUPPORTED_BY_PRIMARY", "HIGH_PRIMARY_VERIFIED", sent_ver_refs
+        else:
+            c_status, c_conf, refs = "UNVERIFIED_ABSTAIN", "LOW_ABSTAIN_VERIFY_PRIMARY", []
+        claim_level_audit.append({
+            "sentence_index": idx,
+            "claim_text": sent[:220],
+            "status": c_status,
+            "confidence": c_conf,
+            "evidence_refs": refs[:6],
+        })
+
+    abstain_rec = bool(failed or warnings or len(citation_checks) == 0)
+    cal_tier = "HIGH_PRIMARY_VERIFIED" if not abstain_rec else "LOW_ABSTAIN_VERIFY_PRIMARY"
+    cal_score = 92.0 if not abstain_rec else (15.0 if failed else (35.0 if warnings else 20.0))
+    plain_summary = (
+        f"Checked {len(citation_checks)} citation(s) across {len(claim_level_audit)} sentence(s): "
+        f"{len(citation_checks) - len(failed)} verified, {len(failed)} failed, {len(warnings)} warning(s). "
+        + ("All detected citations grounded in primary corpus." if not abstain_rec else "Attorney verification / abstention recommended before relying on this text.")
+    )
+
     return {
         "aba_formal_opinion_512_audit": overall,
         "as_of_date": query_date,
@@ -1511,6 +1699,14 @@ def verify_citations(
         "warnings": warnings,
         "citation_checks": citation_checks,
         "quote_checks": quote_checks,
+        "claim_level_audit": claim_level_audit,
+        "plain_english_summary": plain_summary,
+        "confidence_calibration": {
+            "score_0_100": cal_score,
+            "tier": cal_tier,
+            "abstention_recommended": abstain_rec,
+            "human_advisory": plain_summary,
+        },
     }
 
 
@@ -1565,12 +1761,16 @@ def fact_check_legal_claim(
         sc = 0.0
         for kw in entry.get("keywords", []):
             kw_low = kw.lower()
-            if kw_low in claim_low:
+            if " " not in kw_low and len(kw_low) <= 4:
+                matched_kw = bool(re.search(rf"\b{re.escape(kw_low)}\b", claim_low))
+            else:
+                matched_kw = kw_low in claim_low
+            if matched_kw:
                 sc += 4.0 if " " in kw_low else 2.5
             elif _normalize_search_token(kw_low) in expanded:
                 sc += 1.2
         for tt in str(entry.get("topic", "")).split("_"):
-            if len(tt) > 2 and tt in claim_low:
+            if len(tt) > 2 and re.search(rf"\b{re.escape(tt.lower())}\b", claim_low):
                 sc += 1.0
         if sc >= 2.5:
             scored.append((round(sc, 2), entry))
@@ -1600,6 +1800,7 @@ def fact_check_legal_claim(
     elif any(m["verdict"] == "TRUE" for m in matched):
         verdict = "CONSISTENT_WITH_PRIMARY_LAW"
 
+    fc_abstain = verdict == "NO_MATCHING_LEDGER_ENTRY_USE_SEARCH"
     return {
         "claim": claim_clean,
         "as_of_date": query_date,
@@ -1607,6 +1808,16 @@ def fact_check_legal_claim(
         "matched_count": len(matched),
         "matched_fact_checks": matched,
         "citation_audit": citation_audit,
+        "confidence_calibration": {
+            "score_0_100": 25.0 if fc_abstain else (92.0 if matched else 70.0),
+            "tier": "LOW_ABSTAIN_VERIFY_PRIMARY" if fc_abstain else "HIGH_PRIMARY_VERIFIED",
+            "abstention_recommended": fc_abstain,
+            "human_advisory": (
+                "No verified entry matched in the 28-entry fact-check ledger. Run search_corpus and verify against primary official sources before concluding."
+                if fc_abstain
+                else f"Grounded against {len(matched)} verified fact-check ledger entry/entries and ABA 512 citation audit."
+            ),
+        },
     }
 
 
@@ -1713,6 +1924,7 @@ def analyze_ai_case(
                 "excerpt": body[:950],
             })
 
+    case_abstain = len(precedents) == 0
     return {
         "query": scenario,
         "jurisdiction_filter": jur_filter,
@@ -1723,6 +1935,16 @@ def analyze_ai_case(
         "fact_checks": matched_fcs,
         "primary_excerpts": excerpts,
         "bm25_hits": bm25_res.get("results", [])[:5],
+        "confidence_calibration": {
+            "score_0_100": 20.0 if case_abstain else round(min(94.0, 58.0 + len(precedents) * 6.0 + len(statutes) * 3.0), 1),
+            "tier": "LOW_ABSTAIN_VERIFY_PRIMARY" if case_abstain else ("HIGH_PRIMARY_VERIFIED" if len(precedents) >= 2 else "MODERATE_STRUCTURED_BRIEF"),
+            "abstention_recommended": case_abstain,
+            "human_advisory": (
+                "No controlling or pending precedent matched in corpus. Abstain from inferring judicial outcomes and consult court dockets directly."
+                if case_abstain
+                else f"Retrieved {len(precedents)} precedent(s) and {len(statutes)} governing statute(s). Distinguish binding appellate rulings from pending litigation."
+            ),
+        },
         "procedural_caution": (
             "Distinguish binding appellate/CJEU/ICJ precedent ('binding_precedent') from trial-level "
             "rulings/settled disputes ('trial_ruling_or_settled') and active pre-merits cases ('pending_litigation')."

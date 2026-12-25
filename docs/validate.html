@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lex Machina v5.0 — Unbiased Human Validation &amp; Blinded A/B Audit Platform</title>
+  <title>Lex Machina v8.0 — Unbiased Human Validation &amp; Blinded A/B Audit Platform</title>
   <style>
     :root {
       --bg: #0b0f17;
@@ -104,23 +104,23 @@
 <body>
   <header>
     <div class="wrap">
-      <h1>Lex Machina v5.0 — Unbiased Human Validation &amp; Blinded A/B Audit Platform</h1>
+      <h1>Lex Machina v8.0 — Unbiased Human Validation &amp; Blinded A/B Audit Platform</h1>
       <div class="sub">
         Independent Zero-Data-Retention workbench for auditing every automated benchmark test and executing non-circular human legal validation directly against live primary sources and the stateless Edge MCP (<code>https://lex-machina.aviperera0.workers.dev/mcp</code>). All annotations stay strictly inside your browser's <code>localStorage</code> until you export a SHA-256 signed audit log.
       </div>
       <div class="badges">
         <span class="badge ok">Zero Bias Protocol (No LLM-as-a-Judge)</span>
-        <span class="badge" id="hdr-progress">0 / 30 Unbiased + 0 / 210 CI Graded</span>
-        <span class="badge"><a href="index.html">← Back to Corpus Explorer</a></span>
-        <span class="badge"><a href="https://github.com/a-vip/lex-machina/blob/main/WHITEPAPER.md" target="_blank">v5.0 Research Whitepaper ↗</a></span>
+        <span class="badge" id="hdr-progress">0 / 40 Unbiased + 0 / 270 CI Graded</span>
+        <span class="badge"><a href="index.html">← Back to Explainable Workbench</a></span>
+        <span class="badge"><a href="https://github.com/a-vip/lex-machina/blob/main/WHITEPAPER.md" target="_blank">Research Whitepaper ↗</a></span>
       </div>
     </div>
   </header>
 
   <nav>
     <div class="wrap" style="display:flex;flex-wrap:wrap;gap:6px;width:100%">
-      <button class="active" data-tab="unbiased">1. Unbiased 30-Case Human Audit</button>
-      <button data-tab="ci210">2. Audit All 210 CI Tests</button>
+      <button class="active" data-tab="unbiased">1. Unbiased 40-Case Human Audit</button>
+      <button data-tab="ci210">2. Audit All 260+ CI Tests</button>
       <button data-tab="blindab">3. Blinded A/B Arena (McNemar)</button>
       <button data-tab="scorecard">4. Scorecard, Cohen's κ &amp; Signed Export</button>
     </div>
@@ -149,14 +149,14 @@
       <div class="card">
         <div class="row" style="justify-content:space-between">
           <div>
-            <h3 style="margin-bottom:4px">Unbiased 30-Case Legal Validation Suite (5 Strata + 6 Negative Controls)</h3>
+            <h3 style="margin-bottom:4px">Unbiased 40-Case Legal Validation Suite (5 Strata + 8 Negative Controls)</h3>
             <div style="font-size:0.83rem;color:var(--muted)">
               Click <b>Run Live vs. Edge MCP</b> to inspect unedited JSON responses from production, verify against the official external source link (EUR-Lex / Congress / CourtListener), and record an independent 5-dimension verdict.
             </div>
           </div>
           <div class="row">
             <select id="ub-filter" style="width:250px">
-              <option value="all">All 30 Cases</option>
+              <option value="all">All 40 Cases</option>
               <option value="1_verbatim_primary_text">Stratum 1: Verbatim Primary Text (6)</option>
               <option value="2_live_litigation_and_procedural_weight">Stratum 2: Live 2024–2026 Litigation (6)</option>
               <option value="3_bitemporal_and_fact_checks">Stratum 3: Bitemporal &amp; Fact Checks (6)</option>
@@ -175,11 +175,11 @@
     <!-- TAB 2: AUDIT ALL 210 CI BENCHMARK CASES -->
     <section id="tab-ci210" class="panel">
       <div class="card">
-        <h3>Audit Every Automated <code>LexMachina-Eval v5.0</code> Case (210 Cases) for Benchmark Bias or True Failures</h3>
+        <h3>Audit Every Automated <code>LexMachina-Eval v8.0</code> Case (260 Preregistered + Auto-Regressions) for Benchmark Bias or True Failures</h3>
         <div class="row">
-          <input id="ci-search" style="flex:1;min-width:220px" placeholder="Filter by ID (e.g. H11), tool name, or keyword..." />
+          <input id="ci-search" style="flex:1;min-width:220px" placeholder="Filter by ID (e.g. H11, K04), tool name, or keyword..." />
           <select id="ci-cat" style="width:280px">
-            <option value="">All 9 Benchmark Categories (210)</option>
+            <option value="">All Benchmark Categories (260+)</option>
           </select>
         </div>
         <div id="ci-status" style="margin-top:8px;font-size:0.82rem;color:var(--muted)"></div>
@@ -293,7 +293,7 @@
     function updateHeaderProgress() {
       const ubDone = Object.values(store.ubGrades).filter(g => g.verdict && g.verdict !== "UNGRADED").length;
       const ciDone = Object.values(store.ciGrades).filter(g => g.verdict && g.verdict !== "UNGRADED").length;
-      document.getElementById("hdr-progress").textContent = `${ubDone} / ${ubCases.length || 30} Unbiased · ${ciDone} / ${ciCases.length || 210} CI Graded · ${store.abPairs.length} A/B`;
+      document.getElementById("hdr-progress").textContent = `${ubDone} / ${ubCases.length || 40} Unbiased · ${ciDone} / ${ciCases.length || 260} CI Graded · ${store.abPairs.length} A/B`;
       renderScorecard();
     }
 
@@ -786,7 +786,7 @@
         md += `| \`${st}\` | ${gr.length}/${ids.length} | ${p} | ${pa} | ${fl} | ${ci[0].toFixed(1)}% [${ci[1].toFixed(1)}–${ci[2].toFixed(1)}%] |\n`;
       }
       const totCi = wilsonCI(pTot, gTot);
-      md += `| **Total** | **${gTot}/30** | **${pTot}** | — | — | **${totCi[0].toFixed(1)}% [${totCi[1].toFixed(1)}–${totCi[2].toFixed(1)}%]** |\n`;
+      md += `| **Total** | **${gTot}/${ubCases.length}** | **${pTot}** | — | — | **${totCi[0].toFixed(1)}% [${totCi[1].toFixed(1)}–${totCi[2].toFixed(1)}%]** |\n`;
 
       const ab = computeAbStats();
       if (ab.graded > 0) {

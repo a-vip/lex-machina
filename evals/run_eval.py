@@ -166,11 +166,40 @@ def evaluate_case(case: dict[str, Any]) -> tuple[bool, str]:
         if jc < exp["min_jurisdictions"]:
             return False, f"Expected jurisdictions_compared >= {exp['min_jurisdictions']}, got {jc}"
 
+    if exp.get("require_ranking_explanation"):
+        results = res.get("results", [])
+        if not results:
+            return False, "Expected non-empty results with ranking_explanation"
+        rexp = results[0].get("ranking_explanation")
+        if not isinstance(rexp, dict) or not all(k in rexp for k in ("bm25f_rank", "authority_rank", "provenance_tier")):
+            return False, f"Missing ranking_explanation keys on top result: {rexp}"
+
+    if exp.get("require_confidence_calibration"):
+        cal = res.get("confidence_calibration")
+        if not isinstance(cal, dict) or not all(k in cal for k in ("tier", "abstention_recommended", "human_advisory")):
+            return False, f"Missing confidence_calibration keys: {cal}"
+
+    if "expected_abstention" in exp:
+        cal = res.get("confidence_calibration") or {}
+        got = cal.get("abstention_recommended")
+        if got is not exp["expected_abstention"]:
+            return False, f"Expected abstention_recommended={exp['expected_abstention']}, got {got}"
+
+    if "min_claim_audits" in exp:
+        ca = res.get("claim_level_audit", [])
+        if len(ca) < exp["min_claim_audits"]:
+            return False, f"Expected >= {exp['min_claim_audits']} claim_level_audit entries, got {len(ca)}"
+
+    if "min_decomposed_queries" in exp:
+        dq = res.get("decomposed_sub_queries", [])
+        if len(dq) < exp["min_decomposed_queries"]:
+            return False, f"Expected >= {exp['min_decomposed_queries']} decomposed_sub_queries, got {len(dq)} ({dq})"
+
     return True, "PASS"
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run LexMachina-Eval v7.0 benchmark.")
+    parser = argparse.ArgumentParser(description="Run LexMachina-Eval v8.0 benchmark.")
     parser.add_argument("--bench", type=Path, default=ROOT_DIR / "evals" / "lexmachina_bench.jsonl")
     parser.add_argument("--extra-bench", type=Path, default=None)
     parser.add_argument("--output-json", type=Path, default=None)
@@ -212,7 +241,7 @@ def main() -> None:
 
     pass_rate = passed_total / max(1, len(cases))
     scorecard = {
-        "benchmark": "LexMachina-Eval v7.0",
+        "benchmark": "LexMachina-Eval v8.0",
         "executed_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "total_cases": len(cases),
         "passed": passed_total,
@@ -229,7 +258,7 @@ def main() -> None:
     }
 
     md_lines = [
-        "# LexMachina-Eval v7.0 — Empirical Verification Scorecard",
+        "# LexMachina-Eval v8.0 — Empirical Verification Scorecard",
         "",
         f"- **Executed (UTC)**: `{scorecard['executed_utc']}`",
         f"- **Overall Score**: **{scorecard['passed']} / {scorecard['total_cases']} ({scorecard['pass_rate_pct']}%)**",

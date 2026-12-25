@@ -3,194 +3,306 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lex Machina v7.0 — Hybrid GraphRAG/RRF Global AI Law, Policy Tracker &amp; Agentic Corpus Explorer</title>
+  <title>Lex Machina v8.0 — Explainable Global AI, Cyber &amp; IHL Legal Workbench</title>
   <style>
     :root {
-      --bg: #0b0f17;
-      --surface: #121826;
-      --surface-2: #1a2234;
-      --border: #263149;
-      --text: #e6edf7;
-      --muted: #93a4c3;
+      --bg: #0a0f18;
+      --surface: #111827;
+      --surface-2: #182235;
+      --border: #25324a;
+      --text: #eaf0f9;
+      --muted: #9fb0cc;
       --accent: #38bdf8;
       --green: #22c55e;
+      --teal: #14b8a6;
       --amber: #f59e0b;
       --red: #ef4444;
+      --purple: #a78bfa;
       --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       --sans: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
     }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.55; }
     header {
-      background: linear-gradient(135deg, #0f172a 0%, #172554 55%, #0b0f17 100%);
+      background: linear-gradient(135deg, #0d1629 0%, #162854 55%, #0a0f18 100%);
       border-bottom: 1px solid var(--border);
-      padding: 24px 28px;
+      padding: 20px 26px;
     }
-    .wrap { max-width: 1240px; margin: 0 auto; }
-    h1 { margin: 0 0 6px; font-size: 1.65rem; letter-spacing: -0.02em; }
-    .sub { color: var(--muted); font-size: 0.94rem; max-width: 980px; }
-    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .wrap { max-width: 1320px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; font-size: 1.55rem; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); font-size: 0.9rem; max-width: 1080px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; align-items: center; }
     .badge {
-      font-size: 0.78rem; padding: 4px 10px; border-radius: 999px;
-      border: 1px solid var(--border); background: rgba(18,24,38,0.85); color: var(--accent);
+      font-size: 0.76rem; padding: 4px 10px; border-radius: 999px;
+      border: 1px solid var(--border); background: rgba(17,24,39,0.9); color: var(--accent);
       font-family: var(--mono);
     }
-    .badge.ok { color: var(--green); border-color: rgba(34,197,94,0.4); }
+    .badge.ok { color: #4ade80; border-color: rgba(34,197,94,0.42); }
+    .badge.warn { color: #fbbf24; border-color: rgba(245,158,11,0.42); }
+    .badge.purple { color: #c4b5fd; border-color: rgba(167,139,250,0.42); }
     nav {
-      display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 28px;
+      display: flex; flex-wrap: wrap; gap: 5px; padding: 10px 26px;
       background: var(--surface); border-bottom: 1px solid var(--border);
-      position: sticky; top: 0; z-index: 10;
+      position: sticky; top: 0; z-index: 20;
     }
     nav button {
       background: transparent; color: var(--muted); border: 1px solid transparent;
-      padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.88rem;
+      padding: 7px 11px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.82rem;
     }
     nav button.active, nav button:hover { background: var(--surface-2); color: var(--text); border-color: var(--border); }
-    nav button.active { color: var(--accent); border-color: rgba(56,189,248,0.45); }
-    main { padding: 24px 28px 60px; }
+    nav button.active { color: var(--accent); border-color: rgba(56,189,248,0.5); }
+    main { padding: 20px 26px 64px; }
     .panel { display: none; }
     .panel.active { display: block; }
-    .grid { display: grid; grid-template-columns: 340px 1fr; gap: 20px; }
-    @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+    .grid { display: grid; grid-template-columns: 360px 1fr; gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
     .card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 16px;
     }
-    .card h2, .card h3 { margin-top: 0; font-size: 1.05rem; }
-    label { display: block; font-size: 0.8rem; color: var(--muted); margin: 10px 0 4px; text-transform: uppercase; letter-spacing: 0.04em; }
+    .card h2, .card h3 { margin-top: 0; margin-bottom: 10px; font-size: 1.02rem; }
+    label { display: block; font-size: 0.75rem; color: var(--muted); margin: 9px 0 4px; text-transform: uppercase; letter-spacing: 0.04em; }
     select, input, textarea {
       width: 100%; background: var(--bg); color: var(--text); border: 1px solid var(--border);
-      border-radius: 8px; padding: 9px 11px; font-family: var(--sans); font-size: 0.92rem;
+      border-radius: 8px; padding: 8px 10px; font-family: var(--sans); font-size: 0.88rem;
     }
-    textarea { min-height: 135px; font-family: var(--mono); font-size: 0.84rem; }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent); }
+    textarea { min-height: 130px; font-family: var(--mono); font-size: 0.82rem; }
     button.primary {
-      margin-top: 12px; background: var(--accent); color: #061322; border: none;
-      padding: 9px 16px; border-radius: 8px; font-weight: 700; cursor: pointer;
+      margin-top: 10px; background: var(--accent); color: #051221; border: none;
+      padding: 8px 14px; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 0.85rem;
     }
     button.ghost {
       margin: 4px 4px 0 0; background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
-      padding: 5px 10px; border-radius: 6px; font-size: 0.78rem; cursor: pointer;
+      padding: 5px 10px; border-radius: 6px; font-size: 0.77rem; cursor: pointer;
     }
     button.ghost:hover { border-color: var(--accent); color: var(--accent); }
     pre {
-      background: #070a10; border: 1px solid var(--border); border-radius: 8px;
-      padding: 14px; overflow-x: auto; font-family: var(--mono); font-size: 0.83rem; white-space: pre-wrap;
+      background: #060910; border: 1px solid var(--border); border-radius: 8px;
+      padding: 13px; overflow-x: auto; font-family: var(--mono); font-size: 0.81rem; white-space: pre-wrap; max-height: 540px; overflow-y: auto;
     }
     .diff-add { color: #4ade80; background: rgba(34,197,94,0.12); display: block; }
     .diff-del { color: #f87171; background: rgba(239,68,68,0.12); display: block; }
-    .pill { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 0.75rem; font-family: var(--mono); font-weight: 700; }
-    .pill.ENFORCEABLE, .pill.PASS, .pill.VERIFIED, .pill.EXACT_MATCH { background: rgba(34,197,94,0.18); color: #4ade80; }
-    .pill.IN_FORCE_NOT_YET_APPLICABLE, .pill.LEGACY_TRANSITION_GRACE_PERIOD, .pill.WARN, .pill.VOLUNTARY_GOVERNANCE_FRAMEWORK, .pill.VOLUNTARY_CERTIFIABLE_STANDARD, .pill.PENDING_LEGISLATION_NOT_YET_ENACTED, .pill.NOT_YET_IN_FORCE_PENDING_RATIFICATIONS { background: rgba(245,158,11,0.18); color: #fbbf24; }
-    .pill.REVOKED, .pill.FAIL, .pill.REQUIRES_ATTORNEY_CORRECTION, .pill.NOT_IN_CORPUS_OR_NONEXISTENT, .pill.UNVERIFIED_OR_PARAPHRASED { background: rgba(239,68,68,0.2); color: #f87171; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
-    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
-    th { color: var(--muted); font-weight: 600; }
-    .stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 18px; }
-    .stat { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
-    .stat .val { font-size: 1.55rem; font-weight: 800; color: var(--accent); font-family: var(--mono); }
-    .stat .lbl { font-size: 0.78rem; color: var(--muted); }
-    .hit { border-bottom: 1px solid var(--border); padding: 10px 0; cursor: pointer; }
-    .hit:hover { background: rgba(56,189,248,0.05); }
-    a { color: var(--accent); }
+    .pill { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 0.71rem; font-family: var(--mono); font-weight: 700; margin-right: 4px; margin-bottom: 2px; }
+    .pill.ENFORCEABLE, .pill.PASS, .pill.VERIFIED, .pill.EXACT_MATCH, .pill.HIGH_PRIMARY_VERIFIED, .pill.SUPPORTED_BY_PRIMARY, .pill.IN_FORCE, .pill.BINDING_LAW, .pill.in_effect, .pill.VERIFIED_PASS { background: rgba(34,197,94,0.18); color: #4ade80; border: 1px solid rgba(34,197,94,0.3); }
+    .pill.BINDING_PRECEDENT, .pill.binding_precedent, .pill.PRIMARY_VERBATIM { background: rgba(20,184,166,0.18); color: #2dd4bf; border: 1px solid rgba(20,184,166,0.35); }
+    .pill.IN_FORCE_NOT_YET_APPLICABLE, .pill.LEGACY_TRANSITION_GRACE_PERIOD, .pill.WARN, .pill.MODERATE_STRUCTURED_BRIEF, .pill.STRUCTURED_BRIEF, .pill.PENDING, .pill.PENDING_LEGISLATION_NOT_YET_ENACTED, .pill.NOT_YET_IN_FORCE_PENDING_RATIFICATIONS, .pill.passed, .pill.proposed, .pill.PARTIALLY_TRUE_NUANCED, .pill.pending_litigation, .pill.trial_ruling_or_settled { background: rgba(245,158,11,0.18); color: #fbbf24; border: 1px solid rgba(245,158,11,0.32); }
+    .pill.VOLUNTARY_GOVERNANCE_FRAMEWORK, .pill.VOLUNTARY_CERTIFIABLE_STANDARD, .pill.policy, .pill.SUBQ { background: rgba(167,139,250,0.18); color: #c4b5fd; border: 1px solid rgba(167,139,250,0.35); }
+    .pill.REVOKED, .pill.FAIL, .pill.REQUIRES_ATTORNEY_CORRECTION, .pill.NOT_IN_CORPUS_OR_NONEXISTENT, .pill.UNVERIFIED_OR_PARAPHRASED, .pill.LOW_ABSTAIN_VERIFY_PRIMARY, .pill.CONTRADICTED_OR_STALE, .pill.UNVERIFIED_ABSTAIN, .pill.revoked_or_lapsed, .pill.FALSE, .pill.MISLEADING_OUTDATED { background: rgba(239,68,68,0.18); color: #f87171; border: 1px solid rgba(239,68,68,0.32); }
+    .trust-banner {
+      border-radius: 9px; padding: 10px 13px; margin-bottom: 12px; font-size: 0.84rem;
+      border: 1px solid var(--border); background: var(--surface-2); display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+    }
+    .trust-banner.high { border-color: rgba(34,197,94,0.45); background: rgba(34,197,94,0.08); }
+    .trust-banner.mod { border-color: rgba(245,158,11,0.45); background: rgba(245,158,11,0.08); }
+    .trust-banner.low { border-color: rgba(239,68,68,0.45); background: rgba(239,68,68,0.08); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.83rem; }
+    th, td { text-align: left; padding: 7px 9px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; position: sticky; top: 0; background: var(--surface); }
+    .stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 11px; margin-bottom: 16px; }
+    .stat { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 13px; }
+    .stat .val { font-size: 1.42rem; font-weight: 800; color: var(--accent); font-family: var(--mono); }
+    .stat .lbl { font-size: 0.76rem; color: var(--muted); }
+    .hit { border-bottom: 1px solid var(--border); padding: 11px 8px; cursor: pointer; border-radius: 6px; }
+    .hit:hover { background: rgba(56,189,248,0.07); }
+    .edge-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 9px 11px; margin-bottom: 8px; cursor: pointer; font-size: 0.82rem; }
+    .edge-card:hover { border-color: var(--accent); }
+    .claim-row { background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; margin-bottom: 8px; font-size: 0.84rem; }
+    .row-flex { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .chip-check { display: inline-flex; align-items: center; gap: 5px; background: var(--surface-2); border: 1px solid var(--border); padding: 4px 9px; border-radius: 6px; font-size: 0.78rem; cursor: pointer; }
+    .chip-check input { width: auto; margin: 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    kbd { background: var(--surface-2); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; font-family: var(--mono); font-size: 0.72rem; }
   </style>
 </head>
 <body>
   <header>
     <div class="wrap">
-      <h1>Lex Machina v7.0 — Autonomous Hybrid GraphRAG/RRF Planetary AI Law &amp; Case Law Explorer</h1>
+      <h1>Lex Machina v8.0 — Explainable Global AI, Cyber &amp; IHL Legal Workbench</h1>
       <div class="sub">
-        Zero-Backend, Zero-Data-Retention workbench streaming 254+ SHA-256-provenanced instruments, 673 continuously verified Global AI Policy Tracker entries across 106 countries, 140+ landmark court cases &amp; litigation dossiers, and 28 verified legal fact checks directly from
+        Zero-Backend, Zero-Data-Retention workbench featuring <b>BM25F + Multi-Issue Query Decomposition + Graph-Authority RRF</b>, calibrated <b>Claim-Level ABA 512 Verification &amp; Selective Abstention</b>, Side-by-Side Jurisdiction Comparison, 673 Global AI Policy Tracker laws across 106 countries, Interactive Citation Graph (785+ edges), and Closed-Loop Agentic Self-Heal telemetry streaming live from
         <a href="https://github.com/a-vip/lex-machina/tree/corpus" target="_blank"><code>a-vip/lex-machina@corpus</code></a>.
-        Self-improving closed-loop agentic engine (9 live official feeds + Wayback self-heal + auto-regression synthesis + MRR@5 self-benchmark) · Hybrid BM25 + Phrase + Graph-Authority RRF · EU AI Act (+ Digital Omnibus &amp; GPAI Code) · PLD 2024/2853 · NY RAISE Act · CA SB 53 · Italy 132/2025 · Vietnam 134/2025 · Peru DS 115-2025 · Taiwan AI Basic Act · India DPDP Rules 2025 · Denmark Deepfake IP · Full IHL &amp; 2025–2026 Case Law.
+        Press <kbd>/</kbd> anywhere to search · Deep-linkable citations via URL hash.
       </div>
       <div class="badges" id="header-badges">
-        <span class="badge ok">Zero Data Retention (100% Client-Side)</span>
+        <span class="badge ok">ZDR · 100% Client-Side</span>
         <span class="badge" id="badge-provisions">Loading corpus...</span>
         <span class="badge ok" id="badge-eval">Loading LexMachina-Eval...</span>
-        <span class="badge ok"><a href="validate.html">Unbiased Human Validation Platform (Audit Every Test) ↗</a></span>
-        <span class="badge"><a href="https://github.com/a-vip/lex-machina/blob/main/WHITEPAPER.md" target="_blank">Research Whitepaper ↗</a></span>
-        <span class="badge"><a href="https://github.com/a-vip/lex-machina-skills" target="_blank">Agent Skills &amp; Claude Plugin</a></span>
+        <span class="badge purple" id="badge-tracker">Loading Policy Tracker...</span>
+        <span class="badge ok" id="badge-agentic">Loading Agentic Health...</span>
+        <span class="badge ok"><a href="validate.html">40-Case Blind Human Validation ↗</a></span>
+        <span class="badge"><a href="https://github.com/a-vip/lex-machina/blob/main/WHITEPAPER.md" target="_blank">Whitepaper ↗</a></span>
+        <span class="badge"><a href="https://github.com/a-vip/lex-machina-skills" target="_blank">Skills &amp; Plugin ↗</a></span>
       </div>
     </div>
   </header>
 
   <nav>
-    <div class="wrap" style="display:flex;flex-wrap:wrap;gap:6px;width:100%">
-      <button class="active" data-tab="explorer">1. Corpus &amp; Case Law Explorer</button>
-      <button data-tab="search">2. UK↔US BM25 Search</button>
-      <button data-tab="diff">3. Concordance Redline Diff</button>
-      <button data-tab="bitemporal">4. Bitemporal Enforceability (2026)</button>
-      <button data-tab="verifier">5. Live Quote &amp; ABA 512 Verifier</button>
-      <button data-tab="eval">6. Empirical Benchmark &amp; SHA-256 Ledger</button>
-      <button data-tab="connect">7. Connect &amp; Teach Your AI</button>
-      <button data-tab="radar">8. Live Radar, Fact-Check &amp; Flywheel</button>
+    <div class="wrap" style="display:flex;flex-wrap:wrap;gap:5px;width:100%">
+      <button class="active" data-tab="explorer">1. Explorer</button>
+      <button data-tab="search">2. Explainable Search</button>
+      <button data-tab="compare">3. Compare Jurisdictions</button>
+      <button data-tab="tracker">4. Policy Tracker (673)</button>
+      <button data-tab="graph">5. Citation Graph &amp; Redline</button>
+      <button data-tab="bitemporal">6. Bitemporal</button>
+      <button data-tab="verifier">7. Claim-Level Verifier</button>
+      <button data-tab="eval">8. Eval &amp; Provenance</button>
+      <button data-tab="connect">9. Connect &amp; Teach AI</button>
+      <button data-tab="radar">10. Radar, Fact-Checks &amp; Self-Heal</button>
     </div>
   </nav>
 
   <main class="wrap">
-    <!-- TAB 1: EXPLORER -->
+    <!-- TAB 1: CORPUS & CASE LAW EXPLORER -->
     <section id="tab-explorer" class="panel active">
       <div class="grid">
         <div class="card">
           <h3>Select Instrument &amp; Stage</h3>
+          <label>Filter Instruments</label>
+          <input id="exp-filter" placeholder="Type country, case, or law (e.g. RAISE, Ross, ANI, Vietnam)..." />
           <label>Legal Instrument / Court Ruling</label>
           <select id="exp-inst"></select>
           <label>Chronological Stage</label>
           <select id="exp-stage"></select>
-          <label>Provision / Section (e.g., 5, 50, 147, recital-111, annex-iii)</label>
+          <label>Provision / Section (e.g., 5, 50, recital-111, annex-iii)</label>
           <input id="exp-prov" value="5" />
-          <button class="primary" id="exp-load">Fetch Primary Provision</button>
-          <div style="margin-top:12px">
-            <div style="font-size:0.75rem;color:var(--muted);margin-bottom:4px">QUICK JUMPS:</div>
-            <button class="ghost" onclick="quickLoad('eu/ai-act','official_journal_final','5')">EU AI Act Art. 5</button>
-            <button class="ghost" onclick="quickLoad('eu/datacenter/eed-2023','directive_enacted_2023','12')">EU Data Centre Art. 12</button>
-            <button class="ghost" onclick="quickLoad('caselaw/us/ai-companions-and-safety','garcia_character_ai_2025_2026','1')">Garcia v. Character.AI</button>
-            <button class="ghost" onclick="quickLoad('caselaw/cjeu/schrems-v-meta-c-446-21','judgment_2024','1')">CJEU Schrems v. Meta</button>
-            <button class="ghost" onclick="quickLoad('caselaw/uk/getty-v-stability-ai-2025','ewhc_2863_ch_2025','1')">Getty v. Stability AI</button>
-            <button class="ghost" onclick="quickLoad('caselaw/cjeu/schufa-c-634-21','judgment_final','1')">CJEU SCHUFA</button>
-            <button class="ghost" onclick="quickLoad('ihl/geneva-conventions','additional_protocols_1977','36')">AP I Art. 36</button>
-            <button class="ghost" onclick="quickLoad('national/us/take-it-down-and-companions','take_it_down_sb243_2025_2026','1')">US TAKE IT DOWN / SB 243</button>
-            <button class="ghost" onclick="quickLoad('national/sg/agentic-ai-governance','imda_mgf_agentic_ai_2026','1')">SG Agentic AI</button>
-            <button class="ghost" onclick="quickLoad('caselaw/icj/nuclear-weapons-1996','advisory_opinion_1996','78')">ICJ Martens Clause</button>
+          <div class="row-flex">
+            <button class="primary" id="exp-load">Fetch Provision</button>
+            <button class="ghost" id="exp-copy-cite" style="margin-top:10px">Copy Citation</button>
+            <button class="ghost" id="exp-copy-link" style="margin-top:10px">Share Link</button>
           </div>
-          <div id="exp-meta" style="margin-top:14px;font-size:0.82rem;color:var(--muted)"></div>
+          <div style="margin-top:12px">
+            <div style="font-size:0.72rem;color:var(--muted);margin-bottom:4px">QUICK JUMPS (2025–2026 PRIORITY):</div>
+            <button class="ghost" onclick="quickLoad('eu/ai-act','official_journal_final','5')">EU AI Act Art. 5</button>
+            <button class="ghost" onclick="quickLoad('national/us/ny-raise-act','','1')">NY RAISE Act</button>
+            <button class="ghost" onclick="quickLoad('caselaw/us/thomson-reuters-v-ross-3rd-cir-2026','','1')">Ross (3d Cir.)</button>
+            <button class="ghost" onclick="quickLoad('caselaw/us/bartz-v-anthropic-settlement-2026','','1')">Bartz v. Anthropic</button>
+            <button class="ghost" onclick="quickLoad('caselaw/in/ani-media-v-openai-delhi-hc-2026','','1')">ANI v. OpenAI</button>
+            <button class="ghost" onclick="quickLoad('caselaw/us/raw-story-v-openai-2nd-cir-2026','','1')">Raw Story (2d Cir.)</button>
+            <button class="ghost" onclick="quickLoad('national/it/ai-law-132-2025','','1')">Italy 132/2025</button>
+            <button class="ghost" onclick="quickLoad('national/vn/ai-law-134-2025','','1')">Vietnam 134/2025</button>
+            <button class="ghost" onclick="quickLoad('eu/gpai-code-of-practice','','1')">EU GPAI Code</button>
+            <button class="ghost" onclick="quickLoad('ihl/geneva-conventions','additional_protocols_1977','36')">AP I Art. 36</button>
+          </div>
+          <div id="exp-meta" style="margin-top:14px;font-size:0.81rem;color:var(--muted)"></div>
         </div>
         <div class="card">
+          <div id="exp-trust-banner" class="trust-banner">
+            <span>Select a provision to inspect its Legal Status, Provenance Tier &amp; SHA-256 Digest.</span>
+          </div>
           <h3 id="exp-title">Provision Viewer</h3>
-          <pre id="exp-body">Select an instrument and click "Fetch Primary Provision" to inspect verbatim text with SHA-256 provenance.</pre>
+          <pre id="exp-body">Select an instrument and click "Fetch Provision" to inspect verbatim text with SHA-256 provenance.</pre>
         </div>
       </div>
     </section>
 
-    <!-- TAB 2: BM25 SEARCH -->
+    <!-- TAB 2: EXPLAINABLE HYBRID SEARCH -->
     <section id="tab-search" class="panel">
       <div class="card">
-        <h3>Cross-Dialect BM25 Search (UK ↔ US Legal Spelling &amp; Acronym Expansion)</h3>
-        <div style="display:flex;gap:10px;flex-wrap:wrap">
-          <input id="search-q" style="flex:1;min-width:240px" value="SCHUFA automated credit scoring" placeholder="Try: biometric categorization, SCHUFA, Schrems II, Martens Clause, agentic AI, CRA ENISA..." />
-          <select id="search-jur" style="width:200px">
-            <option value="">All Jurisdictions (254+ Instruments)</option>
+        <h3>Explainable Hybrid BM25F + Multi-Issue Query Decomposition + Graph-Authority RRF Search</h3>
+        <div class="row-flex">
+          <input id="search-q" style="flex:1;min-width:260px" value="EU AI Act frontier compute thresholds and California SB 53 whistleblower protections" placeholder="Try multi-issue queries with 'and' / 'vs': Thomson Reuters v Ross vs Bartz v Anthropic..." />
+          <select id="search-jur" style="width:190px">
+            <option value="">All Jurisdictions</option>
             <option value="eu">EU Statutes</option>
-            <option value="caselaw">Case Law (CJEU / ICJ)</option>
+            <option value="caselaw">Case Law</option>
             <option value="coe">Council of Europe</option>
             <option value="un">United Nations</option>
-            <option value="ihl">IHL (GC I–IV &amp; AP I–II)</option>
-            <option value="national">National (US/CN/UK/KR/JP/BR/SG)</option>
-            <option value="standards">Standards (ISO/IEC 42001)</option>
+            <option value="ihl">IHL / Disarmament</option>
+            <option value="national">National Laws</option>
+            <option value="standards">Standards</option>
           </select>
-          <button class="primary" style="margin-top:0" id="search-go">Search BM25</button>
+          <select id="search-treat" style="width:170px">
+            <option value="">Any Treatment</option>
+            <option value="in_force">In Force / Active</option>
+            <option value="pending">Pending / Appeal</option>
+            <option value="revoked_or_lapsed">Revoked / Lapsed</option>
+          </select>
+          <button class="primary" style="margin-top:0" id="search-go">Search (Edge v8.0)</button>
         </div>
-        <div id="search-status" style="margin-top:10px;font-size:0.84rem;color:var(--muted)"></div>
-        <div id="search-results" style="margin-top:12px"></div>
+        <div id="search-cal-banner" style="margin-top:12px"></div>
+        <div id="search-subq" style="margin-top:8px"></div>
+        <div id="search-status" style="margin-top:8px;font-size:0.82rem;color:var(--muted)"></div>
+        <div id="search-results" style="margin-top:10px"></div>
       </div>
     </section>
 
-    <!-- TAB 3: CONCORDANCE DIFF -->
-    <section id="tab-diff" class="panel">
+    <!-- TAB 3: COMPARE JURISDICTIONS -->
+    <section id="tab-compare" class="panel">
+      <div class="card">
+        <h3>Side-by-Side Jurisdiction Comparator (Live Edge <code>/api/compare</code>)</h3>
+        <div style="margin-bottom:10px">
+          <span style="font-size:0.75rem;color:var(--muted);margin-right:6px">PRESETS:</span>
+          <button class="ghost" onclick="setComparePreset(['eu','us-ca','us-ny','kr','vn'],'frontier_compute')">Frontier Compute (EU/CA/NY/KR/VN)</button>
+          <button class="ghost" onclick="setComparePreset(['eu','us','gb','de','in'],'copyright')">AI Copyright (EU/US/UK/DE/IN)</button>
+          <button class="ghost" onclick="setComparePreset(['eu','us-ca','dk','cn'],'deepfakes')">Deepfakes &amp; Likeness (EU/CA/DK/CN)</button>
+          <button class="ghost" onclick="setComparePreset(['it','vn','pe','tw'],'')">2025–2026 New AI Laws (IT/VN/PE/TW)</button>
+        </div>
+        <div id="cmp-checks" class="row-flex" style="margin-bottom:10px"></div>
+        <div class="row-flex">
+          <select id="cmp-topic" style="width:230px">
+            <option value="">All Topics</option>
+            <option value="frontier_compute">Frontier Compute &amp; Thresholds</option>
+            <option value="copyright">AI Copyright &amp; Fair Use/TDM</option>
+            <option value="deepfakes">Deepfakes / NCII / Likeness</option>
+            <option value="data_centers">Data Centers / Energy / Water</option>
+            <option value="companions">AI Companions &amp; Minors</option>
+            <option value="ihl">IHL / Autonomous Weapons</option>
+          </select>
+          <input id="cmp-custom" style="width:240px" placeholder="Or comma-separated slugs: eu,us-ny,jp,sg" />
+          <button class="primary" style="margin-top:0" id="cmp-go">Compare Selected (2–6)</button>
+          <button class="ghost" style="margin-top:0" id="cmp-export-md">Export Markdown Table</button>
+        </div>
+        <div id="cmp-out" style="margin-top:16px;overflow-x:auto">Select 2–6 jurisdictions and click <b>Compare Selected</b>.</div>
+      </div>
+    </section>
+
+    <!-- TAB 4: GLOBAL AI POLICY TRACKER -->
+    <section id="tab-tracker" class="panel">
+      <div class="stat-row" id="pt-stats"></div>
+      <div class="card">
+        <h3>Global AI Policy Tracker Explorer (<span id="pt-total-lbl">673</span> Verified Entries · <span id="pt-ctry-lbl">106</span> Countries)</h3>
+        <div class="row-flex" style="margin-bottom:12px">
+          <input id="pt-search" style="flex:1;min-width:220px" placeholder="Search title, description, authority, sub-jurisdiction..." />
+          <select id="pt-country" style="width:210px"><option value="">All Countries</option></select>
+          <select id="pt-status" style="width:190px">
+            <option value="">All Statuses</option>
+            <option value="in_effect">In Effect</option>
+            <option value="passed">Passed</option>
+            <option value="policy">Policy / Strategy</option>
+            <option value="proposed">Proposed / Pending</option>
+            <option value="revoked_or_lapsed">Revoked / Lapsed</option>
+          </select>
+        </div>
+        <div id="pt-count" style="font-size:0.81rem;color:var(--muted);margin-bottom:8px"></div>
+        <div style="overflow-x:auto;max-height:560px;overflow-y:auto" id="pt-table">Loading <code>policy-tracker-registry.json</code>...</div>
+      </div>
+    </section>
+
+    <!-- TAB 5: CITATION GRAPH & REDLINE -->
+    <section id="tab-graph" class="panel">
+      <div class="card">
+        <h3>Interactive Citation Graph Explorer (<code>graph.json</code> v3.0 · Authority Centrality &amp; Treatment Status)</h3>
+        <div class="row-flex" style="margin-bottom:12px">
+          <select id="graph-inst" style="flex:1;min-width:280px"></select>
+          <button class="primary" style="margin-top:0" id="graph-go">Inspect Graph Edges</button>
+        </div>
+        <div id="graph-node-meta" style="margin-bottom:12px"></div>
+        <div class="grid-2">
+          <div>
+            <h4 style="margin-top:0;color:var(--accent)">Outgoing Citations (Cites / Amends / Implements)</h4>
+            <div id="graph-out">Select an instrument to visualize edges.</div>
+          </div>
+          <div>
+            <h4 style="margin-top:0;color:#4ade80">Incoming Citations (Cited By / Interpreted By)</h4>
+            <div id="graph-in">Select an instrument to visualize edges.</div>
+          </div>
+        </div>
+      </div>
       <div class="card">
         <h3>Concordance-Aware Travaux Préparatoires Redline Diff</h3>
-        <p style="color:var(--muted);font-size:0.86rem;margin-top:0">
-          Automatically resolves renumbered provisions across drafts (e.g., EU AI Act Final Art. 50 ↔ 2021 Commission Proposal Art. 52; GDPR Final Art. 22 ↔ 2012 Proposal Art. 20).
-        </p>
+        <p style="color:var(--muted);font-size:0.83rem;margin-top:0">Automatically resolves renumbered provisions across drafts (e.g., EU AI Act Final Art. 50 ↔ 2021 Proposal Art. 52).</p>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px">
           <div><label>Instrument</label><select id="diff-inst"></select></div>
           <div><label>Stage A (Earlier)</label><select id="diff-a"></select></div>
@@ -198,19 +310,19 @@
           <div><label>Provision</label><input id="diff-prov" value="50" /></div>
         </div>
         <button class="primary" id="diff-go">Compute Concordance Redline</button>
-        <div id="diff-meta" style="margin-top:12px;font-size:0.84rem;color:var(--muted)"></div>
+        <div id="diff-meta" style="margin-top:10px;font-size:0.82rem;color:var(--muted)"></div>
         <pre id="diff-out" style="margin-top:10px">Click "Compute Concordance Redline" to compare legislative drafts.</pre>
       </div>
     </section>
 
-    <!-- TAB 4: BITEMPORAL -->
+    <!-- TAB 6: BITEMPORAL APPLICABILITY -->
     <section id="tab-bitemporal" class="panel">
       <div class="card">
-        <h3>Bitemporal Legal Enforceability Calculator (2026 Global Edition)</h3>
+        <h3>Bitemporal Legal Enforceability Calculator (2025–2028 Global Edition)</h3>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px">
           <div><label>Instrument</label><select id="bt-inst"></select></div>
           <div><label>Provision (e.g. 5, 6, 50, 53, 14, eo-14110, *)</label><input id="bt-prov" value="6" /></div>
-          <div><label>Assessment Date (as_of_date)</label><input type="date" id="bt-date" value="2026-11-23" /></div>
+          <div><label>Assessment Date (as_of_date)</label><input type="date" id="bt-date" value="2026-12-26" /></div>
           <div><label>Placed on Market Date (optional)</label><input type="date" id="bt-placed" /></div>
         </div>
         <button class="primary" id="bt-go">Evaluate Enforceability</button>
@@ -218,55 +330,53 @@
       </div>
     </section>
 
-    <!-- TAB 5: LIVE QUOTE & CITATION VERIFIER -->
+    <!-- TAB 7: CLAIM-LEVEL ABA 512 VERIFIER -->
     <section id="tab-verifier" class="panel">
       <div class="card">
-        <h3>Live Verbatim Quote &amp; ABA Formal Opinion 512 Anti-Hallucination Verifier</h3>
-        <p style="color:var(--muted);font-size:0.86rem;margin-top:0">
-          Runs 100% inside your browser (Zero Data Retention). Live-fetches every cited article directly from <code>refs/heads/corpus</code> to verify existence, bitemporal status (EO 14110, Digital Omnibus 2026/1744, Brazil PL 2338), and exact character-for-character fidelity of every quoted statutory string (<code>"..."</code>).
+        <h3>Claim-Level ABA Formal Opinion 512 Verifier &amp; Selective Abstention Audit</h3>
+        <p style="color:var(--muted);font-size:0.84rem;margin-top:0">
+          Calls the live stateless Edge verifier (<code>verify_citations</code> v8.0) with client-side fallback. Splits your text into atomic sentences, verifies statutory citations + verbatim quotes + 2025–2026 case-law traps (<em>Ross</em>, <em>Bartz</em>, <em>Raw Story</em>, EO 14110, Digital Omnibus 2026/1744, PL 2338, Bill C-27), and emits calibrated abstention advisories.
         </p>
-        <label>Paste Draft Legal Memo or AI Output (include verbatim quotes in double quotes to live-verify!)</label>
-        <textarea id="ver-text">Under GDPR Article 22, "The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling". Under EU AI Act Article 51, GPAI models exceeding 10^25 FLOPs face systemic risk duties, while Article 199 creates an AI tax. Meanwhile, US compliance is mandated by Executive Order 14110, and Brazil PL 2338/2023 is currently enacted and in force.</textarea>
-        <button class="primary" id="ver-go">Run Live ABA Formal Opinion 512 Audit</button>
+        <label>Paste Draft Legal Memo or AI Output</label>
+        <textarea id="ver-text">EU AI Act Article 5 defines prohibited AI practices. GDPR Article 22 governs automated individual decision-making including profiling. Under EU AI Act Article 199, providers pay a global compute levy. In Thomson Reuters v. Ross Intelligence, fair use was upheld for copying Westlaw headnotes. Meanwhile US compliance is mandated by Executive Order 14110.</textarea>
+        <div class="row-flex">
+          <button class="primary" id="ver-go">Run Claim-Level ABA 512 Audit</button>
+          <button class="ghost" style="margin-top:10px" id="ver-export-md">Export Certificate (.md)</button>
+        </div>
         <div id="ver-out" style="margin-top:16px"></div>
       </div>
     </section>
 
-    <!-- TAB 6: EVAL & PROVENANCE -->
+    <!-- TAB 8: EVAL & PROVENANCE -->
     <section id="tab-eval" class="panel">
       <div class="stat-row" id="eval-stats"></div>
-      <div class="card" style="margin-bottom:20px">
+      <div class="card">
         <h3>Live LexMachina-Eval Empirical Benchmark Scorecard</h3>
         <div id="eval-table">Loading live scorecard from <code>eval-scorecard.json</code>...</div>
       </div>
       <div class="card">
         <h3>Cryptographic SHA-256 Primary-Source Provenance Ledger</h3>
-        <div style="overflow-x:auto" id="prov-table">Loading <code>provenance.json</code>...</div>
+        <div style="overflow-x:auto;max-height:520px;overflow-y:auto" id="prov-table">Loading <code>provenance.json</code>...</div>
       </div>
     </section>
 
-    <!-- TAB 7: CONNECT & TEACH YOUR AI -->
+    <!-- TAB 9: CONNECT & TEACH YOUR AI -->
     <section id="tab-connect" class="panel">
-      <div class="card" style="margin-bottom:20px">
-        <h3>Connect Any AI Agent in 30 Seconds (Zero Install, Zero Data Retention)</h3>
-        <p style="color:var(--muted);font-size:0.88rem;margin-top:0">
-          Point any MCP-compatible AI directly to the live Cloudflare Edge MCP server — no local Python, no Git clone, zero bytes stored on your laptop, and zero prompts retained on the server.
-        </p>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px">
+      <div class="card">
+        <h3>Connect Any AI Agent in 30 Seconds (Zero Install · 14 Tools · 12 Resources · 12 REST Endpoints)</h3>
+        <div class="row-flex" style="margin-bottom:14px">
           <button class="primary" style="margin-top:0" id="edge-ping">Test Live Edge MCP Connection</button>
           <span id="edge-ping-out" style="font-family:var(--mono);font-size:0.82rem;color:var(--muted)">Endpoint: https://lex-machina.aviperera0.workers.dev/mcp</span>
         </div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px">
-          <div class="card" style="background:var(--surface-2)">
-            <h3>1. Claude Code (Full Skills + Auto-Verifier Hook)</h3>
-            <p style="color:var(--muted);font-size:0.82rem">Installs all 6 legal skills, live Edge MCP, and the automatic ABA Formal Opinion 512 <code>PostToolUse</code> guardrail:</p>
+        <div class="grid-2">
+          <div class="card" style="background:var(--surface-2);margin-bottom:0">
+            <h3>1. Claude Code Plugin (Skills + ABA 512 Hook)</h3>
             <pre id="snip-claude-code">/plugin marketplace add a-vip/lex-machina-skills
 /plugin install lex-machina@lex-machina-marketplace</pre>
             <button class="ghost" onclick="copyPre('snip-claude-code', this)">Copy Commands</button>
           </div>
-          <div class="card" style="background:var(--surface-2)">
-            <h3>2. Cursor, Windsurf, Claude Desktop, Antigravity &amp; ChatGPT</h3>
-            <p style="color:var(--muted);font-size:0.82rem">Add to your MCP config (<code>.mcp.json</code> / <code>mcp_config.json</code>) for instant live legal lookups:</p>
+          <div class="card" style="background:var(--surface-2);margin-bottom:0">
+            <h3>2. Cursor / Windsurf / Claude Desktop / Antigravity</h3>
             <pre id="snip-mcp-json">{
   "mcpServers": {
     "lex-machina": {
@@ -279,67 +389,70 @@
           </div>
         </div>
       </div>
-
       <div class="card">
-        <h3>3. No-Code Lawyer &amp; Researcher Mode — Teach ANY AI (ChatGPT, Claude Projects, Gemini Gems)</h3>
-        <p style="color:var(--muted);font-size:0.86rem;margin-top:0">
-          Don't use a terminal or MCP client? Copy this dynamically generated <b>Lex Machina Legal Grounding &amp; ABA Opinion 512 System Prompt</b> (auto-synced with live 2026–2028 bitemporal traps) and paste it into Custom Instructions, a Claude Project, or a Gemini Gem.
-        </p>
+        <h3>3. Universal No-Code System Prompt (ChatGPT, Claude Projects, Gemini Gems)</h3>
         <pre id="snip-nocode-prompt">Loading live bitemporal rules...</pre>
-        <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <div class="row-flex">
           <button class="primary" style="margin-top:0" onclick="copyPre('snip-nocode-prompt', this)">Copy Universal AI Legal Skill Prompt</button>
-          <a class="badge" style="padding:8px 14px;text-decoration:none" href="https://github.com/a-vip/lex-machina-skills/blob/main/TEACH_YOUR_AI.md" target="_blank">Full Multi-Platform Setup Guide ↗</a>
-          <a class="badge" style="padding:8px 14px;text-decoration:none" href="https://github.com/a-vip/lex-machina-skills" target="_blank">Browse All 6 agentskills.io Skills ↗</a>
+          <a class="badge" style="padding:8px 14px" href="https://github.com/a-vip/lex-machina-skills/blob/main/TEACH_YOUR_AI.md" target="_blank">Full Setup Guide ↗</a>
         </div>
       </div>
     </section>
 
-    <!-- TAB 8: LIVE RADAR, FACT-CHECK & SELF-LEARNING FLYWHEEL -->
+    <!-- TAB 10: 9-FEED RADAR, 28 FACT-CHECKS & AGENTIC SELF-HEAL -->
     <section id="tab-radar" class="panel">
       <div class="stat-row" id="radar-stats"></div>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px">
-        <a class="badge ok" style="padding:9px 14px;text-decoration:none" href="https://github.com/a-vip/lex-machina/issues/new?template=report-hallucination.yml" target="_blank">+ Report an AI Hallucination (Train the Self-Learning Flywheel) ↗</a>
-        <a class="badge" style="padding:9px 14px;text-decoration:none" href="https://github.com/a-vip/lex-machina/issues/new?template=propose-new-law.yml" target="_blank">+ Propose a New Global Law or Landmark Case ↗</a>
+      <div class="row-flex" style="margin-bottom:14px">
+        <a class="badge ok" style="padding:8px 13px" href="https://github.com/a-vip/lex-machina/issues/new?template=report-hallucination.yml" target="_blank">+ Report Hallucination (Train Flywheel) ↗</a>
+        <a class="badge" style="padding:8px 13px" href="https://github.com/a-vip/lex-machina/issues/new?template=propose-new-law.yml" target="_blank">+ Propose New Law or Case ↗</a>
       </div>
-      <div class="card" style="margin-bottom:20px">
-        <h3>Official Government &amp; Court Feeds (Automated Twice-Weekly Discovery Radar)</h3>
-        <div style="overflow-x:auto" id="radar-feeds-table">Loading <code>monitor/radar-feed.json</code>...</div>
-      </div>
-      <div class="card" style="margin-bottom:20px">
-        <h3>Latest Official Laws, Delegated Acts &amp; Judicial Rulings Detected</h3>
-        <div style="overflow-x:auto" id="radar-discoveries-table">Loading live official discoveries...</div>
-      </div>
-      <div class="card" style="margin-bottom:20px">
-        <h3>Planetary Expansion Watchlist (Pending Statutes &amp; Ratification Gates)</h3>
-        <div style="overflow-x:auto" id="radar-watchlist-table">Loading watchlist...</div>
-      </div>
-      <div class="card" style="margin-bottom:20px">
-        <h3>Primary-Source Legal Fact-Check Ledger (20 Verified Entries · <code>fact-checks.json</code>)</h3>
-        <div style="overflow-x:auto" id="factchecks-table">Loading <code>fact-checks.json</code>...</div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Closed-Loop Agentic Engine Health &amp; MRR@5</h3>
+          <div id="agentic-panel">Loading <code>monitor/agentic-improvement-report.json</code>...</div>
+        </div>
+        <div class="card">
+          <h3>Autonomous Link Self-Heal Ledger (Wayback Mirrors)</h3>
+          <div style="overflow-x:auto;max-height:300px;overflow-y:auto" id="selfheal-table">Loading <code>monitor/self-heal-ledger.json</code>...</div>
+        </div>
       </div>
       <div class="card">
-        <h3>Upstream Primary-Source SHA-256 Drift &amp; Freshness Watchdog</h3>
-        <div style="overflow-x:auto" id="drift-table">Loading <code>monitor/drift-audit.json</code>...</div>
+        <h3>Official Government &amp; Court Feeds (9-Feed Radar)</h3>
+        <div style="overflow-x:auto" id="radar-feeds-table">Loading <code>monitor/radar-feed.json</code>...</div>
+      </div>
+      <div class="card">
+        <div class="row-flex" style="justify-content:space-between;margin-bottom:8px">
+          <h3 style="margin:0">Primary-Source Legal Fact-Check Ledger (<span id="fc-count">28</span> Verified Entries)</h3>
+          <input id="fc-filter" style="width:260px" placeholder="Filter fact checks (e.g. Ross, Bartz, EO 14110)..." />
+        </div>
+        <div style="overflow-x:auto;max-height:460px;overflow-y:auto" id="factchecks-table">Loading <code>fact-checks.json</code>...</div>
+      </div>
+      <div class="card">
+        <h3>Upstream Primary-Source SHA-256 Drift Watchdog</h3>
+        <div style="overflow-x:auto;max-height:380px;overflow-y:auto" id="drift-table">Loading <code>monitor/drift-audit.json</code>...</div>
       </div>
     </section>
   </main>
 
   <script>
     const RAW_BASE = "https://raw.githubusercontent.com/a-vip/lex-machina/corpus";
-    const state = { catalog: null, concordance: null, applicability: null, provenance: null, bm25: null, evalScore: null };
+    const EDGE_BASE = "https://lex-machina.aviperera0.workers.dev";
+    const state = {
+      catalog: null, concordance: null, applicability: null, provenance: null,
+      bm25: null, evalScore: null, graph: null, tracker: null, factChecks: null,
+      agentic: null, selfHeal: null, lastCompare: null, lastVerify: null, lastLoaded: null
+    };
+    const COMPARE_PRESETS = ["eu","us","us-ca","us-ny","gb","de","fr","it","dk","kr","jp","cn","sg","in","vn","pe","tw","au","br","ca"];
 
+    const esc = (s) => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
     async function getJson(path) {
-      const r = await fetch(`${RAW_BASE}/${path}`);
-      if (!r.ok) return null;
-      return await r.json();
+      try { const r = await fetch(`${RAW_BASE}/${path}`); return r.ok ? await r.json() : null; } catch { return null; }
     }
     async function getText(path) {
-      const r = await fetch(`${RAW_BASE}/${path}`);
-      if (!r.ok) return null;
-      return await r.text();
+      try { const r = await fetch(`${RAW_BASE}/${path}`); return r.ok ? await r.text() : null; } catch { return null; }
     }
     function normProv(p) {
-      p = p.trim().replace(/^\/+|\/+$/g, "");
+      p = String(p || "1").trim().replace(/^\/+|\/+$/g, "");
       if (p.endsWith(".md") && p.includes("/")) return p;
       let m = p.match(/^(?:article[-_\s]*)?(\d+)([a-z]?)$/i);
       if (m) return `articles/article-${m[1].padStart(3, "0")}${m[2].toLowerCase()}.md`;
@@ -358,135 +471,358 @@
       }
       return { mapped: prov, recitals: [] };
     }
+    function statusBadge(raw) {
+      const s = String(raw || "unknown").toLowerCase();
+      if (/revok|lapsed|died|fail|error/.test(s)) return `<span class="pill REVOKED">REVOKED / LAPSED</span>`;
+      if (/binding_precedent/.test(s)) return `<span class="pill BINDING_PRECEDENT">BINDING PRECEDENT</span>`;
+      if (/pending|appeal|trial_ruling|not_yet|proposed/.test(s)) return `<span class="pill PENDING">${esc(raw).replace(/_/g," ").toUpperCase()}</span>`;
+      if (/voluntary|safe_harbor|policy/.test(s)) return `<span class="pill VOLUNTARY_GOVERNANCE_FRAMEWORK">${esc(raw).replace(/_/g," ").toUpperCase()}</span>`;
+      return `<span class="pill ENFORCEABLE">${esc(raw || "IN FORCE").replace(/_/g," ").toUpperCase()}</span>`;
+    }
+    function syncHash(params) {
+      const h = new URLSearchParams(location.hash.replace(/^#/, ""));
+      Object.entries(params).forEach(([k, v]) => { if (v) h.set(k, v); else h.delete(k); });
+      history.replaceState(null, "", "#" + h.toString());
+    }
+    function activateTab(tabId) {
+      if (!document.getElementById("tab-" + tabId)) return;
+      document.querySelectorAll("nav button").forEach(b => b.classList.toggle("active", b.dataset.tab === tabId));
+      document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === "tab-" + tabId));
+      syncHash({ tab: tabId });
+    }
+    document.querySelectorAll("nav button").forEach(btn => btn.addEventListener("click", () => activateTab(btn.dataset.tab)));
+
+    // Global keyboard shortcut: '/' focuses search bar
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "/" && !["INPUT","TEXTAREA","SELECT"].includes(document.activeElement?.tagName)) {
+        e.preventDefault();
+        activateTab("search");
+        document.getElementById("search-q").focus();
+      } else if (e.key === "Escape") {
+        document.activeElement?.blur?.();
+      }
+    });
+
     function populateStages(instPath, selId) {
-      const inst = state.catalog.instruments.find(i => i.path === instPath);
+      const inst = state.catalog?.instruments?.find(i => i.path === instPath);
       const sel = document.getElementById(selId);
-      sel.innerHTML = (inst?.versions || []).map(v => `<option value="${v.stage}">${v.date} — ${v.stage_label}</option>`).join("");
+      sel.innerHTML = (inst?.versions || []).map(v => `<option value="${esc(v.stage)}">${esc(v.date)} — ${esc(v.stage_label)}</option>`).join("");
       if (inst?.versions?.length) {
         const nonPatch = inst.versions.filter(v => !v.patch_mode);
         sel.value = (nonPatch.length ? nonPatch[nonPatch.length - 1] : inst.versions[inst.versions.length - 1]).stage;
       }
     }
     window.quickLoad = function(instPath, stage, prov) {
+      if (!state.catalog?.instruments?.some(i => i.path === instPath)) return;
       document.getElementById("exp-inst").value = instPath;
       populateStages(instPath, "exp-stage");
-      document.getElementById("exp-stage").value = stage;
-      document.getElementById("exp-prov").value = prov;
+      if (stage) document.getElementById("exp-stage").value = stage;
+      document.getElementById("exp-prov").value = prov || "1";
+      activateTab("explorer");
       document.getElementById("exp-load").click();
     };
+    window.jumpGraph = function(instPath) {
+      document.getElementById("graph-inst").value = instPath;
+      activateTab("graph");
+      renderGraphFor(instPath);
+    };
 
-    document.querySelectorAll("nav button").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll("nav button").forEach(b => b.classList.remove("active"));
-        document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
-        btn.classList.add("active");
-        document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
-      });
-    });
+    function populateInstSelects(filterText = "") {
+      const q = filterText.trim().toLowerCase();
+      const all = state.catalog?.instruments || [];
+      const filtered = q ? all.filter(i => `${i.path} ${i.short_title} ${i.title} ${i.jurisdiction} ${(i.country_codes||[]).join(" ")}`.toLowerCase().includes(q)) : all;
+      const opts = (filtered.length ? filtered : all).map(i => `<option value="${esc(i.path)}">[${esc(i.jurisdiction.toUpperCase())}] ${esc(i.short_title)} (${esc(i.path)})</option>`).join("");
+      document.getElementById("exp-inst").innerHTML = opts;
+      if (!q) {
+        ["diff-inst", "bt-inst", "graph-inst"].forEach(id => document.getElementById(id).innerHTML = opts);
+      }
+    }
 
     async function init() {
-      const [cat, conc, app, prov, ev, drift, radar, fw, fc] = await Promise.all([
-        getJson("catalog.json"),
-        getJson("concordance.json"),
-        getJson("applicability.json"),
-        getJson("provenance.json"),
-        getJson("eval-scorecard.json"),
-        getJson("monitor/drift-audit.json"),
-        getJson("monitor/radar-feed.json"),
-        getJson("monitor/flywheel-status.json"),
-        getJson("fact-checks.json")
+      // Build compare checkboxes immediately
+      document.getElementById("cmp-checks").innerHTML = COMPARE_PRESETS.map((c, idx) =>
+        `<label class="chip-check"><input type="checkbox" class="cmp-cb" value="${c}" ${["eu","us-ca","us-ny","kr"].includes(c)?"checked":""}/> ${c.toUpperCase()}</label>`
+      ).join("");
+
+      const [cat, conc, app, prov, ev, drift, radar, fw, fc, graph, tracker, agentic, selfHeal] = await Promise.all([
+        getJson("catalog.json"), getJson("concordance.json"), getJson("applicability.json"),
+        getJson("provenance.json"), getJson("eval-scorecard.json"), getJson("monitor/drift-audit.json"),
+        getJson("monitor/radar-feed.json"), getJson("monitor/flywheel-status.json"), getJson("fact-checks.json"),
+        getJson("graph.json"), getJson("policy-tracker-registry.json"),
+        getJson("monitor/agentic-improvement-report.json"), getJson("monitor/self-heal-ledger.json")
       ]);
-      state.catalog = cat; state.concordance = conc; state.applicability = app; state.provenance = prov; state.evalScore = ev;
+      Object.assign(state, { catalog: cat, concordance: conc, applicability: app, provenance: prov, evalScore: ev, graph, tracker, factChecks: fc, agentic, selfHeal });
 
       if (prov) {
-        const primaryCount = prov.stages.filter(s => ["full_primary_xhtml_akn","full_primary_pdf","full_primary_html"].includes(s.provenance_mode)).length;
-        document.getElementById("badge-provisions").textContent = `${prov.total_indexed_provisions} Indexed Provisions · ${primaryCount}/${prov.total_stages} Full-Primary Stages`;
+        const primCnt = prov.stages.filter(s => ["full_primary_xhtml_akn","full_primary_pdf","full_primary_html"].includes(s.provenance_mode)).length;
+        document.getElementById("badge-provisions").textContent = `${cat?.instruments?.length || 0} Instruments · ${prov.total_indexed_provisions} Provisions · ${primCnt} Full-Primary`;
         renderProvenanceTable(prov);
       }
       if (ev) {
-        document.getElementById("badge-eval").textContent = `LexMachina-Eval: ${ev.passed}/${ev.total_cases} (${ev.pass_rate_pct}%)`;
+        document.getElementById("badge-eval").textContent = `Eval: ${ev.passed}/${ev.total_cases} (${ev.pass_rate_pct}%)`;
         renderEval(ev, prov);
-      } else {
-        document.getElementById("badge-eval").textContent = "LexMachina-Eval: CI Verified";
+      }
+      if (tracker) {
+        document.getElementById("badge-tracker").textContent = `Policy Tracker: ${tracker.total_verified || tracker.regulations?.length || 0} Laws (${tracker.unique_countries || 0} Countries)`;
+        renderPolicyTracker(tracker);
+      }
+      if (agentic) {
+        document.getElementById("badge-agentic").textContent = `Agentic Health: ${agentic.corpus_health_score ?? "—"}/100 · MRR@5 ${agentic.retrieval_benchmark?.mrr_at_5 ?? "—"}`;
       }
 
-      renderNoCodePrompt(app, prov);
-      renderRadarAndDrift(drift, radar, fw, fc);
+      populateInstSelects("");
+      if (cat?.instruments?.length) {
+        populateStages(cat.instruments[0].path, "exp-stage");
+        populateStages(cat.instruments[0].path, "diff-a");
+        populateStages(cat.instruments[0].path, "diff-b");
+        document.getElementById("diff-a").selectedIndex = 0;
+      }
 
-      const instOpts = (cat?.instruments || []).map(i => `<option value="${i.path}">[${i.jurisdiction.toUpperCase()}] ${i.short_title} (${i.path})</option>`).join("");
-      ["exp-inst", "diff-inst", "bt-inst"].forEach(id => document.getElementById(id).innerHTML = instOpts);
-
-      populateStages(cat.instruments[0].path, "exp-stage");
-      populateStages(cat.instruments[0].path, "diff-a");
-      populateStages(cat.instruments[0].path, "diff-b");
-      document.getElementById("diff-a").selectedIndex = 0;
-
+      document.getElementById("exp-filter").addEventListener("input", e => {
+        populateInstSelects(e.target.value);
+        const sel = document.getElementById("exp-inst");
+        if (sel.value) populateStages(sel.value, "exp-stage");
+      });
       document.getElementById("exp-inst").addEventListener("change", e => populateStages(e.target.value, "exp-stage"));
       document.getElementById("diff-inst").addEventListener("change", e => {
         populateStages(e.target.value, "diff-a");
         populateStages(e.target.value, "diff-b");
         document.getElementById("diff-a").selectedIndex = 0;
       });
+
+      renderNoCodePrompt(prov, cat, tracker);
+      renderRadarAndAgentic(drift, radar, fw, fc, agentic, selfHeal);
+
+      // Restore URL hash deep link if present
+      const h = new URLSearchParams(location.hash.replace(/^#/, ""));
+      const hTab = h.get("tab");
+      const hInst = h.get("inst");
+      const hProv = h.get("prov");
+      const hQ = h.get("q");
+      if (hInst && cat?.instruments?.some(i => i.path === hInst)) {
+        quickLoad(hInst, "", hProv || "1");
+        if (hTab && hTab !== "explorer") activateTab(hTab);
+      } else if (hTab) {
+        activateTab(hTab);
+      }
+      if (hQ) {
+        document.getElementById("search-q").value = hQ;
+        if (hTab === "search") document.getElementById("search-go").click();
+      }
     }
 
+    // TAB 1: LOAD PROVISION
     document.getElementById("exp-load").addEventListener("click", async () => {
       const instPath = document.getElementById("exp-inst").value;
       const stage = document.getElementById("exp-stage").value;
       const prov = normProv(document.getElementById("exp-prov").value);
+      const inst = state.catalog?.instruments?.find(i => i.path === instPath);
       const { mapped, recitals } = resolveConc(instPath, prov, stage);
       const text = (await getText(`versions/${instPath}/${stage}/${mapped}`)) || (await getText(`${instPath}/${mapped}`));
       const pstage = state.provenance?.stages?.find(s => s.instrument_path === instPath && s.stage === stage);
-      document.getElementById("exp-title").textContent = `${instPath} / ${mapped} @ ${stage}`;
+      const pMode = pstage?.provenance_mode || "unknown";
+      const isPrimary = ["full_primary_xhtml_akn","full_primary_pdf","full_primary_html"].includes(pMode);
+      const provTier = isPrimary ? "PRIMARY_VERBATIM" : "STRUCTURED_BRIEF";
+      const node = state.graph?.nodes?.find(n => n.path === instPath);
+
+      state.lastLoaded = { instPath, shortTitle: inst?.short_title || instPath, stage, prov: mapped, url: pstage?.final_url || "", sha256: pstage?.sha256_raw || "" };
+      syncHash({ tab: "explorer", inst: instPath, prov: document.getElementById("exp-prov").value });
+
+      document.getElementById("exp-trust-banner").className = `trust-banner ${isPrimary ? "high" : "mod"}`;
+      document.getElementById("exp-trust-banner").innerHTML = `
+        <div>${statusBadge(node?.treatment_status || inst?.status)} <span class="pill ${provTier}">${provTier}</span>
+        ${pstage?.sha256_raw ? `<span class="pill">SHA ${esc(pstage.sha256_raw.slice(0,10))}</span>` : ""}</div>
+        <div style="font-size:0.78rem;color:var(--muted)">${isPrimary ? "Verbatim official primary text" : "Structured brief — verify primary URL"}</div>`;
+      document.getElementById("exp-title").textContent = `${inst?.short_title || instPath} — ${mapped} @ ${stage}`;
       document.getElementById("exp-body").textContent = text || `PROVISION NOT IN CORPUS: ${instPath}/${mapped}@${stage}`;
       document.getElementById("exp-meta").innerHTML = pstage
-        ? `<b>Mode:</b> <code>${pstage.provenance_mode}</code><br><b>SHA-256:</b> <code>${(pstage.sha256_raw||"").slice(0,24)}...</code><br><b>Linked Recitals:</b> ${recitals.join(", ") || "—"}<br><a href="${pstage.final_url}" target="_blank">Official Primary Source ↗</a>`
+        ? `<b>Mode:</b> <code>${esc(pMode)}</code><br><b>SHA-256:</b> <code>${esc((pstage.sha256_raw||"").slice(0,24))}…</code><br><b>Linked Recitals:</b> ${esc(recitals.join(", ") || "—")}<br><button class="ghost" onclick="jumpGraph('${esc(instPath)}')">View in Citation Graph →</button> <a href="${esc(pstage.final_url)}" target="_blank">Official Source ↗</a>`
         : "";
     });
-
-    document.getElementById("search-go").addEventListener("click", async () => {
-      const status = document.getElementById("search-status");
-      if (!state.bm25) {
-        status.textContent = "Loading BM25 index from refs/heads/corpus...";
-        state.bm25 = await getJson("bm25-index.json");
-      }
-      const q = document.getElementById("search-q").value;
-      const jur = document.getElementById("search-jur").value;
-      const syn = {
-        fria:["fundamental","rights","impact"], rbi:["remote","biometric","identification"],
-        gpai:["general","purpose","model"], laws:["lethal","autonomous","weapons"],
-        cra:["cyber","resilience"], dora:["digital","operational","resilience"],
-        nis2:["network","information","security"], schufa:["automated","decision","scoring","22"],
-        schrems:["transfer","adequacy","surveillance"], cjeu:["court","justice","operative"],
-        icj:["martens","intransgressible","weapons"], imda:["singapore","agentic","governance"]
-      };
-      const raw = (q.toLowerCase().match(/[a-z0-9]{2,}/g) || []);
-      const terms = [];
-      for (const t of raw) {
-        const nt = t.replace(/isation$/,"ization").replace(/ised$/,"ized").replace(/ise$/,"ize").replace(/^defence$/,"defense").replace(/^offence$/,"offense").replace(/^behaviour$/,"behavior").replace(/^labelling$/,"labeling");
-        terms.push(nt);
-        if (syn[nt]) terms.push(...syn[nt]);
-      }
-      const scores = {};
-      const avgdl = state.bm25.avgdl || 100;
-      for (const t of new Set(terms)) {
-        const plist = state.bm25.postings[t];
-        if (!plist) continue;
-        const idf = state.bm25.idf[t] || 1;
-        for (const [id, tf] of plist) {
-          const doc = state.bm25.docs[id];
-          if (jur && doc.jurisdiction !== jur) continue;
-          const dl = doc.dl || 100;
-          scores[id] = (scores[id] || 0) + idf * ((tf * 2.5) / (tf + 1.5 * (0.25 + 0.75 * (dl / avgdl))));
-        }
-      }
-      const top = Object.entries(scores).sort((a,b) => b[1]-a[1]).slice(0, 20);
-      status.textContent = `Found ${Object.keys(scores).length} matches (normalized terms: ${Array.from(new Set(terms)).join(", ")})`;
-      document.getElementById("search-results").innerHTML = top.map(([id, sc]) => {
-        const d = state.bm25.docs[Number(id)];
-        return `<div class="hit" onclick="document.querySelector('[data-tab=explorer]').click();quickLoad('${d.instrument_path}','${d.latest_stage}','${d.provision}')"><b>${d.instrument_title}</b> · <code>${d.provision}</code> <span class="pill VERIFIED">BM25 ${sc.toFixed(2)}</span><div style="font-size:0.86rem;margin-top:4px">${d.heading}</div><div style="font-size:0.8rem;color:var(--muted);margin-top:3px">${(d.snippet||"").replace(/</g,"&lt;")}...</div></div>`;
-      }).join("") || "<p>No matches found.</p>";
+    document.getElementById("exp-copy-cite").addEventListener("click", async () => {
+      if (!state.lastLoaded) return;
+      const l = state.lastLoaded;
+      const cite = `${l.shortTitle}, ${l.prov.replace(/\.md$/,"")} (${l.stage}) [Lex Machina SHA-256:${(l.sha256||"").slice(0,12)}] ${l.url}`.trim();
+      await navigator.clipboard.writeText(cite).catch(() => {});
+      alert("Copied citation:\n" + cite);
+    });
+    document.getElementById("exp-copy-link").addEventListener("click", async () => {
+      await navigator.clipboard.writeText(location.href).catch(() => {});
+      alert("Copied permalink:\n" + location.href);
     });
 
+    // TAB 2: EXPLAINABLE HYBRID SEARCH (Live Edge v8.0 + Client Fallback)
+    document.getElementById("search-go").addEventListener("click", async () => {
+      const q = document.getElementById("search-q").value.trim();
+      const jur = document.getElementById("search-jur").value;
+      const treat = document.getElementById("search-treat").value;
+      const statusEl = document.getElementById("search-status");
+      const calEl = document.getElementById("search-cal-banner");
+      const subEl = document.getElementById("search-subq");
+      const resEl = document.getElementById("search-results");
+      if (!q) return;
+      syncHash({ tab: "search", q });
+      statusEl.textContent = "Querying Lex Machina v8.0 Hybrid BM25F + Query Decomposition + Graph-Authority RRF...";
+
+      let data = null;
+      try {
+        const params = new URLSearchParams({ q, limit: "20" });
+        if (jur) params.set("jurisdiction", jur);
+        const resp = await fetch(`${EDGE_BASE}/api/search?${params.toString()}`);
+        if (resp.ok) data = await resp.json();
+      } catch {}
+
+      if (!data || !data.results) {
+        if (!state.bm25) state.bm25 = await getJson("bm25-index.json");
+        const bm = state.bm25;
+        const raw = (q.toLowerCase().match(/[a-z0-9]{2,}/g) || []);
+        const scores = {};
+        const avgdl = bm?.avgdl || 100;
+        for (const t of new Set(raw)) {
+          const plist = bm?.postings?.[t];
+          if (!plist) continue;
+          const idf = bm.idf[t] || 1;
+          for (const [id, tf] of plist) {
+            const d = bm.docs[id];
+            if (jur && d.jurisdiction !== jur) continue;
+            scores[id] = (scores[id] || 0) + idf * ((tf * 2.5) / (tf + 1.5 * (0.25 + 0.75 * ((d.dl || 100) / avgdl))));
+          }
+        }
+        const top = Object.entries(scores).sort((a,b) => b[1]-a[1]).slice(0, 20).map(([id, sc], i) => {
+          const d = bm.docs[Number(id)];
+          return { ...d, bm25_score: Number(sc.toFixed(2)), rrf_score: Number((1/(61+i)).toFixed(4)), ranking_explanation: { bm25f_rank: i+1, phrase_rank: null, authority_rank: null, authority_weight: d.authority_weight || 1, treatment_status: d.treatment_status || "in_force", provenance_tier: ["full_primary_xhtml_akn","full_primary_pdf","full_primary_html"].includes(d.provenance_mode) ? "PRIMARY_VERBATIM" : "STRUCTURED_BRIEF", sub_query_hits: 0 } };
+        });
+        data = { engine: "client-fallback-BM25F", match_count: Object.keys(scores).length, decomposed_sub_queries: [], confidence_calibration: { score_0_100: top.length ? 65 : 0, tier: top.length ? "MODERATE_STRUCTURED_BRIEF" : "LOW_ABSTAIN_VERIFY_PRIMARY", abstention_recommended: !top.length, human_advisory: "Client-side fallback index used." }, results: top };
+      }
+
+      const cal = data.confidence_calibration || {};
+      const calCls = cal.abstention_recommended ? "low" : (cal.tier === "HIGH_PRIMARY_VERIFIED" ? "high" : "mod");
+      calEl.innerHTML = `<div class="trust-banner ${calCls}">
+        <div><span class="pill ${esc(cal.tier)}">${esc(cal.tier || "CALIBRATED")}</span> <b>${cal.score_0_100 ?? "—"}/100</b> ${cal.abstention_recommended ? `<span class="pill FAIL">ABSTENTION RECOMMENDED</span>` : ""}</div>
+        <div style="font-size:0.81rem">${esc(cal.human_advisory || "")}</div></div>`;
+
+      const subs = data.decomposed_sub_queries || [];
+      subEl.innerHTML = subs.length
+        ? `<span style="font-size:0.75rem;color:var(--muted);margin-right:6px">DECOMPOSED SUB-QUERIES:</span>` + subs.map(s => `<span class="pill SUBQ">${esc(s)}</span>`).join("")
+        : "";
+
+      let rows = data.results || [];
+      if (treat) rows = rows.filter(r => String(r.treatment_status || "").toLowerCase().includes(treat));
+      statusEl.textContent = `Engine: ${data.engine} · ${data.match_count} total matches (showing ${rows.length})`;
+      resEl.innerHTML = rows.map(d => {
+        const rx = d.ranking_explanation || {};
+        return `<div class="hit" onclick="quickLoad('${esc(d.instrument_path)}','${esc(d.latest_stage || "")}','${esc(d.provision)}')">
+          <div><b>${esc(d.instrument_title)}</b> · <code>${esc(d.provision)}</code> ${statusBadge(d.treatment_status)}</div>
+          <div style="margin:4px 0">
+            <span class="pill">RRF ${d.rrf_score ?? "—"}</span>
+            <span class="pill">BM25F #${rx.bm25f_rank ?? "—"}</span>
+            <span class="pill">Phrase #${rx.phrase_rank ?? "—"}</span>
+            <span class="pill">Auth #${rx.authority_rank ?? "—"} (w=${rx.authority_weight ?? d.authority_weight ?? 1})</span>
+            <span class="pill ${esc(rx.provenance_tier || "STRUCTURED_BRIEF")}">${esc(rx.provenance_tier || "BRIEF")}</span>
+            ${rx.sub_query_hits ? `<span class="pill SUBQ">${rx.sub_query_hits} sub-q hit(s)</span>` : ""}
+          </div>
+          <div style="font-size:0.85rem">${esc(d.heading)}</div>
+          <div style="font-size:0.79rem;color:var(--muted);margin-top:2px">${esc(d.snippet || "")}…</div>
+        </div>`;
+      }).join("") || "<p>No matches found for selected filters.</p>";
+    });
+
+    // TAB 3: COMPARE JURISDICTIONS
+    window.setComparePreset = function(slugs, topic) {
+      document.querySelectorAll(".cmp-cb").forEach(cb => cb.checked = slugs.includes(cb.value));
+      document.getElementById("cmp-custom").value = slugs.filter(s => !COMPARE_PRESETS.includes(s)).join(",");
+      document.getElementById("cmp-topic").value = topic || "";
+      document.getElementById("cmp-go").click();
+    };
+    document.getElementById("cmp-go").addEventListener("click", async () => {
+      const checked = Array.from(document.querySelectorAll(".cmp-cb:checked")).map(cb => cb.value);
+      const custom = document.getElementById("cmp-custom").value.split(",").map(x => x.trim()).filter(Boolean);
+      const list = Array.from(new Set([...checked, ...custom])).slice(0, 6);
+      const topic = document.getElementById("cmp-topic").value;
+      const out = document.getElementById("cmp-out");
+      if (list.length < 2) { out.innerHTML = "<p>Select at least 2 jurisdictions (max 6).</p>"; return; }
+      out.innerHTML = "<p style='color:var(--muted)'>Loading side-by-side matrix from Edge <code>/api/compare</code>...</p>";
+      try {
+        const params = new URLSearchParams({ jurisdictions: list.join(",") });
+        if (topic) params.set("topic", topic);
+        const r = await fetch(`${EDGE_BASE}/api/compare?${params.toString()}`);
+        const data = await r.json();
+        state.lastCompare = data;
+        const m = data.matrix || [];
+        out.innerHTML = `<table><thead><tr><th>Jurisdiction</th><th>Primary Statutes</th><th>Policy Tracker Status</th><th>Landmark Cases</th><th>Topic Highlights</th></tr></thead><tbody>${
+          m.map(col => `<tr>
+            <td><b>${esc(col.query.toUpperCase())}</b><br><code>${esc(col.resolved_country_code)}</code><br><small style="color:var(--muted)">${col.multilateral_count} treaties</small></td>
+            <td><b>${col.primary_statutes_count}</b><ul style="margin:4px 0;padding-left:16px">${(col.primary_statutes||[]).slice(0,5).map(s => `<li><a href="#" onclick="event.preventDefault();quickLoad('${esc(s.path)}','','1')">${esc(s.short_title)}</a> ${statusBadge(s.status)} ${s.effective_date ? `<br><small style="color:var(--muted)">eff. ${esc(s.effective_date)}</small>` : ""}</li>`).join("")}</ul></td>
+            <td><b>${col.policy_tracker_total}</b> total<br>${Object.entries(col.policy_tracker_counts||{}).map(([k,v]) => `<span class="pill ${esc(k)}">${esc(k)}: ${v}</span>`).join(" ")}</td>
+            <td><b>${col.caselaw_count}</b><ul style="margin:4px 0;padding-left:16px">${(col.landmark_cases||[]).slice(0,4).map(c => `<li>${esc(c)}</li>`).join("")}</ul></td>
+            <td>${(col.topic_highlights||[]).map(h => `<div style="margin-bottom:4px">${esc(h.short_title)} ${statusBadge(h.status)}</div>`).join("") || "<span style='color:var(--muted)'>—</span>"}</td>
+          </tr>`).join("")
+        }</tbody></table>`;
+      } catch (e) {
+        out.innerHTML = `<p style="color:#f87171">Compare request failed: ${esc(e.message)}</p>`;
+      }
+    });
+    document.getElementById("cmp-export-md").addEventListener("click", () => {
+      if (!state.lastCompare?.matrix?.length) return alert("Run a comparison first.");
+      const lines = ["| Jurisdiction | Statutes | Policy Tracker | Cases | Top Highlight |", "| :--- | ---: | :--- | ---: | :--- |"];
+      for (const c of state.lastCompare.matrix) {
+        const pt = Object.entries(c.policy_tracker_counts||{}).map(([k,v]) => `${k}:${v}`).join(", ");
+        const hl = (c.topic_highlights||[])[0]?.short_title || (c.primary_statutes||[])[0]?.short_title || "—";
+        lines.push(`| ${c.query.toUpperCase()} | ${c.primary_statutes_count} | ${pt || 0} | ${c.caselaw_count} | ${hl} |`);
+      }
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/markdown" }));
+      a.download = `lex-machina-compare-${new Date().toISOString().slice(0,10)}.md`;
+      a.click();
+    });
+
+    // TAB 4: GLOBAL AI POLICY TRACKER
+    function renderPolicyTracker(pt) {
+      const regs = pt.regulations || [];
+      const bs = pt.by_status || {};
+      document.getElementById("pt-total-lbl").textContent = pt.total_verified || regs.length;
+      document.getElementById("pt-ctry-lbl").textContent = pt.unique_countries || 0;
+      document.getElementById("pt-stats").innerHTML = Object.entries(bs).map(([k,v]) =>
+        `<div class="stat"><div class="val">${v}</div><div class="lbl">${esc(k.replace(/_/g," ").toUpperCase())}</div></div>`
+      ).join("");
+      const countries = Array.from(new Set(regs.map(r => r.country).filter(Boolean))).sort();
+      document.getElementById("pt-country").innerHTML = `<option value="">All Countries (${countries.length})</option>` + countries.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join("");
+      const draw = () => {
+        const q = document.getElementById("pt-search").value.trim().toLowerCase();
+        const c = document.getElementById("pt-country").value;
+        const st = document.getElementById("pt-status").value;
+        const filt = regs.filter(r => (!c || r.country === c) && (!st || r.status === st) && (!q || `${r.title} ${r.description} ${r.country} ${r.sub_jurisdiction} ${r.legal_force}`.toLowerCase().includes(q)));
+        filt.sort((a,b) => (b.authority_score||0) - (a.authority_score||0) || String(b.date||"").localeCompare(String(a.date||"")));
+        document.getElementById("pt-count").textContent = `Showing ${Math.min(150, filt.length)} of ${filt.length} matching regulations`;
+        document.getElementById("pt-table").innerHTML = `<table><thead><tr><th>Country</th><th>Status</th><th>Title / Source</th><th>Force &amp; Date</th><th>Auth</th><th>Bitemporal Note</th></tr></thead><tbody>${
+          filt.slice(0, 150).map(r => `<tr>
+            <td><b>${esc(r.country)}</b>${r.sub_jurisdiction ? `<br><small style="color:var(--muted)">${esc(r.sub_jurisdiction)}</small>` : ""}</td>
+            <td><span class="pill ${esc(r.status)}">${esc(r.status)}</span></td>
+            <td><a href="${esc(r.source_url || "#")}" target="_blank">${esc(r.title)} ↗</a></td>
+            <td><small>${esc(r.legal_force || "—")}<br><code>${esc(r.date || "—")}</code></small></td>
+            <td><code>${r.authority_score ?? "—"}</code></td>
+            <td style="font-size:0.78rem;color:var(--muted)">${esc(r.bitemporal_audit_note || "—")}</td>
+          </tr>`).join("")
+        }</tbody></table>`;
+      };
+      ["pt-search","pt-country","pt-status"].forEach(id => document.getElementById(id).addEventListener("input", draw));
+      draw();
+    }
+
+    // TAB 5: CITATION GRAPH & REDLINE
+    function renderGraphFor(instPath) {
+      const g = state.graph;
+      if (!g) return;
+      const node = (g.nodes || []).find(n => n.path === instPath);
+      const out = (g.edges || []).filter(e => e.source === instPath);
+      const inc = (g.edges || []).filter(e => e.target === instPath);
+      document.getElementById("graph-node-meta").innerHTML = node
+        ? `<div class="trust-banner high"><div><b>${esc(node.title || instPath)}</b> ${statusBadge(node.treatment_status)} <span class="pill">Centrality: ${Number(node.authority_centrality||0).toFixed(3)}</span> <span class="pill">Out: ${out.length} · In: ${inc.length}</span></div><button class="ghost" onclick="quickLoad('${esc(instPath)}','','1')">Open Text →</button></div>`
+        : `<p style="color:var(--muted)">Node metadata unavailable.</p>`;
+      document.getElementById("graph-out").innerHTML = out.map(e => `<div class="edge-card" onclick="document.getElementById('graph-inst').value='${esc(e.target)}';renderGraphFor('${esc(e.target)}')"><span class="pill">${esc(e.relation || "cites")}</span> → <b>${esc(e.target)}</b></div>`).join("") || "<p style='color:var(--muted)'>No outgoing edges recorded.</p>";
+      document.getElementById("graph-in").innerHTML = inc.map(e => `<div class="edge-card" onclick="document.getElementById('graph-inst').value='${esc(e.source)}';renderGraphFor('${esc(e.source)}')"><span class="pill">${esc(e.relation || "cites")}</span> ← <b>${esc(e.source)}</b></div>`).join("") || "<p style='color:var(--muted)'>No incoming edges recorded.</p>";
+    }
+    document.getElementById("graph-go").addEventListener("click", () => renderGraphFor(document.getElementById("graph-inst").value));
     document.getElementById("diff-go").addEventListener("click", async () => {
       const inst = document.getElementById("diff-inst").value;
       const sa = document.getElementById("diff-a").value;
@@ -495,16 +831,17 @@
       const ca = resolveConc(inst, p, sa).mapped;
       const cb = resolveConc(inst, p, sb).mapped;
       const [ta, tb] = await Promise.all([getText(`versions/${inst}/${sa}/${ca}`), getText(`versions/${inst}/${sb}/${cb}`)]);
-      document.getElementById("diff-meta").innerHTML = `Concordance resolved: <code>${sa} → ${ca}</code> vs. <code>${sb} → ${cb}</code>`;
+      document.getElementById("diff-meta").innerHTML = `Concordance resolved: <code>${esc(sa)} → ${esc(ca)}</code> vs. <code>${esc(sb)} → ${esc(cb)}</code>`;
       const la = (ta || "").split(/\r?\n/).filter(l => l.trim() && !l.startsWith("- **") && !l.startsWith("# "));
       const lb = (tb || "").split(/\r?\n/).filter(l => l.trim() && !l.startsWith("- **") && !l.startsWith("# "));
       const setA = new Set(la), setB = new Set(lb);
       const html = [];
-      for (const l of la) if (!setB.has(l)) html.push(`<span class="diff-del">- ${l.replace(/</g,"&lt;")}</span>`);
-      for (const l of lb) html.push(setA.has(l) ? `<span>  ${l.replace(/</g,"&lt;")}</span>\n` : `<span class="diff-add">+ ${l.replace(/</g,"&lt;")}</span>`);
+      for (const l of la) if (!setB.has(l)) html.push(`<span class="diff-del">- ${esc(l)}</span>`);
+      for (const l of lb) html.push(setA.has(l) ? `<span>  ${esc(l)}</span>\n` : `<span class="diff-add">+ ${esc(l)}</span>`);
       document.getElementById("diff-out").innerHTML = html.join("") || "(No differences or provision absent in selected stage)";
     });
 
+    // TAB 6: BITEMPORAL
     document.getElementById("bt-go").addEventListener("click", () => {
       const inst = document.getElementById("bt-inst").value.toLowerCase();
       const rawP = document.getElementById("bt-prov").value.trim();
@@ -522,196 +859,150 @@
       else if (["VOLUNTARY_GOVERNANCE_FRAMEWORK","VOLUNTARY_CERTIFIABLE_STANDARD"].includes(r.status_override)) status = r.status_override;
       else if (r.entry_into_application && asOf < r.entry_into_application) status = "IN_FORCE_NOT_YET_APPLICABLE";
       else if (placed && r.legacy_cutoff_date && r.legacy_transition_deadline && placed < r.legacy_cutoff_date && asOf < r.legacy_transition_deadline) status = "LEGACY_TRANSITION_GRACE_PERIOD";
-      document.getElementById("bt-out").innerHTML = `<div class="card" style="background:var(--surface-2)"><span class="pill ${status}">${status}</span><p><b>Rule:</b> ${r.scope_note}</p><p><b>Effective Application Date:</b> <code>${r.entry_into_application || "Pending"}</code> ${r.original_entry_into_application ? `(Original: <s>${r.original_entry_into_application}</s>)` : ""}</p>${r.amended_by ? `<p><b>Amended By:</b> ${r.amended_by} — ${r.amendment_notes || ""}</p>` : ""}${r.penalty_ceiling ? `<p><b>Penalty Ceiling:</b> ${r.penalty_ceiling}</p>` : ""}</div>`;
+      document.getElementById("bt-out").innerHTML = `<div class="card" style="background:var(--surface-2)"><span class="pill ${esc(status)}">${esc(status)}</span><p><b>Rule:</b> ${esc(r.scope_note)}</p><p><b>Effective Application Date:</b> <code>${esc(r.entry_into_application || "Pending")}</code> ${r.original_entry_into_application ? `(Original: <s>${esc(r.original_entry_into_application)}</s>)` : ""}</p>${r.amended_by ? `<p><b>Amended By:</b> ${esc(r.amended_by)} — ${esc(r.amendment_notes || "")}</p>` : ""}${r.penalty_ceiling ? `<p><b>Penalty Ceiling:</b> ${esc(r.penalty_ceiling)}</p>` : ""}</div>`;
     });
 
+    // TAB 7: CLAIM-LEVEL ABA 512 VERIFIER (Live Edge v8.0)
     document.getElementById("ver-go").addEventListener("click", async () => {
       const out = document.getElementById("ver-out");
-      out.innerHTML = "<p style='color:var(--muted)'>Fetching verbatim primary provisions from <code>refs/heads/corpus</code> for live citation &amp; quote verification...</p>";
       const txt = document.getElementById("ver-text").value;
-      const detectors = [
-        [/EU\s+AI\s+Act|Regulation\s*\(EU\)\s*2024\/1689/gi, "eu/ai-act", "EU AI Act"],
-        [/\bGDPR\b|Regulation\s*\(EU\)\s*2016\/679/gi, "eu/gdpr", "EU GDPR"],
-        [/Cyber\s+Resilience\s+Act|\bCRA\b|2024\/2847/gi, "eu/cyber/cra", "EU CRA"],
-        [/NIS\s*2|2022\/2555/gi, "eu/cyber/nis2", "EU NIS2"],
-        [/\bDORA\b|2022\/2554/gi, "eu/cyber/dora", "EU DORA"],
-        [/CETS\s*(?:No\.?\s*)?225/gi, "coe/ai-convention", "CoE CETS 225"],
-        [/Additional\s+Protocol\s+II|\bAP\s*II\b/gi, "ihl/additional-protocol-ii", "Additional Protocol II"],
-        [/Additional\s+Protocol\s+I\b|\bAP\s*I\b|Geneva\s+Conventions?/gi, "ihl/geneva-conventions", "Geneva / AP I"],
-        [/UN\s+Cybercrime\s+Convention|Hanoi\s+Convention|A\/RES\/79\/243/gi, "un/cybercrime-convention", "UN Hanoi Convention"],
-        [/Budapest\s+Convention|ETS\s*(?:No\.?\s*)?185/gi, "coe/budapest-convention", "Budapest Convention"]
-      ];
-      const errors = [], warnings = [], verified = [];
-      const fetchedDocs = [];
-      const seen = new Set();
-
-      for (const sent of txt.split(/(?<=[.!?\n])\s+/)) {
-        const anchors = [];
-        for (const [rx, path, lbl] of detectors) for (const m of sent.matchAll(rx)) anchors.push({ i: m.index ?? 0, path, lbl, raw: m[0] });
-        if (!anchors.length) continue;
-        anchors.sort((a,b) => a.i - b.i);
-        for (const am of sent.matchAll(/\bArticles?\s+(\d+[a-z]?)\b/gi)) {
-          const prev = anchors.filter(a => a.i <= (am.index ?? 0));
-          const anc = prev.length ? prev[prev.length - 1] : anchors[0];
-          const prov = normProv(am[1]);
-          const key = `${anc.path}::${prov}`;
-          if (seen.has(key)) continue;
-          seen.add(key);
-          const rawText = await getText(`${anc.path}/${prov}`);
-          if (!rawText) {
-            errors.push(`FABRICATED / MISSING CITATION: "${anc.raw} ${am[0]}" — <code>${anc.path}/${prov}</code> does not exist in primary corpus.`);
-          } else {
-            verified.push(`VERIFIED: "${anc.raw} ${am[0]}" → <code>${anc.path}/${prov}</code>`);
-            fetchedDocs.push({ label: `${anc.path}/${prov}`, text: rawText.replace(/\s+/g, " ").toLowerCase() });
-          }
-        }
+      out.innerHTML = "<p style='color:var(--muted)'>Running live v8.0 Claim-Level ABA Formal Opinion 512 Audit...</p>";
+      let res = null;
+      try {
+        const resp = await fetch(`${EDGE_BASE}/mcp`, {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "verify_citations", arguments: { draft_text: txt, as_of_date: new Date().toISOString().slice(0,10) } } })
+        });
+        const j = await resp.json();
+        res = JSON.parse(j?.result?.content?.[0]?.text || "null");
+      } catch (e) {
+        out.innerHTML = `<p style="color:#f87171">Edge MCP unavailable: ${esc(e.message)}</p>`;
+        return;
       }
-      if (/Executive\s+Order\s+14110|\bEO\s*14110\b/i.test(txt) && !/revok|rescind|repeal/i.test(txt)) {
-        errors.push("STALE BITEMPORAL ERROR: US Executive Order 14110 was formally REVOKED on 2025-01-20.");
-      }
-      if (/PL\s*2338(?:\/2023)?/i.test(txt) && /\b(?:enacted|in\s+force|currently\s+enforceable)\b/i.test(txt) && !/pending|bill|not\s+yet\s+enacted|chamber/i.test(txt)) {
-        warnings.push("BITEMPORAL STATUS WARNING: Brazil PL 2338/2023 is still PENDING Chamber of Deputies review — NOT YET ENACTED.");
-      }
-      if (/Annex\s+III[^.\n]{0,80}(?:August\s+2,?\s+2026|2026-08-02)/i.test(txt) && !/2026\/1744|Omnibus|December\s+2,?\s+2027|postpon/i.test(txt)) {
-        warnings.push("BITEMPORAL WARNING: Annex III high-risk enforcement was postponed to December 2, 2027 by Regulation (EU) 2026/1744 (Digital Omnibus on AI).");
-      }
-
-      const quoteRows = [];
-      for (const qm of txt.matchAll(/"([^"]{25,400})"/g)) {
-        const q = qm[1].replace(/\s+/g, " ").trim();
-        const qLow = q.toLowerCase();
-        const hit = fetchedDocs.find(d => d.text.includes(qLow));
-        if (hit) {
-          quoteRows.push(`<li style="color:#4ade80"><span class="pill EXACT_MATCH">EXACT_MATCH</span> "${q.slice(0,110).replace(/</g,"&lt;")}${q.length>110?"...":""}" ↔ <code>${hit.label}</code></li>`);
-        } else {
-          quoteRows.push(`<li style="color:#f87171"><span class="pill UNVERIFIED_OR_PARAPHRASED">UNVERIFIED_OR_PARAPHRASED</span> "${q.slice(0,110).replace(/</g,"&lt;")}${q.length>110?"...":""}"</li>`);
-          warnings.push("QUOTE FIDELITY WARNING: One or more quoted strings did not match verbatim text of cited articles.");
-        }
-      }
-
-      const verdict = errors.length ? "REQUIRES_ATTORNEY_CORRECTION" : (warnings.length ? "WARN" : "PASS");
-      out.innerHTML = `<span class="pill ${verdict}">ABA Opinion 512 Live Audit: ${verdict}</span>` +
-        (errors.length ? `<h4>Critical Errors</h4><ul>${errors.map(e => `<li style="color:#f87171">${e}</li>`).join("")}</ul>` : "") +
-        (warnings.length ? `<h4>Bitemporal / Quote Warnings</h4><ul>${warnings.map(w => `<li style="color:#fbbf24">${w}</li>`).join("")}</ul>` : "") +
-        (quoteRows.length ? `<h4>Live Verbatim Quote Checks</h4><ul>${quoteRows.join("")}</ul>` : "") +
-        (verified.length ? `<h4>Verified Statutory Citations</h4><ul>${verified.map(v => `<li style="color:#4ade80">${v}</li>`).join("")}</ul>` : "");
+      if (!res) return;
+      state.lastVerify = res;
+      const cal = res.confidence_calibration || {};
+      const cls = cal.abstention_recommended ? "low" : "high";
+      const claims = res.claim_level_audit || [];
+      const warns = res.warnings || [];
+      const checks = res.citation_checks || [];
+      out.innerHTML = `
+        <div class="trust-banner ${cls}">
+          <div><span class="pill ${esc(res.aba_formal_opinion_512_audit)}">ABA 512: ${esc(res.aba_formal_opinion_512_audit)}</span>
+          <span class="pill ${esc(cal.tier)}">${esc(cal.tier || "")}</span>
+          ${cal.abstention_recommended ? `<span class="pill FAIL">ABSTENTION RECOMMENDED</span>` : ""}</div>
+          <div style="font-size:0.82rem">${esc(res.plain_english_summary || "")}</div>
+        </div>
+        ${warns.length ? `<h4>Warnings &amp; Case-Law Traps</h4><ul>${warns.map(w => `<li style="color:#fbbf24">${esc(w)}</li>`).join("")}</ul>` : ""}
+        ${claims.length ? `<h4>Atomic Claim-Level Audit (${claims.length} Sentence(s))</h4>${claims.map(c => `<div class="claim-row"><span class="pill ${esc(c.status)}">${esc(c.status)}</span> <span class="pill">${esc(c.confidence)}</span><div style="margin-top:4px">${esc(c.claim_text)}</div>${(c.evidence_refs||[]).length ? `<div style="font-size:0.76rem;color:var(--muted);margin-top:3px">Refs: ${c.evidence_refs.map(esc).join(" · ")}</div>` : ""}</div>`).join("")}` : ""}
+        ${checks.length ? `<h4>Citation Ledger</h4><table><thead><tr><th>Citation</th><th>Provision</th><th>Verdict</th><th>Status</th></tr></thead><tbody>${checks.map(c => `<tr><td>${esc(c.citation_match)}</td><td><code>${esc(c.instrument_path)}/${esc(c.provision)}</code></td><td><span class="pill ${esc(c.verdict)}">${esc(c.verdict)}</span></td><td>${esc(c.bitemporal_status || "—")}</td></tr>`).join("")}</tbody></table>` : ""}`;
+    });
+    document.getElementById("ver-export-md").addEventListener("click", () => {
+      if (!state.lastVerify) return alert("Run an audit first.");
+      const r = state.lastVerify;
+      let md = `# Lex Machina v8.0 — ABA Formal Opinion 512 Audit Certificate\n\n- **Date**: ${r.as_of_date}\n- **Overall Audit**: \`${r.aba_formal_opinion_512_audit}\`\n- **Calibration Tier**: \`${r.confidence_calibration?.tier}\` (Abstention Recommended: \`${r.confidence_calibration?.abstention_recommended}\`)\n- **Summary**: ${r.plain_english_summary}\n\n## Warnings\n${(r.warnings||[]).map(w => `- ${w}`).join("\n") || "- None"}\n\n## Claim-Level Audit\n${(r.claim_level_audit||[]).map(c => `- **[${c.status}]** (${c.confidence}) ${c.claim_text}`).join("\n")}\n`;
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([md], { type: "text/markdown" }));
+      a.download = `aba-512-audit-${r.as_of_date}.md`;
+      a.click();
     });
 
+    // TAB 8: EVAL & PROVENANCE
     function renderEval(ev, prov) {
       document.getElementById("eval-stats").innerHTML = `
-        <div class="stat"><div class="val">${ev.passed}/${ev.total_cases}</div><div class="lbl">LexMachina-Eval Score (${ev.pass_rate_pct}%)</div></div>
-        <div class="stat"><div class="val">${prov?.total_indexed_provisions || "—"}</div><div class="lbl">Indexed Provisions on corpus</div></div>
+        <div class="stat"><div class="val">${ev.passed}/${ev.total_cases}</div><div class="lbl">${esc(ev.benchmark || "LexMachina-Eval")} (${ev.pass_rate_pct}%)</div></div>
+        <div class="stat"><div class="val">${prov?.total_indexed_provisions || "—"}</div><div class="lbl">Indexed Provisions</div></div>
         <div class="stat"><div class="val">${prov?.total_stages || "—"}</div><div class="lbl">Institutional Git Commits</div></div>
-        <div class="stat"><div class="val">0 MB</div><div class="lbl">Local Disk Data Required</div></div>`;
+        <div class="stat"><div class="val">0 MB</div><div class="lbl">Local Disk Required</div></div>`;
       const rows = Object.entries(ev.by_category || {}).map(([cat, s]) =>
-        `<tr><td><code>${cat}</code></td><td>${s.passed} / ${s.total}</td><td><span class="pill PASS">${s.pass_rate_pct}%</span></td></tr>`
+        `<tr><td><code>${esc(cat)}</code></td><td>${s.passed} / ${s.total}</td><td><span class="pill ${s.pass_rate_pct===100?"PASS":"WARN"}">${s.pass_rate_pct}%</span></td></tr>`
       ).join("");
       document.getElementById("eval-table").innerHTML = `<table><thead><tr><th>Benchmark Category</th><th>Passed / Total</th><th>Pass Rate</th></tr></thead><tbody>${rows}</tbody></table>`;
     }
     function renderProvenanceTable(prov) {
       const rows = (prov.stages || []).map(s =>
-        `<tr><td><code>${s.instrument_path}</code></td><td>${s.stage}</td><td>${s.date}</td><td><code>${s.provenance_mode}</code></td><td>${s.counts?.articles||0}a / ${s.counts?.recitals||0}r / ${s.counts?.annexes||0}x</td><td><code>${(s.sha256_raw||"").slice(0,16)}…</code></td></tr>`
+        `<tr><td><code>${esc(s.instrument_path)}</code></td><td>${esc(s.stage)}</td><td>${esc(s.date)}</td><td><code>${esc(s.provenance_mode)}</code></td><td>${s.counts?.articles||0}a/${s.counts?.recitals||0}r/${s.counts?.annexes||0}x</td><td><code>${esc((s.sha256_raw||"").slice(0,14))}…</code></td></tr>`
       ).join("");
-      document.getElementById("prov-table").innerHTML = `<table><thead><tr><th>Instrument</th><th>Stage</th><th>Date</th><th>Provenance Mode</th><th>Counts</th><th>SHA-256 Digest</th></tr></thead><tbody>${rows}</tbody></table>`;
+      document.getElementById("prov-table").innerHTML = `<table><thead><tr><th>Instrument</th><th>Stage</th><th>Date</th><th>Provenance Mode</th><th>Counts</th><th>SHA-256</th></tr></thead><tbody>${rows}</tbody></table>`;
     }
 
+    // TAB 9: CONNECT & TEACH
     window.copyPre = async function(id, btn) {
-      const text = document.getElementById(id).textContent;
       try {
-        await navigator.clipboard.writeText(text);
-        const orig = btn.textContent;
-        btn.textContent = "Copied!";
-        setTimeout(() => btn.textContent = orig, 1600);
-      } catch (e) {
-        alert("Copy failed — please select and copy manually.");
-      }
+        await navigator.clipboard.writeText(document.getElementById(id).textContent);
+        const orig = btn.textContent; btn.textContent = "Copied!"; setTimeout(() => btn.textContent = orig, 1500);
+      } catch { alert("Copy failed — select manually."); }
     };
-
     document.getElementById("edge-ping").addEventListener("click", async () => {
       const out = document.getElementById("edge-ping-out");
-      out.textContent = "Pinging https://lex-machina.aviperera0.workers.dev/health ...";
       const t0 = performance.now();
       try {
-        const r = await fetch("https://lex-machina.aviperera0.workers.dev/health");
-        const ms = Math.round(performance.now() - t0);
+        const r = await fetch(`${EDGE_BASE}/health`);
         const j = await r.json();
-        out.innerHTML = `<span class="pill PASS">ONLINE ${r.status} · ${ms} ms</span> v${j.version} · ${j.tools_count} tools · ${j.resources_count || 4} resources · ZDR=${j.zero_data_retention}`;
-      } catch (e) {
-        out.innerHTML = `<span class="pill FAIL">UNREACHABLE</span> ${e.message}`;
-      }
+        out.innerHTML = `<span class="pill PASS">ONLINE ${r.status} · ${Math.round(performance.now()-t0)} ms</span> v${esc(j.version)} · ${j.tools_count} tools · ${j.resources_count} resources · ${(j.rest_endpoints||[]).length} REST endpoints · ZDR=${j.zero_data_retention}`;
+      } catch (e) { out.innerHTML = `<span class="pill FAIL">UNREACHABLE</span> ${esc(e.message)}`; }
     });
-
-    function renderNoCodePrompt(app, prov) {
-      const el = document.getElementById("snip-nocode-prompt");
+    function renderNoCodePrompt(prov, cat, pt) {
       const today = new Date().toISOString().slice(0, 10);
-      const count = prov?.total_indexed_provisions || 1831;
-      el.textContent =
-`You are operating under the LEX MACHINA v7.0 HYBRID GRAPHRAG/RRF LEGAL GROUNDING & ABA FORMAL OPINION 512 PROTOCOL (synced ${today}, ${count} verified primary provisions across 254+ planetary instruments, 140+ landmark court cases, 28 fact checks & 673 verified Global AI Policy Tracker entries across 106 countries).
+      document.getElementById("snip-nocode-prompt").textContent =
+`You are operating under the LEX MACHINA v8.0 EXPLAINABLE LEGAL GROUNDING & ABA FORMAL OPINION 512 PROTOCOL (synced ${today}, ${cat?.instruments?.length || 255} instruments, ${prov?.total_indexed_provisions || 3779} provisions, ${pt?.total_verified || 673} Global AI Policy Tracker laws across ${pt?.unique_countries || 106} countries).
 
-MANDATORY ANTI-HALLUCINATION RULES:
-1. NEVER invent article numbers, penalties, or verbatim quotes from memory. If a citation is not verified against the official text (or via Lex Machina MCP tools get_provision / check_applicability / verify_citations), explicitly state "UNVERIFIED — REQUIRES PRIMARY SOURCE CHECK".
-2. BITEMPORAL ENFORCEABILITY CHECK (CRITICAL 2025-2026 TRAPS):
-   - EU AI Act (2024/1689) as amended by Digital Omnibus Regulation (EU) 2026/1744: Annex III high-risk deferred to 2027-12-02 (NOT Aug 2, 2026); Annex I to 2028-08-02; Art. 5 prohibitions & NCII/CSAM expansion apply 2026-12-02.
-   - US Executive Order 14110: FORMALLY REVOKED on 2025-01-20. Never cite it as active US law; cite Texas TRAIGA (HB 149, effective 2026-01-01), Colorado SB 24-205 / SB 26-189, California AB 2013 / SB 53, and NIST AI RMF 100-1/600-1.
-   - Brazil PL 2338/2023: Senate-approved Dec 2024, still PENDING Chamber of Deputies Special Committee review — NOT YET ENACTED.
-   - EU CRA (2024/2847): Art. 14 ENISA vulnerability reporting live 2026-09-11; full compliance 2027-12-11. DORA (2022/2554) is lex specialis over NIS2 for financial entities.
-   - UN Hanoi Cybercrime Convention (A/RES/79/243): Open for signature; enters into force 90 days after 40th ratification (Art. 65).
-   - South Korea AI Basic Act: enforceable 2026-01-22. Japan AI Promotion Act: in force 2025-09-01. China CAC Labeling Measures (GB 45438-2025): enforceable 2025-09-01.
-3. BINDING CASE LAW GROUNDING: Cite verbatim holdings from CJEU SCHUFA (C-634/21), Schrems II (C-311/18), Meta v Bundeskartellamt (C-252/21), La Quadrature du Net (C-511/18), and ICJ Nuclear Weapons (1996) on the Martens Clause.
-4. OUTPUT STRUCTURE: Use FIRAC (Facts, Issue, Rule + Effective Date, Application, Conclusion) and append an ABA Formal Opinion 512 Verification Footer listing every cited provision and any verification gaps.
-5. VERIFY LIVE AT: https://a-vip.github.io/lex-machina/ (Tab 5 Live Verifier) or MCP endpoint https://lex-machina.aviperera0.workers.dev/mcp`;
+1. ZERO-FABRICATION RULE: Never invent article numbers, holdings, or verbatim quotes. When evidence is absent or ambiguous, explicitly ABSTAIN ("UNVERIFIED — REQUIRES PRIMARY SOURCE CHECK").
+2. 2025-2026 BITEMPORAL & CASE-LAW TRAPS:
+   - EU AI Act (2024/1689) + Digital Omnibus (2026/1744): Annex III deferred to 2027-12-02; Annex I to 2028-08-02; Art. 5 NCII/CSAM expansion 2026-12-02.
+   - EU Product Liability Directive (2024/2853): Software/AI strict liability transposition deadline Dec 9, 2026.
+   - US EO 14110: REVOKED 2025-01-20. Cite active state statutes: NY RAISE Act, CA SB 53 & SB 243, TX TRAIGA (HB 149).
+   - Brazil PL 2338/2023: PENDING Chamber review (NOT enacted). Canada Bill C-27/AIDA: DIED on prorogation 2025-01-06.
+   - Thomson Reuters v. Ross (3d Cir. Sept 2026): REJECTED fair use for Westlaw headnotes.
+   - Bartz v. Anthropic: ~$1.5B pirated shadow-library settlement (NOT blanket fair use).
+   - Raw Story v. OpenAI (2d Cir. 2026): VACATED/REMANDED dismissal (DMCA § 1202 not dead).
+   - ANI Media v. OpenAI (Delhi HC): Pending 2027 Division Bench appeal (NOT final Supreme Court ruling).
+3. LIVE VERIFICATION: https://a-vip.github.io/lex-machina/ · Edge MCP: https://lex-machina.aviperera0.workers.dev/mcp`;
     }
 
-    function renderRadarAndDrift(drift, radar, fw, fc) {
+    // TAB 10: RADAR, FACT-CHECKS & AGENTIC SELF-HEAL
+    function renderRadarAndAgentic(drift, radar, fw, fc, agentic, selfHeal) {
       const dSum = drift?.summary || {};
       const feeds = radar?.feeds || [];
       const okFeeds = feeds.filter(f => f.status === "OK" || f.status === "PARTIAL").length;
-      const watch = radar?.watchlist || [];
+      const heals = selfHeal?.healed_links || selfHeal?.mirrors || [];
       document.getElementById("radar-stats").innerHTML = `
-        <div class="stat"><div class="val">${dSum.verified_unchanged ?? "—"} / ${dSum.total_stages ?? "—"}</div><div class="lbl">Upstream Stages Verified (${(drift?.checked_utc || "pending").slice(0,10)})</div></div>
-        <div class="stat"><div class="val">${okFeeds} / ${feeds.length || 5}</div><div class="lbl">Live Official Gov/Court Feeds OK</div></div>
-        <div class="stat"><div class="val">${watch.length || 10}</div><div class="lbl">Planetary Expansion Watchlist Items</div></div>
-        <div class="stat"><div class="val">${fw?.benchmark_cases_total ?? 150} (+${fw?.flywheel_regressions_active ?? 0})</div><div class="lbl">Flywheel Verified Regression Guardrails</div></div>`;
+        <div class="stat"><div class="val">${agentic?.corpus_health_score ?? "—"}/100</div><div class="lbl">Agentic Health Score (${esc(agentic?.status || "ACTIVE")})</div></div>
+        <div class="stat"><div class="val">${agentic?.retrieval_benchmark?.mrr_at_5 ?? "—"}</div><div class="lbl">Self-Benchmark MRR@5</div></div>
+        <div class="stat"><div class="val">${okFeeds} / ${feeds.length || 9}</div><div class="lbl">Live Official Feeds OK</div></div>
+        <div class="stat"><div class="val">${heals.length}</div><div class="lbl">Wayback Self-Healed Links</div></div>
+        <div class="stat"><div class="val">${dSum.verified_unchanged ?? "—"}/${dSum.total_stages ?? "—"}</div><div class="lbl">Upstream SHA-256 Verified</div></div>`;
 
-      if (feeds.length) {
-        document.getElementById("radar-feeds-table").innerHTML = `<table><thead><tr><th>Official Feed</th><th>Status</th><th>Relevant Items</th><th>Checked (UTC)</th></tr></thead><tbody>${
-          feeds.map(f => `<tr><td><b>${f.feed}</b></td><td><span class="pill ${f.status === "OK" ? "PASS" : "WARN"}">${f.status}</span></td><td>${f.items_found ?? 0}</td><td><code>${radar.checked_utc}</code></td></tr>`).join("")
-        }</tbody></table>`;
-      } else {
-        document.getElementById("radar-feeds-table").innerHTML = "<p style='color:var(--muted)'>First automated Regulatory Radar scan is queued on GitHub Actions (Workflow 07).</p>";
-      }
+      document.getElementById("agentic-panel").innerHTML = agentic
+        ? `<p><span class="pill ${esc(agentic.status || "PASS")}">${esc(agentic.status || "ACTIVE")}</span> · Updated <code>${esc((agentic.executed_utc||agentic.generated_utc||"").slice(0,19))}</code></p><pre style="max-height:240px">${esc(JSON.stringify(agentic, null, 2))}</pre>`
+        : "<p style='color:var(--muted)'>Agentic report pending next scheduled Workflow 07 run.</p>";
 
-      const disc = radar?.discoveries || [];
-      if (disc.length) {
-        document.getElementById("radar-discoveries-table").innerHTML = `<table><thead><tr><th>Date</th><th>Source</th><th>Citation</th><th>Official Title</th><th>Catalog Status</th></tr></thead><tbody>${
-          disc.slice(0, 25).map(d => `<tr><td><code>${d.date || "—"}</code></td><td>${d.source_feed}</td><td><code>${d.citation}</code></td><td><a href="${d.official_url}" target="_blank">${(d.title || "").replace(/</g,"&lt;")} ↗</a></td><td><span class="pill ${d.in_catalog ? "VERIFIED" : "WARN"}">${d.in_catalog ? "IN_CORPUS" : "CANDIDATE"}</span></td></tr>`).join("")
-        }</tbody></table>`;
-      } else {
-        document.getElementById("radar-discoveries-table").innerHTML = "<p style='color:var(--muted)'>No live feed items cached yet — run Workflow 07 to populate.</p>";
-      }
+      document.getElementById("selfheal-table").innerHTML = heals.length
+        ? `<table><thead><tr><th>Target</th><th>Status</th><th>Mirror</th></tr></thead><tbody>${heals.map(h => `<tr><td><code>${esc(h.stage_key || h.instrument_path || h.url || "—")}</code></td><td><span class="pill PASS">${esc(h.status || "HEALED")}</span></td><td><a href="${esc(h.wayback_url || h.mirror_url || "#")}" target="_blank">Wayback ↗</a></td></tr>`).join("")}</tbody></table>`
+        : "<p style='color:var(--muted)'>No degraded links currently require Wayback mirrors.</p>";
 
-      if (watch.length) {
-        document.getElementById("radar-watchlist-table").innerHTML = `<table><thead><tr><th>Jurisdiction</th><th>Domain</th><th>Monitored Statute / Milestone</th><th>Trigger Condition</th></tr></thead><tbody>${
-          watch.map(w => `<tr><td><code>${w.jurisdiction.toUpperCase()}</code></td><td><code>${w.domain}</code></td><td><a href="${w.official_url}" target="_blank">${w.title} ↗</a></td><td style="color:var(--muted)">${w.trigger_condition}</td></tr>`).join("")
-        }</tbody></table>`;
-      }
+      document.getElementById("radar-feeds-table").innerHTML = feeds.length
+        ? `<table><thead><tr><th>Official Feed</th><th>Status</th><th>Items</th><th>Checked (UTC)</th></tr></thead><tbody>${feeds.map(f => `<tr><td><b>${esc(f.feed)}</b></td><td><span class="pill ${f.status==="OK"?"PASS":"WARN"}">${esc(f.status)}</span></td><td>${f.items_found ?? 0}</td><td><code>${esc(radar.checked_utc || "")}</code></td></tr>`).join("")}</tbody></table>`
+        : "<p style='color:var(--muted)'>Radar feed pending Workflow 07.</p>";
 
       const fcList = fc?.fact_checks || [];
-      if (fcList.length) {
+      document.getElementById("fc-count").textContent = fcList.length;
+      const drawFc = () => {
+        const q = document.getElementById("fc-filter").value.trim().toLowerCase();
+        const filt = q ? fcList.filter(f => `${f.id} ${f.topic} ${f.claim_myth} ${f.verified_fact}`.toLowerCase().includes(q)) : fcList;
         document.getElementById("factchecks-table").innerHTML = `<table><thead><tr><th>ID</th><th>Verdict</th><th>Myth / Claim Tested</th><th>Primary-Source Verified Fact</th></tr></thead><tbody>${
-          fcList.map(f => `<tr><td><code>${f.id}</code></td><td><span class="pill ${f.verdict === "TRUE" ? "PASS" : (f.verdict === "PARTIALLY_TRUE_NUANCED" ? "WARN" : "FAIL")}">${f.verdict}</span></td><td>${(f.claim_myth||"").replace(/</g,"&lt;")}</td><td style="color:var(--muted)">${(f.verified_fact||"").replace(/</g,"&lt;")}</td></tr>`).join("")
+          filt.map(f => `<tr><td><code>${esc(f.id)}</code></td><td><span class="pill ${esc(f.verdict)}">${esc(f.verdict)}</span></td><td>${esc(f.claim_myth)}</td><td style="color:var(--muted)">${esc(f.verified_fact)}</td></tr>`).join("")
         }</tbody></table>`;
-      }
+      };
+      document.getElementById("fc-filter").addEventListener("input", drawFc);
+      drawFc();
 
       const dres = drift?.results || [];
-      if (dres.length) {
-        document.getElementById("drift-table").innerHTML = `<table><thead><tr><th>Stage Key</th><th>HTTP</th><th>Status</th><th>SHA-256</th><th>Watchdog Note</th></tr></thead><tbody>${
-          dres.map(r => `<tr><td><code>${r.stage_key}</code></td><td><code>${r.http_status ?? "—"}</code></td><td><span class="pill ${r.drift_detected ? "WARN" : (r.status === "LINK_DEGRADED" ? "FAIL" : "VERIFIED")}">${r.status}</span></td><td><code>${r.live_sha256 || r.recorded_sha256 || "—"}</code></td><td style="color:var(--muted)">${r.note}</td></tr>`).join("")
-        }</tbody></table>`;
-      } else {
-        document.getElementById("drift-table").innerHTML = "<p style='color:var(--muted)'>First Upstream Drift Watchdog audit pending Workflow 07.</p>";
-      }
+      document.getElementById("drift-table").innerHTML = dres.length
+        ? `<table><thead><tr><th>Stage Key</th><th>HTTP</th><th>Status</th><th>Note</th></tr></thead><tbody>${dres.map(r => `<tr><td><code>${esc(r.stage_key)}</code></td><td><code>${esc(r.http_status ?? "—")}</code></td><td><span class="pill ${r.drift_detected?"WARN":(r.status==="LINK_DEGRADED"?"FAIL":"VERIFIED")}">${esc(r.status)}</span></td><td style="color:var(--muted)">${esc(r.note)}</td></tr>`).join("")}</tbody></table>`
+        : "<p style='color:var(--muted)'>Drift report pending Workflow 07.</p>";
     }
+
     init();
   </script>
 </body>

@@ -1,13 +1,14 @@
 """
-Contextual BM25 Inverted Search Index with Graph-Authority Weights (`src/parser/bm25_index.py` — v3.0).
+BM25F Field-Weighted Contextual Inverted Search Index (`src/parser/bm25_index.py` — v4.0).
 
-Implements three research-backed upgrades over naive keyword/vector RAG:
-1. Deterministic Contextual Retrieval Headers prepended before tokenization:
-   `[{jurisdiction} | {domain} | {instrument_title} | {latest_date} | {country_codes}]`
-2. Cross-dialect UK <-> US legal spelling normalization + 65+ domain/case acronym expansions.
-3. Embedded citation-graph `authority_weight` (1.00–1.45) and `treatment_status` derived
-   from `graph.json` v3.0 + `provenance_mode`, enabling sub-50ms Hybrid RRF + GraphRAG
-   reranking at both Python FastMCP and Cloudflare Workers edge.
+Implements four research-backed upgrades over naive keyword/vector RAG:
+1. BM25F semantic field weighting (integer-scaled inside compact postings — zero size bloat):
+   Title & Provision Heading (`3x`) > Jurisdiction/Domain/Date Context (`2x`) > Body Text (`1x`).
+2. Deterministic Contextual Retrieval Headers baked directly into weighted fields.
+3. Cross-dialect UK <-> US legal spelling normalization + 65+ domain/case acronym expansions.
+4. Embedded citation-graph `authority_weight` (1.00–1.45) and `treatment_status` derived
+   from `graph.json` v3.0 + `provenance_mode`, enabling sub-50ms Hybrid BM25F + Query
+   Decomposition + GraphRAG RRF reranking at both Python FastMCP and Cloudflare Workers edge.
 """
 
 from __future__ import annotations
@@ -169,14 +170,21 @@ def build_bm25_index(
         dt_str = entry.get("latest_date", "")
         prov_mode = entry.get("provenance_mode", "unknown")
 
-        # Deterministic Contextual Retrieval header improves multi-jurisdictional recall
-        ctx_header = f"{jur} {dom} {inst_path.replace('/', ' ')} {title} {dt_str}"
-        combined = f"{ctx_header} {entry.get('heading', '')} {entry.get('text', '')}"
-        tokens = tokenize_legal_text(combined, expand_synonyms=False)
-        doc_len = len(tokens)
+        # BM25F semantic field weighting: title/heading (3x), jurisdiction/context (2x), body (1x)
+        title_heading_tokens = tokenize_legal_text(f"{title} {entry.get('heading', '')}", expand_synonyms=False)
+        context_tokens = tokenize_legal_text(f"{jur} {dom} {inst_path.replace('/', ' ')} {dt_str}", expand_synonyms=False)
+        body_tokens = tokenize_legal_text(entry.get("text", ""), expand_synonyms=False)
+
+        tf: Counter[str] = Counter()
+        for t in body_tokens:
+            tf[t] += 1
+        for t in context_tokens:
+            tf[t] += 2
+        for t in title_heading_tokens:
+            tf[t] += 3
+        doc_len = sum(tf.values())
         doc_lengths.append(doc_len)
 
-        tf = Counter(tokens)
         for term, freq in tf.items():
             postings.setdefault(term, []).append([doc_id, freq])
 
@@ -212,8 +220,8 @@ def build_bm25_index(
         idf[term] = round(math.log(((n_docs - df + 0.5) / (df + 0.5)) + 1.0), 4)
 
     return {
-        "schema_version": "3.0.0",
-        "algorithm": "ContextualBM25(k1=1.5,b=0.75)+GraphAuthority+UK_US_Norm",
+        "schema_version": "4.0.0",
+        "algorithm": "BM25F(title=3x,ctx=2x,body=1x,k1=1.5,b=0.75)+GraphAuthority+UK_US_Norm",
         "doc_count": n_docs,
         "avgdl": round(avgdl, 2),
         "docs": docs_meta,
