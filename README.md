@@ -1,17 +1,17 @@
-# `lex-machina` v6.0 — Autonomous Self-Updating 222-Instrument AI, Policy Tracker (673 Entries / 106 Countries), Data Center, Privacy, Cyber, Disarmament (CCW & TPNW), IHL & 132-Case Git Corpus + MCP Engine
+# `lex-machina` v7.0 — Self-Improving Agentic 254+ Instrument AI Law, Policy Tracker (673 Entries / 106 Countries), Hybrid GraphRAG/RRF & 140+ Case Git Corpus + MCP Engine
 
 [![01 - Ingest & Build Corpus](https://github.com/a-vip/lex-machina/actions/workflows/01-ingest-and-build-corpus.yml/badge.svg)](https://github.com/a-vip/lex-machina/actions/workflows/01-ingest-and-build-corpus.yml)
 [![02 - Verify Search & Provenance](https://github.com/a-vip/lex-machina/actions/workflows/02-build-search-index.yml/badge.svg)](https://github.com/a-vip/lex-machina/actions/workflows/02-build-search-index.yml)
-[![03 - LexMachina-Eval (225-Case Benchmark)](https://github.com/a-vip/lex-machina/actions/workflows/03-run-legal-evals.yml/badge.svg)](https://github.com/a-vip/lex-machina/actions/workflows/03-run-legal-evals.yml)
+[![03 - LexMachina-Eval (245+ Case Benchmark)](https://github.com/a-vip/lex-machina/actions/workflows/03-run-legal-evals.yml/badge.svg)](https://github.com/a-vip/lex-machina/actions/workflows/03-run-legal-evals.yml)
 [![05 - Interactive Web Explorer & Registries](https://github.com/a-vip/lex-machina/actions/workflows/05-publish-registries-and-pages.yml/badge.svg)](https://a-vip.github.io/lex-machina/)
 [![07 - Autonomous Regulatory Radar & Drift Watchdog](https://github.com/a-vip/lex-machina/actions/workflows/07-regulatory-radar-and-drift.yml/badge.svg)](https://github.com/a-vip/lex-machina/actions/workflows/07-regulatory-radar-and-drift.yml)
 [![08 - Self-Learning Hallucination Flywheel](https://github.com/a-vip/lex-machina/actions/workflows/08-self-learning-flywheel.yml/badge.svg)](https://github.com/a-vip/lex-machina/actions/workflows/08-self-learning-flywheel.yml)
 [![Companion Agent Skills](https://img.shields.io/badge/Skills_Suite-a--vip%2Flex--machina--skills-blueviolet.svg)](https://github.com/a-vip/lex-machina-skills)
 [![Zero Data Retention](https://img.shields.io/badge/Privacy-Zero_Data_Retention_(ZDR)-brightgreen.svg)](WHITEPAPER.md)
 
-**Live 8-Tab Zero-Data-Retention Web Explorer**: **[https://a-vip.github.io/lex-machina/](https://a-vip.github.io/lex-machina/)** *(includes 1-click **Connect & Teach Your AI** + **Live Regulatory Radar & 20-Entry Fact-Check Ledger**)*  
-**Live Remote Edge MCP Endpoint**: **`https://lex-machina.aviperera0.workers.dev/mcp`** (`GET /health`, `13` MCP tools, `10` resources, `9` REST endpoints incl. `GET /api/policy-tracker`) · **[How to Teach Any AI Guide](https://github.com/a-vip/lex-machina-skills/blob/main/TEACH_YOUR_AI.md)**  
-**`lex-machina` v6.0** is a **zero-intervention, autonomously self-updating, bitemporal, cryptographically verified, full-text Git corpus, AI litigation analyzer, REST/MCP edge engine, and deterministic fact-checker** spanning **222 authoritative global instruments** across **106+ jurisdictions** — continuously analyzing and verifying **673 Global AI Policy Tracker entries** (`In Effect`, `Passed`, `Policy`, `Proposed`, `Revoked/Lapsed`), **AI Regulation**, **Data Center & Energy Mandates** (`EU EED Art. 12`, `Reg. 2024/1364`, `DE EnEfG`, `FERC Susquehanna`, `xAI Memphis`), **Data Protection & Digital Markets** (`GDPR`, `DMA`, `DGA`, `DSA`, `Data Act`, `India DPDP`, `Brazil LGPD`, `Turkey KVKK`, `HK PDPO`, `Sri Lanka PDPA`), **Cybersecurity & Export Controls** (`CRA`, `NIS2`, `DORA`, `CER`, `US BIS EAR`, `UN Hanoi`, `Budapest`), **Disarmament & Full IHL (Geneva I–IV, AP I–II, CCW, TPNW, Rome Statute)**, **132 Landmark Global Court Cases & Ongoing Litigation Dossiers** (*Garcia v. Character.AI*, *Anderson v. TikTok*, *SEC v. SolarWinds*, *Getty v. Stability AI*, *GEMA v. OpenAI*, *NYT v. OpenAI*, *Lokken v. UnitedHealth*, *Moffatt v. Air Canada*, *Walters v. OpenAI*, *Bridges v. South Wales Police*, CJEU, ECHR, ICJ), and **20 Primary-Source Fact Checks**, verified by **225 automated `LexMachina-Eval` CI cases**.
+**Live 8-Tab Zero-Data-Retention Web Explorer**: **[https://a-vip.github.io/lex-machina/](https://a-vip.github.io/lex-machina/)** *(includes 1-click **Connect & Teach Your AI** + **Live Regulatory Radar & 28-Entry Fact-Check Ledger**)*  
+**Live Remote Edge MCP Endpoint**: **`https://lex-machina.aviperera0.workers.dev/mcp`** (`GET /health`, `14` MCP tools, `12` resources, `10` REST endpoints incl. `GET /api/policy-tracker` & `GET /api/compare`) · **[How to Teach Any AI Guide](https://github.com/a-vip/lex-machina-skills/blob/main/TEACH_YOUR_AI.md)**  
+**`lex-machina` v7.0** is a **closed-loop, self-improving, agentic, bitemporal, cryptographically verified, full-text Git corpus, Hybrid GraphRAG/RRF search engine, comparative law matrix, AI litigation analyzer, and deterministic fact-checker** spanning **254+ authoritative global instruments** across **106+ jurisdictions** — including the **2025–2026 global AI law wave** (**NY RAISE Act**, **EU GPAI Code of Practice**, **EU Product Liability Directive 2024/2853**, **Italy Law 132/2025**, **Vietnam AI Law 134/2025 & DTI 71/2025**, **Peru DS 115-2025-PCM & Law 32314**, **Taiwan AI Basic Act 2026**, **India DPDP Rules 2025 & MeitY Guidelines**, **Denmark Deepfake Copyright Amendment**, **Australia National AI Plan & CA–AU MoU**), **673 Global AI Policy Tracker entries**, **140+ Landmark Global Court Cases** (*Thomson Reuters v. Ross* 3rd Cir. Sept 2026, *Bartz v. Anthropic* \$1.5B, *Kadrey v. Meta*, *ANI Media v. OpenAI* Delhi HC July 2026, *Raw Story v. OpenAI* 2nd Cir., *UMG v. Suno/Udio*, *Beijing Internet Court* 2025–2026, *ICO v. Clearview* UK UT/€90M+ EU fines, *Garcia v. Character.AI*, *Anderson v. TikTok*, *Getty v. Stability*, *GEMA v. OpenAI*, CJEU, ECHR, ICJ), and **28 Primary-Source Fact Checks**, verified by **245+ automated `LexMachina-Eval` CI cases**.
 
 ---
 
@@ -75,21 +75,26 @@ Read the complete technical specification in [**`WHITEPAPER.md`**](WHITEPAPER.md
 
 ---
 
-## 13 Read-Only MCP Tools + 10 MCP Resources + 9 Public REST Endpoints (`mcp_server/server.py` & `cloudflare_worker/`)
+## 14 Read-Only MCP Tools + 12 MCP Resources + 10 Public REST Endpoints (`mcp_server/server.py` & `cloudflare_worker/`)
 
-1. `list_instruments(jurisdiction, domain, country)` — Inventory across all 222 instruments (`eu`, `caselaw`, `coe`, `un`, `ihl`, `national`, `standards`).
+1. `list_instruments(jurisdiction, domain, country)` — Inventory across all 254+ instruments (`eu`, `caselaw`, `coe`, `un`, `ihl`, `national`, `standards`).
 2. `get_jurisdiction_brief(country_or_slug, include_multilateral, include_caselaw, as_of_date)` — Complete sovereign legal dossier for any of 106+ countries or SovDash slugs, including `policy_tracker_summary`.
 3. `get_provision(instrument_path, provision, as_of)` — Fast 3 KB per-stage retrieval with concordance resolution, linked recitals, and SHA-256 provenance.
 4. `diff_provisions(instrument_path, provision, stage_a, stage_b)` — Concordance-aware legislative redline diffs.
 5. `blame_provision(instrument_path, provision)` — Token- and clause-level institutional authorship (`SequenceMatcher` in Python; flat-array LCS in Cloudflare Edge).
-6. `search_corpus(query, jurisdiction, country, domain)` — BM25 with UK↔US spelling normalization & legal acronym expansion across all 222 instruments & 132 cases.
-7. `get_citation_graph(instrument_path)` — Cross-instrument citations, judicial precedent links, and Recital-to-Article mappings.
+6. `search_corpus(query, jurisdiction, country, domain)` — **Hybrid Contextual BM25 + Phrase/Title + Citation-Graph Authority RRF (`k=60`)** with UK↔US spelling normalization & 65+ legal acronym/case expansions.
+7. `get_citation_graph(instrument_path)` — v3.0 GraphRAG incoming/outgoing cross-references, `authority_centrality`, `treatment_status`, and Recital-to-Article mappings.
 8. `check_applicability(instrument_path, provision, as_of_date, placed_on_market_date)` — Bitemporal enforceability engine across 2025–2028 global dates.
 9. `verify_citations(draft_text, as_of_date)` — Deterministic ABA Formal Opinion 512 verifier checking compound citations, verbatim quotes, revoked EO 14110, prorogued Canada C-27, pending CJEU cases, and pending Brazil PL 2338.
 10. `get_provenance_audit(instrument_path)` — Full SHA-256 primary-source audit ledger.
-11. `fact_check_legal_claim(claim, as_of_date)` — Combines `verify_citations` with the 20-entry primary-source `fact-checks.json` ledger (also `GET /api/fact-check`).
-12. `analyze_ai_case(issue_or_scenario, topic, jurisdiction)` — Structured litigation & precedent analyzer across 9 AI domains (companions, radicalisation/s.230, cyber, data centers, privacy/scraping, copyright, hallucinations, healthcare/hiring, IHL) returning controlling vs. persuasive/pending rulings and primary excerpts (also `GET /api/case-analysis`, `GET /api/caselaw`).
-13. `get_policy_tracker_status(country, status, query, limit)` — Query the autonomously reconciled **Global AI Policy Tracker registry** (`673` verified regulations across `106` countries filtered by `in_effect`, `passed`, `policy`, `proposed`, or `revoked_or_lapsed`; also `GET /api/policy-tracker`, `lex://policy-tracker`, `lex://autonomous-engine`).
+11. `fact_check_legal_claim(claim, as_of_date)` — Combines `verify_citations` with the **28-entry** primary-source `fact-checks.json` ledger (also `GET /api/fact-check`).
+12. `analyze_ai_case(issue_or_scenario, topic, jurisdiction)` — Structured litigation & precedent analyzer across 9 AI domains returning controlling vs. persuasive/pending rulings and primary excerpts (also `GET /api/case-analysis`, `GET /api/caselaw`).
+13. `get_policy_tracker_status(country, status, query, limit)` — Query the autonomously reconciled Global AI Policy Tracker registry (`673` verified regulations across `106` countries; also `GET /api/policy-tracker`).
+14. `compare_jurisdictions(jurisdictions, topic, as_of_date)` — Deterministic side-by-side matrix comparing 2–6 jurisdictions across statutes, effective dates, penalties, policy tracker counts, landmark cases, and topic highlights (also `GET /api/compare`).
+
+### Closed-Loop Self-Improving Agentic Architecture (v7.0)
+- **9 Official Zero-Key Radar Feeds** (`src/monitor/regulatory_radar.py`): EUR-Lex CELLAR Statutory Graph, CJEU Case-Law Graph, US Federal Register API, UK Legislation/GOV.UK Atom, NIST AI & ICJ Press Releases, **CourtListener US AI Opinions API**, **EC AI Office RSS**, **CoE CETS 225 Treaty Office Monitor**, and **arXiv Legal-AI Research Feed**.
+- **Loop 2C — Self-Improving Agentic Engine** (`src/monitor/agentic_engine.py`): Computes `corpus_health_score` (0–100), flags high-authority coverage gaps, self-heals degraded links via Wayback availability probes (`lex://self-heal-ledger`), synthesizes deterministic regression tests (`evals/auto_regressions.jsonl`), empirically benchmarks Pure BM25 vs. Hybrid RRF (MRR@5 & Recall@10), and writes `monitor/agentic-improvement-report.json` (`lex://agentic-engine`).
 
 ### 1-Click Installation (Zero Local Corpus Storage)
 

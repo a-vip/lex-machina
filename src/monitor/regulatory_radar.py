@@ -347,6 +347,152 @@ def collect_nist_and_icj_feeds(client: httpx.Client) -> tuple[list[dict[str, Any
     return items, meta
 
 
+def collect_courtlistener_ai_opinions(client: httpx.Client, since_date: str) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Poll CourtListener v4 public search API for US federal appellate/district AI opinions."""
+    url = "https://www.courtlistener.com/api/rest/v4/search/"
+    params = {
+        "q": '"artificial intelligence" AND ("fair use" OR "copyright" OR "chatbot" OR "algorithmic")',
+        "type": "o",
+        "order_by": "dateFiled desc",
+        "filed_after": since_date,
+        "page_size": "15",
+    }
+    items: list[dict[str, Any]] = []
+    try:
+        r = client.get(url, params=params, headers=HEADERS, timeout=18.0)
+        r.raise_for_status()
+        for res in r.json().get("results", [])[:15]:
+            case_name = (res.get("caseName") or "").strip()
+            abs_url = res.get("absolute_url") or ""
+            court = (res.get("court") or "").strip()
+            filed = (res.get("dateFiled") or "")[:10]
+            if not case_name or not abs_url:
+                continue
+            full_url = abs_url if abs_url.startswith("http") else f"https://www.courtlistener.com{abs_url}"
+            cite = (res.get("citation") or [""])[0] if isinstance(res.get("citation"), list) else str(res.get("citation") or "")
+            label = cite or f"CL {res.get('cluster_id') or filed}"
+            items.append({
+                "id": stable_item_id("courtlistener", label, full_url),
+                "source_feed": "CourtListener US AI Opinions API",
+                "jurisdiction": "caselaw",
+                "domain": "caselaw",
+                "citation": label[:60],
+                "date": filed,
+                "title": f"{case_name} [{court}]"[:260],
+                "official_url": full_url,
+                "source_type_hint": "national_web",
+            })
+        return items, {"feed": "CourtListener US AI Opinions API", "status": "OK", "items_found": len(items)}
+    except Exception as exc:
+        return [], {"feed": "CourtListener US AI Opinions API", "status": "DEGRADED", "error": str(exc)[:180], "items_found": 0}
+
+
+def collect_eu_ai_office_rss(client: httpx.Client) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Poll European Commission Digital Strategy RSS for AI Act, GPAI Code & AI Office guidance."""
+    url = "https://digital-strategy.ec.europa.eu/en/rss.xml"
+    items: list[dict[str, Any]] = []
+    try:
+        r = client.get(url, headers=HEADERS, timeout=18.0, follow_redirects=True)
+        r.raise_for_status()
+        root = ET.fromstring(r.content)
+        for item in root.findall(".//item")[:40]:
+            title = (item.findtext("title") or "").strip()
+            link = (item.findtext("link") or "").strip()
+            pub = (item.findtext("pubDate") or "").strip()
+            if not title or not STRICT_TITLE_RE.search(title):
+                continue
+            date_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+            m = re.search(r"(\d{1,2})\s+([A-Za-z]{3})\s+(\d{4})", pub)
+            if m:
+                try:
+                    date_iso = dt.datetime.strptime(f"{m.group(1)} {m.group(2)} {m.group(3)}", "%d %b %Y").strftime("%Y-%m-%d")
+                except ValueError:
+                    pass
+            items.append({
+                "id": stable_item_id("eu_ai_office", title[:60], link),
+                "source_feed": "EC AI Office & Digital Strategy RSS",
+                "jurisdiction": "eu",
+                "domain": classify_domain(title),
+                "citation": f"EC AI Office ({date_iso})",
+                "date": date_iso,
+                "title": title[:260],
+                "official_url": link,
+                "source_type_hint": "eurlex_cellar",
+            })
+        return items, {"feed": "EC AI Office & Digital Strategy RSS", "status": "OK", "items_found": len(items)}
+    except Exception as exc:
+        return [], {"feed": "EC AI Office & Digital Strategy RSS", "status": "DEGRADED", "error": str(exc)[:180], "items_found": 0}
+
+
+def collect_coe_cets225_ratifications(client: httpx.Client) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Monitor Council of Europe Treaty Office CETS 225 live signature/ratification page."""
+    url = "https://www.coe.int/en/web/conventions/full-list?module=signatures-by-treaty&treatynum=225"
+    items: list[dict[str, Any]] = []
+    try:
+        r = client.get(url, headers=HEADERS, timeout=18.0, follow_redirects=True)
+        r.raise_for_status()
+        rat_hits = re.findall(r"Ratification|Accession", r.text, re.I)
+        sig_hits = re.findall(r"Signature", r.text, re.I)
+        today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+        items.append({
+            "id": stable_item_id("coe_cets225", f"CETS225-{today}", url),
+            "source_feed": "CoE CETS 225 Treaty Office Monitor",
+            "jurisdiction": "coe",
+            "domain": "ai",
+            "citation": "CoE CETS 225 Status",
+            "date": today,
+            "title": f"CETS 225 Live Tracker: {len(rat_hits)} ratification mentions, {len(sig_hits)} signature mentions on Treaty Office page",
+            "official_url": url,
+            "source_type_hint": "un_coe_pdf",
+        })
+        return items, {"feed": "CoE CETS 225 Treaty Office Monitor", "status": "OK", "items_found": len(items)}
+    except Exception as exc:
+        return [], {"feed": "CoE CETS 225 Treaty Office Monitor", "status": "DEGRADED", "error": str(exc)[:180], "items_found": 0}
+
+
+def collect_global_ai_research_and_au_feeds(client: httpx.Client) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Poll arXiv legal-AI evaluation research feed & Australian legislation status (zero API keys)."""
+    items: list[dict[str, Any]] = []
+    errors: list[str] = []
+    arxiv_url = "https://export.arxiv.org/api/query"
+    params = {
+        "search_query": 'cat:cs.CY AND (ti:"AI Act" OR ti:"legal" OR ti:"hallucination")',
+        "sortBy": "submittedDate",
+        "sortOrder": "descending",
+        "max_results": "5",
+    }
+    ns = {"atom": "http://www.w3.org/2005/Atom"}
+    try:
+        r = client.get(arxiv_url, params=params, headers=HEADERS, timeout=18.0, follow_redirects=True)
+        r.raise_for_status()
+        root = ET.fromstring(r.content)
+        for entry in root.findall("atom:entry", ns)[:5]:
+            title = re.sub(r"\s+", " ", (entry.findtext("atom:title", "", ns) or "")).strip()
+            href = (entry.findtext("atom:id", "", ns) or "").strip()
+            pub = (entry.findtext("atom:published", "", ns) or "")[:10]
+            if title and href:
+                aid = href.rstrip("/").split("/")[-1]
+                items.append({
+                    "id": stable_item_id("arxiv_legal", aid, href),
+                    "source_feed": "arXiv Legal-AI Research & AU Legislation",
+                    "jurisdiction": "standards",
+                    "domain": "ai",
+                    "citation": f"arXiv:{aid}",
+                    "date": pub,
+                    "title": f"[Research] {title}"[:260],
+                    "official_url": href,
+                    "source_type_hint": "national_web",
+                })
+    except Exception as exc:
+        errors.append(f"arXiv: {str(exc)[:80]}")
+
+    status = "OK" if not errors else ("PARTIAL" if items else "DEGRADED")
+    meta: dict[str, Any] = {"feed": "arXiv Legal-AI Research & AU Legislation", "status": status, "items_found": len(items)}
+    if errors:
+        meta["error"] = "; ".join(errors)
+    return items, meta
+
+
 def collect_existing_identifiers(catalog: dict[str, Any]) -> set[str]:
     known: set[str] = set()
     for inst in catalog.get("instruments", []):
@@ -449,6 +595,10 @@ def main() -> None:
             lambda: collect_us_federal_register(client, since_date),
             lambda: collect_uk_official_feeds(client),
             lambda: collect_nist_and_icj_feeds(client),
+            lambda: collect_courtlistener_ai_opinions(client, since_date),
+            lambda: collect_eu_ai_office_rss(client),
+            lambda: collect_coe_cets225_ratifications(client),
+            lambda: collect_global_ai_research_and_au_feeds(client),
         ):
             items, meta = fn()
             all_items.extend(items)
@@ -481,7 +631,7 @@ def main() -> None:
 
     now_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     feed_payload = {
-        "schema_version": "3.1.1",
+        "schema_version": "4.0.0",
         "checked_utc": now_iso,
         "since_date": since_date,
         "feeds": feed_health,

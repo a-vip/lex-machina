@@ -458,6 +458,180 @@
         "national/cl/data-and-ai"
       ],
       "as_of_date": "2026-12-07"
+    },
+    {
+      "id": "FC-21",
+      "topic": "us_appellate_ai_training_ross_3rd_cir",
+      "claim_myth": "No US federal appellate court has ruled against AI training fair use; intermediate copying to train AI is settled fair use nationwide.",
+      "verdict": "FALSE",
+      "verified_fact": "On September 29, 2026, the U.S. Court of Appeals for the Third Circuit issued the first federal appellate ruling on AI training in Thomson Reuters v. Ross Intelligence, unanimously affirming that Westlaw headnotes are copyrightable and that intermediate copying to train a competing AI legal search engine is NOT fair use ('ease is not a justification for copying').",
+      "keywords": [
+        "ross",
+        "thomson reuters",
+        "3rd circuit",
+        "third circuit",
+        "appellate",
+        "fair use",
+        "headnotes",
+        "intermediate copying"
+      ],
+      "primary_sources": [
+        "caselaw/us/thomson-reuters-v-ross-3rd-cir-2026"
+      ],
+      "as_of_date": "2026-12-26"
+    },
+    {
+      "id": "FC-22",
+      "topic": "bartz_anthropic_shadow_library_settlement",
+      "claim_myth": "Anthropic won complete summary judgment freeing it from all liability in Bartz v. Anthropic, including for pirated book libraries.",
+      "verdict": "FALSE",
+      "verified_fact": "Judge William Alsup's June 2025 order was bifurcated: training Claude on lawfully acquired books was transformative fair use, but downloading and keeping pirated files from shadow libraries was NOT fair use. In July 2026, Judge Rita Martínez-Olguín granted final approval to a $1.5 billion class settlement—the largest copyright class settlement in US history—plus destruction of pirated files.",
+      "keywords": [
+        "bartz",
+        "anthropic",
+        "1.5 billion",
+        "shadow library",
+        "pirated",
+        "settlement",
+        "alsup"
+      ],
+      "primary_sources": [
+        "caselaw/us/bartz-v-anthropic-settlement-2026"
+      ],
+      "as_of_date": "2026-12-26"
+    },
+    {
+      "id": "FC-23",
+      "topic": "raw_story_openai_dmca_1202",
+      "claim_myth": "Raw Story and AlterNet's DMCA § 1202(b) lawsuit against OpenAI remains permanently dismissed for lack of Article III standing.",
+      "verdict": "FALSE",
+      "verified_fact": "The U.S. Court of Appeals for the Second Circuit vacated the SDNY dismissal in Raw Story & AlterNet v. OpenAI, holding that the publishers plausibly established Article III standing and adequately alleged CMI-stripping under DMCA § 1202(b), remanding the case for further proceedings.",
+      "keywords": [
+        "raw story",
+        "alternet",
+        "dmca",
+        "1202",
+        "cmi",
+        "second circuit",
+        "2nd cir",
+        "standing",
+        "openai"
+      ],
+      "primary_sources": [
+        "caselaw/us/raw-story-v-openai-2nd-cir-2026"
+      ],
+      "as_of_date": "2026-12-26"
+    },
+    {
+      "id": "FC-24",
+      "topic": "us_state_frontier_ai_laws_raise_sb53",
+      "claim_myth": "The United States has zero enforceable frontier AI safety statutes requiring developer safety frameworks and incident reporting.",
+      "verdict": "FALSE",
+      "verified_fact": "Two major US states enacted enforceable frontier AI safety statutes: California SB 53 (TFAIA, signed Sept 29, 2025) mandates public safety frameworks, incident reporting, and whistleblower protections; and New York's RAISE Act (enacted late 2025, March 2026 chapter amendments, effective Jan 1, 2027) covers >10^26 FLOPs developers with 72h/24h NY DFS incident reporting and NY AG penalties.",
+      "keywords": [
+        "raise act",
+        "new york",
+        "ny dfs",
+        "10^26",
+        "sb 53",
+        "california",
+        "frontier ai",
+        "whistleblower"
+      ],
+      "primary_sources": [
+        "national/us/ny-raise-act",
+        "national/us/state-ai-laws"
+      ],
+      "as_of_date": "2026-12-26"
+    },
+    {
+      "id": "FC-25",
+      "topic": "eu_product_liability_directive_ai_2026",
+      "claim_myth": "Standalone AI software systems are exempt from strict product liability under EU law.",
+      "verdict": "FALSE",
+      "verified_fact": "As of December 9, 2026, the revised EU Product Liability Directive (EU) 2024/2853 reached its transposition/application deadline, explicitly classifying standalone software—including AI systems—as 'products' subject to strict no-fault defect liability, curtailing standard software disclaimers.",
+      "keywords": [
+        "product liability",
+        "2024/2853",
+        "pld",
+        "strict liability",
+        "standalone software",
+        "december 9",
+        "2026-12-09"
+      ],
+      "primary_sources": [
+        "eu/product-liability"
+      ],
+      "as_of_date": "2026-12-26"
+    },
+    {
+      "id": "FC-26",
+      "topic": "global_enacted_ai_laws_2025_2026",
+      "claim_myth": "Outside the EU AI Act, no countries in Europe, Asia, or Latin America have enacted comprehensive binding AI statutes as of 2026.",
+      "verdict": "FALSE",
+      "verified_fact": "Multiple binding national AI statutes entered into force in 2025–2026: Italy Law No. 132/2025 (first EU Member State domestic AI law, Oct 10, 2025), Vietnam Law on AI No. 134/2025/QH15 (Mar 1, 2026) & DTI Law No. 71/2025, Peru DS No. 115-2025-PCM (Jan 22, 2026) & Law 32314, Taiwan AI Basic Act (Jan 14, 2026), South Korea AI Basic Act (Jan 22, 2026), and Japan AI Promotion Act (Sept 1, 2025).",
+      "keywords": [
+        "italy",
+        "132/2025",
+        "vietnam",
+        "134/2025",
+        "71/2025",
+        "peru",
+        "115-2025",
+        "32314",
+        "taiwan",
+        "ai basic act"
+      ],
+      "primary_sources": [
+        "national/it/ai-law-132-2025",
+        "national/vn/ai-law-134-2025",
+        "national/pe/ai-decree-115-2025",
+        "national/tw/ai-basic-act-2026"
+      ],
+      "as_of_date": "2026-12-26"
+    },
+    {
+      "id": "FC-27",
+      "topic": "india_ani_v_openai_delhi_hc_2026",
+      "claim_myth": "The Indian Supreme Court permanently barred OpenAI from training on Indian news content in ANI v. OpenAI.",
+      "verdict": "FALSE",
+      "verified_fact": "On July 24, 2026, a single judge of the Delhi High Court dismissed ANI Media's interim injunction request against OpenAI, expanding Indian 'fair dealing' with a public-interest factor favoring AI training. An active Division Bench appeal with IMI and T-Series interventions is pending into 2027.",
+      "keywords": [
+        "ani",
+        "delhi high court",
+        "india",
+        "fair dealing",
+        "public interest",
+        "openai",
+        "t-series",
+        "imi"
+      ],
+      "primary_sources": [
+        "caselaw/in/ani-media-v-openai-delhi-hc-2026"
+      ],
+      "as_of_date": "2026-12-26"
+    },
+    {
+      "id": "FC-28",
+      "topic": "eu_gpai_code_and_dec_2026_deadlines",
+      "claim_myth": "The EU GPAI Code of Practice imposes mandatory direct fines by itself and EU AI Act Article 50 marking had no 2026 deadline.",
+      "verdict": "FALSE",
+      "verified_fact": "The EU GPAI Code of Practice (published July 10, 2025) is a voluntary safe harbor covering Transparency, Copyright, and Safety & Security (>10^25 FLOPs) for EU AI Act Articles 53/55 (underlying statute enforceable Aug 2, 2025). Article 50 transparency duties applied Aug 2, 2026, and Dec 2, 2026 marked both the end of the legacy Art. 50(2) marking grace period and new NCII/CSAM deepfake prohibitions.",
+      "keywords": [
+        "gpai code",
+        "code of practice",
+        "safe harbor",
+        "december 2, 2026",
+        "article 50",
+        "10^25",
+        "ncii",
+        "csam"
+      ],
+      "primary_sources": [
+        "eu/gpai-code-of-practice",
+        "eu/ai-act"
+      ],
+      "as_of_date": "2026-12-26"
     }
   ]
 }

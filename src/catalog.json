@@ -2,7 +2,7 @@
   "schema_version": "6.0.0",
   "repository": "a-vip/lex-machina",
   "corpus_edition": "2026.12-v6",
-  "description": "Self-updating planetary bitemporal Git corpus spanning 237 authoritative instruments (132 landmark court judgments/dossiers, 673 continuously synced Global AI Policy Tracker regulations across 106 countries, and 20 primary-source verified legal fact checks).",
+  "description": "Self-updating planetary bitemporal Git corpus spanning 254 authoritative instruments (140 landmark court judgments/dossiers, 673 continuously synced Global AI Policy Tracker regulations across 106 countries, and 20 primary-source verified legal fact checks).",
   "instruments": [
     {
       "id": "eu-ai-act",
@@ -10445,6 +10445,702 @@
           "source_url": "https://publications.europa.eu/resource/celex/52025IP0091",
           "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Re: 32022L2555] P10_TA(2025)0091 – The European Water Resilience Strategy – European Parliament resolution of 7 May 2025 on the European Water Resilience Strategy (2024/2104(INI))",
           "commit_subject": "[2025-05-07] Auto-promote verified CELLAR act 52025IP0091"
+        }
+      ]
+    },
+    {
+      "id": "us-ny-raise-act",
+      "path": "national/us/ny-raise-act",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "us",
+        "us-ny"
+      ],
+      "title": "New York Responsible AI Safety and Education (RAISE) Act (Enacted late 2025, Amended Mar 2026 — Effective Jan 1, 2027)",
+      "short_title": "New York RAISE Act (Frontier AI Safety)",
+      "type": "national_statute",
+      "status": "passed",
+      "in_force_date": "2027-01-01",
+      "cross_references": [
+        {
+          "target": "national/us/state-ai-laws",
+          "relationship": "complements",
+          "provisions": [
+            "CA SB 53",
+            "CO SB 24-205"
+          ],
+          "note": "Aligns frontier AI safety disclosures alongside California SB 53 TFAIA."
+        },
+        {
+          "target": "national/us/nist-ai-rmf",
+          "relationship": "references_standard",
+          "provisions": [
+            "AI 100-1"
+          ],
+          "note": "References frontier AI safety framework best practices."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "ny_raise_act_2026_amended",
+          "stage_label": "Enacted RAISE Act with March 2026 Chapter Amendments",
+          "date": "2026-03-15",
+          "document_symbol": "NY RAISE Act (2025/2026 ch. amends.)",
+          "author_name": "New York State Legislature / Governor",
+          "author_email": "legislation@ny.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.nysenate.gov/legislation/bills",
+          "summary": "Frontier AI developer safety statute (>10^26 FLOPs) with NY DFS oversight, 72h/24h incident reporting, and NY AG civil penalties effective Jan 1, 2027."
+        }
+      ]
+    },
+    {
+      "id": "eu-gpai-code-of-practice",
+      "path": "eu/gpai-code-of-practice",
+      "jurisdiction": "eu",
+      "domain": "ai",
+      "country_codes": [
+        "eu"
+      ],
+      "title": "EU General-Purpose AI (GPAI) Code of Practice & AI Office Guidelines (July 10, 2025) and Dec 2, 2026 Enforcement Milestones",
+      "short_title": "EU GPAI Code of Practice (2025/2026)",
+      "type": "regulatory_code",
+      "status": "in_force",
+      "in_force_date": "2025-08-02",
+      "cross_references": [
+        {
+          "target": "eu/ai-act",
+          "relationship": "implements_articles",
+          "provisions": [
+            "Article 50",
+            "Article 51",
+            "Article 53",
+            "Article 55",
+            "Article 56"
+          ],
+          "note": "Voluntary safe-harbor roadmap for GPAI providers under Regulation (EU) 2024/1689 and Digital Omnibus (EU) 2026/1744."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "gpai_code_2025_07_10",
+          "stage_label": "Final GPAI Code of Practice & AI Office Signatory Taskforce (July 2025)",
+          "date": "2025-07-10",
+          "document_symbol": "EC AI Office GPAI Code (2025)",
+          "author_name": "European Commission AI Office",
+          "author_email": "ai-office@ec.europa.eu",
+          "source_type": "global_dossier",
+          "source_url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+          "summary": "Three-chapter GPAI Code of Practice (Transparency, Copyright, Safety & Security for >10^25 FLOPs models), safe-harbor status, and Aug/Dec 2026 Art. 50/NCII/CSAM milestones."
+        }
+      ]
+    },
+    {
+      "id": "it-ai-law-132-2025",
+      "path": "national/it/ai-law-132-2025",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "it",
+        "eu"
+      ],
+      "title": "Italy National AI Law No. 132/2025 (First EU Member State Domestic AI Act Implementation)",
+      "short_title": "Italy AI Law No. 132/2025",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2025-10-10",
+      "cross_references": [
+        {
+          "target": "eu/ai-act",
+          "relationship": "nationally_implements",
+          "provisions": [
+            "EU AI Act alignment"
+          ],
+          "note": "First comprehensive EU Member State statute bridging domestic law with Regulation (EU) 2024/1689."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "law_132_2025_in_force",
+          "stage_label": "Law No. 132/2025 (In Force Oct 10, 2025) & 2026 Legislative Decrees",
+          "date": "2025-10-10",
+          "document_symbol": "Legge n. 132/2025 (IT)",
+          "author_name": "Italian Parliament / AgID / ACN",
+          "author_email": "parlamento@senato.it",
+          "source_type": "global_dossier",
+          "source_url": "https://www.gazzettaufficiale.it/",
+          "summary": "Italy's comprehensive human-centric AI statute establishing AgID/ACN oversight, healthcare/judicial human-judgment rules, labor protections, and copyright human-authorship amendments."
+        }
+      ]
+    },
+    {
+      "id": "vn-ai-law-134-2025",
+      "path": "national/vn/ai-law-134-2025",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "vn"
+      ],
+      "title": "Vietnam Law on Artificial Intelligence No. 134/2025/QH15 (Eff. Mar 1, 2026) & Law on Digital Technology Industry No. 71/2025/QH15",
+      "short_title": "Vietnam AI Law 134/2025 & DTI Law 71/2025",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2026-03-01",
+      "cross_references": [
+        {
+          "target": "national/vn/ai-and-data-law",
+          "relationship": "supersedes_and_expands",
+          "provisions": [
+            "Risk-based AI tiers"
+          ],
+          "note": "Elevates Vietnam's digital governance to standalone binding AI and DTI statutes."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "vn_ai_134_dti_71_2025",
+          "stage_label": "Law No. 71/2025/QH15 (June 2025) & AI Law No. 134/2025/QH15 (Eff. Mar 1, 2026)",
+          "date": "2026-03-01",
+          "document_symbol": "Law 134/2025/QH15 & 71/2025/QH15",
+          "author_name": "National Assembly of Vietnam",
+          "author_email": "info@quochoi.vn",
+          "source_type": "global_dossier",
+          "source_url": "https://english.luatvietnam.vn/",
+          "summary": "Vietnam's dual-pillar digital statute framework regulating AI developers, providers, deployers, and business users alongside digital assets and semiconductors."
+        }
+      ]
+    },
+    {
+      "id": "pe-ai-decree-115-2025",
+      "path": "national/pe/ai-decree-115-2025",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "pe"
+      ],
+      "title": "Peru Supreme Decree No. 115-2025-PCM (Regulating AI Law No. 31814, Eff. Jan 22, 2026) & Criminal AI Law No. 32314/2025",
+      "short_title": "Peru DS 115-2025-PCM & Law 32314 (AI)",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2026-01-22",
+      "cross_references": [
+        {
+          "target": "national/pe/ai-law-31814",
+          "relationship": "implements_regulations_for",
+          "provisions": [
+            "Law 31814"
+          ],
+          "note": "Operationalizes Peru's parent AI statute with risk tiers and criminal deepfake sanctions."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "ds_115_2025_law_32314",
+          "stage_label": "DS No. 115-2025-PCM (Eff. Jan 22, 2026) & Law No. 32314 (Apr 2025)",
+          "date": "2026-01-22",
+          "document_symbol": "DS 115-2025-PCM / Law 32314",
+          "author_name": "Presidency of the Council of Ministers (Peru)",
+          "author_email": "sgtd@pcm.gob.pe",
+          "source_type": "global_dossier",
+          "source_url": "https://www.gob.pe/pcm",
+          "summary": "Operationalizing regulations for Peru's risk-based AI Law 31814 plus criminal aggravation and deepfake fraud/defamation/CSAM offenses under Law 32314."
+        }
+      ]
+    },
+    {
+      "id": "tw-ai-basic-act-2026",
+      "path": "national/tw/ai-basic-act-2026",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "tw"
+      ],
+      "title": "Taiwan Artificial Intelligence Basic Act (Passed Dec 23, 2025; Effective Jan 14, 2026)",
+      "short_title": "Taiwan AI Basic Act (2026)",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2026-01-14",
+      "cross_references": [
+        {
+          "target": "national/tw/ai-and-privacy",
+          "relationship": "supersedes_framework",
+          "provisions": [
+            "7 Core Principles"
+          ],
+          "note": "Codifies Taiwan's statutory AI governance architecture under MODA and NSTC."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "tw_ai_basic_act_2026",
+          "stage_label": "Promulgated AI Basic Act (Effective Jan 14, 2026)",
+          "date": "2026-01-14",
+          "document_symbol": "Taiwan AI Basic Act (2026)",
+          "author_name": "Legislative Yuan / MODA / NSTC",
+          "author_email": "service@moda.gov.tw",
+          "source_type": "global_dossier",
+          "source_url": "https://moda.gov.tw/en/",
+          "summary": "Taiwan's enacted framework AI statute establishing seven core principles, MODA/NSTC risk classification, and a 2-year sectoral rulemaking mandate."
+        }
+      ]
+    },
+    {
+      "id": "in-dpdp-rules-2025-ai",
+      "path": "national/in/dpdp-rules-2025-and-ai",
+      "jurisdiction": "national",
+      "domain": "privacy",
+      "country_codes": [
+        "in"
+      ],
+      "title": "India Digital Personal Data Protection (DPDP) Rules, 2025 (Notified Nov 14, 2025) & MeitY AI Governance Guidelines (Seven Sutras)",
+      "short_title": "India DPDP Rules 2025 & MeitY AI Rules",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2025-11-14",
+      "cross_references": [
+        {
+          "target": "national/in/dpdp-and-ai",
+          "relationship": "operationalizes",
+          "provisions": [
+            "DPDP Act 2023"
+          ],
+          "note": "Subordinate statutory rules activating DPDP Act compliance and Data Protection Board of India."
+        },
+        {
+          "target": "caselaw/in/ani-media-v-openai-delhi-hc-2026",
+          "relationship": "interacts_with",
+          "provisions": [
+            "AI training data"
+          ],
+          "note": "Parallel privacy and copyright governance pillars for AI training in India."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "dpdp_rules_nov_2025",
+          "stage_label": "MeitY DPDP Rules 2025 & AI Governance Guidelines (IT Rules Deepfake Labeling)",
+          "date": "2025-11-14",
+          "document_symbol": "MeitY DPDP Rules 2025 (G.S.R.)",
+          "author_name": "Ministry of Electronics and Information Technology (MeitY)",
+          "author_email": "webmaster@meity.gov.in",
+          "source_type": "global_dossier",
+          "source_url": "https://www.meity.gov.in/",
+          "summary": "Operationalizes India's DPDP Act 2023 across an 18-month rollout alongside MeitY Seven Sutras AI guidelines and IT Rules synthetic deepfake labeling duties."
+        }
+      ]
+    },
+    {
+      "id": "dk-deepfake-copyright-act",
+      "path": "national/dk/deepfake-copyright-act",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "dk",
+        "eu"
+      ],
+      "title": "Denmark Copyright Act Amendment — Digital Likeness, Face & Voice Deepfake Neighboring Rights (2025–2026)",
+      "short_title": "Denmark Deepfake Copyright Amendment",
+      "type": "national_statute",
+      "status": "in_force",
+      "in_force_date": "2026-01-01",
+      "cross_references": [
+        {
+          "target": "eu/dsa",
+          "relationship": "leverages_takedown_mechanism",
+          "provisions": [
+            "Notice & Action"
+          ],
+          "note": "Uses EU DSA IP takedown rails to compel rapid removal of unauthorized realistic deepfakes."
+        },
+        {
+          "target": "national/us/take-it-down-and-companions",
+          "relationship": "comparative_analog",
+          "provisions": [
+            "NCII/deepfake takedown"
+          ],
+          "note": "Property/neighboring-rights model contrasted with US federal criminal takedown approach."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "dk_copyright_deepfake_2025_2026",
+          "stage_label": "Danish Parliament Amendment Extending IP Protection to Likeness & Voice",
+          "date": "2026-01-01",
+          "document_symbol": "Danish Copyright Act (Deepfake Amend. 2025/2026)",
+          "author_name": "Folketinget / Danish Ministry of Culture",
+          "author_email": "kum@kum.dk",
+          "source_type": "global_dossier",
+          "source_url": "https://kum.dk/english",
+          "summary": "Pioneering IP amendment granting individuals neighboring/copyright rights over realistic AI imitations of their face, body, and voice."
+        }
+      ]
+    },
+    {
+      "id": "au-national-ai-plan-mou",
+      "path": "national/au/national-ai-plan-and-mou",
+      "jurisdiction": "national",
+      "domain": "ai",
+      "country_codes": [
+        "au",
+        "ca"
+      ],
+      "title": "Australia National AI Plan ('AI in Australia's Interests') & March 2026 Canada–Australia AI Safety Cooperation MoU",
+      "short_title": "Australia National AI Plan & CA–AU MoU (2026)",
+      "type": "regulatory_framework",
+      "status": "in_force",
+      "in_force_date": "2026-03-01",
+      "cross_references": [
+        {
+          "target": "national/au/privacy-and-ai",
+          "relationship": "complements",
+          "provisions": [
+            "Standards-led approach"
+          ],
+          "note": "Replaces rigid economy-wide AI Act proposal with targeted data-center, consumer, workplace, and safety-institute rules."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "au_plan_ca_mou_2026",
+          "stage_label": "National AI Plan & Canada–Australia AI Safety MoU (March 2026)",
+          "date": "2026-03-01",
+          "document_symbol": "AU DISR Plan / CA–AU MoU 2026",
+          "author_name": "Australian Government (DISR) / Government of Canada",
+          "author_email": "enquiries@industry.gov.au",
+          "source_type": "global_dossier",
+          "source_url": "https://www.industry.gov.au/",
+          "summary": "Australia's standards-led National AI Plan covering data center energy/water, consumer/workplace safety, and March 2026 bilateral AI safety MoU with Canada."
+        }
+      ]
+    },
+    {
+      "id": "caselaw-us-ross-3rd-cir-2026",
+      "path": "caselaw/us/thomson-reuters-v-ross-3rd-cir-2026",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "us"
+      ],
+      "title": "Thomson Reuters Enterprise Centre GmbH v. Ross Intelligence Inc. (U.S. 3rd Cir., Sept 29, 2026 — First Federal Appellate AI Training Ruling)",
+      "short_title": "Thomson Reuters v. Ross (3rd Cir. 2026)",
+      "type": "judicial_precedent",
+      "status": "binding_precedent",
+      "in_force_date": "2026-09-29",
+      "cross_references": [
+        {
+          "target": "caselaw/us/thomson-reuters-v-ross-del-2025",
+          "relationship": "affirms_on_appeal",
+          "provisions": [
+            "Fair Use Factor 1 & 4"
+          ],
+          "note": "Unanimously affirms D. Del. Feb 2025 fair-use rejection."
+        },
+        {
+          "target": "caselaw/us/ai-copyright-and-liability",
+          "relationship": "updates_holding",
+          "provisions": [
+            "US AI copyright"
+          ],
+          "note": "First federal appellate precedent rejecting intermediate AI training fair use."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "3rd_cir_affirmed_2026_09_29",
+          "stage_label": "U.S. Court of Appeals for the Third Circuit Opinion (Sept 29, 2026)",
+          "date": "2026-09-29",
+          "document_symbol": "3d Cir. (Sept 29, 2026)",
+          "author_name": "U.S. Court of Appeals for the Third Circuit",
+          "author_email": "ca3@ca3.uscourts.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.ca3.uscourts.gov/",
+          "summary": "First US federal appellate ruling on AI training: unanimously affirmed Westlaw headnotes are copyrightable and intermediate AI training copying is NOT fair use."
+        }
+      ]
+    },
+    {
+      "id": "caselaw-us-bartz-settlement-2026",
+      "path": "caselaw/us/bartz-v-anthropic-settlement-2026",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "us"
+      ],
+      "title": "Bartz v. Anthropic PBC (N.D. Cal., June 2025 Alsup Order & July 2026 $1.5B Final Settlement Approval)",
+      "short_title": "Bartz v. Anthropic ($1.5B Settlement 2026)",
+      "type": "judicial_precedent",
+      "status": "settled",
+      "in_force_date": "2026-07-01",
+      "cross_references": [
+        {
+          "target": "caselaw/us/bartz-v-anthropic-ndcal-2024",
+          "relationship": "resolves",
+          "provisions": [
+            "Bifurcated Fair Use"
+          ],
+          "note": "Concludes pirated shadow-library claims with historic $1.5B settlement."
+        },
+        {
+          "target": "caselaw/us/kadrey-v-meta-2025-2026",
+          "relationship": "compares_holding",
+          "provisions": [
+            "Book training fair use"
+          ],
+          "note": "Contrasts lawful purchased scanning vs. pirated library retention."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "bartz_final_approval_2026",
+          "stage_label": "Final Approval of $1.5B Class Settlement (July 2026)",
+          "date": "2026-07-01",
+          "document_symbol": "N.D. Cal. Bartz v. Anthropic ($1.5B)",
+          "author_name": "U.S. District Court N.D. Cal. (Judges Alsup / Martínez-Olguín)",
+          "author_email": "cand@cand.uscourts.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.cand.uscourts.gov/",
+          "summary": "Bifurcated fair-use order plus final July 2026 approval of $1.5 billion copyright class settlement—largest in US history—and destruction of pirated files."
+        }
+      ]
+    },
+    {
+      "id": "caselaw-us-kadrey-meta-2026",
+      "path": "caselaw/us/kadrey-v-meta-2025-2026",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "us"
+      ],
+      "title": "Kadrey v. Meta Platforms, Inc. (N.D. Cal., Judge Vince Chhabria — June 2025 Fair Use SJ & 2026 Torrent Discovery)",
+      "short_title": "Kadrey v. Meta (Market Dilution Warning)",
+      "type": "judicial_precedent",
+      "status": "pending_litigation",
+      "in_force_date": "2025-06-25",
+      "cross_references": [
+        {
+          "target": "caselaw/us/kadrey-v-meta-ndcal-2023",
+          "relationship": "updates_holding",
+          "provisions": [
+            "Market Dilution"
+          ],
+          "note": "Summary judgment on books training while torrent/contributory claims continued into 2026."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "kadrey_sj_2025_2026",
+          "stage_label": "Summary Judgment Opinion & 2026 Discovery Phase",
+          "date": "2025-06-25",
+          "document_symbol": "N.D. Cal. Kadrey v. Meta (2025/2026)",
+          "author_name": "U.S. District Court N.D. Cal. (Judge Vince Chhabria)",
+          "author_email": "cand@cand.uscourts.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.cand.uscourts.gov/",
+          "summary": "Granted Meta fair use SJ because plaintiffs lacked evidentiary proof of market dilution; warned future plaintiffs who prove market dilution may defeat fair use."
+        }
+      ]
+    },
+    {
+      "id": "caselaw-in-ani-openai-2026",
+      "path": "caselaw/in/ani-media-v-openai-delhi-hc-2026",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "in"
+      ],
+      "title": "ANI Media Pvt. Ltd. v. OpenAI (Delhi High Court, July 24, 2026 — Public-Interest Fair Dealing; Division Bench Appeal Pending)",
+      "short_title": "ANI Media v. OpenAI (Delhi HC 2026)",
+      "type": "judicial_precedent",
+      "status": "pending_appeal",
+      "in_force_date": "2026-07-24",
+      "cross_references": [
+        {
+          "target": "national/in/dpdp-rules-2025-and-ai",
+          "relationship": "coexists_with",
+          "provisions": [
+            "India AI legal framework"
+          ],
+          "note": "India's leading copyright/LLM precedent pending 2027 Division Bench appeal."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "delhi_hc_interim_2026_07_24",
+          "stage_label": "Delhi High Court Single-Judge Order (July 24, 2026)",
+          "date": "2026-07-24",
+          "document_symbol": "Del. HC (July 24, 2026) — ANI v. OpenAI",
+          "author_name": "High Court of Delhi",
+          "author_email": "delhihighcourt@nic.in",
+          "source_type": "global_dossier",
+          "source_url": "https://delhihighcourt.nic.in/",
+          "summary": "India's first major LLM copyright order dismissing interim injunction under expanded public-interest fair dealing; Division Bench appeal scheduled into 2027."
+        }
+      ]
+    },
+    {
+      "id": "caselaw-us-raw-story-2nd-cir-2026",
+      "path": "caselaw/us/raw-story-v-openai-2nd-cir-2026",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "us"
+      ],
+      "title": "Raw Story Media, Inc. & AlterNet Media, Inc. v. OpenAI, Inc. (U.S. 2nd Cir. — Vacated Dismissal & Revived DMCA § 1202(b) Claims)",
+      "short_title": "Raw Story v. OpenAI (2nd Cir. DMCA)",
+      "type": "judicial_precedent",
+      "status": "vacated_remanded",
+      "in_force_date": "2026-01-01",
+      "cross_references": [
+        {
+          "target": "caselaw/us/nyt-v-openai-2025",
+          "relationship": "related_litigation",
+          "provisions": [
+            "DMCA § 1202(b)"
+          ],
+          "note": "Revives CMI-stripping standing alongside S.D.N.Y. news-publisher cases."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "2nd_cir_vacatur_remand",
+          "stage_label": "U.S. Second Circuit Vacatur & Remand",
+          "date": "2026-01-01",
+          "document_symbol": "2d Cir. Raw Story v. OpenAI",
+          "author_name": "U.S. Court of Appeals for the Second Circuit",
+          "author_email": "ca2@ca2.uscourts.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.ca2.uscourts.gov/",
+          "summary": "Second Circuit vacated SDNY dismissal, holding publishers plausibly pleaded Article III standing and DMCA § 1202(b) CMI-stripping claims tied to training data."
+        }
+      ]
+    },
+    {
+      "id": "caselaw-us-umg-suno-udio-2026",
+      "path": "caselaw/us/umg-suno-udio-ai-music-2025-2026",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "us"
+      ],
+      "title": "UMG Recordings / Major Record Labels v. Suno, Inc. & Udio (S.D.N.Y. / D. Mass., 2025–2026 — Generative Audio Copyright Litigation)",
+      "short_title": "UMG v. Suno & Udio (AI Music Litigation)",
+      "type": "judicial_precedent",
+      "status": "pending_litigation",
+      "in_force_date": "2025-11-01",
+      "cross_references": [
+        {
+          "target": "caselaw/us/concord-v-anthropic-ndcal-2024",
+          "relationship": "related_litigation",
+          "provisions": [
+            "Music & Lyrics AI"
+          ],
+          "note": "Parallel music-industry copyright wave alongside Concord Music lyrics litigation."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "suno_udio_2025_2026",
+          "stage_label": "Active Multi-Label Dockets & Warner–Suno Late-2025 Settlement",
+          "date": "2025-11-01",
+          "document_symbol": "S.D.N.Y. / D. Mass. (Suno & Udio)",
+          "author_name": "U.S. District Courts (S.D.N.Y. & D. Mass.)",
+          "author_email": "docket@uscourts.gov",
+          "source_type": "global_dossier",
+          "source_url": "https://www.courtlistener.com/",
+          "summary": "Sweeping sound-recording infringement lawsuits against Suno and Udio; Warner Music reached late-2025 settlement with Suno while other labels expanded joinders in 2026."
+        }
+      ]
+    },
+    {
+      "id": "caselaw-cn-bic-ai-2026",
+      "path": "caselaw/cn/beijing-internet-court-ai-2025-2026",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "cn"
+      ],
+      "title": "Beijing Internet Court 2025–2026 Typical AI Model Cases (Zhou v. Beijing Technology Co. Copyright Proof & Voice Cloning Personality Rights)",
+      "short_title": "Beijing Internet Court AI Cases (2025–2026)",
+      "type": "judicial_precedent",
+      "status": "binding_precedent",
+      "in_force_date": "2025-12-01",
+      "cross_references": [
+        {
+          "target": "caselaw/cn/li-v-liu-beijing-internet-2023",
+          "relationship": "refines_evidentiary_rule",
+          "provisions": [
+            "AI output proof"
+          ],
+          "note": "Tightens evidentiary proof required after Li v. Liu (2023)."
+        },
+        {
+          "target": "national/cn/cac-ai-measures",
+          "relationship": "enforces_principles_of",
+          "provisions": [
+            "CAC Deep Synthesis & Labeling"
+          ],
+          "note": "Complements GB 45438-2025 labeling duties with civil personality-rights liability."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "bic_model_cases_2025_2026",
+          "stage_label": "Beijing Internet Court Typical Model Cases (Copyright & Voice Cloning)",
+          "date": "2025-12-01",
+          "document_symbol": "BIC Typical AI Cases (2025–2026)",
+          "author_name": "Beijing Internet Court",
+          "author_email": "bic@bjcourt.gov.cn",
+          "source_type": "global_dossier",
+          "source_url": "https://www.bjinternetcourt.gov.cn/",
+          "summary": "Requires concrete proof of actual human creative choices for AI copyright (Zhou v. Beijing Tech Co.) and enforces personality rights over identifiable AI voice cloning and avatars."
+        }
+      ]
+    },
+    {
+      "id": "caselaw-uk-clearview-ut-2026",
+      "path": "caselaw/uk/clearview-ico-upper-tribunal-2025-2026",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "gb",
+        "uk",
+        "eu"
+      ],
+      "title": "ICO v. Clearview AI Inc. (UK Upper Tribunal Jurisdiction Ruling & Court of Appeal Permission + EUR 90M+ EU DPA Fines)",
+      "short_title": "ICO v. Clearview AI (UK UT / EU €90M+)",
+      "type": "judicial_precedent",
+      "status": "pending_appeal",
+      "in_force_date": "2025-10-01",
+      "cross_references": [
+        {
+          "target": "national/uk/dpa-and-online-safety",
+          "relationship": "interprets",
+          "provisions": [
+            "UK GDPR Art. 3(2)"
+          ],
+          "note": "Affirms extraterritorial UK GDPR jurisdiction over foreign biometric scraping."
+        },
+        {
+          "target": "caselaw/eu/ai-data-privacy-enforcement-2024-2026",
+          "relationship": "aggregates_with",
+          "provisions": [
+            "CNIL/Garante/AP fines"
+          ],
+          "note": "Pairs UK £7.5M battle with cumulative EUR 90M+ EU DPA fines."
+        }
+      ],
+      "versions": [
+        {
+          "stage": "uk_ut_clearview_2025_2026",
+          "stage_label": "UK Upper Tribunal Ruling & Court of Appeal Permission (2025–2026)",
+          "date": "2025-10-01",
+          "document_symbol": "UK Upper Tribunal (ICO v. Clearview AI)",
+          "author_name": "UK Upper Tribunal (Administrative Appeals Chamber)",
+          "author_email": "administrativeappeals@justice.gov.uk",
+          "source_type": "global_dossier",
+          "source_url": "https://ico.org.uk/",
+          "summary": "UK Upper Tribunal ruled largely for the ICO affirming extraterritorial jurisdiction over foreign facial-recognition scrapers; Clearview granted Court of Appeal permission."
         }
       ]
     },

@@ -1,4 +1,4 @@
-name: "03 - Run LexMachina-Eval (150-Case Legal Verification Benchmark)"
+name: "03 - Run LexMachina-Eval (245+ Case Legal Verification Benchmark)"
 
 on:
   workflow_dispatch:
@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   run-eval:
-    name: Execute 120-Case Preregistered Legal Benchmark & Publish Scorecard
+    name: Execute 245+ Case Preregistered Legal Benchmark & Auto-Regressions
     runs-on: ubuntu-latest
     if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
 
@@ -37,12 +37,17 @@ jobs:
         run: |
           pip install httpx mcp
 
-      - name: Execute 120-case LexMachina-Eval against live refs/heads/corpus
+      - name: Execute LexMachina-Eval v7.0 against live refs/heads/corpus
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          EXTRA_ARG=""
+          if [ -f evals/auto_regressions.jsonl ]; then
+            EXTRA_ARG="--extra-bench evals/auto_regressions.jsonl"
+          fi
           python evals/run_eval.py \
             --bench evals/lexmachina_bench.jsonl \
+            $EXTRA_ARG \
             --output-json /tmp/eval-scorecard.json \
             --output-md /tmp/EVAL_REPORT.md \
             --min-pass-rate 0.90

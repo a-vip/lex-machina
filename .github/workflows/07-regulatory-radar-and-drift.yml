@@ -116,7 +116,19 @@ jobs:
             --report-out /tmp/monitor-out/autonomous-engine-report.json
           python -c "import json; from pathlib import Path; r=json.loads(Path('/tmp/monitor-out/autonomous-engine-report.json').read_text(encoding='utf-8')); assert r['status']=='VERIFIED_PASS'; print('Auto-Engine Verified:', r['metrics'])"
 
-      - name: Persist monitor/drift-audit.json, radar-feed.json & autonomous-engine-report.json onto refs/heads/corpus
+      - name: Loop 2C — Self-Improving Agentic Engine (Gap Audit, Self-Heal, Regression Synthesis & RRF Self-Benchmark)
+        if: ${{ inputs.auto_ingest_apply != 'false' }}
+        run: |
+          python -m src.monitor.agentic_engine \
+            --drift-audit /tmp/monitor-out/drift-audit.json \
+            --radar-feed /tmp/monitor-out/radar-feed.json \
+            --self-heal-out /tmp/monitor-out/self-heal-ledger.json \
+            --report-out /tmp/monitor-out/agentic-improvement-report.json \
+            --probe-wayback \
+            --apply
+          python -c "import json; from pathlib import Path; r=json.loads(Path('/tmp/monitor-out/agentic-improvement-report.json').read_text(encoding='utf-8')); assert r['status']=='VERIFIED_PASS'; print('Agentic Engine Verified:', r['corpus_health_score'], r['retrieval_self_benchmark'])"
+
+      - name: Persist monitor/ telemetry & agentic reports onto refs/heads/corpus
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -132,14 +144,16 @@ jobs:
           cp /tmp/monitor-out/DRIFT_REPORT.md monitor/DRIFT_REPORT.md
           cp /tmp/monitor-out/RADAR_REPORT.md monitor/RADAR_REPORT.md
           [ -f /tmp/monitor-out/autonomous-engine-report.json ] && cp /tmp/monitor-out/autonomous-engine-report.json monitor/autonomous-engine-report.json || true
+          [ -f /tmp/monitor-out/agentic-improvement-report.json ] && cp /tmp/monitor-out/agentic-improvement-report.json monitor/agentic-improvement-report.json || true
+          [ -f /tmp/monitor-out/self-heal-ledger.json ] && cp /tmp/monitor-out/self-heal-ledger.json monitor/self-heal-ledger.json || true
           git add monitor/
           if ! git diff --cached --quiet; then
-            git commit -m "[regulatory-radar] Update live drift audit, discovery feed & auto-engine report ($(date -u +%Y-%m-%d))"
+            git commit -m "[regulatory-radar] Update drift audit, 9-feed radar, auto-engine & agentic reports ($(date -u +%Y-%m-%d))"
             git push origin HEAD:refs/heads/corpus
           fi
           popd
 
-      - name: Auto-Commit Verified Catalog/Tracker/Caselaw Updates to main & Trigger Corpus Rebuild
+      - name: Auto-Commit Verified Catalog/Tracker/Caselaw/Regression Updates to main & Trigger Corpus Rebuild
         if: ${{ inputs.auto_ingest_apply != 'false' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -147,10 +161,11 @@ jobs:
           git config user.name "Lex Machina Autonomous Engine"
           git config user.email "radar@lex-machina.org"
           CHANGED=0
-          if ! git diff --quiet src/catalog.json src/applicability.json src/policy_tracker_registry.json src/ingest/auto_ingested_dossiers.json; then
+          if ! git diff --quiet src/catalog.json src/applicability.json src/policy_tracker_registry.json src/ingest/auto_ingested_dossiers.json || [ -n "$(git status --porcelain evals/auto_regressions.jsonl)" ]; then
             CHANGED=1
             git add src/catalog.json src/applicability.json src/policy_tracker_registry.json src/ingest/auto_ingested_dossiers.json
-            git commit -m "chore(auto-engine): verified sync of Global AI Policy Tracker, Case Law & EUR-Lex ($(date -u +%Y-%m-%d))"
+            [ -f evals/auto_regressions.jsonl ] && git add evals/auto_regressions.jsonl || true
+            git commit -m "chore(auto-engine): verified sync of Global AI Policy Tracker, Case Law, EUR-Lex & auto regressions ($(date -u +%Y-%m-%d))"
             git pull --rebase --autostash origin main || true
             git push origin HEAD:main || echo "Note: push deferred to next cycle."
           fi

@@ -1,5 +1,5 @@
 {
-  "schema_version": "3.1.0",
+  "schema_version": "3.2.0",
   "description": "High-priority planetary AI, cyber, data protection, IHL, and tech-precedent watchlist monitored continuously alongside official live APIs.",
   "watch_items": [
     {
@@ -25,8 +25,8 @@
       "jurisdiction": "in",
       "domain": "data_protection",
       "title": "India Digital Personal Data Protection (DPDP) Act Rules & MeitY AI Governance Framework",
-      "status": "monitoring_gazette",
-      "trigger_condition": "Notification of final DPDP Rules or statutory AI Governance framework by MeitY in Gazette of India",
+      "status": "enacted_phased_rollout",
+      "trigger_condition": "DPDP Rules notified Nov 14, 2025 (18-month rollout to May 2027); monitor DPBI enforcement orders & IT Rules deepfake amendments.",
       "official_url": "https://www.meity.gov.in/"
     },
     {
@@ -52,8 +52,8 @@
       "jurisdiction": "us",
       "domain": "ai",
       "title": "US State AI Enactments & Rulemaking (CO SB 26-189, CA SB 53 TFAIA, NY RAISE Act, IL/UT Amendments)",
-      "status": "monitoring_enacted_bills",
-      "trigger_condition": "Signed governor enactments or final Attorney General regulations",
+      "status": "monitoring_enforcement_2027",
+      "trigger_condition": "NY RAISE Act effective Jan 1, 2027; monitor DFS rules, CA SB 53 TFAIA reports, and CO SB 26-189 implementation.",
       "official_url": "https://www.federalregister.gov/"
     },
     {
@@ -91,6 +91,33 @@
       "status": "monitoring_dockets",
       "trigger_condition": "Final judgment interpreting EU AI Act, GDPR Art. 22, automated profiling, AI copyright fair use, or LAWS IHL duties",
       "official_url": "https://curia.europa.eu/"
+    },
+    {
+      "id": "watch-ani-openai-appeal",
+      "jurisdiction": "in",
+      "domain": "caselaw",
+      "title": "ANI Media v. OpenAI — Delhi High Court Division Bench Appeal & IMI/T-Series Interventions (2027)",
+      "status": "pending_appeal_2027",
+      "trigger_condition": "Final Division Bench judgment overturning or affirming July 24, 2026 public-interest fair-dealing ruling",
+      "official_url": "https://delhihighcourt.nic.in/"
+    },
+    {
+      "id": "watch-raw-story-remand",
+      "jurisdiction": "us",
+      "domain": "caselaw",
+      "title": "Raw Story & AlterNet v. OpenAI — SDNY Remand on DMCA § 1202(b) CMI-Stripping Claims",
+      "status": "active_remand",
+      "trigger_condition": "Summary judgment or trial order following Second Circuit vacatur and remand",
+      "official_url": "https://www.ca2.uscourts.gov/"
+    },
+    {
+      "id": "watch-clearview-uk-coa",
+      "jurisdiction": "gb",
+      "domain": "caselaw",
+      "title": "ICO v. Clearview AI — UK Court of Appeal Extraterritorial Jurisdiction Appeal",
+      "status": "pending_appeal",
+      "trigger_condition": "UK Court of Appeal judgment on UK GDPR Art. 3(2) jurisdiction over foreign biometric scrapers",
+      "official_url": "https://ico.org.uk/"
     }
   ]
 }

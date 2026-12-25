@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lex Machina v6.0 — Autonomous Global AI, Policy Tracker, Data Center, IHL &amp; Case Law Explorer</title>
+  <title>Lex Machina v7.0 — Hybrid GraphRAG/RRF Global AI Law, Policy Tracker &amp; Agentic Corpus Explorer</title>
   <style>
     :root {
       --bg: #0b0f17;
@@ -96,11 +96,11 @@
 <body>
   <header>
     <div class="wrap">
-      <h1>Lex Machina v6.0 — Autonomous Planetary Bitemporal Legal Corpus, Policy Tracker &amp; Case Law Explorer</h1>
+      <h1>Lex Machina v7.0 — Autonomous Hybrid GraphRAG/RRF Planetary AI Law &amp; Case Law Explorer</h1>
       <div class="sub">
-        Zero-Backend, Zero-Data-Retention workbench streaming 222 SHA-256-provenanced instruments, 673 continuously verified Global AI Policy Tracker entries across 106 countries, data-center/energy mandates, privacy laws, disarmament treaties (CCW &amp; TPNW), full IHL, 132 landmark court cases &amp; 20 verified legal fact checks directly from
+        Zero-Backend, Zero-Data-Retention workbench streaming 254+ SHA-256-provenanced instruments, 673 continuously verified Global AI Policy Tracker entries across 106 countries, 140+ landmark court cases &amp; litigation dossiers, and 28 verified legal fact checks directly from
         <a href="https://github.com/a-vip/lex-machina/tree/corpus" target="_blank"><code>a-vip/lex-machina@corpus</code></a>.
-        Self-updating Mon/Wed/Fri autonomous engine · EU AI Act (2026 Implementing Acts + Omnibus) · EED/Data-Centre Reg 2024/1364 · DSA/DMA/DGA/Data Act · PLD · GDPR · CRA/NIS2/DORA/CER · TPNW · CCW · Rome Statute · Geneva I–IV &amp; AP I–II · CJEU / ECHR / ICJ / UK / DE / US Case Law.
+        Self-improving closed-loop agentic engine (9 live official feeds + Wayback self-heal + auto-regression synthesis + MRR@5 self-benchmark) · Hybrid BM25 + Phrase + Graph-Authority RRF · EU AI Act (+ Digital Omnibus &amp; GPAI Code) · PLD 2024/2853 · NY RAISE Act · CA SB 53 · Italy 132/2025 · Vietnam 134/2025 · Peru DS 115-2025 · Taiwan AI Basic Act · India DPDP Rules 2025 · Denmark Deepfake IP · Full IHL &amp; 2025–2026 Case Law.
       </div>
       <div class="badges" id="header-badges">
         <span class="badge ok">Zero Data Retention (100% Client-Side)</span>
@@ -168,7 +168,7 @@
         <div style="display:flex;gap:10px;flex-wrap:wrap">
           <input id="search-q" style="flex:1;min-width:240px" value="SCHUFA automated credit scoring" placeholder="Try: biometric categorization, SCHUFA, Schrems II, Martens Clause, agentic AI, CRA ENISA..." />
           <select id="search-jur" style="width:200px">
-            <option value="">All Jurisdictions (222 Instruments)</option>
+            <option value="">All Jurisdictions (254+ Instruments)</option>
             <option value="eu">EU Statutes</option>
             <option value="caselaw">Case Law (CJEU / ICJ)</option>
             <option value="coe">Council of Europe</option>
@@ -646,7 +646,7 @@
       const today = new Date().toISOString().slice(0, 10);
       const count = prov?.total_indexed_provisions || 1831;
       el.textContent =
-`You are operating under the LEX MACHINA v6.0 AUTONOMOUS LEGAL GROUNDING & ABA FORMAL OPINION 512 PROTOCOL (synced ${today}, ${count} verified primary provisions across 222 planetary instruments, 132 landmark court cases & 673 verified Global AI Policy Tracker entries across 106 countries).
+`You are operating under the LEX MACHINA v7.0 HYBRID GRAPHRAG/RRF LEGAL GROUNDING & ABA FORMAL OPINION 512 PROTOCOL (synced ${today}, ${count} verified primary provisions across 254+ planetary instruments, 140+ landmark court cases, 28 fact checks & 673 verified Global AI Policy Tracker entries across 106 countries).
 
 MANDATORY ANTI-HALLUCINATION RULES:
 1. NEVER invent article numbers, penalties, or verbatim quotes from memory. If a citation is not verified against the official text (or via Lex Machina MCP tools get_provision / check_applicability / verify_citations), explicitly state "UNVERIFIED — REQUIRES PRIMARY SOURCE CHECK".

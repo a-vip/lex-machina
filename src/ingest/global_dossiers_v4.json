@@ -2050,5 +2050,274 @@
       "title": "Practitioner Takeaway, Doctrines & Statutes Construed",
       "text": "Practitioner Takeaway: Auto-discovered via European Court of Human Rights (HUDOC) and HTTP-verified by SovDash Case Law Engine.\nLegal Principles: biometric; facial recognition\nStatutes / Provisions Construed: Constitutional & Statutory AI Governance\nPrimary Verified Source (European Court of Human Rights (HUDOC)): https://hudoc.echr.coe.int/eng?i=001-244818"
     }
+  ],
+  "us-ny-raise-act::ny_raise_act_2026_amended": [
+    {
+      "number": "1",
+      "title": "Scope & 10^26 FLOPs Frontier Developer Threshold",
+      "text": "The New York Responsible AI Safety and Education (RAISE) Act, enacted in late 2025 and finalized via March 2026 chapter amendments (effective January 1, 2027), regulates large frontier AI developers training foundation models exceeding 10^26 floating-point operations (FLOPs) in aggregate compute."
+    },
+    {
+      "number": "2",
+      "title": "Public Frontier AI Safety Framework & Testing Duties",
+      "text": "Covered developers must establish, maintain, and publicly publish a Frontier AI Framework describing catastrophic-risk assessments, cybersecurity protections against model-weight exfiltration, red-teaming procedures, and release gating criteria prior to deploying qualifying frontier models in New York."
+    },
+    {
+      "number": "3",
+      "title": "Mandatory Safety-Incident Reporting to NY DFS Oversight Office",
+      "text": "Developers must report critical AI safety incidents to the designated oversight office within the New York Department of Financial Services (DFS) within 72 hours of discovery, or within 24 hours where an incident poses an imminent risk of death or serious physical injury."
+    },
+    {
+      "number": "4",
+      "title": "Attorney General Enforcement & Civil Penalties",
+      "text": "The New York Attorney General holds enforcement authority to seek injunctive relief and substantial civil penalties for failure to publish compliant frameworks, misleading safety disclosures, or missed incident-reporting deadlines."
+    }
+  ],
+  "eu-gpai-code-of-practice::gpai_code_2025_07_10": [
+    {
+      "number": "1",
+      "title": "Structure & Safe-Harbor Legal Effect",
+      "text": "Published on July 10, 2025 by the European Commission AI Office, the multi-stakeholder General-Purpose AI (GPAI) Code of Practice serves as a voluntary safe harbor demonstrating compliance with EU AI Act Articles 53 and 55. Signatories participate in the AI Office Signatory Taskforce to ensure consistent application; non-signatories must demonstrate compliance through alternative means."
+    },
+    {
+      "number": "2",
+      "title": "Chapter 1: Transparency & Downstream Model Documentation",
+      "text": "All GPAI providers must maintain standardized Model Documentation Forms covering training data provenance, architectural characteristics, compute expenditure, energy consumption, capabilities, limitations, and distribution licenses for downstream deployers and national competent authorities."
+    },
+    {
+      "number": "3",
+      "title": "Chapter 2: EU Copyright Compliance & TDM Opt-Out Respect",
+      "text": "Providers must adopt a public copyright policy, refrain from scraping pirated shadow libraries or bypassing technical protection measures, honor machine-readable Text and Data Mining (TDM) opt-outs under Directive (EU) 2019/790 Article 4(3), and mitigate verbatim memorization of protected works."
+    },
+    {
+      "number": "4",
+      "title": "Chapter 3: Safety & Security for Systemic-Risk Models (>10^25 FLOPs)",
+      "text": "Frontier models presumed to carry systemic risk (training compute >10^25 FLOPs) must maintain a Safety and Security Framework covering pre-market model evaluations, adversarial red-teaming, serious incident reporting to the AI Office, and robust cybersecurity defenses against model-weight theft."
+    },
+    {
+      "number": "5",
+      "title": "2026 Transparency, Marking & NCII/CSAM Deadlines",
+      "text": "On August 2, 2026, broader EU AI Office enforcement powers and Article 50 transparency obligations took effect. On December 2, 2026, the grace period expired for pre-existing generative AI systems under Article 50(2) machine-readable marking/detection duties, alongside activation of specialized prohibitions under Digital Omnibus Regulation (EU) 2026/1744 targeting non-consensual intimate imagery (NCII) deepfakes and AI-generated CSAM."
+    }
+  ],
+  "it-ai-law-132-2025::law_132_2025_in_force": [
+    {
+      "number": "1",
+      "title": "Anthropocentric Purpose & EU AI Act Alignment",
+      "text": "Law No. 132/2025, which entered into force on October 10, 2025 (complemented by 2026 legislative decrees), makes Italy the first EU Member State to enact a comprehensive domestic AI framework aligned with Regulation (EU) 2024/1689, mandating human-centric, anthropocentric AI governance across public and private sectors."
+    },
+    {
+      "number": "2",
+      "title": "Healthcare, Judiciary & Regulated Professions Safeguards",
+      "text": "AI systems may support but never fully replace human professional judgment in medical diagnosis/treatment (requiring explicit patient transparency), judicial decision-making, and regulated intellectual professions such as law and accounting."
+    },
+    {
+      "number": "3",
+      "title": "Employment Protections & Worker Notice",
+      "text": "Employers deploying AI systems affecting hiring, evaluation, task allocation, or discipline must provide clear advance information to workers and are prohibited from issuing autonomous, unreviewed disciplinary or termination decisions solely by algorithmic systems."
+    },
+    {
+      "number": "4",
+      "title": "Copyright Human-Authorship Amendment & Deepfake Penalties",
+      "text": "Amends Italian copyright law to clarify that copyright protects works originating from human intellectual creativity, including works assisted by AI only where human creative input is determinative, and introduces criminal enhancements for harmful unlawful deepfakes."
+    },
+    {
+      "number": "5",
+      "title": "National Supervisory Authorities (AgID & ACN)",
+      "text": "Designates the Agency for Digital Italy (AgID) and the National Cybersecurity Agency (ACN) as Italy's primary national AI governance, notification, and cybersecurity oversight bodies."
+    }
+  ],
+  "vn-ai-law-134-2025::vn_ai_134_dti_71_2025": [
+    {
+      "number": "1",
+      "title": "Dual-Pillar Digital Technology & AI Legal Architecture",
+      "text": "Vietnam enacted Law No. 71/2025/QH15 on the Digital Technology Industry (passed June 2025) together with the dedicated Law on Artificial Intelligence No. 134/2025/QH15 (effective March 1, 2026), creating Southeast Asia's first comprehensive standalone binding AI statute alongside digital-asset and semiconductor governance."
+    },
+    {
+      "number": "2",
+      "title": "Broad Value-Chain Scope (Developers to Business Users)",
+      "text": "Law No. 134/2025/QH15 regulates AI developers, providers, deployers, and commercial business users integrating third-party AI across banking, healthcare, retail, and public services within Vietnam."
+    },
+    {
+      "number": "3",
+      "title": "High-Risk Assessments, Operational Monitoring & Transparency",
+      "text": "High-risk AI systems must undergo pre-deployment risk assessments, maintain continuous operational monitoring and incident records, disclose synthetic or AI-generated content, and implement meaningful human oversight safeguards."
+    },
+    {
+      "number": "4",
+      "title": "Digital Assets, Semiconductors & Strategic Tech Infrastructure (Law 71/2025)",
+      "text": "Law No. 71/2025/QH15 formally defines virtual and digital assets under state supervision while establishing industrial incentives, sandbox regimes, and strategic governance for semiconductors, AI infrastructure, and data centers."
+    }
+  ],
+  "pe-ai-decree-115-2025::ds_115_2025_law_32314": [
+    {
+      "number": "1",
+      "title": "Operational Risk Tiers under Supreme Decree No. 115-2025-PCM",
+      "text": "Fully in force starting January 22, 2026, Supreme Decree No. 115-2025-PCM implements Law No. 31814 through the Presidency of the Council of Ministers (PCM), establishing Latin America's operationalized three-tier AI risk classification: prohibited uses, high-risk uses, and acceptable-risk uses."
+    },
+    {
+      "number": "2",
+      "title": "Prohibited AI Practices & Sectoral Phased Timelines",
+      "text": "Prohibits unauthorized mass surveillance, predictive criminal biometric profiling, and deceptive subliminal manipulation, while imposing phased compliance schedules across healthcare, finance, transport, education, and mining."
+    },
+    {
+      "number": "3",
+      "title": "Criminal Liability & Deepfake Offenses (Law No. 32314/2025)",
+      "text": "Law No. 32314/2025 (effective April 2025) amends the Peruvian Criminal Code to treat the use of AI as an aggravating circumstance for general offenses and explicitly criminalizes malicious AI deepfakes tied to fraud, defamation, extortion, and child exploitation."
+    }
+  ],
+  "tw-ai-basic-act-2026::tw_ai_basic_act_2026": [
+    {
+      "number": "1",
+      "title": "Enactment & Seven Core Baseline Principles",
+      "text": "Passed by the Legislative Yuan on December 23, 2025 and effective January 14, 2026, Taiwan's Artificial Intelligence Basic Act codifies seven binding baseline principles: sustainable development, human autonomy, data privacy, cybersecurity, transparency/explainability, fairness, and accountability."
+    },
+    {
+      "number": "2",
+      "title": "MODA & NSTC Risk-Classification System",
+      "text": "Directs the Ministry of Digital Affairs (MODA) and the National Science and Technology Council (NSTC) to establish and maintain Taiwan's unified AI risk-classification framework coordinating government and industry standards."
+    },
+    {
+      "number": "3",
+      "title": "Two-Year Sectoral Rulemaking Mandate",
+      "text": "Requires all competent sectoral ministries and regulators to review, amend, or promulgate sector-specific binding AI rules aligned with the Basic Act's risk tiers within two years of promulgation."
+    }
+  ],
+  "in-dpdp-rules-2025-ai::dpdp_rules_nov_2025": [
+    {
+      "number": "1",
+      "title": "Notification & 18-Month Phased Compliance Rollout",
+      "text": "Notified by MeitY on November 14, 2025, the Digital Personal Data Protection (DPDP) Rules, 2025 operationalize the DPDP Act, 2023 through an 18-month phased compliance schedule establishing standalone consent notices, breach notification duties, verifiable parental consent, cross-border data rules, and consent manager registration."
+    },
+    {
+      "number": "2",
+      "title": "Data Protection Board of India (DPBI) Empowerment",
+      "text": "Formally establishes procedures and powers of the digital-by-design Data Protection Board of India (DPBI) to adjudicate breaches, enforce penalties, and oversee AI data-fiduciary obligations over mass personal data ingestion and profiling."
+    },
+    {
+      "number": "3",
+      "title": "MeitY Seven Sutras AI Guidelines & IT Rules Deepfake Labelling",
+      "text": "Complementing the DPDP Rules, MeitY issued foundational AI Governance Guidelines anchored in 'Seven Sutras' under the India AI Mission, using existing statutes—specifically IT Rules amendments—to impose synthetic-content/deepfake labeling and due-diligence obligations on Significant Social Media Intermediaries rather than enacting an immediate standalone AI Act."
+    }
+  ],
+  "dk-deepfake-copyright-act::dk_copyright_deepfake_2025_2026": [
+    {
+      "number": "1",
+      "title": "Extension of Neighboring Rights to Personal Likeness & Voice",
+      "text": "Denmark amended the Danish Copyright Act (advanced with cross-party backing through late 2025 and entering into effect as an actionable civil IP framework) to grant individuals neighboring rights over realistic digital imitations of their physical characteristics, facial features, and voice."
+    },
+    {
+      "number": "2",
+      "title": "Consent Requirement & Platform Takedowns under EU DSA",
+      "text": "Sharing unauthorized, realistic AI-generated deepfakes mimicking a real person's face or voice—outside narrow parody/satire exceptions—triggers civil IP liability and empowers individuals to leverage EU Digital Services Act (DSA) notice-and-action rails to force rapid platform takedowns."
+    }
+  ],
+  "au-national-ai-plan-mou::au_plan_ca_mou_2026": [
+    {
+      "number": "1",
+      "title": "Pivot from Economy-Wide AI Act to Standards-Led National AI Plan",
+      "text": "Australia pivoted from mandatory economy-wide high-risk AI Act guardrails toward its standards-led National AI Plan ('AI in Australia's Interests'), targeting specific risk domains including large data-center energy and water oversight, consumer protection, workplace safety, and a digital duty of care."
+    },
+    {
+      "number": "2",
+      "title": "Canada–Australia AI Safety Cooperation MoU (March 2026)",
+      "text": "In March 2026, Canada and Australia signed a formal Memorandum of Understanding aligning technical AI safety cooperation, pooling resources across their respective AI Safety Institutes, and coordinating mitigation of risks from advanced AI-generated content following setbacks to Canada's earlier Bill C-27/AIDA."
+    }
+  ],
+  "caselaw-us-ross-3rd-cir-2026::3rd_cir_affirmed_2026_09_29": [
+    {
+      "number": "1",
+      "title": "First US Federal Appellate AI Training Fair-Use Ruling",
+      "text": "On September 29, 2026, the U.S. Court of Appeals for the Third Circuit delivered the first federal appellate ruling on AI training in Thomson Reuters v. Ross Intelligence, unanimously affirming that Westlaw editorial headnotes are copyrightable and that ROSS's intermediate copying to train a competing AI legal search engine was NOT fair use."
+    },
+    {
+      "number": "2",
+      "title": "Holding on 'Ease' and AI Training Licensing Markets",
+      "text": "Rejecting Ross's intermediate-copying defense, the panel emphasized that 'ease is not a justification for copying' and weighed potential market harm to emerging licensing markets for AI training data under Fair Use Factor 4—sharply distinguishing non-generative competing legal tools from certain transformative LLM cases."
+    }
+  ],
+  "caselaw-us-bartz-settlement-2026::bartz_final_approval_2026": [
+    {
+      "number": "1",
+      "title": "Bifurcated Fair-Use Holding (Judge William Alsup, June 2025)",
+      "text": "Judge William Alsup held that training Claude on lawfully acquired books was 'quintessentially transformative' fair use, as was scanning purchased print copies into digital form, whereas downloading and retaining millions of pirated books from shadow libraries for a general-purpose library was NOT fair use."
+    },
+    {
+      "number": "2",
+      "title": "Historic $1.5 Billion Settlement & Destruction Mandate (July 2026)",
+      "text": "In July 2026, Judge Rita Martínez-Olguín granted final approval to Anthropic's $1.5 billion class-action settlement—the largest copyright class settlement in U.S. history—paired with court-ordered destruction of retained pirated shadow-library files."
+    }
+  ],
+  "caselaw-us-kadrey-meta-2026::kadrey_sj_2025_2026": [
+    {
+      "number": "1",
+      "title": "Summary Judgment & Evidentiary Failure on Market Dilution",
+      "text": "In June 2025, Judge Vince Chhabria granted summary judgment to Meta holding that LLaMA book-training qualified as fair use on the specific record presented because plaintiffs failed to develop evidentiary proof of market dilution (how floods of AI outputs substitute for human authors)."
+    },
+    {
+      "number": "2",
+      "title": "Warning to Future Plaintiffs & Ongoing 2026 Torrent Claims",
+      "text": "Judge Chhabria explicitly cautioned that fair use is NOT a blanket license for AI training and that future plaintiffs proving substantial market dilution could prevail. Separate claims concerning torrent distribution/seeding and contributory infringement remained in active discovery into 2026."
+    }
+  ],
+  "caselaw-in-ani-openai-2026::delhi_hc_interim_2026_07_24": [
+    {
+      "number": "1",
+      "title": "Dismissal of Interim Injunction & Public-Interest Fair Dealing",
+      "text": "On July 24, 2026, the Delhi High Court issued India's first major judicial ruling on copyright and LLMs in ANI Media v. OpenAI, dismissing news agency ANI's interim injunction application and expanding Indian copyright 'fair dealing' to weigh a 'public interest' factor favoring AI model training for broader societal and technological benefit."
+    },
+    {
+      "number": "2",
+      "title": "Pending Division Bench Appeal & Publisher Interventions (2027)",
+      "text": "The ruling is subject to an active Division Bench appeal with intervention requests from major Indian music and media bodies including IMI and T-Series scheduled for hearings into 2027. Practitioners must NOT cite the single-judge interim order as final settled Indian Supreme Court law."
+    }
+  ],
+  "caselaw-us-raw-story-2nd-cir-2026::2nd_cir_vacatur_remand": [
+    {
+      "number": "1",
+      "title": "Second Circuit Vacatur of SDNY Standing Dismissal",
+      "text": "In Raw Story & AlterNet v. OpenAI, the U.S. Court of Appeals for the Second Circuit vacated the district court's dismissal of copyright management information (CMI) claims under DMCA § 1202(b), holding that the publishers plausibly established Article III standing and adequately alleged CMI-stripping during text extraction for LLM training."
+    },
+    {
+      "number": "2",
+      "title": "Procedural Remand Impact on AI Training Pipelines",
+      "text": "The case was remanded to the district court to permit the amended complaint to proceed, creating binding Second Circuit appellate risk for AI developers who strip author, title, or copyright metadata from ingested news corpora."
+    }
+  ],
+  "caselaw-us-umg-suno-udio-2026::suno_udio_2025_2026": [
+    {
+      "number": "1",
+      "title": "Core Sound-Recording Infringement Claims & 2026 Joinders",
+      "text": "Major and independent record labels sued generative music startups Suno (D. Mass.) and Udio (S.D.N.Y.) over unauthorized mass ingestion of copyrighted sound recordings, expanding dockets with thousands of additional recordings and challenges to commercial AI-generation terms through late 2026."
+    },
+    {
+      "number": "2",
+      "title": "Divergent Label Settlements (Warner–Suno, Late 2025)",
+      "text": "While Warner Music reached a commercial licensing settlement with Suno in late 2025, other major and independent plaintiffs continued pressing statutory-damage claims alongside marathon summary-judgment and Daubert proceedings in Concord Music Group v. Anthropic (N.D. Cal., Judge Eumi Lee)."
+    }
+  ],
+  "caselaw-cn-bic-ai-2026::bic_model_cases_2025_2026": [
+    {
+      "number": "1",
+      "title": "Strict Evidentiary Standard for AI-Output Copyright (Zhou v. Beijing Technology Co.)",
+      "text": "Refining earlier image-copyright decisions such as Li v. Liu (2023), the Beijing Internet Court held in Zhou v. Beijing Technology Company that plaintiffs asserting copyright over AI-generated outputs must present concrete, contemporaneous proof of their actual creative process and parameter choices—after-the-fact simulations are insufficient."
+    },
+    {
+      "number": "2",
+      "title": "Personality Rights Against Unauthorized AI Voice Cloning & Face-Swapping",
+      "text": "In its 2025–2026 'typical model cases', the Beijing Internet Court extended civil personality-rights protection against unauthorized AI voice cloning, digital avatars, and face-swapping whenever an AI-synthesized voice or likeness retains high identifiability associated with a natural person."
+    }
+  ],
+  "caselaw-uk-clearview-ut-2026::uk_ut_clearview_2025_2026": [
+    {
+      "number": "1",
+      "title": "UK Upper Tribunal Affirmation of Extraterritorial Jurisdiction",
+      "text": "Following Clearview AI's GBP 7.5 million UK ICO fine and enforcement notice, the UK Upper Tribunal ruled largely in favor of the ICO on extraterritorial UK GDPR jurisdiction over foreign companies scraping facial images to monitor UK residents. Clearview subsequently obtained permission to appeal to the UK Court of Appeal."
+    },
+    {
+      "number": "2",
+      "title": "Cumulative EUR 90M+ European DPA Facial-Scraping Penalties",
+      "text": "Across EU Member States, Clearview AI accumulated over EUR 90 million in cumulative GDPR enforcement penalties from France's CNIL, Italy's Garante, Greece's HDPA, and the Dutch Autoriteit Persoonsgegevens (AP) for scraping billions of facial images without lawful basis."
+    }
   ]
 }

@@ -44,6 +44,7 @@ TOOLS = {
     "fact_check_legal_claim": mcp_srv.fact_check_legal_claim,
     "analyze_ai_case": mcp_srv.analyze_ai_case,
     "get_policy_tracker_status": mcp_srv.get_policy_tracker_status,
+    "compare_jurisdictions": mcp_srv.compare_jurisdictions,
 }
 
 
@@ -160,12 +161,18 @@ def evaluate_case(case: dict[str, Any]) -> tuple[bool, str]:
         if not regs or regs[0].get("status") != exp["expected_tracker_status"]:
             return False, f"Expected top status={exp['expected_tracker_status']}, got {regs[0].get('status') if regs else None}"
 
+    if "min_jurisdictions" in exp:
+        jc = int(res.get("jurisdictions_compared", 0))
+        if jc < exp["min_jurisdictions"]:
+            return False, f"Expected jurisdictions_compared >= {exp['min_jurisdictions']}, got {jc}"
+
     return True, "PASS"
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run LexMachina-Eval 100-case benchmark.")
+    parser = argparse.ArgumentParser(description="Run LexMachina-Eval v7.0 benchmark.")
     parser.add_argument("--bench", type=Path, default=ROOT_DIR / "evals" / "lexmachina_bench.jsonl")
+    parser.add_argument("--extra-bench", type=Path, default=None)
     parser.add_argument("--output-json", type=Path, default=None)
     parser.add_argument("--output-md", type=Path, default=None)
     parser.add_argument("--min-pass-rate", type=float, default=0.85)
@@ -176,6 +183,12 @@ def main() -> None:
         for line in args.bench.read_text(encoding="utf-8").splitlines()
         if line.strip()
     ]
+    if args.extra_bench and args.extra_bench.exists():
+        cases.extend(
+            json.loads(line)
+            for line in args.extra_bench.read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        )
 
     by_category: dict[str, dict[str, int]] = {}
     details: list[dict[str, Any]] = []
@@ -199,7 +212,7 @@ def main() -> None:
 
     pass_rate = passed_total / max(1, len(cases))
     scorecard = {
-        "benchmark": "LexMachina-Eval v6.0",
+        "benchmark": "LexMachina-Eval v7.0",
         "executed_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "total_cases": len(cases),
         "passed": passed_total,
@@ -216,7 +229,7 @@ def main() -> None:
     }
 
     md_lines = [
-        "# LexMachina-Eval v6.0 — Empirical Verification Scorecard",
+        "# LexMachina-Eval v7.0 — Empirical Verification Scorecard",
         "",
         f"- **Executed (UTC)**: `{scorecard['executed_utc']}`",
         f"- **Overall Score**: **{scorecard['passed']} / {scorecard['total_cases']} ({scorecard['pass_rate_pct']}%)**",

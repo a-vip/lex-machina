@@ -428,7 +428,7 @@
       "provisions": [
         "*"
       ],
-      "scope_note": "Revised EU Product Liability Directive covering AI software defects; Member State transposition deadline 9 December 2026.",
+      "scope_note": "Revised EU Product Liability Directive (EU) 2024/2853 entered full application on 9 December 2026, explicitly classifying standalone software—including AI systems—as 'products' subject to strict no-fault defect liability.",
       "published_date": "2024-11-18",
       "entry_into_force": "2024-12-08",
       "entry_into_application": "2026-12-09"
@@ -1504,6 +1504,199 @@
       "published_date": "2025-05-07",
       "entry_into_force": "2025-05-07",
       "entry_into_application": "2025-05-07"
+    },
+    {
+      "instrument_path": "national/us/ny-raise-act",
+      "rule_id": "us-ny-raise-act-2027",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "NY RAISE Act (enacted late 2025, amended March 2026) enters into application on January 1, 2027 for frontier developers (>10^26 FLOPs), mandating NY DFS 72h/24h incident reporting and public safety frameworks.",
+      "published_date": "2026-03-15",
+      "entry_into_force": "2027-01-01",
+      "entry_into_application": "2027-01-01",
+      "penalty_ceiling": "Significant NY Attorney General civil penalties & injunctive relief"
+    },
+    {
+      "instrument_path": "eu/gpai-code-of-practice",
+      "rule_id": "eu-gpai-code-2025",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "GPAI Code of Practice published July 10, 2025 acts as voluntary safe harbor for EU AI Act Art. 53/55 duties (effective Aug 2, 2025). Art. 50 applied Aug 2, 2026; Art. 50(2) legacy marking & NCII/CSAM bans applied Dec 2, 2026.",
+      "published_date": "2025-07-10",
+      "entry_into_force": "2025-08-02",
+      "entry_into_application": "2025-08-02",
+      "status_override": "VOLUNTARY_GOVERNANCE_FRAMEWORK",
+      "penalty_ceiling": "Underlying EU AI Act Art. 101 fines up to EUR 15,000,000 or 3% of global turnover for GPAI breaches"
+    },
+    {
+      "instrument_path": "national/it/ai-law-132-2025",
+      "rule_id": "it-ai-law-132-2025",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Italy Law No. 132/2025 entered into force October 10, 2025 (first EU Member State domestic AI statute bridging EU AI Act); AgID & ACN designated supervisors.",
+      "published_date": "2025-09-25",
+      "entry_into_force": "2025-10-10",
+      "entry_into_application": "2025-10-10",
+      "penalty_ceiling": "EU AI Act penalties plus domestic criminal sanctions for unlawful harmful deepfakes"
+    },
+    {
+      "instrument_path": "national/vn/ai-law-134-2025",
+      "rule_id": "vn-ai-law-134-2025",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Vietnam AI Law No. 134/2025/QH15 entered into force March 1, 2026; paired with Digital Technology Industry Law No. 71/2025/QH15 (passed June 2025).",
+      "published_date": "2025-12-10",
+      "entry_into_force": "2026-03-01",
+      "entry_into_application": "2026-03-01"
+    },
+    {
+      "instrument_path": "national/pe/ai-decree-115-2025",
+      "rule_id": "pe-ai-decree-115-2025",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Peru DS 115-2025-PCM entered into force January 22, 2026 implementing Law 31814; Law 32314 criminal AI/deepfake provisions entered into force April 2025.",
+      "published_date": "2025-09-09",
+      "entry_into_force": "2026-01-22",
+      "entry_into_application": "2026-01-22"
+    },
+    {
+      "instrument_path": "national/tw/ai-basic-act-2026",
+      "rule_id": "tw-ai-basic-act-2026",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Taiwan AI Basic Act entered into force January 14, 2026 with a 2-year sectoral regulator review/rulemaking mandate through January 2028.",
+      "published_date": "2026-01-14",
+      "entry_into_force": "2026-01-14",
+      "entry_into_application": "2026-01-14"
+    },
+    {
+      "instrument_path": "national/in/dpdp-rules-2025-and-ai",
+      "rule_id": "in-dpdp-rules-2025",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "India DPDP Rules notified November 14, 2025 with 18-month phased rollout to full compliance (~May 2027); IT Rules deepfake duties and MeitY AI Seven Sutras operate in parallel.",
+      "published_date": "2025-11-14",
+      "entry_into_force": "2025-11-14",
+      "entry_into_application": "2025-11-14",
+      "penalty_ceiling": "Up to INR 250 crore per major DPDP breach (Schedule)"
+    },
+    {
+      "instrument_path": "national/dk/deepfake-copyright-act",
+      "rule_id": "dk-deepfake-copyright-2026",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Danish Copyright Act amendment extending neighboring/IP rights to facial features, body, and voice to counter non-consensual AI deepfakes via civil IP and EU DSA takedown mechanisms.",
+      "published_date": "2025-11-01",
+      "entry_into_force": "2026-01-01",
+      "entry_into_application": "2026-01-01"
+    },
+    {
+      "instrument_path": "national/au/national-ai-plan-and-mou",
+      "rule_id": "au-national-ai-plan-2026",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Australia standards-led National AI Plan paired with March 2026 Canada–Australia AI Safety MoU (voluntary/policy coordination alongside existing consumer, privacy, and energy laws).",
+      "published_date": "2026-03-01",
+      "entry_into_force": "2026-03-01",
+      "entry_into_application": "2026-03-01",
+      "status_override": "VOLUNTARY_GOVERNANCE_FRAMEWORK"
+    },
+    {
+      "instrument_path": "caselaw/us/thomson-reuters-v-ross-3rd-cir-2026",
+      "rule_id": "caselaw-ross-3rd-cir-2026",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Binding Third Circuit precedent (Sept 29, 2026): intermediate AI training copying of copyrightable headnotes for a competing product is NOT fair use.",
+      "published_date": "2026-09-29",
+      "entry_into_force": "2026-09-29",
+      "entry_into_application": "2026-09-29"
+    },
+    {
+      "instrument_path": "caselaw/us/bartz-v-anthropic-settlement-2026",
+      "rule_id": "caselaw-bartz-settlement-2026",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Settled July 2026 ($1.5B final approval); establishes major US divide between transformative training on lawful copies vs. illegal retention of pirated shadow-library datasets.",
+      "published_date": "2026-07-01",
+      "entry_into_force": "2026-07-01",
+      "entry_into_application": "2026-07-01"
+    },
+    {
+      "instrument_path": "caselaw/us/kadrey-v-meta-2025-2026",
+      "rule_id": "caselaw-kadrey-meta-2026",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Fact-specific N.D. Cal. fair-use SJ for Meta (record lacked proof of market dilution); torrent distribution/contributory discovery ongoing into 2026.",
+      "published_date": "2025-06-25",
+      "entry_into_force": "2025-06-25",
+      "entry_into_application": "2025-06-25"
+    },
+    {
+      "instrument_path": "caselaw/in/ani-media-v-openai-delhi-hc-2026",
+      "rule_id": "caselaw-ani-openai-2026",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Delhi High Court interim order (July 24, 2026) recognizing public-interest fair dealing factor for LLM training; Division Bench appeal pending into 2027.",
+      "published_date": "2026-07-24",
+      "entry_into_force": "2026-07-24",
+      "entry_into_application": "2026-07-24"
+    },
+    {
+      "instrument_path": "caselaw/us/raw-story-v-openai-2nd-cir-2026",
+      "rule_id": "caselaw-raw-story-2nd-cir",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Vacated & remanded by U.S. 2nd Circuit: DMCA § 1202(b) CMI-stripping claims revived with plausible Article III standing.",
+      "published_date": "2026-01-01",
+      "entry_into_force": "2026-01-01",
+      "entry_into_application": "2026-01-01"
+    },
+    {
+      "instrument_path": "caselaw/us/umg-suno-udio-ai-music-2025-2026",
+      "rule_id": "caselaw-suno-udio-2026",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Active generative-music copyright litigation (D. Mass. / S.D.N.Y.); Warner–Suno settled late 2025, broader recording/licensing claims ongoing through late 2026.",
+      "published_date": "2025-11-01",
+      "entry_into_force": "2025-11-01",
+      "entry_into_application": "2025-11-01"
+    },
+    {
+      "instrument_path": "caselaw/cn/beijing-internet-court-ai-2025-2026",
+      "rule_id": "caselaw-bic-ai-2026",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Beijing Internet Court 2025–2026 model jurisprudence: contemporaneous human-creativity proof required for AI copyright; civil liability for identifiable unauthorized AI voice cloning.",
+      "published_date": "2025-12-01",
+      "entry_into_force": "2025-12-01",
+      "entry_into_application": "2025-12-01"
+    },
+    {
+      "instrument_path": "caselaw/uk/clearview-ico-upper-tribunal-2025-2026",
+      "rule_id": "caselaw-uk-clearview-ut-2026",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "UK Upper Tribunal affirmed ICO extraterritorial jurisdiction over foreign biometric scrapers (Court of Appeal permission granted); EU cumulative Clearview fines exceed EUR 90M.",
+      "published_date": "2025-10-01",
+      "entry_into_force": "2025-10-01",
+      "entry_into_application": "2025-10-01"
     },
     {
       "instrument_path": "national/tracker/us-states-enacted-ai",

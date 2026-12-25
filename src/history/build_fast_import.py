@@ -388,7 +388,7 @@ def generate_fast_import_stream(
     search_index_data = build_search_index_json(
         catalog, cumulative_tree, commit_log_manifest, latest_provenance_by_path
     )
-    bm25_data = build_bm25_index(search_index_data["entries"])
+    bm25_data = build_bm25_index(search_index_data["entries"], graph=graph_data)
     provenance_manifest = {
         "schema_version": "2.0.0",
         "built_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -399,8 +399,8 @@ def generate_fast_import_stream(
 
     index_commit_mark = mark_id
     index_msg = (
-        b"[corpus-index-v6] Build provenance.json, concordance.json, applicability.json, "
-        b"fact-checks.json, policy-tracker-registry.json, bm25-index.json, graph.json, search-index.json & SQLite FTS5\n"
+        b"[corpus-index-v7] Build provenance.json, concordance.json, applicability.json, "
+        b"fact-checks.json, policy-tracker-registry.json, bm25-index.json (Contextual+Graph), graph.json (v3 GraphRAG), search-index.json & SQLite FTS5\n"
     )
     stream_parts.append(b"commit refs/heads/corpus\n")
     stream_parts.append(f"mark :{index_commit_mark}\n".encode("utf-8"))

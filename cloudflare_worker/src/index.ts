@@ -211,6 +211,20 @@ const TOOLS_SPEC = [
         limit: { type: "number", description: "Max entries returned (1-50, default 20)" }
       }
     }
+  },
+  {
+    name: "compare_jurisdictions",
+    description: "Deterministic side-by-side comparative AI law matrix across 2 to 6 countries or SovDash slugs (e.g., ['eu', 'us-ca', 'us-ny', 'kr', 'vn', 'it']). Returns primary statutes, effective dates, penalty ceilings, policy tracker counts, landmark cases, multilateral treaties, and optional topic highlights.",
+    annotations: READ_ONLY,
+    inputSchema: {
+      type: "object",
+      required: ["jurisdictions"],
+      properties: {
+        jurisdictions: { description: "Array of 2-6 country names/ISO slugs or comma-separated string (e.g. 'eu,us-ca,us-ny,kr')" },
+        topic: { type: "string", description: "Optional focus topic: frontier_compute, copyright, deepfakes, data_centers, companions, ihl" },
+        as_of_date: { type: "string", description: "Optional YYYY-MM-DD bitemporal date" }
+      }
+    }
   }
 ];
 
@@ -349,7 +363,20 @@ const LEGAL_SYNONYMS: Record<string, string[]> = {
   lindenapotheke: ["competitor", "standing", "health", "data", "article", "9"],
   breyer: ["dynamic", "ip", "address", "personal", "data"],
   hallucination: ["moffatt", "walters", "mata", "avianca", "chatbot", "sanctions"],
-  deepfake: ["take", "it", "down", "119", "12", "ncii", "denmark", "elvis"]
+  deepfake: ["take", "it", "down", "119", "12", "ncii", "denmark", "elvis", "likeness", "voice"],
+  raise: ["new", "york", "dfs", "frontier", "10", "26", "72", "2027"],
+  sb53: ["california", "tfaia", "frontier", "whistleblower"],
+  kadrey: ["meta", "llama", "market", "dilution", "chhabria"],
+  ani: ["delhi", "openai", "fair", "dealing", "public", "interest"],
+  rawstory: ["alternet", "dmca", "1202", "cmi", "standing", "openai"],
+  suno: ["udio", "music", "sound", "recording", "warner"],
+  udio: ["suno", "music", "sound", "recording"],
+  beijing: ["internet", "court", "zhou", "voice", "cloning", "personality"],
+  italy: ["132", "2025", "agid", "acn", "legge"],
+  vietnam: ["134", "2025", "71", "qh15", "dti"],
+  peru: ["115", "2025", "31814", "32314", "pcm"],
+  taiwan: ["basic", "act", "moda", "nstc", "2026"],
+  denmark: ["deepfake", "likeness", "voice", "copyright", "neighboring"]
 };
 
 const COUNTRY_NAME_TO_CODE: Record<string, string> = {
@@ -405,10 +432,10 @@ const CASE_PLAYBOOKS: Record<string, { triggers: string[]; cases: string[]; stat
     fact_checks: ["FC-13", "FC-14"]
   },
   ai_copyright: {
-    triggers: ["copyright", "fair use", "getty", "stability", "gema", "nyt", "new york times", "ross", "thomson reuters", "bartz", "anthropic", "kadrey", "thaler", "memoriz", "lyrics", "watermark", "trademark", "tdm", "training data"],
-    cases: ["caselaw/uk/getty-v-stability-ai-2025", "caselaw/de/gema-v-openai-2025", "caselaw/us/nyt-v-openai-2025", "caselaw/us/ai-copyright-and-liability"],
-    statutes: ["eu/ai-act", "national/us/california-privacy-ai"],
-    fact_checks: ["FC-08", "FC-09"]
+    triggers: ["copyright", "fair use", "fair dealing", "getty", "stability", "gema", "nyt", "new york times", "ross", "thomson reuters", "bartz", "anthropic", "kadrey", "ani", "delhi", "raw story", "dmca", "1202", "suno", "udio", "thaler", "memoriz", "lyrics", "watermark", "trademark", "tdm", "training data", "shadow library", "market dilution"],
+    cases: ["caselaw/us/thomson-reuters-v-ross-3rd-cir-2026", "caselaw/us/bartz-v-anthropic-settlement-2026", "caselaw/us/kadrey-v-meta-2025-2026", "caselaw/in/ani-media-v-openai-delhi-hc-2026", "caselaw/us/raw-story-v-openai-2nd-cir-2026", "caselaw/us/umg-suno-udio-ai-music-2025-2026", "caselaw/uk/getty-v-stability-ai-2025", "caselaw/de/gema-v-openai-2025", "caselaw/us/nyt-v-openai-2025", "caselaw/cn/beijing-internet-court-ai-2025-2026"],
+    statutes: ["eu/ai-act", "eu/gpai-code-of-practice", "national/dk/deepfake-copyright-act", "national/us/california-privacy-ai"],
+    fact_checks: ["FC-08", "FC-09", "FC-21", "FC-22", "FC-23", "FC-27"]
   },
   ai_hallucination_liability: {
     triggers: ["hallucinat", "moffatt", "air canada", "walters", "defam", "mata", "avianca", "park v", "sanction", "misrepresent", "fabricat"],
@@ -1162,7 +1189,8 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
   if (name === "search_corpus") {
     const bm25 = await fetchCorpusJson(env, "bm25-index.json");
     if (!bm25) return { error: "bm25-index.json unavailable" };
-    const raw = (String(args.query || "").toLowerCase().match(/[a-z0-9]{2,}/g) || []).map(normalizeToken);
+    const qLow = String(args.query || "").toLowerCase();
+    const raw = (qLow.match(/[a-z0-9]{2,}/g) || []).map(normalizeToken);
     const expanded: string[] = [];
     for (const t of raw) {
       expanded.push(t);
@@ -1174,6 +1202,7 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
     const df = args.domain ? String(args.domain).toLowerCase() : null;
     const limit = Math.min(40, Math.max(1, Number(args.limit) || 20));
     const instByPath = new Map<string, any>((catalog.instruments || []).map((i: any) => [i.path.toLowerCase(), i]));
+    const mentionsRevoked = /revok|14110|c-27|c27|lapsed|prorog/i.test(qLow);
 
     const scores: Record<number, number> = {};
     const avgdl = bm25.avgdl || 100;
@@ -1185,7 +1214,7 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
         const doc = bm25.docs[docId];
         const inst = instByPath.get(String(doc.instrument_path || "").toLowerCase());
         if (jf && doc.jurisdiction.toLowerCase() !== jf) continue;
-        if (df && String(inst?.domain || "").toLowerCase() !== df) continue;
+        if (df && String(doc.domain || inst?.domain || "").toLowerCase() !== df) continue;
         if (cf) {
           const codes: string[] = (inst?.country_codes || []).map((c: string) => c.toLowerCase());
           if (!codes.includes(cf) && doc.jurisdiction.toLowerCase() !== cf) continue;
@@ -1194,21 +1223,59 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
         scores[docId] = (scores[docId] || 0) + idf * ((tf * 2.5) / (tf + 1.5 * (0.25 + 0.75 * (dl / avgdl))));
       }
     }
-    const top = Object.entries(scores)
+
+    const pool = Object.entries(scores)
       .sort((a, b) => b[1] - a[1])
+      .slice(0, 60)
+      .map(([id]) => Number(id));
+
+    const phraseScore = (docId: number) => {
+      const d = bm25.docs[docId];
+      const hayT = `${d.instrument_title || ""} ${d.heading || ""}`.toLowerCase();
+      const hayS = `${hayT} ${d.snippet || ""}`.toLowerCase();
+      let sc = 0;
+      for (const tok of raw) {
+        if (hayT.includes(tok)) sc += 2.5;
+        if (hayS.includes(tok)) sc += 0.8;
+      }
+      if (qLow.length >= 6 && hayS.includes(qLow)) sc += 6.0;
+      return sc;
+    };
+    const phraseRanked = [...pool].sort((a, b) => phraseScore(b) - phraseScore(a) || (scores[b] || 0) - (scores[a] || 0));
+    const authRanked = [...pool].sort((a, b) => {
+      const da = bm25.docs[a];
+      const db = bm25.docs[b];
+      const wa = Number(da.authority_weight || 1.0) * (da.treatment_status === "revoked_or_lapsed" && !mentionsRevoked ? 0.65 : 1.0);
+      const wb = Number(db.authority_weight || 1.0) * (db.treatment_status === "revoked_or_lapsed" && !mentionsRevoked ? 0.65 : 1.0);
+      return (scores[b] || 0) * wb - (scores[a] || 0) * wa;
+    });
+
+    const rrf: Record<number, number> = {};
+    for (const lst of [pool, phraseRanked, authRanked]) {
+      lst.forEach((docId, i) => {
+        rrf[docId] = (rrf[docId] || 0) + 1.0 / (60.0 + i + 1);
+      });
+    }
+
+    const top = Object.entries(rrf)
+      .sort((a, b) => b[1] - a[1] || (scores[Number(b[0])] || 0) - (scores[Number(a[0])] || 0))
       .slice(0, limit)
-      .map(([id, sc]) => {
-        const doc = bm25.docs[Number(id)];
+      .map(([id, rrfSc]) => {
+        const docId = Number(id);
+        const doc = bm25.docs[docId];
         const inst = instByPath.get(String(doc.instrument_path || "").toLowerCase());
         return {
-          bm25_score: Number(sc.toFixed(3)),
+          rrf_score: Number(rrfSc.toFixed(5)),
+          bm25_score: Number((scores[docId] || 0).toFixed(3)),
+          authority_weight: doc.authority_weight || 1.0,
+          treatment_status: doc.treatment_status || "in_force",
           ...doc,
-          domain: inst?.domain || null,
+          domain: doc.domain || inst?.domain || null,
           country_codes: inst?.country_codes || [],
           corpus_url: `https://github.com/a-vip/lex-machina/blob/corpus/${doc.instrument_path}/${doc.provision}`
         };
       });
-    return { query: args.query, engine: "Edge-BM25+Planetary_v5", match_count: Object.keys(scores).length, results: top };
+    return { query: args.query, engine: "Hybrid-BM25+Phrase+GraphRRF-v7", match_count: Object.keys(scores).length, results: top };
   }
 
   if (name === "fact_check_legal_claim") {
@@ -1429,6 +1496,61 @@ async function executeTool(env: Env, name: string, args: Record<string, any>): P
     };
   }
 
+  if (name === "compare_jurisdictions") {
+    const rawInput = args.jurisdictions;
+    const targets: string[] = Array.isArray(rawInput)
+      ? rawInput.map((x: any) => String(x).trim()).filter(Boolean).slice(0, 6)
+      : String(rawInput || "").split(",").map((x) => x.trim()).filter(Boolean).slice(0, 6);
+    if (!targets.length) return { error: "Provide 2 to 6 jurisdictions to compare." };
+
+    const asOf = args.as_of_date || new Date().toISOString().slice(0, 10);
+    const topicNorm = args.topic ? String(args.topic).trim().toLowerCase() : null;
+    const kwMap: Record<string, string[]> = {
+      frontier_compute: ["frontier", "flop", "10^25", "10^26", "gpai", "raise", "sb 53", "basic act", "compute"],
+      copyright: ["copyright", "fair use", "fair dealing", "tdm", "ross", "bartz", "ani", "gema", "getty"],
+      deepfakes: ["deepfake", "ncii", "csam", "take it down", "likeness", "voice", "marking", "label"],
+      data_centers: ["data center", "data centre", "eed", "pue", "enefg", "water", "nuclear", "ferc"],
+      companions: ["companion", "chatbot", "sb 243", "garcia", "minor", "suicide"],
+      ihl: ["geneva", "ihl", "autonomous weapon", "ccw", "tpnw", "rome statute", "article 36"]
+    };
+    const topicKws = topicNorm ? (kwMap[topicNorm] || [topicNorm]) : [];
+
+    const matrix: any[] = [];
+    for (const t of targets) {
+      const brief = await executeTool(env, "get_jurisdiction_brief", {
+        country_or_slug: t,
+        include_multilateral: true,
+        include_caselaw: true,
+        as_of_date: asOf
+      });
+      const prim: any[] = brief.primary_statutes || [];
+      const cases: any[] = brief.caselaw || [];
+      const multi: any[] = brief.multilateral_and_ihl || [];
+      const pt = brief.policy_tracker_summary || {};
+      const highlights = topicKws.length
+        ? [...prim, ...cases]
+            .filter((it: any) => topicKws.some((k) => `${it.title || ""} ${it.short_title || ""} ${it.bitemporal_note || ""}`.toLowerCase().includes(k)))
+            .slice(0, 6)
+            .map((it: any) => ({ path: it.path, short_title: it.short_title, status: it.status, effective_date: it.effective_date }))
+        : [];
+      matrix.push({
+        query: t,
+        resolved_country_code: brief.resolved_country_code,
+        primary_statutes_count: prim.length,
+        primary_statutes: prim.slice(0, 8).map((s: any) => ({
+          path: s.path, short_title: s.short_title, status: s.status, effective_date: s.effective_date, penalty_ceiling: s.penalty_ceiling
+        })),
+        policy_tracker_counts: pt.by_status || {},
+        policy_tracker_total: pt.total || 0,
+        caselaw_count: cases.length,
+        landmark_cases: cases.slice(0, 6).map((c: any) => c.short_title),
+        multilateral_count: multi.length,
+        topic_highlights: highlights
+      });
+    }
+    return { as_of_date: asOf, topic: topicNorm, jurisdictions_compared: matrix.length, matrix };
+  }
+
   return { error: `Unknown tool: ${name}` };
 }
 
@@ -1448,11 +1570,11 @@ export default {
       return new Response(
         JSON.stringify({
           service: "lex-machina-edge-mcp",
-          version: "6.0.0",
+          version: "7.0.0",
           transport: "streamable-http",
           tools_count: TOOLS_SPEC.length,
           prompts_count: PROMPTS_SPEC.length,
-          resources_count: 10,
+          resources_count: 12,
           rest_endpoints: [
             "/api/instruments",
             "/api/search",
@@ -1462,7 +1584,8 @@ export default {
             "/api/fact-check",
             "/api/case-analysis",
             "/api/caselaw",
-            "/api/policy-tracker"
+            "/api/policy-tracker",
+            "/api/compare"
           ],
           zero_data_retention: true,
           corpus: `${env.LEX_MACHINA_REPO || DEFAULT_REPO}@${env.LEX_MACHINA_BRANCH || DEFAULT_BRANCH}`
@@ -1475,7 +1598,7 @@ export default {
       return new Response(
         JSON.stringify({
           name: "lex-machina",
-          version: "6.0.0",
+          version: "7.0.0",
           protocolVersion: "2025-03-26",
           transport: "streamable-http",
           tools: TOOLS_SPEC.map((t) => t.name),
@@ -1558,6 +1681,14 @@ export default {
         });
         return new Response(JSON.stringify(data), { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
       }
+      if (url.pathname === "/api/compare") {
+        const data = await executeTool(env, "compare_jurisdictions", {
+          jurisdictions: url.searchParams.get("jurisdictions") || "",
+          topic: url.searchParams.get("topic") || undefined,
+          as_of_date: url.searchParams.get("as_of_date") || undefined
+        });
+        return new Response(JSON.stringify(data), { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+      }
     }
 
     if (url.pathname === "/mcp" && request.method === "POST") {
@@ -1572,7 +1703,7 @@ export default {
         result = {
           protocolVersion: "2025-03-26",
           capabilities: { tools: {}, resources: {}, prompts: {} },
-          serverInfo: { name: "lex-machina", version: "6.0.0" }
+          serverInfo: { name: "lex-machina", version: "7.0.0" }
         };
       } else if (body.method === "notifications/initialized" || body.method === "ping") {
         result = { ok: true };
@@ -1591,9 +1722,11 @@ export default {
             { uri: "lex://regulatory-radar", name: "Official Regulatory Discovery Radar Feed", mimeType: "application/json" },
             { uri: "lex://drift-audit", name: "Upstream Primary-Source SHA-256 Drift Audit", mimeType: "application/json" },
             { uri: "lex://flywheel-status", name: "Self-Learning Hallucination Flywheel Status", mimeType: "application/json" },
-            { uri: "lex://fact-checks", name: "Primary-Source Legal Fact-Check Ledger (20 Entries)", mimeType: "application/json" },
+            { uri: "lex://fact-checks", name: "Primary-Source Legal Fact-Check Ledger (28 Entries)", mimeType: "application/json" },
             { uri: "lex://policy-tracker", name: "Global AI Policy Tracker Verified Registry (106 Countries)", mimeType: "application/json" },
-            { uri: "lex://autonomous-engine", name: "Autonomous Self-Updating Engine Audit Report", mimeType: "application/json" }
+            { uri: "lex://autonomous-engine", name: "Autonomous Self-Updating Engine Audit Report", mimeType: "application/json" },
+            { uri: "lex://agentic-engine", name: "Closed-Loop Self-Improving Agentic Engine Report (Health & MRR@5)", mimeType: "application/json" },
+            { uri: "lex://self-heal-ledger", name: "Autonomous Link Self-Healing & Wayback Mirror Ledger", mimeType: "application/json" }
           ]
         };
       } else if (body.method === "resources/read") {
@@ -1608,7 +1741,9 @@ export default {
           "lex://flywheel-status": "monitor/flywheel-status.json",
           "lex://fact-checks": "fact-checks.json",
           "lex://policy-tracker": "policy-tracker-registry.json",
-          "lex://autonomous-engine": "monitor/autonomous-engine-report.json"
+          "lex://autonomous-engine": "monitor/autonomous-engine-report.json",
+          "lex://agentic-engine": "monitor/agentic-improvement-report.json",
+          "lex://self-heal-ledger": "monitor/self-heal-ledger.json"
         };
         const file = map[uri];
         const text = file ? await fetchCorpusText(env, file) : null;

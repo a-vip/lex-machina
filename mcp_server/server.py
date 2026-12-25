@@ -64,17 +64,18 @@ READ_ONLY_ANNOTATIONS = (
 mcp = _MCPServer(
     "lex-machina",
     instructions=(
-        "Authoritative bitemporal legal-informatics, autonomous self-updating policy-tracker, case-law analyzer, "
-        "and deterministic citation-verification MCP server (v6.0) with 13 tools and 10 resources covering 222 "
-        "planetary instruments across 106+ jurisdictions: global AI regulation (EU AI Act as amended by Digital "
-        "Omnibus 2026/1744, US TAKE IT DOWN Act, CA SB 243, TX TRAIGA, China CAC, UK DUAA, KR AI Basic Act, "
-        "JP AI Promotion Act, SG Agentic AI, CoE CETS 225, ISO/IEC 42001), 673 continuously verified Global AI "
-        "Policy Tracker entries (In Effect, Passed, Policy, Proposed, Revoked/Lapsed), Data Center & Energy laws "
-        "(EU EED 2023/1791 Art. 12, Reg. 2024/1364, DE EnEfG, FERC/xAI), Privacy & Digital Markets (GDPR, DSA, DMA, "
-        "DGA, Data Act, India DPDP, Brazil LGPD, Turkey KVKK, HK PDPO, Sri Lanka PDPA), Cyber Law (CRA, NIS2, DORA, "
-        "CER, US BIS EAR, UN Hanoi, Budapest), Full IHL (Geneva I-IV, AP I-II, CCW, TPNW, Rome Statute), 132 "
-        "Landmark Judicial Precedents & Litigation Dossiers (CJEU, ECHR, ICJ, UK, DE, US, CA), and 20 "
-        "Primary-Source Verified Legal Fact Checks."
+        "Authoritative bitemporal legal-informatics, Hybrid RRF + GraphRAG case-law analyzer, autonomous "
+        "self-improving policy-tracker, and deterministic citation-verification MCP server (v7.0) with 14 "
+        "tools and 12 resources covering 254+ planetary instruments across 106+ jurisdictions: global AI "
+        "regulation (EU AI Act + Digital Omnibus 2026/1744 + GPAI Code of Practice, EU Product Liability "
+        "2024/2853, Italy Law 132/2025, Vietnam AI Law 134/2025 & DTI 71/2025, Peru DS 115-2025/Law 32314, "
+        "Taiwan AI Basic Act, Denmark Deepfake Copyright, India DPDP Rules 2025, NY RAISE Act, CA SB 53 & "
+        "SB 243, US TAKE IT DOWN Act, TX TRAIGA, China CAC, UK DUAA, KR AI Basic Act, JP AI Promotion Act, "
+        "SG Agentic AI, CoE CETS 225, ISO/IEC 42001), 673 continuously verified Global AI Policy Tracker entries, "
+        "Data Center & Energy laws, Privacy & Cyber laws, Full IHL (Geneva I-IV, AP I-II, CCW, TPNW, Rome "
+        "Statute), 140+ Landmark Judicial Precedents (incl. Thomson Reuters v. Ross 3rd Cir., Bartz v. "
+        "Anthropic $1.5B, Kadrey v. Meta, ANI v. OpenAI Delhi HC, Raw Story 2nd Cir., Suno/Udio, Beijing "
+        "Internet Court, ICO v. Clearview, CJEU, ECHR, ICJ), and 28 Primary-Source Verified Legal Fact Checks."
     ),
 )
 
@@ -356,7 +357,26 @@ LEGAL_QUERY_SYNONYMS: dict[str, list[str]] = {
     "lindenapotheke": ["competitor", "standing", "health", "data", "article", "9"],
     "breyer": ["dynamic", "ip", "address", "personal", "data"],
     "hallucination": ["moffatt", "walters", "mata", "avianca", "chatbot", "sanctions"],
-    "deepfake": ["take", "it", "down", "119", "12", "ncii", "denmark", "elvis"],
+    "deepfake": ["take", "it", "down", "119", "12", "ncii", "denmark", "elvis", "likeness", "voice"],
+    "raise": ["new", "york", "dfs", "frontier", "10", "26", "72", "2027"],
+    "sb53": ["california", "tfaia", "frontier", "whistleblower"],
+    "pld": ["product", "liability", "directive", "2853", "strict", "software"],
+    "ross": ["thomson", "reuters", "westlaw", "headnotes", "3rd", "fair"],
+    "bartz": ["anthropic", "settlement", "shadow", "library", "pirated", "alsup"],
+    "kadrey": ["meta", "llama", "market", "dilution", "chhabria"],
+    "ani": ["delhi", "openai", "fair", "dealing", "public", "interest"],
+    "rawstory": ["alternet", "dmca", "1202", "cmi", "standing", "openai"],
+    "suno": ["udio", "music", "sound", "recording", "warner"],
+    "udio": ["suno", "music", "sound", "recording"],
+    "workday": ["mobley", "hiring", "employment", "discrimination", "agent"],
+    "clearview": ["facial", "biometric", "scraping", "ico", "gdpr"],
+    "beijing": ["internet", "court", "zhou", "voice", "cloning", "personality"],
+    "italy": ["132", "2025", "agid", "acn", "legge"],
+    "vietnam": ["134", "2025", "71", "qh15", "dti"],
+    "peru": ["115", "2025", "31814", "32314", "pcm"],
+    "taiwan": ["basic", "act", "moda", "nstc", "2026"],
+    "dpdp": ["india", "rules", "meity", "dpbi", "2025"],
+    "denmark": ["deepfake", "likeness", "voice", "copyright", "neighboring"],
 }
 
 CASE_PLAYBOOKS: dict[str, dict[str, list[str]]] = {
@@ -391,10 +411,21 @@ CASE_PLAYBOOKS: dict[str, dict[str, list[str]]] = {
         "fact_checks": ["FC-13", "FC-14"],
     },
     "ai_copyright": {
-        "triggers": ["copyright", "fair use", "getty", "stability", "gema", "nyt", "new york times", "ross", "thomson reuters", "bartz", "anthropic", "kadrey", "thaler", "memoriz", "lyrics", "watermark", "trademark", "tdm", "training data"],
-        "cases": ["caselaw/uk/getty-v-stability-ai-2025", "caselaw/de/gema-v-openai-2025", "caselaw/us/nyt-v-openai-2025", "caselaw/us/ai-copyright-and-liability"],
-        "statutes": ["eu/ai-act", "national/us/california-privacy-ai"],
-        "fact_checks": ["FC-08", "FC-09"],
+        "triggers": ["copyright", "fair use", "fair dealing", "getty", "stability", "gema", "nyt", "new york times", "ross", "thomson reuters", "bartz", "anthropic", "kadrey", "ani", "delhi", "raw story", "dmca", "1202", "suno", "udio", "thaler", "memoriz", "lyrics", "watermark", "trademark", "tdm", "training data", "shadow library", "market dilution"],
+        "cases": [
+            "caselaw/us/thomson-reuters-v-ross-3rd-cir-2026",
+            "caselaw/us/bartz-v-anthropic-settlement-2026",
+            "caselaw/us/kadrey-v-meta-2025-2026",
+            "caselaw/in/ani-media-v-openai-delhi-hc-2026",
+            "caselaw/us/raw-story-v-openai-2nd-cir-2026",
+            "caselaw/us/umg-suno-udio-ai-music-2025-2026",
+            "caselaw/uk/getty-v-stability-ai-2025",
+            "caselaw/de/gema-v-openai-2025",
+            "caselaw/us/nyt-v-openai-2025",
+            "caselaw/cn/beijing-internet-court-ai-2025-2026",
+        ],
+        "statutes": ["eu/ai-act", "eu/gpai-code-of-practice", "national/dk/deepfake-copyright-act", "national/us/california-privacy-ai"],
+        "fact_checks": ["FC-08", "FC-09", "FC-21", "FC-22", "FC-23", "FC-27"],
     },
     "ai_hallucination_liability": {
         "triggers": ["hallucinat", "moffatt", "air canada", "walters", "defam", "mata", "avianca", "park v", "sanction", "misrepresent", "fabricat"],
@@ -580,6 +611,18 @@ def resource_policy_tracker() -> str:
 def resource_autonomous_engine() -> str:
     """Latest autonomous updater analysis & self-verification report."""
     return _fetch_raw_text("monitor/autonomous-engine-report.json") or "{}"
+
+
+@mcp.resource("lex://agentic-engine")
+def resource_agentic_engine() -> str:
+    """Latest closed-loop self-improving agentic engine report (health score, gaps, MRR@5 self-benchmark)."""
+    return _fetch_raw_text("monitor/agentic-improvement-report.json") or "{}"
+
+
+@mcp.resource("lex://self-heal-ledger")
+def resource_self_heal_ledger() -> str:
+    """Latest autonomous link self-healing and verified Wayback archive mirror ledger."""
+    return _fetch_raw_text("monitor/self-heal-ledger.json") or "{}"
 
 
 @mcp.resource("lex://provision/{jurisdiction}/{slug}/{provision}")
@@ -1059,8 +1102,11 @@ def search_corpus(
         postings = bm25["postings"]
         avgdl = bm25.get("avgdl", 100.0) or 100.0
         k1, b = 1.5, 0.75
+        q_low = query.lower()
+        raw_norm = [_normalize_search_token(t) for t in raw_terms]
+        mentions_revoked = any(w in q_low for w in ("revok", "14110", "c-27", "c27", "lapsed", "prorog"))
 
-        scores: dict[int, float] = {}
+        bm_scores: dict[int, float] = {}
         for term in set(query_terms):
             plist = postings.get(term)
             if not plist:
@@ -1070,16 +1116,53 @@ def search_corpus(
                 doc = docs[doc_id]
                 if jf and doc["jurisdiction"].lower() != jf:
                     continue
+                if df and str(doc.get("domain", "")).lower() != df:
+                    continue
                 dl = doc.get("dl", 100) or 100
                 denom = tf + k1 * (1.0 - b + b * (dl / avgdl))
-                scores[doc_id] = scores.get(doc_id, 0.0) + term_idf * ((tf * (k1 + 1.0)) / denom)
+                bm_scores[doc_id] = bm_scores.get(doc_id, 0.0) + term_idf * ((tf * (k1 + 1.0)) / denom)
 
-        ranked = sorted(scores.items(), key=lambda kv: -kv[1])[:25]
+        pool = [did for did, _ in sorted(bm_scores.items(), key=lambda kv: -kv[1])[:60]]
+
+        # Rank 2: Phrase / title / contextual overlap reranker
+        def _phrase_score(did: int) -> float:
+            d = docs[did]
+            hay_t = f"{d.get('instrument_title', '')} {d.get('heading', '')}".lower()
+            hay_s = f"{hay_t} {d.get('snippet', '')}".lower()
+            sc_p = sum(2.5 for t in raw_norm if t in hay_t)
+            sc_p += sum(0.8 for t in raw_norm if t in hay_s)
+            if len(q_low) >= 6 and q_low in hay_s:
+                sc_p += 6.0
+            return sc_p
+
+        phrase_ranked = sorted(pool, key=lambda did: (-_phrase_score(did), -bm_scores.get(did, 0.0)))
+
+        # Rank 3: Citation-graph authority & treatment-status reranker
+        def _auth_score(did: int) -> float:
+            d = docs[did]
+            w = float(d.get("authority_weight") or 1.0)
+            t_status = str(d.get("treatment_status") or "in_force")
+            if t_status == "revoked_or_lapsed" and not mentions_revoked:
+                w *= 0.65
+            return bm_scores.get(did, 0.0) * w
+
+        auth_ranked = sorted(pool, key=lambda did: -_auth_score(did))
+
+        # Reciprocal Rank Fusion (k=60) across BM25, Phrase/Title, and Graph-Authority rankings
+        rrf_scores: dict[int, float] = {}
+        for r_list in (pool, phrase_ranked, auth_ranked):
+            for rank_i, did in enumerate(r_list, start=1):
+                rrf_scores[did] = rrf_scores.get(did, 0.0) + 1.0 / (60.0 + rank_i)
+
+        ranked = sorted(rrf_scores.items(), key=lambda kv: (-kv[1], -bm_scores.get(kv[0], 0.0)))[:25]
         results = []
-        for doc_id, sc in ranked:
+        for doc_id, rrf_sc in ranked:
             doc = docs[doc_id]
             results.append({
-                "bm25_score": round(sc, 3),
+                "rrf_score": round(rrf_sc, 5),
+                "bm25_score": round(bm_scores.get(doc_id, 0.0), 3),
+                "authority_weight": doc.get("authority_weight", 1.0),
+                "treatment_status": doc.get("treatment_status", "in_force"),
                 "instrument_path": doc["instrument_path"],
                 "instrument_title": doc["instrument_title"],
                 "jurisdiction": doc["jurisdiction"],
@@ -1093,8 +1176,8 @@ def search_corpus(
         return {
             "query": query,
             "normalized_terms": sorted(set(query_terms)),
-            "engine": "BM25+UK_US_Norm",
-            "match_count": len(scores),
+            "engine": "Hybrid-BM25+Phrase+GraphRRF-v7",
+            "match_count": len(bm_scores),
             "results": results,
         }
 
@@ -1685,6 +1768,87 @@ def get_policy_tracker_status(
         "matched_count": len(filtered),
         "matched_by_status": matched_by_status,
         "regulations": filtered[:lim],
+    }
+
+
+@_tool_decorator()
+def compare_jurisdictions(
+    jurisdictions: list[str] | str,
+    topic: str | None = None,
+    as_of_date: str | None = None,
+) -> dict[str, Any]:
+    """
+    Deterministic side-by-side comparative AI law matrix across 2 to 6 countries or SovDash
+    jurisdiction slugs (e.g. ['eu', 'us-ca', 'us-ny', 'kr', 'vn', 'it']). Returns primary
+    statutes, effective dates, penalty ceilings, policy tracker counts, landmark cases,
+    multilateral treaties, and optional topic highlights (`frontier_compute`, `copyright`,
+    `deepfakes`, `data_centers`, `companions`, `ihl`).
+    """
+    if isinstance(jurisdictions, str):
+        raw_list = [x.strip() for x in jurisdictions.split(",") if x.strip()]
+    else:
+        raw_list = [str(x).strip() for x in (jurisdictions or []) if str(x).strip()]
+    targets = raw_list[:6]
+    if not targets:
+        return {"error": "Provide 2 to 6 jurisdictions to compare (e.g., ['eu', 'us-ca', 'us-ny', 'kr'])."}
+
+    query_date = as_of_date or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    topic_norm = (topic or "").strip().lower() or None
+    topic_kw_map: dict[str, list[str]] = {
+        "frontier_compute": ["frontier", "flop", "10^25", "10^26", "gpai", "raise", "sb 53", "basic act", "compute"],
+        "copyright": ["copyright", "fair use", "fair dealing", "tdm", "ross", "bartz", "ani", "gema", "getty"],
+        "deepfakes": ["deepfake", "ncii", "csam", "take it down", "likeness", "voice", "marking", "label"],
+        "data_centers": ["data center", "data centre", "eed", "pue", "enefg", "water", "nuclear", "ferc"],
+        "companions": ["companion", "chatbot", "sb 243", "garcia", "minor", "suicide"],
+        "ihl": ["geneva", "ihl", "autonomous weapon", "ccw", "tpnw", "rome statute", "article 36"],
+    }
+    topic_kws = topic_kw_map.get(topic_norm, [topic_norm] if topic_norm else [])
+
+    matrix: list[dict[str, Any]] = []
+    for target in targets:
+        brief = get_jurisdiction_brief(target, include_multilateral=True, include_caselaw=True, as_of_date=query_date)
+        prim = brief.get("primary_statutes", [])
+        cases = brief.get("caselaw", [])
+        multi = brief.get("multilateral_and_ihl", [])
+        pt_sum = brief.get("policy_tracker_summary", {})
+        highlights = []
+        if topic_kws:
+            for item in prim + cases:
+                hay = f"{item.get('title','')} {item.get('short_title','')} {item.get('bitemporal_note','')}".lower()
+                if any(k in hay for k in topic_kws):
+                    highlights.append({
+                        "path": item.get("path"),
+                        "short_title": item.get("short_title"),
+                        "status": item.get("status"),
+                        "effective_date": item.get("effective_date"),
+                    })
+        matrix.append({
+            "query": target,
+            "resolved_country_code": brief.get("resolved_country_code"),
+            "primary_statutes_count": len(prim),
+            "primary_statutes": [
+                {
+                    "path": s.get("path"),
+                    "short_title": s.get("short_title"),
+                    "status": s.get("status"),
+                    "effective_date": s.get("effective_date"),
+                    "penalty_ceiling": s.get("penalty_ceiling"),
+                }
+                for s in prim[:8]
+            ],
+            "policy_tracker_counts": pt_sum.get("by_status", {}),
+            "policy_tracker_total": pt_sum.get("total", 0),
+            "caselaw_count": len(cases),
+            "landmark_cases": [c.get("short_title") for c in cases[:6]],
+            "multilateral_count": len(multi),
+            "topic_highlights": highlights[:6],
+        })
+
+    return {
+        "as_of_date": query_date,
+        "topic": topic_norm,
+        "jurisdictions_compared": len(matrix),
+        "matrix": matrix,
     }
 
 
