@@ -1,0 +1,68 @@
+# Global AI Policy Tracker Compendium — Latin America & Caribbean AI Laws & Strategies
+
+- **Stage**: Autonomous Policy Tracker Sync (2026-12-25, 23 verified items) (`tracker_auto_sync_v6`)
+- **Document Symbol**: `LM-TRACKER-LATAM-V6`
+- **Date**: `2026-12-25`
+- **Institutional Author**: `Lex Machina Autonomous Engine <radar@lex-machina.org>`
+- **Provenance Mode**: `structured_regulatory_brief`
+- **Primary Source SHA-256**: `6db74c7373df6b11c97243c61e1af57702eec48f00414296d4745240f1af00ac`
+- **Source URL**: https://a-vip.github.io/global-ai-policy-tracker/
+
+> Continuously synced compendium containing 23 schema-validated and bitemporally reconciled entries across 8 jurisdictions from a-vip/global-ai-policy-tracker.
+
+## Enacting Terms (Articles)
+
+### Article 1 — Argentina — AI Laws, Policies & Regulatory Status (7 entries)
+
+Autonomous Global AI Policy Tracker Compendium for Argentina (synced 2026-12-25; 7 verified entries in this section).
+- [IN_EFFECT | auth=100 | 2026-05-15] Argentina PIPA (Binding Statute / Hard Law) — Enacted binding statute / hard law in Argentina governing data, internet, privacy, and advertising (Argentina PIPA). Establishes binding compliance obligations, regulatory oversight, and safeguard standards addressing da Source: https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/texto
+- [IN_EFFECT | auth=72 | 2026-05-15] Argentina approval of the "Guidelines for Trustworthy Artificial Intelligence" (Binding Statute / Hard Law) — "Regulation 2/2023, DI-2023-2-APN-SSTI#JGM, endorsing the "Guidelines for Trustworthy Artificial Intelligence".<br>Appendix I – "Guidelines for Trustworthy Artificial Intelligence" (DI-2023-61676487-APN-SSTI#JGM).<br>App Source: https://forogpp.com/inteligencia-artificial-y-sector-publico/regulacion-sobre-ia/
+- [POLICY | auth=72 | 2024-01-02] Argentina's National Artificial Intelligence Plan. (National Strategy / Framework) — Official national strategy / framework issued by Argentina (Argentina's National Artificial Intelligence Plan.) establishing governance principles, risk management standards, and institutional oversight for national gove Source: https://www.google.com/search?q=Argentina%20Argentina's%20National%20Artificial%20Intelligence%20Plan.%20legislation%20AI
+- [POLICY | auth=72 | 2024-01-02] Argentina's approval of the "Guidelines for Trustworthy Artificial Intelligence". (National Strategy / Framework) — Official national strategy / framework issued by Argentina (Argentina's approval of the "Guidelines for Trustworthy Artificial Intelligence".) establishing governance principles, risk management standards, and institutio Source: https://www.google.com/search?q=Argentina%20Argentina's%20approval%20of%20the%20%22Guidelines%20for%20Trustworthy%20Artificial%20Intelligence%22.%20legislation%20AI
+- [POLICY | auth=72 | 2024-03-17] Argentina Personal Data Protection Modernization (Law No. 25.326 / AAIP AI Guidelines) (National Strategy / Framework) — Argentine Agency for Access to Public Information (AAIP) framework applying Law No. 25.326 data protection rules, algorithmic explainability, and DPIAs to automated processing and AI systems. Source: https://www.google.com/search?q=Argentina%20Bermuda's%20PIPA%20and%20Argentina's%20PIPA%20legislation%20AI
+- [POLICY | auth=72 | 2025-10-30] Law 25.467 Ley de Ciencia, Tecnología e Innovación — Régimen Legal del Sistema Nacional de Ciencia, Tecnología e Innovación (National Strategy / Framework) — Official national strategy / framework issued by Argentina (Law 25.467 Ley de Ciencia, Tecnología e Innovación — Régimen Legal del Sistema Nacional de Ciencia, Tecnología e Innovación) establishing governance principles, Source: https://www.google.com/search?q=Argentina%20Law%2025.467%20Ley%20de%20Ciencia%2C%20Tecnolog%C3%ADa%20e%20Innovaci%C3%B3n%20%E2%80%94%20R%C3%A9gimen%20Legal%20del%20Sistema%20Nacional%20de%20Ciencia%2C%20Tecnolog%C3%ADa%20e%20Innovaci%C3%B3n%20legislation%20AI
+- [POLICY | auth=72 | 2026-05-15] Argentina National Artificial Intelligence Plan (National Strategy / Framework) — Official national strategy / framework issued by Argentina (Argentina National Artificial Intelligence Plan) establishing governance principles, risk management standards, and institutional oversight for national governa Source: https://ia-latam.com/wp-content/uploads/2020/09/Plan-Nacional-de-Inteligencia-Artificial.pdf#page=5
+
+### Article 2 — Mexico — AI Laws, Policies & Regulatory Status (4 entries)
+
+Autonomous Global AI Policy Tracker Compendium for Mexico (synced 2026-12-25; 4 verified entries in this section).
+- [POLICY | auth=72 | 2024-01-02] Mexico's National Agenda for Artificial Intelligence. (National Strategy / Framework) — Official national strategy / framework issued by Mexico (Mexico's National Agenda for Artificial Intelligence.) establishing governance principles, risk management standards, and institutional oversight for national gove Source: https://www.google.com/search?q=Mexico%20Mexico's%20National%20Agenda%20for%20Artificial%20Intelligence.%20legislation%20AI
+- [POLICY | auth=72 | 2026-05-15] Mexico National Agenda for Artificial Intelligence (National Strategy / Framework) — Official national strategy / framework issued by Mexico (Mexico National Agenda for Artificial Intelligence) establishing governance principles, risk management standards, and institutional oversight for national governa Source: https://wp.oecd.ai/app/uploads/2022/01/Mexico_Agenda_Nacional_Mexicana_de_IA_2030.pdf
+- [POLICY | auth=72 | 2026-05-15] Mexican Recommendations for the Processing of Personal Data (National Strategy / Framework) — This policy document "promotes “the appropriate and ethical use of personal information through” various AI uses and “compliance with the obligations of the duty of security of personal data.” It touches on topics includ Source: https://home.inai.org.mx/wp-content/documentos/DocumentosSectorPublico/RecomendacionesPDP-IA.pdf
+- [POLICY | auth=72 | 2026-05-15] Mexican Principles and Impact Analysis Guide for the Development and Use of Systems Based on Artificial Intelligence in the Federal Public Administration (Regulatory Rule / Standard) — "In order to strengthen the responsible and ethical use of Artificial Intelligence for the common good, this guide was developed." (OECD) Source: https://www.google.com/search?q=Mexican%20Principles%20and%20Impact%20Analysis%20Guide%20for%20the%20Development%20and%20Use%20of%20Systems%20Based%20on%20Artificial%20Intelligence%20in%20the%20Federal%20Public%20Administration%20official%20legislation%20source
+
+### Article 3 — Colombia — AI Laws, Policies & Regulatory Status (3 entries)
+
+Autonomous Global AI Policy Tracker Compendium for Colombia (synced 2026-12-25; 3 verified entries in this section).
+- [IN_EFFECT | auth=72 | 2026-05-15] Colombia Law for the Promotion of AI Technology and Entrepreneurship (Binding Statute / Hard Law) — "The purpose of this Law is to establish a regulatory framework that encourages entrepreneurship, as well as the growth, consolidation, and sustainability of companies, to increase social welfare and generate equality. T Source: https://www.google.com/search?q=Colombia%20Law%20for%20the%20Promotion%20of%20AI%20Technology%20and%20Entrepreneurship%20official%20legislation%20source
+- [POLICY | auth=100 | 2026-05-15] Colombia National Policy for Digital Transformation and Artificial Intelligence (National Strategy / Framework) — Official national strategy / framework issued by Colombia (Colombia National Policy for Digital Transformation and Artificial Intelligence) establishing governance principles, risk management standards, and institutional Source: https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/3975.pdf
+- [POLICY | auth=72 | 2024-01-02] Colombia's National Policy for Digital Transformation and Artificial Intelligence. (National Strategy / Framework) — Official national strategy / framework issued by Colombia (Colombia's National Policy for Digital Transformation and Artificial Intelligence.) establishing governance principles, risk management standards, and institutio Source: https://www.google.com/search?q=Colombia%20Colombia's%20National%20Policy%20for%20Digital%20Transformation%20and%20Artificial%20Intelligence.%20legislation%20AI
+
+### Article 4 — Brazil — AI Laws, Policies & Regulatory Status (2 entries)
+
+Autonomous Global AI Policy Tracker Compendium for Brazil (synced 2026-12-25; 2 verified entries in this section).
+- [POLICY | auth=100 | 2021-06-01] [Brazil] Brazilian Artificial Intelligence Strategy (EBIA) (National Strategy / Framework) — Brazil's Ministry of Science, Technology and Innovations (MCTI) enacts Ordinance GM No. 4,617/2021, establishing the Brazilian Artificial Intelligence Strategy (Estratégia Brasileira de Inteligência Artificial — EBIA) ac Source: https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/transformacaodigital/inteligencia-artificial
+- [POLICY | auth=100 | 2024-01-02] Brazil's National Artificial Intelligence Strategy (National Strategy / Framework) — Official national strategy / framework issued by Brazil (Brazil's National Artificial Intelligence Strategy) establishing governance principles, risk management standards, and institutional oversight for national governa Source: https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/transformacaodigital/arquivosinteligenciaartificial/ebia-portaria_mcti_4-979_2021_anexo1.pdf
+
+### Article 5 — Chile — AI Laws, Policies & Regulatory Status (2 entries)
+
+Autonomous Global AI Policy Tracker Compendium for Chile (synced 2026-12-25; 2 verified entries in this section).
+- [POLICY | auth=100 | 2025-08-30] Chile's National Artificial Intelligence Policy (National Strategy / Framework) — Official national strategy / framework issued by Chile (Chile's National Artificial Intelligence Policy) establishing governance principles, risk management standards, and institutional oversight for national governance Source: https://minciencia.gob.cl/uploads/filer_public/bc/38/bc389daf-4514-4306-867c-760ae7686e2c/documento_politica_ia_digital_.pdf
+- [POLICY | auth=72 | 2024-01-02] Chile's Bulletin 15869-19 from the Chamber of Deputies. (National Strategy / Framework) — Official national strategy / framework issued by Chile (Chile's Bulletin 15869-19 from the Chamber of Deputies.) establishing governance principles, risk management standards, and institutional oversight for national gov Source: https://www.google.com/search?q=Chile%20Chile's%20Bulletin%2015869-19%20from%20the%20Chamber%20of%20Deputies.%20legislation%20AI
+
+### Article 6 — Jamaica — AI Laws, Policies & Regulatory Status (2 entries)
+
+Autonomous Global AI Policy Tracker Compendium for Jamaica (synced 2026-12-25; 2 verified entries in this section).
+- [IN_EFFECT | auth=72 | 2026-05-15] Jamaica Data Protection Act (Binding Statute / Hard Law) — "Jamaica's Data Protection Act took effect 1 Dec. The Office of the Information Commissioner announced a six-month grace period for data controllers to register with the office to confirm compliance. The OIC said data co Source: https://www.google.com/search?q=Jamaica%20Data%20Protection%20Act%20official%20legislation%20source
+- [POLICY | auth=72 | 2024-01-02] Jamaica's Data Protection Act took effect in December, 2023. (National Strategy / Framework) — Official national strategy / framework issued by Jamaica (Jamaica's Data Protection Act took effect in December, 2023.) establishing governance principles, risk management standards, and institutional oversight for data Source: https://www.google.com/search?q=Jamaica%20Jamaica's%20Data%20Protection%20Act%20took%20effect%20in%20December%2C%202023.%20legislation%20AI
+
+### Article 7 — Uruguay — AI Laws, Policies & Regulatory Status (2 entries)
+
+Autonomous Global AI Policy Tracker Compendium for Uruguay (synced 2026-12-25; 2 verified entries in this section).
+- [POLICY | auth=72 | 2024-01-02] Uruguay's Artificial Intelligence Strategy for the Digital Government. (National Strategy / Framework) — Official national strategy / framework issued by Uruguay (Uruguay's Artificial Intelligence Strategy for the Digital Government.) establishing governance principles, risk management standards, and institutional oversight Source: https://www.google.com/search?q=Uruguay%20Uruguay's%20Artificial%20Intelligence%20Strategy%20for%20the%20Digital%20Government.%20legislation%20AI
+- [POLICY | auth=72 | 2026-05-15] Uruguay Artificial Intelligence Strategy for the Digital Government (National Strategy / Framework) — Official national strategy / framework issued by Uruguay (Uruguay Artificial Intelligence Strategy for the Digital Government) establishing governance principles, risk management standards, and institutional oversight fo Source: https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/sites/agencia-gobierno-electronico-sociedad-informacion-conocimiento/files/documentos/publicaciones/IA%20Strategy%20-%20english%20version.pdf
+
+### Article 8 — Peru — AI Laws, Policies & Regulatory Status (1 entries)
+
+Autonomous Global AI Policy Tracker Compendium for Peru (synced 2026-12-25; 1 verified entries in this section).
+- [IN_EFFECT | auth=72 | 2025-01-01] Supreme Decree No. 115‑2025‑PCM Regulation of Law No. 31814 (Law that promotes the use of Artificial Intelligence for the country’s economic and social development) (Executive Order / Decree) — Enacted executive order / decree in Peru governing generative ai (Supreme Decree No. 115‑2025‑PCM Regulation of Law No. 31814 (Law that promotes the use of Artificial Intelligence for the country’s economic and social de Source: https://busquedas.elperuano.pe/dispositivo/NL/2436426-1

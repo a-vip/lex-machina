@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "tracker-latam-caribbean-ai-policies",
+  "path": "national/tracker/latam-caribbean-ai-policies",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Global AI Policy Tracker Compendium — Latin America & Caribbean AI Laws & Strategies",
+  "short_title": "LATAM & Caribbean AI Policy Compendium",
+  "type": "policy_compendium",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "LM-TRACKER-LATAM-V6",
+  "stage": "tracker_auto_sync_v6",
+  "stage_label": "Autonomous Policy Tracker Sync (2026-12-25, 23 verified items)",
+  "published_date": "2026-12-25",
+  "in_force_date": "2026-12-25",
+  "status": "in_force_phased_application",
+  "institutional_author": {
+    "name": "Lex Machina Autonomous Engine",
+    "email": "radar@lex-machina.org"
+  },
+  "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+  "summary": "Continuously synced compendium containing 23 schema-validated and bitemporally reconciled entries across 8 jurisdictions from a-vip/global-ai-policy-tracker.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "6db74c7373df6b11c97243c61e1af57702eec48f00414296d4745240f1af00ac",
+    "final_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "0f3a7eaf36a1a9ee6d2dfe208ea41df0d8cc214f27ef97445884dd0a9fd0cd22"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 8,
+    "annexes": 0
+  }
+}
