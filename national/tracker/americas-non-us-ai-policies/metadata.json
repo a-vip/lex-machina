@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "tracker-americas-non-us-ai-policies",
+  "path": "national/tracker/americas-non-us-ai-policies",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Global AI Policy Tracker Compendium — Canada Federal & Provincial AI Laws and Policies",
+  "short_title": "Canada AI Policy Compendium",
+  "type": "policy_compendium",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "LM-TRACKER-AMERICAS_NON_US-V6",
+  "stage": "tracker_auto_sync_v6",
+  "stage_label": "Autonomous Policy Tracker Sync (2026-12-25, 7 verified items)",
+  "published_date": "2026-12-25",
+  "in_force_date": "2026-12-25",
+  "status": "in_force_phased_application",
+  "institutional_author": {
+    "name": "Lex Machina Autonomous Engine",
+    "email": "radar@lex-machina.org"
+  },
+  "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+  "summary": "Continuously synced compendium containing 7 schema-validated and bitemporally reconciled entries across 1 jurisdictions from a-vip/global-ai-policy-tracker.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "0bcd8a430e477bf27f2e14fda2704718bf1b1722169126be7f0ec04a5d73c096",
+    "final_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "0a74d01b31dbc160bfea3da3835c0244acef94089295fab4b99828770f38e4e5"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 1,
+    "annexes": 0
+  }
+}
