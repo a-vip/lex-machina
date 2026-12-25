@@ -112,13 +112,31 @@ def _fetch_raw_text(rel_path: str) -> str | None:
     if cached and (now - cached[0]) < CACHE_TTL_SECONDS:
         return cached[1]
 
-    try:
-        resp = _get_client().get(_raw_url(rel_path))
-        val = resp.text if resp.status_code == 200 else None
-    except Exception:
-        val = None
+    val: str | None = None
+    should_cache = False
+    for attempt in range(4):
+        try:
+            resp = _get_client().get(_raw_url(rel_path))
+            if resp.status_code == 200:
+                val = resp.text
+                should_cache = True
+                break
+            if resp.status_code == 404:
+                val = None
+                should_cache = True
+                break
+            if resp.status_code in (429, 500, 502, 503, 504) and attempt < 3:
+                time.sleep(0.35 * (2 ** attempt))
+                continue
+            break
+        except Exception:
+            if attempt < 3:
+                time.sleep(0.35 * (2 ** attempt))
+                continue
+            break
 
-    _MEM_CACHE[rel_path] = (now, val)
+    if should_cache:
+        _MEM_CACHE[rel_path] = (time.monotonic(), val)
     return val
 
 
