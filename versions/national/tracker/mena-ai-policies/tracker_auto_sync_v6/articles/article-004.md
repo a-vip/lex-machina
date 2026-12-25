@@ -1,0 +1,14 @@
+# Article 4 — United Arab Emirates — AI Laws, Policies & Regulatory Status (4 entries)
+
+- **Instrument**: MENA AI Policy Compendium
+- **Stage**: Autonomous Policy Tracker Sync (2026-12-25, 31 verified items) (`2026-12-25`)
+- **Document Symbol**: `LM-TRACKER-MENA-V6`
+- **Akoma Ntoso eId**: `art_4`
+- **Provenance Mode**: `structured_regulatory_brief`
+- **Institutional Author**: Lex Machina Autonomous Engine `<radar@lex-machina.org>`
+
+Autonomous Global AI Policy Tracker Compendium for United Arab Emirates (synced 2026-12-25; 4 verified entries in this section).
+- [IN_EFFECT | auth=100 | 2018-01-01] Federal Decree-Law No. 25 of 2018 on Projects of a Future Nature (Executive Order / Decree) — Enacted executive order / decree in United Arab Emirates governing general (Federal Decree-Law No. 25 of 2018 on Projects of a Future Nature). Establishes binding compliance obligations, regulatory oversight, and safegua Source: https://uaelegislation.gov.ae/en/legislations/1980/download?
+- [IN_EFFECT | auth=72 | 2026-05-15] Regulation 10 (“Personal Data Processed Through Autonomous and Semi‑Autonomous Systems”) under the Dubai International Financial Centre Authority (DIFC) (Binding Statute / Hard Law) — Enacted binding statute / hard law in United Arab Emirates governing data, internet, privacy, and advertising (Regulation 10 (“Personal Data Processed Through Autonomous and Semi‑Autonomous Systems”) under the Dubai Inte Source: https://edge.sitecorecloud.io/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/data-protection-pages/guidance-and-handbooks/lawful-processing/difc-dp-gl-23_rev_01_regulation_10.pdf
+- [POLICY | auth=100 | 2026-05-15] UAE National Strategy for Artificial Intelligence (National Strategy / Framework) — The United Arab Emirates launches the 'UAE Strategy for Artificial Intelligence 2031' and appoints the world's first Cabinet-level Minister of State for Artificial Intelligence, establishing the UAE Council for Artificia Source: https://ai.gov.ae/wp-content/uploads/2021/07/UAE-National-Strategy-for-Artificial-Intelligence-2031.pdf
+- [POLICY | auth=72 | 2025-10-30] Regulation 10 "Personal Data Processed Through Autonomous and Semi‑Autonomous Systems” under the regulatory regime of Dubai International Financial Centre (DIFC) (National Strategy / Framework) — Official national strategy / framework issued by United Arab Emirates (Regulation 10 "Personal Data Processed Through Autonomous and Semi‑Autonomous Systems” under the regulatory regime of Dubai International Financial C Source: https://www.google.com/search?q=United%20Arab%20Emirates%20Regulation%2010%20%22Personal%20Data%20Processed%20Through%20Autonomous%20and%20Semi%E2%80%91Autonomous%20Systems%E2%80%9D%20under%20the%20regulatory%20regime%20of%20Dubai%20International%20Financial%20Centre%20(DIFC)%20legislation%20AI

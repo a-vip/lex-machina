@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "tracker-mena-ai-policies",
+  "path": "national/tracker/mena-ai-policies",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Global AI Policy Tracker Compendium — Middle East & North Africa AI Regulations & Policies",
+  "short_title": "MENA AI Policy Compendium",
+  "type": "policy_compendium",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "LM-TRACKER-MENA-V6",
+  "stage": "tracker_auto_sync_v6",
+  "stage_label": "Autonomous Policy Tracker Sync (2026-12-25, 31 verified items)",
+  "published_date": "2026-12-25",
+  "in_force_date": "2026-12-25",
+  "status": "in_force_phased_application",
+  "institutional_author": {
+    "name": "Lex Machina Autonomous Engine",
+    "email": "radar@lex-machina.org"
+  },
+  "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+  "summary": "Continuously synced compendium containing 31 schema-validated and bitemporally reconciled entries across 12 jurisdictions from a-vip/global-ai-policy-tracker.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "22ccca68154dd1092473bd8afb6a4292bdbac6a39797adeec3263db6972c0155",
+    "final_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2026-12-25T18:26:55Z",
+    "sha256_normalized_full_text": "8ce2d83ec335ef1cdcf5fcda023b53f4e09c1f36449ec65261c75e807d0bdf9c"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 12,
+    "annexes": 0
+  }
+}
