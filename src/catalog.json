@@ -2,7 +2,7 @@
   "schema_version": "6.0.0",
   "repository": "a-vip/lex-machina",
   "corpus_edition": "2026.12-v6",
-  "description": "Self-updating planetary bitemporal Git corpus spanning 254 authoritative instruments (140 landmark court judgments/dossiers, 673 continuously synced Global AI Policy Tracker regulations across 106 countries, and 20 primary-source verified legal fact checks).",
+  "description": "Self-updating planetary bitemporal Git corpus spanning 255 authoritative instruments (141 landmark court judgments/dossiers, 673 continuously synced Global AI Policy Tracker regulations across 106 countries, and 20 primary-source verified legal fact checks).",
   "instruments": [
     {
       "id": "eu-ai-act",
@@ -11141,6 +11141,39 @@
           "source_type": "global_dossier",
           "source_url": "https://ico.org.uk/",
           "summary": "UK Upper Tribunal ruled largely for the ICO affirming extraterritorial jurisdiction over foreign facial-recognition scrapers; Clearview granted Court of Appeal permission."
+        }
+      ]
+    },
+    {
+      "id": "auto-cjeu-62025cn0245",
+      "path": "caselaw/cjeu/62025cn0245",
+      "jurisdiction": "caselaw",
+      "domain": "caselaw",
+      "country_codes": [
+        "eu",
+        "global",
+        "caselaw"
+      ],
+      "title": "[Interprets 32024R1689] Case C-245/25, DZI – OBSHTO ZASTRAHOVANE: Request for a preliminary ruling from the Sofiyski rayonen sad (Bulgaria) lodged on 1 April 2025 – DZI – OBSHTO ZASTRAHOVANE EAD v ZK LEV INS AD",
+      "short_title": "CJEU 62025CN0245",
+      "type": "judicial_precedent",
+      "celex": "62025CN0245",
+      "status": "binding_precedent",
+      "in_force_date": "2025-04-01",
+      "cross_references": [],
+      "versions": [
+        {
+          "stage": "auto_cellar_62025cn0245",
+          "stage_label": "Official EUR-Lex CELLAR (62025CN0245)",
+          "date": "2025-04-01",
+          "document_symbol": "62025CN0245",
+          "celex": "62025CN0245",
+          "author_name": "CJEU / European Union",
+          "author_email": "oj@publications.europa.eu",
+          "source_type": "cjeu_cellar",
+          "source_url": "https://publications.europa.eu/resource/celex/62025CN0245",
+          "summary": "Auto-promoted from verified EUR-Lex CELLAR radar (HTTP 200): [Interprets 32024R1689] Case C-245/25, DZI – OBSHTO ZASTRAHOVANE: Request for a preliminary ruling from the Sofiyski rayonen sad (Bulgaria) lodged on 1 April 2025 – DZI – OBSHTO ZA",
+          "commit_subject": "[2025-04-01] Auto-promote verified CELLAR act 62025CN0245"
         }
       ]
     },

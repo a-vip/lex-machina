@@ -1699,6 +1699,17 @@
       "entry_into_application": "2025-10-01"
     },
     {
+      "instrument_path": "caselaw/cjeu/62025cn0245",
+      "rule_id": "auto-cjeu-62025cn0245-rule",
+      "provisions": [
+        "*"
+      ],
+      "scope_note": "Auto-promoted from live EUR-Lex CELLAR discovery radar (62025CN0245).",
+      "published_date": "2025-04-01",
+      "entry_into_force": "2025-04-01",
+      "entry_into_application": "2025-04-01"
+    },
+    {
       "instrument_path": "national/tracker/us-states-enacted-ai",
       "rule_id": "tracker-us-states-enacted-ai-rule",
       "provisions": [
