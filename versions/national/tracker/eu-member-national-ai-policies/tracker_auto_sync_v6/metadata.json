@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "tracker-eu-member-national-ai-policies",
+  "path": "national/tracker/eu-member-national-ai-policies",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Global AI Policy Tracker Compendium — EU & Member State National AI Laws and Strategies",
+  "short_title": "EU & Member States AI Policy Compendium",
+  "type": "policy_compendium",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "LM-TRACKER-EU_NATIONAL-V6",
+  "stage": "tracker_auto_sync_v6",
+  "stage_label": "Autonomous Policy Tracker Sync (2027-01-01, 51 verified items)",
+  "published_date": "2027-01-01",
+  "in_force_date": "2027-01-01",
+  "status": "in_force_phased_application",
+  "institutional_author": {
+    "name": "Lex Machina Autonomous Engine",
+    "email": "radar@lex-machina.org"
+  },
+  "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+  "summary": "Continuously synced compendium containing 51 schema-validated and bitemporally reconciled entries across 22 jurisdictions from a-vip/global-ai-policy-tracker.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "213508d2a468524753b1e803e73017497d4b35067574a53bd5fb0390da71b261",
+    "final_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2027-01-01T13:23:20Z",
+    "sha256_normalized_full_text": "e78b594d27044764ad98e439351d95808dde8dc71dacf2da99767e67db6100ec"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 22,
+    "annexes": 0
+  }
+}
