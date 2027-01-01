@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0.0",
+  "instrument_id": "tracker-apac-enacted-ai-policies",
+  "path": "national/tracker/apac-enacted-ai-policies",
+  "jurisdiction": "national",
+  "domain": "ai",
+  "title": "Global AI Policy Tracker Compendium — Asia-Pacific AI Statutes, Passed Laws & Guidelines",
+  "short_title": "Asia-Pacific AI Policy Compendium",
+  "type": "policy_compendium",
+  "celex": null,
+  "eli": null,
+  "document_symbol": "LM-TRACKER-APAC-V6",
+  "stage": "tracker_auto_sync_v6",
+  "stage_label": "Autonomous Policy Tracker Sync (2027-01-01, 73 verified items)",
+  "published_date": "2027-01-01",
+  "in_force_date": "2027-01-01",
+  "status": "in_force_phased_application",
+  "institutional_author": {
+    "name": "Lex Machina Autonomous Engine",
+    "email": "radar@lex-machina.org"
+  },
+  "source_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+  "summary": "Continuously synced compendium containing 73 schema-validated and bitemporally reconciled entries across 17 jurisdictions from a-vip/global-ai-policy-tracker.",
+  "provenance": {
+    "provenance_mode": "structured_regulatory_brief",
+    "sha256_raw": "f5414092e8775f3c5a2241b77b2a25ed66dd9eb83ed8f5fcb6e6e32b248434e5",
+    "final_url": "https://a-vip.github.io/global-ai-policy-tracker/",
+    "http_status": null,
+    "http_etag": null,
+    "bytes_fetched": 0,
+    "fetched_utc": "2027-01-01T13:23:20Z",
+    "sha256_normalized_full_text": "b0e9f9d7ff13c101acd1cab611fa16220269eea2c6e3804797196a627bc0c8b9"
+  },
+  "counts": {
+    "recitals": 0,
+    "articles": 17,
+    "annexes": 0
+  }
+}
